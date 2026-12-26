@@ -7,7 +7,7 @@ import { computeGst } from '../lib/calculators';
 import { GST_RATES, formatPaise, formatRate, formatRateOption } from '../lib/invoiceGenerator';
 
 export const GST_CALC_SEO = {
-  title: 'GST Calculator: Add or Remove GST Online | Takkada',
+  title: 'GST Calculator 2027: Add or Remove GST Online | Takkada',
   description:
     'Add GST to a price or take GST out of an inclusive price, with the CGST, SGST and IGST split at 5%, 18% or any rate. Free, no login.',
   path: '/gst-calculator',

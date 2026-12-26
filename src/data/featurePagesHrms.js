@@ -42,7 +42,7 @@ const SHARED = {
 const POST = {
   pillar: {
     slug: 'payroll-for-tally-users-what-to-look-for',
-    title: 'Payroll for Tally Users: What to Look For in a Staff App (2026)',
+    title: 'Payroll for Tally Users: What to Look For in a Staff App (2027)',
   },
   perDay: {
     slug: 'per-day-salary-calculation-26-or-30-days',

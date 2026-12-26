@@ -1,17 +1,17 @@
 ---
-title: "UPI MDR Charges in India: The 2026 Reality"
+title: "UPI MDR Charges in India: The 2027 Reality"
 slug: "upi-mdr-charges-india-2026"
-meta_title: "UPI MDR Charges India 2026: What You Pay"
-meta_description: "UPI MDR charges in India explained for 2026: what P2M UPI actually costs, where RuPay credit-on-UPI carries MDR, and how a 0% MDR collection rail works."
+meta_title: "UPI MDR Charges India 2027: What You Pay"
+meta_description: "UPI MDR charges in India explained for 2027: what P2M UPI actually costs, where RuPay credit-on-UPI carries MDR, and how a 0% MDR collection rail works."
 primary_keyword: "upi mdr charges"
 date: "2026-06-14"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "harsh"
 category: "Market Reality"
 excerpt: "A Dibrugarh distributor assumed all his UPI collections were free, then noticed a quiet ₹3-per-receipt fee on his collection app. Across 6,000 receipts a year that is ₹18,000 he never agreed to. UPI MDR charges are mostly zero, but the fine print is where distributors bleed."
 ---
 
-UPI MDR charges in India in 2026 are zero for standard person-to-merchant payments from a bank account, so a retailer paying a distributor over UPI costs the distributor nothing in merchant discount rate. The main exceptions are RuPay credit cards linked to UPI, which can carry MDR on larger payments to bigger merchants, and wallet-based payments above ₹2,000, which can carry an interchange charge of up to 1.1%. For a distributor collecting from retailers' bank accounts, neither usually applies. The bigger trap sits in the app on top. Some collection apps advertise 0% MDR and charge a flat fee per receipt, such as ₹3 a transaction. At 200 receipts a day, that is about ₹1,80,000 a year under a zero-MDR headline. When comparing apps, ask for every charge, per transaction, per month and per settlement. This guide explains the current rules, where charges still apply, and how a 0% MDR collection rail works from end to end.
+UPI MDR charges in India in 2027 are zero for standard person-to-merchant payments from a bank account, so a retailer paying a distributor over UPI costs the distributor nothing in merchant discount rate. The main exceptions are RuPay credit cards linked to UPI, which can carry MDR on larger payments to bigger merchants, and wallet-based payments above ₹2,000, which can carry an interchange charge of up to 1.1%. For a distributor collecting from retailers' bank accounts, neither usually applies. The bigger trap sits in the app on top. Some collection apps advertise 0% MDR and charge a flat fee per receipt, such as ₹3 a transaction. At 200 receipts a day, that is about ₹1,80,000 a year under a zero-MDR headline. When comparing apps, ask for every charge, per transaction, per month and per settlement. This guide explains the current rules, where charges still apply, and how a 0% MDR collection rail works from end to end.
 
 ## Key Highlights
 
@@ -21,16 +21,16 @@ UPI MDR charges in India in 2026 are zero for standard person-to-merchant paymen
 
 ## In This Article
 
-- What UPI MDR charges actually are in 2026
+- What UPI MDR charges actually are in 2027
 - Where UPI is genuinely zero
 - The RuPay credit-on-UPI exception
 - The per-transaction fee that imitates MDR
 - How a 0% MDR rail keeps it clean
 - Frequently Asked Questions
 
-## What UPI MDR Charges Actually Are in 2026
+## What UPI MDR Charges Actually Are in 2027
 
-UPI MDR charges are the merchant discount rate applied, if any, to a payment received over UPI. For the kind of collection a distributor runs, retailer pays distributor over UPI, the answer in 2026 is that the MDR is zero. Standard peer-to-merchant UPI does not carry a percentage cut the way a card payment does. So if someone tells you UPI collections are expensive because of MDR, the base case does not support that.
+UPI MDR charges are the merchant discount rate applied, if any, to a payment received over UPI. For the kind of collection a distributor runs, retailer pays distributor over UPI, the answer in 2027 is that the MDR is zero. Standard peer-to-merchant UPI does not carry a percentage cut the way a card payment does. So if someone tells you UPI collections are expensive because of MDR, the base case does not support that.
 
 The reason this matters is that distributors collect overwhelmingly on UPI, not cards. If your UPI MDR charges are genuinely zero, the cost of collecting is a software cost, not a percentage of every rupee. That is a fundamentally cheaper structure as you scale, as the [0% MDR UPI collection guide for distributors](/blog/zero-mdr-upi-collection-for-distributors-india/) lays out across volumes.
 
@@ -60,7 +60,7 @@ A clean rail also reconciles cleanly. When the amount received equals the invoic
 
 ## Frequently Asked Questions
 
-**Q: What are UPI MDR charges in India in 2026?**
+**Q: What are UPI MDR charges in India in 2027?**
 
 A: For standard peer-to-merchant UPI, where a retailer pays a distributor from their bank account, UPI MDR charges are zero. There is no percentage cut on these payments. MDR mainly appears on card transactions and on RuPay credit cards routed over UPI above a small-ticket threshold.
 

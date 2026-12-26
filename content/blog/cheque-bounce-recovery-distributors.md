@@ -5,7 +5,7 @@ meta_title: "Cheque Bounce Recovery for Distributors: Section 138"
 meta_description: "What to do when a retailer cheque bounces: the 30-day legal notice, Section 138 timeline, costs, and how digital collection prevents most cases."
 primary_keyword: "cheque bounce recovery distributors"
 date: "2026-05-06"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "founder"
 category: "How-To"
 excerpt: "A cheque bounces when a retailer's cheque is returned unpaid by the bank, usually with the reason \"insufficient funds\" or \"funds insufficient\". For an Indian distributor, this is one of the most stressful events in the operating year. The legal remedy under Section 138 of the Negotiable Instruments Act exists, but most distributors either do not invoke it correctly or settle out of fatigue. Both are expensive."
@@ -17,7 +17,7 @@ When a retailer's cheque bounces, the distributor's strongest remedy is Section 
 
 - Section 138 of the Negotiable Instruments Act, 1881, is the law that makes cheque bounce a criminal offence in India. The remedy is a court complaint within a strict timeline, not just a civil recovery suit.
 - The window is unforgiving: a 30-day notice to the drawer must be sent within 30 days of the bank's return memo, and the complaint must be filed within 30 days after the 15-day payment grace period in the notice. Miss any of these windows and the criminal remedy is gone.
-- The best cheque bounce strategy in 2026 is prevention, not recovery. A distributor who has shifted 70% of collections to UPI on payment links has roughly 90% fewer cheque bounce events than one running on cheque-and-deposit-slip.
+- The best cheque bounce strategy in 2027 is prevention, not recovery. A distributor who has shifted 70% of collections to UPI on payment links has roughly 90% fewer cheque bounce events than one running on cheque-and-deposit-slip.
 
 ## In This Article
 
@@ -157,9 +157,9 @@ A: A Section 138 conviction by itself does not transfer money to you. It results
 
 ## Internal Links
 
-- Outstanding Payment Reminder: How the Best Distributors Run It in 2026
+- Outstanding Payment Reminder: How the Best Distributors Run It in 2027
 - Payment Link Tally Integration: How Distributors Collect Without the 9 PM Reconciliation
-- Udhar Vasuli Kaise Kare: A Working Playbook for Indian Distributors in 2026
+- Udhar Vasuli Kaise Kare: A Working Playbook for Indian Distributors in 2027
 
 Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).
 

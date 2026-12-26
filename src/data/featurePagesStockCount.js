@@ -45,7 +45,7 @@ const SHARED = {
 const POST = {
   checklist: {
     slug: 'physical-stock-verification-checklist',
-    title: 'Physical Stock Verification Checklist for Your Own Godown (2026)',
+    title: 'Physical Stock Verification Checklist for Your Own Godown (2027)',
   },
   entry: {
     slug: 'physical-stock-entry-in-tally-prime',

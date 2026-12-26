@@ -5,7 +5,7 @@ meta_title: "Credit Limit for Retailers: How to Set and Enforce It"
 meta_description: "A practical method for setting retailer credit limits, enforcing hold-on-dispatch, and revising up or down based on payment history."
 primary_keyword: "credit limit for retailers"
 date: "2026-05-06"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "founder"
 category: "How-To"
 excerpt: "A credit limit is the maximum amount a distributor is willing to let a single retailer owe at any point in time. It is the most under-used risk tool in Indian B2B distribution. Most distributors set credit limits informally in their head, never enforce them in their software, and only react when a party is already 90 days overdue on a large amount."
@@ -142,6 +142,6 @@ A: Tally has a credit limit field at the ledger master level and can warn when a
 
 - DSO for Distributors: How to Calculate and Reduce Days Sales Outstanding
 - Aging Report in Tally: How Distributors Read It and Act On It
-- The Working Capital Problem for Indian Wholesalers in 2026
+- The Working Capital Problem for Indian Wholesalers in 2027
 
 Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).

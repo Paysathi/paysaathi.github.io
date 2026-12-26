@@ -431,7 +431,7 @@ const FIRST_BATCH = [
     relatedPosts: [
       {
         slug: 'payment-collection-app-for-distributors-india',
-        title: 'Payment Collection App for Distributors India: The 2026 Reality',
+        title: 'Payment Collection App for Distributors India: The 2027 Reality',
       },
       {
         slug: 'nil-mdr-upi-collection-on-tally-invoices',

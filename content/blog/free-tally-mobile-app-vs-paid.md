@@ -1,11 +1,11 @@
 ---
 title: "Free Tally Mobile App vs Paid: What You Actually Get"
 slug: "free-tally-mobile-app-vs-paid"
-meta_title: "Free Tally Mobile App vs Paid: A Buyer's Guide"
+meta_title: "Free Tally Mobile App vs Paid: 2027 Buyer's Guide"
 meta_description: "Is there a free Tally mobile app? What free tiers cover (read-only viewing) versus what paid unlocks: voucher creation, collections, and auto-reconciliation."
 primary_keyword: "free tally mobile app"
 date: "2026-06-14"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "founder"
 category: "Tally Mobile"
 excerpt: "A Barpeta distributor installed a free Tally mobile app, loved seeing outstanding on his phone, then hit the wall the first time he tried to log a ₹42,000 receipt and could not. The free tier showed him the problem and could not let him fix it. Here is the honest line between free and paid."

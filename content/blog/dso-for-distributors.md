@@ -5,7 +5,7 @@ meta_title: "DSO for Distributors: How to Calculate and Reduce It"
 meta_description: "DSO formula, healthy benchmarks for Indian distributors, and five levers that pull DSO down without losing customers. With a worked example."
 primary_keyword: "dso for distributors"
 date: "2026-05-06"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "founder"
 category: "How-To"
 excerpt: "DSO, or Days Sales Outstanding, is the average number of days a distributor takes to collect cash after raising an invoice. It is the single cleanest number that tells you whether your collections operation is keeping up with your sales team."
@@ -57,7 +57,7 @@ A monthly view works the same way. Use 30 or 31 days, the receivables on the las
 
 ## What a healthy DSO looks like for an Indian distributor
 
-There is no single right answer because credit terms vary by category. Rough benchmarks for distributors in 2026:
+There is no single right answer because credit terms vary by category. Rough benchmarks for distributors in 2027:
 
 | Category | Typical credit terms | Healthy DSO range |
 | --- | --- | --- |
@@ -144,8 +144,8 @@ A: Yes. The single biggest source of slow payment is friction, not unwillingness
 
 ## Internal Links
 
-- Outstanding Payment Reminder: How the Best Distributors Run It in 2026
+- Outstanding Payment Reminder: How the Best Distributors Run It in 2027
 - Payment Link Tally Integration: How Distributors Collect Without the 9 PM Reconciliation
-- The Working Capital Problem for Indian Wholesalers in 2026
+- The Working Capital Problem for Indian Wholesalers in 2027
 
 Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).

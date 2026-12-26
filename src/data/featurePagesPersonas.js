@@ -176,7 +176,7 @@ export const PERSONAS = [
       },
       {
         slug: 'how-indian-distributors-manage-collections',
-        title: 'How Indian Distributors Manage Collections in 2026: The Market Reality',
+        title: 'How Indian Distributors Manage Collections in 2027: The Market Reality',
       },
       {
         slug: 'multi-location-inventory-app-tally-distributors',

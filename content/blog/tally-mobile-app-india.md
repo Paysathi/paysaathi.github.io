@@ -1,11 +1,11 @@
 ---
 title: "Tally Mobile App India: Five Ways Distributors Bridge the Desk-to-Field Gap"
 slug: "tally-mobile-app-india"
-meta_title: "Tally Mobile App India: 5 Shapes That Exist in 2026"
+meta_title: "Tally Mobile App India: 5 Shapes That Exist in 2027"
 meta_description: "A candid look at the tally mobile app India market. What each shape covers, what each costs, and which fits a distributor, wholesaler or CA."
 primary_keyword: "tally mobile app india"
 date: "2026-04-25"
-updated: "2026-10-04"
+updated: "2026-12-26"
 author: "founder"
 category: "Market Reality"
 excerpt: "Search traffic for the phrase \"tally mobile app India\" spiked around 2017 when Biz Analyst crossed a million downloads on the Play Store. Since then, a whole market of add-ons has grown up around Tally Prime, most built by Tally Certified Partners or third-party SaaS companies targeting the 28,000-plus certified Tally partner network."
@@ -17,7 +17,7 @@ The phrase tally mobile app India does not point at one product, because Tally S
 
 - The tally mobile app India market has five distinct shapes, priced from ₹0 to ₹24,000 a year
 - The right fit depends on three things: who uses it (owner, accountant, salesman), what they write back to Tally, and how they handle money coming in
-- GST compliance on the move — e-invoice, e-way bill, IRN cancellation — separates 2020-era apps from what ships in 2026
+- GST compliance on the move — e-invoice, e-way bill, IRN cancellation — separates 2020-era apps from what ships in 2027
 
 ## In This Article
 
@@ -53,7 +53,7 @@ This is the category Takkada sits in, along with a couple of newer players. Takk
 
 5. Custom TDL on a mobile-friendly WebView
 
-Some distributors hire a Tally partner to build a custom TDL (Tally Definition Language) screen that renders in a mobile browser. One-time cost ₹25,000 to ₹1.5 lakh, plus annual AMC. Very customised, very brittle when Tally Prime updates. Rare in 2026 but still found with older distributors who paid for it years ago.
+Some distributors hire a Tally partner to build a custom TDL (Tally Definition Language) screen that renders in a mobile browser. One-time cost ₹25,000 to ₹1.5 lakh, plus annual AMC. Very customised, very brittle when Tally Prime updates. Rare in 2027 but still found with older distributors who paid for it years ago.
 
 ## A capability and price comparison
 
