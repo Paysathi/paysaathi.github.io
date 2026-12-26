@@ -517,6 +517,11 @@ function FeaturePage({ page }) {
                 </li>
               ))}
             </ul>
+            {page.seeAlso && (
+              <p className="feature-see-also">
+                {page.seeAlso.lead} <Link to={page.seeAlso.to}>{page.seeAlso.label}</Link>.
+              </p>
+            )}
           </div>
         </section>
       )}

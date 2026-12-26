@@ -1539,3 +1539,14 @@
   color: var(--color-success, #2b8a3e);
   font-weight: 700;
 }
+
+.feature-see-also {
+  margin-top: 1.25rem;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.feature-see-also a {
+  color: var(--color-primary);
+  text-decoration: underline;
+}

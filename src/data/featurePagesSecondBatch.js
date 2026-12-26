@@ -2213,7 +2213,7 @@ export const SECOND_BATCH = [
     hero: { screen: 'order-link-settings' },
     author: 'founder',
     datePublished: '2026-08-11',
-    updated: '2026-08-11',
+    updated: '2026-12-27',
     walkthroughHeading: 'One order, from his phone into your Tally',
     walkthrough: [
       {
@@ -2344,6 +2344,11 @@ export const SECOND_BATCH = [
         a: 'Yes, that is a setting on the link. You can leave out-of-stock items off the catalogue entirely, or leave them showing so a retailer can still order against a shipment that is on its way. Either way the buyer never sees your stock counts, only whether an item is there to order.',
       },
     ],
+    seeAlso: {
+      lead: 'Do your salesmen take the orders?',
+      to: '/salesman-app-tally',
+      label: 'See the salesman app for Tally',
+    },
     relatedPosts: [
       {
         slug: 'salesman-order-to-tally-without-reentry',
