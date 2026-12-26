@@ -58,7 +58,7 @@ export const ALTERNATIVES = [
     waMessage:
       'Hi, I am on Biz Analyst right now. Can you show me what Takkada adds, from billing and dispatch to UPI collection back into Tally?',
     seo: {
-      title: 'Biz Analyst Alternative for Distributors | Takkada',
+      title: 'Biz Analyst Alternative for Distributors (2027) | Takkada',
       description:
         'Biz Analyst alternative for Tally distributors: billing, e-invoice cancel, credit notes, dispatch loading, salesmen and UPI collection, on mobile and web.',
     },
@@ -197,11 +197,11 @@ export const ALTERNATIVES = [
     relatedPosts: [
       {
         slug: 'takkada-vs-biz-analyst',
-        title: 'Takkada vs Biz Analyst: Tally Mobile App Feature Comparison (2026)',
+        title: 'Takkada vs Biz Analyst: Tally Mobile App Feature Comparison (2027)',
       },
       {
         slug: 'best-tally-add-on-apps-for-distributors-2026',
-        title: 'Best Tally Mobile Add-On Apps for Distributors (2026)',
+        title: 'Best Tally Mobile Add-On Apps for Distributors (2027)',
       },
       {
         slug: 'zero-mdr-upi-collection-for-distributors-india',
@@ -209,7 +209,7 @@ export const ALTERNATIVES = [
       },
       {
         slug: 'payment-collection-app-for-distributors-india',
-        title: 'Payment Collection App for Distributors India: The 2026 Reality',
+        title: 'Payment Collection App for Distributors India: The 2027 Reality',
       },
       {
         slug: 'tally-remote-access-vs-mobile-app',
@@ -234,7 +234,7 @@ export const ALTERNATIVES = [
     waMessage:
       'Hi, we use Livekeeping for mobile invoicing and e-invoice. Can you show me what Takkada adds, from dispatch and purchase bills to UPI collection back into Tally?',
     seo: {
-      title: 'Livekeeping Alternative for Distributors | Takkada',
+      title: 'Livekeeping Alternative for Distributors (2027) | Takkada',
       description:
         'Livekeeping alternative for Tally distributors: e-invoice cancel, delivery challans, dispatch loading, purchase bill import and UPI collection.',
     },
@@ -373,7 +373,7 @@ export const ALTERNATIVES = [
     relatedPosts: [
       {
         slug: 'takkada-vs-livekeeping',
-        title: 'Takkada vs Livekeeping: Tally Mobile App Feature Comparison (2026)',
+        title: 'Takkada vs Livekeeping: Tally Mobile App Feature Comparison (2027)',
       },
       {
         slug: 'gst-compliance-on-mobile-for-distributors',
@@ -390,7 +390,7 @@ export const ALTERNATIVES = [
       },
       {
         slug: 'best-tally-add-on-apps-for-distributors-2026',
-        title: 'Best Tally Mobile Add-On Apps for Distributors (2026)',
+        title: 'Best Tally Mobile Add-On Apps for Distributors (2027)',
       },
     ],
     priority: 0.9,

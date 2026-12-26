@@ -5,7 +5,7 @@ meta_title: "Accounts Receivable Turnover Ratio for Distributors"
 meta_description: "Accounts receivable turnover ratio explained for distributors: the formula, a worked example, healthy benchmarks, and how to raise it without losing customers."
 primary_keyword: "accounts receivable turnover ratio"
 date: "2026-07-21"
-updated: "2026-07-21"
+updated: "2026-12-26"
 author: "founder"
 category: "Collections"
 excerpt: "Two distributors carry ₹3 crore of receivables. One collects his whole book eight times a year, the other five. Same outstanding, very different business. The turnover ratio is the number that tells them apart."
@@ -74,7 +74,7 @@ If your stated terms are net 30 and your ratio implies 46 days, you are collecti
 
 ## Healthy Benchmarks for Distributors
 
-There is no single right number, because credit terms vary by category. Rough guides for Indian distributors in 2026: fast-moving FMCG on short terms should run a ratio near 9 to 12, standard FMCG and pharma on 30 to 45 day terms around 7 to 9, and slower categories like electronics or B2B specialty on 60 to 90 day terms nearer 4 to 6. If your ratio sits inside your category band, the operation is roughly in line.
+There is no single right number, because credit terms vary by category. Rough guides for Indian distributors in 2027: fast-moving FMCG on short terms should run a ratio near 9 to 12, standard FMCG and pharma on 30 to 45 day terms around 7 to 9, and slower categories like electronics or B2B specialty on 60 to 90 day terms nearer 4 to 6. If your ratio sits inside your category band, the operation is roughly in line.
 
 What matters more than the absolute number is the trend. A ratio drifting down year on year, from 8 to 7 to 6, is telling you credit is stretching or the chase is slipping, usually before the cash crunch shows up in the bank. This is closely related to the [collection efficiency ratio](/blog/collection-efficiency-ratio-formula-india/), which measures what share of what was due you actually collected in a period, a useful companion read.
 

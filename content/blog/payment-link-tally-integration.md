@@ -5,7 +5,7 @@ meta_title: "Payment Link Tally Integration: Collect and Auto-Reconcile"
 meta_description: "Step-by-step on payment link tally integration for Indian distributors. UPI links, UTR matching, split payments, and Tally receipt posting automated."
 primary_keyword: "payment link tally integration"
 date: "2026-04-25"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "founder"
 category: "How-To"
 excerpt: "A UPI payment link is a URL that, when tapped on a phone, opens directly in PhonePe, Google Pay, Paytm or any UPI app, with the amount and merchant details pre-filled. The customer reviews, taps pay, authorises with their PIN, and the money arrives in your bank account in seconds."
@@ -154,7 +154,7 @@ A: Yes. Good apps let you batch invoices into one payment link with the total am
 
 ## Internal Links
 
-- Payment Collection App for Distributors India: The 2026 Reality
+- Payment Collection App for Distributors India: The 2027 Reality
 - Auto Reconciliation Tally: The Full Mechanic
 - WhatsApp Payment Reminder for Distributors: A Cadence That Actually Collects
 

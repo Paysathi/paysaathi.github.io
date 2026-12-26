@@ -647,7 +647,7 @@ export const SECOND_BATCH = [
       },
       {
         slug: 'tally-cloud',
-        title: 'Tally Cloud: What It Actually Means for Indian Distributors in 2026',
+        title: 'Tally Cloud: What It Actually Means for Indian Distributors in 2027',
       },
       {
         slug: 'is-it-safe-to-connect-app-to-tally',
@@ -805,7 +805,7 @@ export const SECOND_BATCH = [
     relatedPosts: [
       {
         slug: 'outstanding-payment-reminder-app-india',
-        title: 'Outstanding Payment Reminder: How the Best Distributors Run It in 2026',
+        title: 'Outstanding Payment Reminder: How the Best Distributors Run It in 2027',
       },
       {
         slug: 'send-reminders-from-your-own-whatsapp-number',
@@ -818,7 +818,7 @@ export const SECOND_BATCH = [
       },
       {
         slug: 'udhar-vasuli-kaise-kare-distributor',
-        title: 'Udhar Vasuli Kaise Kare: A Working Playbook for Indian Distributors in 2026',
+        title: 'Udhar Vasuli Kaise Kare: A Working Playbook for Indian Distributors in 2027',
       },
     ],
     priority: 0.9,

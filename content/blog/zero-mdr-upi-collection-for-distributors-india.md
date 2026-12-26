@@ -5,7 +5,7 @@ meta_title: "0% MDR UPI Collection for Distributors in India"
 meta_description: "What 0% MDR on UPI collections means for an Indian distributor, how it works, and what it saves on ₹3 crore to ₹50 crore of annual receipts."
 primary_keyword: "0 mdr upi collection distributor india"
 date: "2026-05-18"
-updated: "2026-06-21"
+updated: "2026-12-26"
 author: "harsh"
 category: "Collections"
 excerpt: "A distributor in Pune collecting ₹8 crore a year on UPI through a 1% MDR gateway is paying ₹8 lakh annually for the privilege of moving his own money. Zero MDR is not a discount, it is a different payment architecture."
@@ -106,7 +106,7 @@ A: Annual platform subscription, paid by the distributor. The subscription cover
 
 **Q: What about cards and wallets?**
 
-A: If a retailer insists on paying by card or wallet, that transaction will carry the underlying rail's actual cost (typically 1–2% for cards, varies for wallets). Takkada does not charge a platform margin on top of that. The 0% specifically applies to UPI, which is where ~70% of distributor collections already flow in 2026.
+A: If a retailer insists on paying by card or wallet, that transaction will carry the underlying rail's actual cost (typically 1–2% for cards, varies for wallets). Takkada does not charge a platform margin on top of that. The 0% specifically applies to UPI, which is where ~70% of distributor collections already flow in 2027.
 
 **Q: Does this work for high-value B2B transactions, say ₹2 lakh per invoice?**
 

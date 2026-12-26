@@ -5,7 +5,7 @@ meta_title: "MDR vs Convenience Fee: UPI Costs for Distributors"
 meta_description: "MDR vs convenience fee explained for distributors: who pays each one on UPI, what it actually costs, and where the 0% MDR claim sits."
 primary_keyword: "mdr vs convenience fee"
 date: "2026-06-21"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "harsh"
 category: "Market Reality"
 excerpt: "A Guwahati FMCG distributor collecting ₹40 lakh a month on a card-style payment rail at 1.8% MDR was bleeding ₹72,000 every month to processing charges he never saw on a statement. Move that collection to a 0% MDR UPI link and the ₹72,000 stays in his account."
@@ -34,7 +34,7 @@ In the MDR vs convenience fee question, the single thing to fix in your head is 
 
 Both are real costs in the payment chain. The difference is whose pocket they come out of. MDR hits the distributor's margin silently. A convenience fee hits the retailer's bill visibly, and retailers notice it fast. For a distributor on 30–90 day terms with 30–300 retail parties, the MDR side is the one that quietly compounds, because it applies to every single collection and never shows up as a line item the way a convenience fee does.
 
-This distinction sits underneath the whole [MDR charges on UPI in India for 2026](/blog/upi-mdr-charges-india-2026/) picture, and it is worth getting right before you compare any two collection options.
+This distinction sits underneath the whole [MDR charges on UPI in India for 2027](/blog/upi-mdr-charges-india-2026/) picture, and it is worth getting right before you compare any two collection options.
 
 ## Who Pays MDR vs Convenience Fee, and on Which Rail
 

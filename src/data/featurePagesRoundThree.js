@@ -219,7 +219,7 @@ export const ROUND_THREE = [
       },
       {
         slug: 'physical-stock-verification-checklist',
-        title: 'Physical Stock Verification Checklist for Your Own Godown (2026)',
+        title: 'Physical Stock Verification Checklist for Your Own Godown (2027)',
       },
     ],
     priority: 0.8,

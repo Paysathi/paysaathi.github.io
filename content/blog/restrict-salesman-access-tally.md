@@ -5,7 +5,7 @@ meta_title: "Restrict Salesman Access in Tally: What Owners Can Hide"
 meta_description: "Tally access is close to all or nothing. What its security levels can and cannot hide from a field salesman, and the permission model that fixes it."
 primary_keyword: "restrict salesman access in tally"
 date: "2026-08-04"
-updated: "2026-10-04"
+updated: "2026-12-26"
 author: "founder"
 category: "Field Sales"
 excerpt: "Most owners have not given their salesmen access to the books because of one uncomfortable fact: handing a field man the company data hands him every party's balance, every purchase rate, and the margin on every item. The reluctance is rational, and the fix is permission that scopes party by party instead of report by report."
@@ -71,7 +71,7 @@ The first is that party scoping does not exist. Every retailer sits under Sundry
 
 The second is that cost travels further than the purchase register. Disallowing purchase reports is easy. Item valuation still surfaces wherever stock is valued, so removing every trace of margin usually means switching off stock reporting entirely, which takes away the item availability the salesman actually came for.
 
-The third is that a desktop control does not follow the data into the field. A right stops a screen from opening on the Tally machine, and does nothing about the Excel export somebody mailed last month or the printed ageing report in the car. Security control is doing what it was built to do, but the practical shape of a field team in 2026 is thirty Android phones in thirty different towns, which is a different surface to defend.
+The third is that a desktop control does not follow the data into the field. A right stops a screen from opening on the Tally machine, and does nothing about the Excel export somebody mailed last month or the printed ageing report in the car. Security control is doing what it was built to do, but the practical shape of a field team in 2027 is thirty Android phones in thirty different towns, which is a different surface to defend.
 
 ## The Shape of a Permission Model That Separates the Two Lists
 

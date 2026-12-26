@@ -1,11 +1,11 @@
 ---
 title: "E-Invoice on Phone Tally: How Distributors Generate an IRN Without Going Back to the Office"
 slug: "e-invoice-on-phone-tally"
-meta_title: "E-Invoice on Phone Tally: Field IRN in Under a Minute"
+meta_title: "E-Invoice on Phone Tally: Field IRN Guide (2027)"
 meta_description: "How to generate an e-invoice on phone with Tally sync. IRN workflow, pitfalls, and what it changes for distributors above ₹5 crore turnover."
 primary_keyword: "e-invoice on phone tally"
 date: "2026-04-25"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "founder"
 category: "How-To"
 excerpt: "The Indian government has lowered the e-invoicing threshold in waves: ₹500 crore in 2020, then ₹100 crore, ₹50 crore, ₹20 crore, ₹10 crore, and ₹5 crore as of 1 August 2023. Any B2B invoice from a business above this turnover needs an IRN (Invoice Reference Number) generated through the Invoice Registration Portal before the goods move or the service is delivered."
@@ -21,13 +21,13 @@ Yes, a distributor can generate an e-invoice on the phone when the mobile app is
 
 ## In This Article
 
-- Who must generate e-invoices in 2026
+- Who must generate e-invoices in 2027
 - The desktop flow in Tally, as a baseline
 - How to generate an e-invoice on phone and sync it back to Tally
 - Pitfalls (duplicate IRN, wrong HSN, cancellation window)
 - A before-and-after comparison from a Rajkot distributor
 
-## Who must generate e-invoices in 2026
+## Who must generate e-invoices in 2027
 
 The Indian government has lowered the e-invoicing threshold in waves: ₹500 crore in 2020, then ₹100 crore, ₹50 crore, ₹20 crore, ₹10 crore, and ₹5 crore as of 1 August 2023. Any B2B invoice from a business above this turnover needs an IRN (Invoice Reference Number) generated through the Invoice Registration Portal before the goods move or the service is delivered.
 

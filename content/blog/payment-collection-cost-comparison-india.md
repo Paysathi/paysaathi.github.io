@@ -5,7 +5,7 @@ meta_title: "Payment Collection Cost Comparison for Indian Distributors"
 meta_description: "Payment collection cost comparison for Indian distributors across UPI, links, gateways, and Tally-native apps. The honest math on what ₹1 crore costs."
 primary_keyword: "payment collection cost comparison india"
 date: "2026-05-18"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "harsh"
 category: "Comparisons"
 excerpt: "Two distributors with the same ₹15 crore turnover can have wildly different payment collection costs. One pays ₹15 lakh a year in MDR; the other pays ₹0. The difference is the architecture, not the volume."
@@ -141,7 +141,7 @@ A: Ask your current vendor for the effective MDR per rail (UPI, debit card, cred
 
 A: For Tally-based distributors needing real B2B collection workflows (reminders, party statements, auto-reconciliation), Takkada, from ₹4,500 + GST a year on Momentum (₹9,000 on Copilot, as in the table above) plus the Payment Collection add-on priced by your partner, with 0% MDR on UPI, is the lowest total-cost option in the comparison. For very small distributors (₹1 crore turnover or less) with no reminder needs, direct UPI without any software is technically cheaper but operationally unsustainable beyond 30 retail parties.
 
-**Q: Do payment gateways really charge MDR on UPI in 2026?**
+**Q: Do payment gateways really charge MDR on UPI in 2027?**
 
 A: Officially, the NPCI mandate is 0% MDR on most UPI merchant transactions. In practice, many gateways and B2B platforms charge a "platform fee" or "convenience fee" on UPI that functions identically to MDR. The payment collection cost comparison reveals whether you are being charged this fee under a different name.
 

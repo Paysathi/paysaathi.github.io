@@ -1,11 +1,11 @@
 ---
 title: "E-Way Bill on Phone: How Distributors Clear ₹50,000+ Shipments Without the Office"
 slug: "e-way-bill-on-phone"
-meta_title: "E-Way Bill on Phone: Generate in Under a Minute"
+meta_title: "E-Way Bill on Phone: Instant Generation (2027)"
 meta_description: "Generate e-way bill on phone for ₹50,000+ shipments. Flow, common rejections, and how Tally-linked mobile apps clear goods without the desktop."
 primary_keyword: "e-way bill on phone"
 date: "2026-04-25"
-updated: "2026-10-23"
+updated: "2026-12-26"
 author: "founder"
 category: "How-To"
 excerpt: "Under the current GST rules, an e-way bill is required any time goods worth more than ₹50,000 move between two locations on a conveyance. The threshold is ₹50,000 per consignment for most goods, lowered in specific states and for specific sensitive items. All interstate movement above ₹50,000 is covered; intra-state rules vary slightly by state but most follow the same threshold."
@@ -21,13 +21,13 @@ You can generate an e-way bill on the phone when the mobile app is linked to Tal
 
 ## In This Article
 
-- When an e-way bill is mandatory in 2026
+- When an e-way bill is mandatory in 2027
 - The desktop flow through Tally, as a baseline
 - How to generate an e-way bill on phone step by step
 - Common rejections and how mobile apps catch them
 - A Ludhiana textiles scenario
 
-## When an e-way bill is mandatory in 2026
+## When an e-way bill is mandatory in 2027
 
 Under the current GST rules, an e-way bill is required any time goods worth more than ₹50,000 move between two locations on a conveyance. The threshold is ₹50,000 per consignment for most goods, lowered in specific states and for specific sensitive items. All interstate movement above ₹50,000 is covered; intra-state rules vary slightly by state but most follow the same threshold.
 

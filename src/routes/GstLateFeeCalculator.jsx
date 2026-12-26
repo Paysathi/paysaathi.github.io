@@ -7,7 +7,7 @@ import { LATE_INTEREST_RATE, TURNOVER_SLABS, computeLateFee } from '../lib/calcu
 import { formatPaise, todayIso } from '../lib/invoiceGenerator';
 
 export const LATE_FEE_SEO = {
-  title: 'GST Late Fee Calculator for GSTR-3B and GSTR-1 | Takkada',
+  title: 'GST Late Fee Calculator 2027: GSTR-3B & GSTR-1 | Takkada',
   description:
     'Work out the late fee and 18% interest on a late GSTR-3B or GSTR-1 from the due date, filing date and your turnover. Free, no login.',
   path: '/gst-late-fee-calculator',
