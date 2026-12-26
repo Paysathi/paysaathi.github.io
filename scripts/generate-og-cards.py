@@ -5,8 +5,9 @@ Produces the 1200x630 social/WhatsApp preview cards under public/assets/og/:
 site-wide default, comparison page, and the /demo/ share page.
 
 Same brand system as generate-blog-images.py (sage gradient, grid, accent
-bar) so every card unfurls as one brand. Each card composites a real app
-screenshot on the right — the product is the trust signal, not abstract art.
+bar) so every card unfurls as one brand. A card may carry an app screenshot
+on the right. None does since 2026-12-27: add one only from the demo company,
+with its capture record in content/image-provenance.json.
 
 Run from the repo root (Pillow required; PEP-668 venv recipe):
   python3 -m venv /tmp/blogimg-venv && /tmp/blogimg-venv/bin/pip install Pillow
@@ -50,6 +51,8 @@ def get_font(size, bold=False):
         "/System/Library/Fonts/Supplemental/Arial Bold.ttf" if bold else
         "/System/Library/Fonts/Supplemental/Arial.ttf",
         "/System/Library/Fonts/Helvetica.ttc",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf" if bold else
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
     ]:
         if os.path.exists(path):
             try:
@@ -162,21 +165,21 @@ CARDS = [
         "kicker": "For distributors on Tally",
         "title": "Run your Tally business from your phone.",
         "tagline": "Invoices, orders, stock, ledgers, WhatsApp reminders and payments from your phone.",
-        "screenshot": "public/assets/screenshots/home-screen.png",
+        "screenshot": None,
     },
     {
         "filename": "takkada-og-comparison.png",
         "kicker": "Comparison",
         "title": "Choosing a Tally mobile app",
         "tagline": "Takkada vs Biz Analyst vs Livekeeping, feature by feature.",
-        "screenshot": "public/assets/screenshots/reports-screen.png",
+        "screenshot": None,
     },
     {
         "filename": "takkada-og-demo.png",
         "kicker": "Live demo",
         "title": "Open a real distributor's books",
         "tagline": "No signup. Explore the Takkada demo company from your phone.",
-        "screenshot": "public/assets/screenshots/party-list.png",
+        "screenshot": None,
     },
 ]
 
@@ -185,5 +188,5 @@ if __name__ == "__main__":
     for card in CARDS:
         generate_card(
             card["filename"], card["kicker"], card["title"], card["tagline"],
-            os.path.join(REPO, card["screenshot"]),
+            os.path.join(REPO, card["screenshot"]) if card["screenshot"] else None,
         )
