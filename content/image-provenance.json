@@ -2098,6 +2098,24 @@
       "reviewedOn": "2026-11-26",
       "reviewedBy": "operator supplied the Orbin Forge logo with their written testimonial (email 2026-11-26); resized to 240px",
       "origin": "The Orbin Forge company logo (customer brand mark), shown beside their written testimonial. Not a picture of the application."
+    },
+    "c3454cf5aba3a16cad726caaf156357170114b39e545e0aa7a8250fdeacbb021": {
+      "path": "public/assets/og/takkada-og-demo.png",
+      "kind": "illustration",
+      "sha256": "c3454cf5aba3a16cad726caaf156357170114b39e545e0aa7a8250fdeacbb021",
+      "reviewed": true,
+      "reviewedOn": "2026-12-27",
+      "reviewedBy": "classification pass (agent), unsupervised",
+      "origin": "Text-only link preview card drawn by scripts/generate-og-cards.py: brand colours, wordmark, title and tagline. No application UI and no company data."
+    },
+    "3507ee04c740c4c65255edff0f6afab4a26efcf4e45ce33a0a1a83afcf719fd9": {
+      "path": "public/assets/og/takkada-og-comparison.png",
+      "kind": "illustration",
+      "sha256": "3507ee04c740c4c65255edff0f6afab4a26efcf4e45ce33a0a1a83afcf719fd9",
+      "reviewed": true,
+      "reviewedOn": "2026-12-27",
+      "reviewedBy": "classification pass (agent), unsupervised",
+      "origin": "Text-only link preview card drawn by scripts/generate-og-cards.py: brand colours, wordmark, title and tagline. No application UI and no company data."
     }
   },
   "unprovenAllowlist": {
@@ -2145,9 +2163,9 @@
       "path": "public/assets/screenshots/einvoice-eway.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-09-07",
-      "knownSensitive": false,
-      "reason": "Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION."
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "ef9e1e6172a03f8e2acc2490cbba756cb15646b1fe29f7e793f06a7bc21aaa02": {
       "path": "public/assets/screenshots/field-visit-outcomes-mockup.webp",
@@ -2193,9 +2211,9 @@
       "path": "public/assets/screenshots/monthly-sales.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-09-07",
-      "knownSensitive": false,
-      "reason": "Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION."
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "fa014956acbfcd5530e84748c71bc8c5d082c1ad1d7ae57fa7bb6eff98bb0a27": {
       "path": "public/assets/screenshots/order-link-buyer-mockup.webp",
@@ -2273,17 +2291,17 @@
       "path": "public/assets/screenshots/rbac.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-09-07",
-      "knownSensitive": false,
-      "reason": "Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION."
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "dfb9641620334088e6a718871980f12b9ed716b61dccc9e6e160f2216d24195c": {
       "path": "public/assets/screenshots/reports-screen.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-09-07",
-      "knownSensitive": false,
-      "reason": "Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION."
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "06f4de701af4080af64b9541bf11878e4ac94a605ed0ac290d87028000801d47": {
       "path": "public/assets/screenshots/sales-target-mockup.webp",
@@ -2331,7 +2349,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "a real customer's invoice, named party. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "246bae7fbe8758d7fc39e9e5e3d62ee901906b433d5bed07fc472fa90f83af77": {
       "path": "public/assets/screenshots/invoice-detail.webp",
@@ -2339,7 +2357,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "a real customer's invoice, named party. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "c61afa3ca84027f23dbb4abdbdb0199d84fc36d858eb9ffb17ce7dae652e116c": {
       "path": "public/assets/screenshots/share-ledger.png",
@@ -2347,7 +2365,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "real party name, real receivable, real invoice numbers. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "37faff968adb0f60cbc1fefa7de9fbf07f6908b1fbe64407206564067035ac14": {
       "path": "public/assets/screenshots/bankbook.png",
@@ -2355,7 +2373,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "real company names and bank balances. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "d3188805215e36a2bb3e9ad7f399b28be3329d7f6bdc0fa1d680ae96a2e41640": {
       "path": "public/assets/screenshots/inventory-supplier.png",
@@ -2363,7 +2381,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "real supplier names. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "8869ed02d9ce879af08662c60ecb19e871344be76bb559be9f38de62681c0f47": {
       "path": "public/assets/screenshots/party-list.png",
@@ -2371,7 +2389,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "known-banned since the homepage v3 round. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "6a55997daf545b5938b7221b5a1c6baeeef22df299dd48a5daa6eac6ea664634": {
       "path": "public/assets/screenshots/party-list.webp",
@@ -2379,7 +2397,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "known-banned since the homepage v3 round. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "6e28c03df03b96d793875a56458aae6141eab105d12b30751cb2052148c5434d": {
       "path": "public/assets/screenshots/settlement.png",
@@ -2387,7 +2405,7 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "named individual, two real bank UTRs. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "d596f1f9708325e3097a7a451e6edbcc05d4d0f9a3d48153375d3f200c746534": {
       "path": "public/assets/screenshots/settlement.webp",
@@ -2395,26 +2413,10 @@
       "allowlistedOn": "2026-09-07",
       "knownSensitive": true,
       "reason": "named individual, two real bank UTRs. Carried by name in UNSAFE_CAPTURES until 2026-09-07; recorded here by content hash instead, so a rename cannot shed it.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Must never appear on a page."
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     },
     "b808d862e2954d3c596e69285dc127e9e476da5fed95b58e1c02bad2a7a5a371": {
       "path": "public/assets/og/takkada-og-default.png",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-09-07",
-      "knownSensitive": false,
-      "reason": "A hand-laid marketing card with an application screenshot composited into a phone frame. The card asserts the demo company in its own artwork; nothing recorded confirms which company was photographed. It is an application screenshot, so it is recorded as one rather than filed as an illustration. Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Served as og:image on every page that has no card of its own."
-    },
-    "2f3a449e01ffcd92d3f37639ceb11b9639bcadf75cf1fdc7577a1fc3e75670f1": {
-      "path": "public/assets/og/takkada-og-comparison.png",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-09-07",
-      "knownSensitive": false,
-      "reason": "A hand-laid marketing card with an application screenshot composited into a phone frame. The card asserts the demo company in its own artwork; nothing recorded confirms which company was photographed. It is an application screenshot, so it is recorded as one rather than filed as an illustration. Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION. Served as og:image on every page that has no card of its own."
-    },
-    "8f79d650ac779951bb744633935ac92cf712c63f899e90f0388b168d201ea4e8": {
-      "path": "public/assets/og/takkada-og-demo.png",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-09-07",
       "knownSensitive": false,
@@ -3924,6 +3926,94 @@
       "knownSensitive": false,
       "reason": "Drawn, not captured: a static HTML screen (scratchpad reports-seo/mock/monthly-pl-bs.html) using only the Takkada app's own wording from lib/screens/reports/mis_report_screen.dart, lib/models/mis_monthly_statement.dart and the row labels of get_mis_pnl_monthly (supabase-functions migration 20261034100100) on app main 73ac89bbd, rendered in headless Chrome at a 393 or 430 px phone width, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). The business (a paint, hardware and sanitary distributor), its items, stock groups, customers (Ravi Traders, Mehta Sanitary, Lakshmi Stores, Patel Paints, Shree Ganesh Hardware), suppliers (Om Distributors, Navkar Agencies), godowns, voucher numbers, the phone number 98765 43210 and every figure are made up; rupee figures are illustrations. No real customer, nothing from stage co7088 or any customer book. Built for the new reports pages at Ronak's direction (\"lets showcase all the reports\", then \"new reports\").",
       "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with a demo company 143 night capture of the same report and drop the operator exception."
+    },
+    "c286b9fc0f697b9238d7f542dff0384f6137df17c28c121a52d843c02c396b17": {
+      "path": "public/assets/screenshots/inventory-history.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "70a009f33543f14ce61481890577bd89ce094afdabe8250f7d81b9ab4e8a7b68": {
+      "path": "public/assets/screenshots/rbac.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "8e235cc652f2ff84e47dd4862e852b494b87ec03b23efb644d1d9f57785cd154": {
+      "path": "public/assets/screenshots/ledger-rbac.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "9ba918a1f26429834cbc23c3776bcf20829b77a59f126c251f79555f91b764c5": {
+      "path": "public/assets/screenshots/ledger-rbac.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "0e8ba2d4183c62f43ddf81059cec2fdb3a82cbb6b560a233cbd0ea3d836caf2c": {
+      "path": "public/assets/screenshots/stock-rbac.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "af1aec41cfbcb949899f92d406e272c5b1772089f4bd7ab333bed158de86ed59": {
+      "path": "public/assets/screenshots/einvoice-eway.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "ebae0e1ca9b03005defc9cf7928b3f9ef6c72701c665f9dfda28406dfbbc3149": {
+      "path": "public/assets/screenshots/monthly-sales.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "fd7f1e8ae60af45054ec9221d8bef7ed94c5c71e3f7364ffeefa989a398ded8a": {
+      "path": "public/assets/screenshots/sales-invoices.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "ffa5f6b4faf8899acd27bf5b0d39a40bd05a4c7d8354013423fdbf67d6aef068": {
+      "path": "public/assets/screenshots/settings.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "5b84cbff1a73c9457ca8acfd7eaf77bec49aff5e7c978dd57ddf0dc80e69b80f": {
+      "path": "public/assets/screenshots/reminder-history.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
+    },
+    "edc4ef98aee20ac6ff35da154eb1e5d5d5cc39aaa0deba58482b261093da7e93": {
+      "path": "public/assets/screenshots/reports-screen.png",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": true,
+      "reason": "Not taken from the demo company.",
+      "note": "REMOVED FROM THE SITE 2026-12-27. Kept here by content hash so the same bytes cannot come back. Must never appear on a page."
     }
   },
   "classes": [

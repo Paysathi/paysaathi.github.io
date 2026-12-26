@@ -151,7 +151,6 @@ export function softwareApplicationSchema() {
     screenshot: [
       absoluteUrl('/assets/screenshots/home-screen-framed.webp'),
       absoluteUrl('/assets/screenshots/payment-reminders.webp'),
-      absoluteUrl('/assets/screenshots/settlement.webp'),
     ],
     offers: pricing.plans.map((plan) => ({
       '@type': 'Offer',

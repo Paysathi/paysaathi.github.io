@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { createHash } from 'node:crypto';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -357,7 +358,8 @@ describe('feature page data contract', () => {
   // drop what the list knew: the stems are checked so the knowledge survives,
   // and every recorded encoding of them is then actually run through the gate
   // on this surface.
-  it('still denies every capture the six-filename rule denied', () => {
+  // 2026-12-27: more captures joined them, and all of them left public/.
+  it('still denies every capture that is not from the demo company', () => {
     const sensitive = Object.entries(provenance.unprovenAllowlist).filter(
       ([, record]) => record.knownSensitive
     );
@@ -371,11 +373,21 @@ describe('feature page data contract', () => {
     );
     expect([...stems].sort()).toEqual([
       'bankbook',
+      'einvoice-eway',
+      'inventory-history',
       'inventory-supplier',
       'invoice-detail',
+      'ledger-rbac',
+      'monthly-sales',
       'party-list',
+      'rbac',
+      'reminder-history',
+      'reports-screen',
+      'sales-invoices',
+      'settings',
       'settlement',
       'share-ledger',
+      'stock-rbac',
     ]);
 
     for (const [, record] of sensitive) {
@@ -384,12 +396,29 @@ describe('feature page data contract', () => {
         provenanceErrors([{ path, surface: 'featurePage:hero', origin: 'mutation' }]).length,
         `${path} would have shipped as a feature-page hero`
       ).toBeGreaterThan(0);
+      // public/ is copied into dist verbatim, so an unused file is still a URL
+      // anybody can open. Not using it is not removing it.
+      expect(existsSync(resolve(repoRoot, record.path)), `${record.path} is back in public/`).toBe(false);
     }
   });
 
   // The three things the name list could not do, each run against a real file.
   it('denies a real capture that simply has a different filename', () => {
-    const bytes = readFileSync(resolve(repoRoot, 'public/assets/screenshots/settlement.webp'));
+    // Stand-in bytes: the real file left the repository on 2026-12-27.
+    const bytes = Buffer.from('a capture from a live company');
+    const manifest = {
+      ...provenance,
+      unprovenAllowlist: {
+        ...provenance.unprovenAllowlist,
+        [createHash('sha256').update(bytes).digest('hex')]: {
+          path: 'public/assets/screenshots/settlement.webp',
+          kind: 'appScreenshot',
+          allowlistedOn: '2026-12-27',
+          knownSensitive: true,
+          reason: 'stand-in for a removed capture',
+        },
+      },
+    };
     const renamed = (path) =>
       path === 'public/assets/screenshots/collections-hero.webp' ? bytes : null;
     const { errors } = checkReferences({
@@ -400,7 +429,7 @@ describe('feature page data contract', () => {
           origin: 'mutation',
         },
       ],
-      manifest: provenance,
+      manifest,
       readBytes: renamed,
     });
     expect(errors.length, 'renaming settlement.webp shed its provenance').toBeGreaterThan(0);
