@@ -107,6 +107,10 @@ Takkada is a salesman app for Tally. Your field team works fixed beats, checks i
 **Frequently Asked Questions:**
 - **Q: What does a salesman app for Tally actually do?**
   A: It gives your field team the parts of Tally they need in the market and writes their work back into your books. A salesman checks in at a shop, sees the party ledger and live stock, books an order or raises an invoice, takes a UPI payment, and captures a geo-tagged photo of the visit. Each of those becomes a voucher in your Tally, so nobody re-enters the day in the evening.
+- **Q: Is Takkada a sales order app with Tally integration?**
+  A: Yes. Your salesman books the order at the shop with live stock in front of him, and it becomes a sales order in your Tally against that party. The pending quantity is tracked until it ships.
+- **Q: Can a salesman make a bill from the shop?**
+  A: Yes. He raises the invoice on his phone and it posts to your Tally in your number series. He can share the PDF with the retailer on WhatsApp, with a payment link if you take the Payment Collection add-on.
 - **Q: Does the salesman need Tally installed on his phone?**
   A: No. Tally stays on your machine in the office and stays the system of record. A connector on that machine syncs with the Takkada app, so your salesman carries only the app on an ordinary Android or iPhone. He never opens Tally, and he never gets a Tally licence of his own.
 - **Q: Can I stop a salesman from seeing my whole ledger?**
@@ -1798,6 +1802,7 @@ Practical guides on Tally workflows, receivables and collections. Index: https:/
 - [Are You an Agriculture Product Distributor Finding It Difficult to Manage Your Business?](https://takkada.com/blog/wheat-distributor-chennai-tally-day/)
 - [Beat Plan Kya Hota Hai: Distributor Ke Liye Din-Wise Route Plan](https://takkada.com/blog/beat-plan-kya-hota-hai/)
 - [Beat-wise Sales Management for Tally Distributors: Beats, Load Sheets, Visits, Orders](https://takkada.com/blog/beat-wise-sales-management-tally-distributors/)
+- [Best Salesman Management App in India for 2027](https://takkada.com/blog/best-salesman-management-app-india/)
 - [Customer Khud Order Kaise Bheje: WhatsApp Order Link](https://takkada.com/blog/customer-khud-order-kaise-bheje/)
 - [Fake GPS on a Salesman's Phone: What the App Does and What It Does Not](https://takkada.com/blog/fake-gps-location-field-sales-what-happens/)
 - [Field Order Collection App for Tally: What Salesmen Need on the Phone](https://takkada.com/blog/field-order-collection-app-tally/)

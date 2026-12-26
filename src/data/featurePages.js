@@ -107,9 +107,9 @@ const FIRST_BATCH = [
     waMessage:
       'Hi, I have salesmen in the market and want their visits, orders and collections coming into my Tally. Can you show me how Takkada does it?',
     seo: {
-      title: 'Salesman App for Tally | Field Sales on Mobile | Takkada',
+      title: 'Salesman App for Tally: Order Booking on Mobile | Takkada',
       description:
-        'Salesman app for Tally: beat routes, geo-tagged visit proof, orders on live stock, a dispatch load sheet per route, UPI collection, commission per salesman.',
+        'Field sales app with Tally integration: salesmen book sales orders, make bills and collect by UPI from the shop. Beats, visit photos and commission.',
     },
     llms: {
       section: 'Features',
@@ -128,7 +128,7 @@ const FIRST_BATCH = [
     // 2026-11-10: beats became day-wise (Team Sales, claims B1, B2, B5):
     // weekdays per beat and a salesman per day. Holiday-aware routes, date
     // overrides and route optimisation are not claimed.
-    updated: '2026-11-10',
+    updated: '2026-12-27',
     // No `walkthrough` on this page, on purpose (2026-08-12). It used to carry
     // an 8-card grid AND the tour below, which narrated the same day twice and
     // read as two competing stories. The grid's bottom-cropped phones also sat
@@ -250,6 +250,14 @@ const FIRST_BATCH = [
         a: 'It gives your field team the parts of Tally they need in the market and writes their work back into your books. A salesman checks in at a shop, sees the party ledger and live stock, books an order or raises an invoice, takes a UPI payment, and captures a geo-tagged photo of the visit. Each of those becomes a voucher in your Tally, so nobody re-enters the day in the evening.',
       },
       {
+        q: 'Is Takkada a sales order app with Tally integration?',
+        a: 'Yes. Your salesman books the order at the shop with live stock in front of him, and it becomes a sales order in your Tally against that party. The pending quantity is tracked until it ships.',
+      },
+      {
+        q: 'Can a salesman make a bill from the shop?',
+        a: 'Yes. He raises the invoice on his phone and it posts to your Tally in your number series. He can share the PDF with the retailer on WhatsApp, with a payment link if you take the Payment Collection add-on.',
+      },
+      {
         q: 'Does the salesman need Tally installed on his phone?',
         a: 'No. Tally stays on your machine in the office and stays the system of record. A connector on that machine syncs with the Takkada app, so your salesman carries only the app on an ordinary Android or iPhone. He never opens Tally, and he never gets a Tally licence of his own.',
       },
@@ -275,6 +283,10 @@ const FIRST_BATCH = [
       },
     ],
     relatedPosts: [
+      {
+        slug: 'best-salesman-management-app-india',
+        title: 'Best Salesman Management App in India for 2027',
+      },
       {
         slug: 'salesman-app-tally-india',
         title: 'What Field Teams Actually Need From a Tally App in India',
