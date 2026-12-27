@@ -99,7 +99,7 @@ export const SECOND_BATCH = [
         title: 'Get the receipt entered in Tally',
         body:
           'When a customer pays on the link, Takkada makes the receipt against that bill and sends it to Tally. For cash or a bank transfer, you record the receipt yourself.',
-        screen: 'settlements',
+        screen: 'receipt-bills-split',
       },
       {
         icon: 'BarChart3',

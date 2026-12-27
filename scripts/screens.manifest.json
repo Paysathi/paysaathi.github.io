@@ -1629,7 +1629,7 @@
   {
     "slug": "collections-ageing-breakdown",
     "source": "december-2026/collections-ageing-breakdown.png",
-    "shows": "Collections, Outstanding: 34,68,798.58, Not due and Overdue, Breakdown with 0-30, 30-60, 60-90 and 90+ amounts, first customers with their own ages",
+    "shows": "Collections, Outstanding: 34,13,358.58, Not due and Overdue, Breakdown with 0-30, 30-60, 60-90 and 90+ amounts, first customers with their own ages",
     "alt": "Outstanding total split by age, from 0-30 to 90+ days",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
@@ -1734,7 +1734,7 @@
   {
     "slug": "sales-bill-eway-button",
     "source": "december-2026/sales-bill-eway-button.png",
-    "shows": "Om Sai Traders bill INV/26-27/0004, 1,32,581, with Share, Request, E-Invoice and E-Way Bill at the bottom",
+    "shows": "Vishal Mega Kirana bill INV/26-27/0039, 66,312.56, four items, with Share, Request, E-Invoice and E-Way Bill at the bottom",
     "alt": "A saved sales bill above 50,000 rupees with the E-Way Bill button",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
@@ -1783,23 +1783,37 @@
   {
     "slug": "todays-brief",
     "source": "december-2026/todays-brief.png",
-    "shows": "Today's brief 27/12/2026: four promises due today with amounts, three follow-ups due, top overdue customers, share button",
+    "shows": "Today's brief: four promises due today with amounts, three follow-ups due, top overdue customers, share button",
     "alt": "Today's brief with promises due, follow-ups due and top overdue customers",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "po-assist-basket",
     "source": "december-2026/po-assist-basket.png",
-    "shows": "PO assist, last 90 days, buy for next 30: items with sold, need, stock and open PO; two suppliers with quantities and totals, Create PO for each",
-    "alt": "PO assist with 2 items ticked and a purchase order for each supplier",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Three demo supplier names that are real brands were changed to made-up names. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "shows": "PO assist, last 90 days, buy for next 30: items with sold, need, stock, open PO and quantity to buy; two ticked, 2 suppliers, Create PO for each",
+    "alt": "PO assist with 2 items ticked and a purchase order button for each supplier",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Four demo supplier names that are real brands were changed to made-up names. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "invoice-margin-desktop",
     "source": "december-2026/invoice-margin-desktop.png",
-    "shows": "Invoice INV/26-27/0004 on a computer: items, totals, and the Cost and margin table with sale value, cost, margin and margin % on three lines",
+    "shows": "Invoice INV/26-27/0039 on a computer: items, totals, Cost and margin with sale value, cost, margin and margin % on four lines, and delivery proof",
     "alt": "Cost, margin and margin % on each line of a bill, on a computer",
     "sheet": true,
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Dem... after the company name was painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "receipt-against-bills",
+    "source": "december-2026/receipt-against-bills.png",
+    "shows": "Receipt RCPT/26-27/0127 from Nakoda Kirana Centre, 55,440, Current Account, Allocated Invoices with three bills that add up to it",
+    "alt": "One receipt set against three bills, with the amount for each",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "receipt-bills-split",
+    "source": "december-2026/receipt-bills-split.png",
+    "shows": "Receipt RCPT/26-27/0127, 55,440, divided across three bills, with its accounting entries Nakoda Kirana Centre Cr and Current Account Dr",
+    "alt": "One receipt divided over 3 bills, with the amount on each",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]

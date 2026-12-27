@@ -4301,22 +4301,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "ed5591ac804c50f2331fdf198fed462ed546e4d117294a4ebf85557713ecef05": {
-      "path": "public/assets/screens/collections-ageing-breakdown-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "f235efa8a587ec5aa2cef2a1b06b9e0eb740d3677de1056308445d26b1e5ee45": {
-      "path": "public/assets/screens/collections-ageing-breakdown-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
     "3abbf12211efb07815d8f8c6b1406556724f689a78e4bb0d9e26321ecc85a515": {
       "path": "public/assets/screens/insights-sales-lower-360.webp",
       "kind": "appScreenshot",
@@ -4343,22 +4327,6 @@
     },
     "7baf58d0fc76f8c9abbe75e1a2fd9e2e312b7f358b4207e405f08d4052dbbf67": {
       "path": "public/assets/screens/insights-vanished-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "00847b0a5de9eff4a57be1825747d6fa44d75cd3756257beab4da0ae6557fc36": {
-      "path": "public/assets/screens/sales-by-item-by-customer-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "45288226d59382fa85b9c15c6eab49662a696f6a0a7298e7131c5dce6dc74596": {
-      "path": "public/assets/screens/sales-by-item-by-customer-720.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
@@ -4493,22 +4461,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "afb1b8f927e5ca4d9b7edbb8f4cd53cd18c710098055d5edeff94ac04d32463b": {
-      "path": "public/assets/screens/order-import-menu-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "91d8c4594f5f71b60250501917c2c976956dfd1df863f7058dac89c01409a0e8": {
-      "path": "public/assets/screens/order-import-menu-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
     "0f18ca9a33e7d23c0241471657258b766ed075349b1f1a3b676a2bab2134b64f": {
       "path": "public/assets/screens/ageing-periods-editor-360.webp",
       "kind": "appScreenshot",
@@ -4567,22 +4519,6 @@
     },
     "c8179411a05e3bef7a15bfb76e6bfc2e332ee0d1a0f902c9f83822e28a69dd49": {
       "path": "public/assets/screens/invoice-print-blocks-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "4b09898ae8402ad7e26e53de998fc2ff4edf177dd8cc0fb1d76c9cd5c45c1f1d": {
-      "path": "public/assets/screens/sales-bill-eway-button-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "dc507dd52679f1f885ee6c89070c05cf58e1e921f4cd4cf5aa42bd7c13d4d840": {
-      "path": "public/assets/screens/sales-bill-eway-button-720.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
@@ -4717,38 +4653,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. One team member had no name in the demo, only a made-up phone number; a made-up name was put there. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "e362bdfc9df819bb28e21613b93666eb4bb59e9f99d34e5d08fe8119816c9467": {
-      "path": "public/assets/screens/todays-brief-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "5b366119d9b469418d2d964cfb2ce0dd75da4742016e9b16e079e9cb80489573": {
-      "path": "public/assets/screens/todays-brief-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "d3378c0d1645d26fc34e390581314995379a3ab1d32cad61839de30deaf48d62": {
-      "path": "public/assets/screens/po-assist-basket-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Three demo supplier names that are real brands were changed to made-up names. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "9e17404e7dcf5125bbfe6fadeafa0db598df573c49286a342fcb003371991432": {
-      "path": "public/assets/screens/po-assist-basket-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Three demo supplier names that are real brands were changed to made-up names. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
     "05de0d1a4878adbc8f0a5b4989e7a3afe9d913e8453c0b1854778a1c8fa074fc": {
       "path": "public/assets/screens/sheet-salesman-720.webp",
       "kind": "appScreenshot",
@@ -4779,22 +4683,6 @@
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 1440w. The mark (Demo) after the company name was painted over; cropped to the summary. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "a8c8c4b3a2eb12d926320a82c275b9fabb8886d5c9cd9b0196e1bcec031b8cff": {
-      "path": "public/assets/screens/invoice-margin-desktop-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 720w. The mark (Dem... after the company name was painted over. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "b0d49ed79c3dcead104bb1c75bc743b938968ff1d3661c7bada0d8b8c9c3f31a": {
-      "path": "public/assets/screens/invoice-margin-desktop-1440.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 1440w. The mark (Dem... after the company name was painted over. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
     "98e2e36ad0218ea877f11398bacca857432006d4da95967c80ee8be723e6daaa": {
@@ -4859,6 +4747,150 @@
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ef2dde2a49f4a484b1eb7862fa6dba3f37b6bd3614b8616cdc941d8728f22182": {
+      "path": "public/assets/screens/receipt-against-bills-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "554b6d922dd7897d458cd4294146b809f781e4bcfdabd6b39f496c55cf73a914": {
+      "path": "public/assets/screens/receipt-against-bills-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "19cf4cedf0ad28708ce7eb473b67a3635f612a8b867ea35117f786d7330baa9e": {
+      "path": "public/assets/screens/receipt-bills-split-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "f57cfcb014b87619487cc04658e9954ebe42ea7a57066d781efac1f754ade98c": {
+      "path": "public/assets/screens/receipt-bills-split-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "6cac1b096579f1d5b6a9510772cc92ac1b7a13fb7b5f3425b21b7c4b0604110a": {
+      "path": "public/assets/screens/collections-ageing-breakdown-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "787fad0157e4d16182780941f804c6b2fb40a8fc096612a38889b8cb5d2502ac": {
+      "path": "public/assets/screens/collections-ageing-breakdown-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "a2423bc946b34512814b56008bb7c38b6663f3338c269d3abe1c4d250d58ace6": {
+      "path": "public/assets/screens/sales-by-item-by-customer-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "a43eaba40ce5b8ebe2ecb7afa60784b254af7f7cd1c324e47c6035ef5ecfa19a": {
+      "path": "public/assets/screens/sales-by-item-by-customer-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ac3a235a977d8065e662d2cf9e3464ab899a0f4b8c993322cb710d3d84754f3d": {
+      "path": "public/assets/screens/order-import-menu-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "c6c5093fcb071c7dfa7c52cc74d958886b0c77e47d75180ee6547788986e4c57": {
+      "path": "public/assets/screens/order-import-menu-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "2b2fc120cba04c7dafd95bb1639aa26a00c7dd36074395921473c4cd717140ec": {
+      "path": "public/assets/screens/sales-bill-eway-button-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "bf6400eacee098ded500001ea59f8885f2e9663f0e16055115588a58cc1a5625": {
+      "path": "public/assets/screens/sales-bill-eway-button-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "e72f716e74ba2843903b75159ba86d5c6291c892c6ee5271e56c958cc653b3b1": {
+      "path": "public/assets/screens/todays-brief-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "51ca6c7734913b104274685a592afc586c218d425fc94e092ce78b46575ed817": {
+      "path": "public/assets/screens/todays-brief-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "364cb5fbf9f9aa7d68cbec1b4ece64a5697c048986069fa86653c2e07afccd39": {
+      "path": "public/assets/screens/invoice-margin-desktop-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 720w. The mark (Dem... after the company name was painted over. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "cae3589318514da5de9d0c6f47f7fdd17f53c493bd72d996c2f658408bce3ca4": {
+      "path": "public/assets/screens/invoice-margin-desktop-1440.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 1440w. The mark (Dem... after the company name was painted over. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "4d1bc038f19b950f1295a43dd0154fc24b08b24e76d55e3252a8aa3c946b1ec9": {
+      "path": "public/assets/screens/po-assist-basket-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Four demo supplier names that are real brands were changed to made-up names. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "daee049a1c5824f8b37991f31e78df544634c6992698c1655bba449c16a9e706": {
+      "path": "public/assets/screens/po-assist-basket-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Four demo supplier names that are real brands were changed to made-up names. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     }
   },

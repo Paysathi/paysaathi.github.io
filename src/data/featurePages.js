@@ -358,7 +358,7 @@ const FIRST_BATCH = [
         title: 'The receipt is entered in Tally',
         body:
           'Takkada makes the receipt against the bill that was paid. If one payment covers 3 bills, it is divided across the 3.',
-        screen: 'party-detail',
+        screen: 'receipt-bills-split',
       },
       {
         icon: 'QrCode',
@@ -689,9 +689,9 @@ const FIRST_BATCH = [
       },
       {
         icon: 'QrCode',
-        title: 'Switch on Generate E-Invoice',
+        title: 'Log in to the e-invoice portal once',
         body:
-          'On Invoice Summary, switch it on under Send bill and tap Create Invoice. The first time, enter your e-invoice portal username and password and tick Remember. The IRN and signed QR are saved on the bill and print on its PDF.',
+          'On Invoice Summary, switch on Generate E-Invoice under Send bill and tap Create Invoice. The first time, enter your e-invoice portal username and password and tick Remember. The IRN and signed QR are saved on the bill and print on its PDF.',
         screen: 'e-invoice-login',
       },
       {

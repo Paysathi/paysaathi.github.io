@@ -423,7 +423,7 @@ export const PERSONAS = [
         title: 'Get the receipt entered in Tally',
         body:
           'With the UPI payment collection add-on, the dealer pays on a link at zero MDR. The receipt goes into Tally against the bills it covers, even when one payment covers many bills.',
-        screen: 'settlements',
+        screen: 'receipt-against-bills',
       },
     ],
     comparison: {

@@ -404,8 +404,10 @@ export const SCREENS = {
   'batch-box-open': phone('batch-box-open', 'Batch box open on a bill line, with stock, MRP and dates for each batch'),
   'challan-item-godown': phone('challan-item-godown', 'Challan items with a godown picked on each line'),
   'todays-brief': phone('todays-brief', "Today's brief with promises due, follow-ups due and top overdue customers"),
-  'po-assist-basket': phone('po-assist-basket', 'PO assist with 2 items ticked and a purchase order for each supplier'),
-  'invoice-margin-desktop': sheet('invoice-margin-desktop', 'Cost, margin and margin % on each line of a bill, on a computer', 720, 372),
+  'po-assist-basket': phone('po-assist-basket', 'PO assist with 2 items ticked and a purchase order button for each supplier'),
+  'invoice-margin-desktop': sheet('invoice-margin-desktop', 'Cost, margin and margin % on each line of a bill, on a computer', 720, 418),
+  'receipt-against-bills': phone('receipt-against-bills', 'One receipt set against three bills, with the amount for each'),
+  'receipt-bills-split': phone('receipt-bills-split', 'One receipt divided over 3 bills, with the amount on each'),
 };
 
 export function screen(slug) {

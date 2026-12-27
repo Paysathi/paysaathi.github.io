@@ -101,7 +101,7 @@ export const ALTERNATIVES = [
         title: 'Post UPI receipts against the bill',
         body:
           'With the UPI payment collection add-on, the customer pays on the link in the bill. The receipt goes into Tally against that bill, or against several bills when one payment covers them.',
-        screen: 'party-detail',
+        screen: 'receipt-against-bills',
       },
       {
         icon: 'FileCheck2',
@@ -281,7 +281,7 @@ export const ALTERNATIVES = [
         title: 'Post the receipt against the bill',
         body:
           'The receipt for a UPI payment goes into Tally against the right bill. If one payment covers 3 bills, all 3 are settled.',
-        screen: 'party-detail',
+        screen: 'receipt-against-bills',
       },
     ],
     comparison: {
