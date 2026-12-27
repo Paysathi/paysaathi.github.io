@@ -329,14 +329,6 @@
       "reason": "Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence. Named as a sanitised \"-mockup\" variant, which is the convention the old six-filename rule pointed readers at. A naming convention is not a capture record.",
       "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION."
     },
-    "3303f3c4e189fde2650ed2e7bdec4ec900143e6d9395bb59e7b1c5b5cc6d8e97": {
-      "path": "public/assets/screenshots/whatsapp-dispatch-mockup.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-09-07",
-      "knownSensitive": false,
-      "reason": "Shipped to production before this gate existed. Nobody recorded a capture session, so no honest capture record can be written for it now. Recapture from the demo company or replace the image with text; do not backfill evidence. Named as a sanitised \"-mockup\" variant, which is the convention the old six-filename rule pointed readers at. A naming convention is not a capture record.",
-      "note": "MIGRATION BACKLOG, NOT A PERMANENT EXEMPTION."
-    },
     "7e731829ba03784ad932d5c15687d711494800811764cef1fac8bbe0be5fe207": {
       "path": "public/assets/screenshots/invoice-detail.png",
       "kind": "appScreenshot",

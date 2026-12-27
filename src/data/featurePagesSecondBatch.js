@@ -260,10 +260,7 @@ export const SECOND_BATCH = [
         title: 'Share the PDF on WhatsApp',
         body:
           'Tap Share Statement, then Share PDF, and choose WhatsApp. The PDF has your business name on it. Sending it by hand is free on Growth and Pro.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'Invoice PDF and payment link delivered to a retailer on WhatsApp',
-        width: 600,
-        height: 1243,
+        copyOnly: true,
       },
       {
         icon: 'Link2',

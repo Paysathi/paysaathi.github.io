@@ -160,10 +160,9 @@ describe('feature page data contract', () => {
   // The placeholder set is closed: only the screens Ronak is still shooting
   // may keep the old shape. Anything else must come through the registry.
   // 2026-09-20 evening: rbac, beats and the order-link catalogue left it
-  // (member-permissions*, beats, order-link-settings). The WhatsApp chat stays
-  // on the old image by Ronak's choice.
+  // (member-permissions*, beats, order-link-settings). 2026-12-28: the
+  // WhatsApp chat left it too; that step on the ledger page has words only.
   const PLACEHOLDER_IMAGES = new Set([
-    '/assets/screenshots/whatsapp-dispatch-mockup.webp',
     '/assets/screenshots/field-visit-photo-mockup.webp',
     '/assets/screenshots/order-link-cart-mockup.webp',
   ]);
@@ -910,6 +909,7 @@ const COPY_ONLY_STEPS = [
   'biz-analyst-alternative: Cancel an e-invoice from the bill',
   'manufacturing-in-tally-prime: See each step reach Tally',
   'salesman-location-tracking-app: The salesman taps Start day',
+  'share-ledger-statement-whatsapp: Share the PDF on WhatsApp',
   'whatsapp-broadcast-tally: Pick the message and the shops',
   'whatsapp-broadcast-tally: Send it and see the results',
   'whatsapp-broadcast-tally: Switch it on and tick the shops',
