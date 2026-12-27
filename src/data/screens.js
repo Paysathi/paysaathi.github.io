@@ -122,18 +122,9 @@ export const SCREENS = {
   'fmcg-margin-sheet': phone('fmcg-margin-sheet', 'Discount sheet for one item with retailer margin, two discounts and the most allowed for each'),
   'fmcg-config-group': phone('fmcg-config-group', 'A group of items, each with its MRP, retailer margin, two discounts and commission set'),
   'fmcg-config-item': phone('fmcg-config-item', 'One item opened to show its MRP, retail margin, two discounts and salesman commission'),
-  'auto-inventory': phone(
-    'auto-inventory',
-    'Inventory with cost as of date, M1, SP1, M2 and SP2 per part'
-  ),
-  'auto-markup-setup': phone(
-    'auto-markup-setup',
-    'AutoParts billing setup with the company default and stock group markups'
-  ),
-  'auto-price-changes': phone(
-    'auto-price-changes',
-    'Purchase price changes listing parts whose cost moved more than 10%'
-  ),
+  'auto-inventory': phone('auto-inventory', 'Spare parts with part number, last purchase cost and two selling prices'),
+  'auto-markup-setup': phone('auto-markup-setup', 'AutoParts billing with a company default markup and a markup for each stock group'),
+  'auto-price-changes': phone('auto-price-changes', 'Old and new cost of each part after a purchase, with changes over 10% marked'),
   'auto-group-items': phone(
     'auto-group-items',
     'Items in a stock group inheriting SP1 and SP2 markup from the group'
@@ -146,18 +137,9 @@ export const SCREENS = {
     'ladder-sheet-empty',
     'Item Discount sheet with the discount and two named step fields empty'
   ),
-  'ladder-sheet-filled': phone(
-    'ladder-sheet-filled',
-    'Item Discount sheet with three steps typed and the running price after each'
-  ),
-  'ladder-step-names': phone(
-    'ladder-step-names',
-    'Discount step names dialog, the names used as invoice columns'
-  ),
-  'ladder-summary': phone(
-    'ladder-summary',
-    'Invoice summary with the ladder total on the line'
-  ),
+  'ladder-sheet-filled': phone('ladder-sheet-filled', 'Item Discount with 10, 5 and 4 typed, the price after each and the total 17.92%'),
+  'ladder-step-names': phone('ladder-step-names', 'Discount step names with QD and CD typed'),
+  'ladder-summary': phone('ladder-summary', 'Invoice summary with three discounts and the total discount on each line'),
   'bank-statement-review': phone('bank-statement-review', 'Bank statement read into lines, with the bank ledger picked and Resolve lines'),
   'bank-statement-resolve': phone('bank-statement-resolve', 'Bank statement lines marked Payment, Contra and Receipt, with a suggested party to confirm'),
   'sheet-loading': sheet('sheet-loading', 'Loading sheet for one van: items with tick boxes, group subtotals and drops', 720, 381),
@@ -221,7 +203,7 @@ export const SCREENS = {
   // staff, not demo company 143 (the demo does not get the add-on): see their
   // operatorException rows in the manifest. Two phone screens are cut down to
   // one card and are not framed, so they carry their own height.
-  'hrms-attendance-today': phone('hrms-attendance-today', "Takkada Staff screen on a phone with today's attendance: each staff member with Present, Absent, Half day, Paid leave, Off and Holiday buttons and a Mark all present button."),
+  'hrms-attendance-today': phone('hrms-attendance-today', "Today's staff attendance with present, absent and half day marks and Mark all present"),
   'hrms-attendance-in-out': phone('hrms-attendance-in-out', 'Staff attendance for one day with in and out times and overtime hours'),
   'hrms-add-staff-pay-type': phone('hrms-add-staff-pay-type', 'Add staff with Daily pay picked, overtime rate and PF, ESI and PT switches'),
   'hrms-piece-rate-staff': phone('hrms-piece-rate-staff', "Machine operator's page with days worked and pieces made this month"),
@@ -256,14 +238,14 @@ export const SCREENS = {
   // demo company 143 has no batch-wise items and app captures are night-only.
   // See their operatorException rows in the manifest; swap for the stage
   // co7088 night capture when it exists.
-  'custom-fields-setup': phone('custom-fields-setup', 'Custom fields set up on a stock group: chassis number as the unit number, motor number and colour from a list, with must-be-filled and print-on-the-bill ticks, and a note to turn on Maintain in batches in Tally.'),
-  'custom-fields-unit-rows': phone('custom-fields-unit-rows', 'Purchase bill line for three phones with one row per phone for the IMEI and colour, and a repeated IMEI marked Entered twice.'),
-  'custom-fields-unit-picker': phone('custom-fields-unit-picker', "Picking a scooter on a sales bill from the units in stock, each with its chassis number, motor number and colour, narrowed to red, with the picked scooter's details filled into the description."),
-  'custom-fields-imei-picker': phone('custom-fields-imei-picker', 'Picking a phone on a sales bill from the phones in stock, each listed by its IMEI with its colour.'),
-  'custom-fields-already-sold': phone('custom-fields-already-sold', "A sales bill refused because the phone's IMEI is already sold on another invoice, with that invoice number shown."),
-  'custom-fields-invoice-print': phone('custom-fields-invoice-print', "Sales invoice with the scooter's chassis number, motor number, colour, battery numbers and charger number printed under the item."),
-  'custom-fields-units-by-detail': phone('custom-fields-units-by-detail', 'Units by detail report counting units sold by colour: four red, two blue and one black.'),
-  'custom-fields-unit-history': phone('custom-fields-unit-history', 'Unit history of one battery: bought on a purchase bill, fitted in a scooter in a production run, and the scooter it went into sold on INV/0033, with the date and bill for each step.'),
+  'custom-fields-setup': phone('custom-fields-setup', 'Fields kept for every unit of a stock group with chassis no as the unit number'),
+  'custom-fields-unit-rows': phone('custom-fields-unit-rows', 'Purchase bill with one IMEI row per phone and a repeated number flagged'),
+  'custom-fields-unit-picker': phone('custom-fields-unit-picker', 'Pick a unit on a sales bill from those in stock, narrowed to red'),
+  'custom-fields-imei-picker': phone('custom-fields-imei-picker', 'Pick a phone on a sales bill from the IMEIs in stock in the godown'),
+  'custom-fields-already-sold': phone('custom-fields-already-sold', "Sales bill refused because the phone's IMEI is already sold on another bill"),
+  'custom-fields-invoice-print': sheet('custom-fields-invoice-print', 'Sales bill with chassis, motor, battery and charger numbers under the item', 720, 354),
+  'custom-fields-units-by-detail': phone('custom-fields-units-by-detail', 'Scooters sold this month counted by colour'),
+  'custom-fields-unit-history': phone('custom-fields-unit-history', 'Battery number traced to the scooter it went into and the bill it was sold on'),
   // New reports pages (2026-11-10). Drawn from the app's own wording, not
   // captures: the only captures of these reports are of a stage book copied
   // from a real business or of another brand's app, and app captures are
@@ -433,6 +415,13 @@ export const SCREENS = {
   'hrms-pieces-entry': phone('hrms-pieces-entry', 'Pieces screen with a work type picked and pieces typed beside each name'),
   'hrms-slip-language-pick': phone('hrms-slip-language-pick', 'Edit staff screen with Hindi picked as the salary slip language'),
   'hrms-government-files-pt-lwf': phone('hrms-government-files-pt-lwf', 'ESI sheet, professional tax and labour welfare fund totals for the month'),
+  'chassis-invoice-summary': phone('chassis-invoice-summary', "Sales bill summary with a scooter's chassis, motor and battery numbers"),
+  'serial-units-history-list': phone('serial-units-history-list', 'Units listed by serial number with their state, dates, bills and parties'),
+  'imei-unit-history': phone('imei-unit-history', 'Phones listed by IMEI with the bill each came in on and the bill one was sold on'),
+  'imei-units-by-colour': phone('imei-units-by-colour', 'Phones in stock counted by colour with the item and godown'),
+  'auto-bill-price-level': phone('auto-bill-price-level', 'Filters open while billing, with two AutoParts price levels to choose from'),
+  'ladder-staff-lock': phone('ladder-staff-lock', 'Invoice settings with the rate and first discount locked for staff'),
+  'ladder-bill-print': sheet('ladder-bill-print', 'Printed bill with a separate column for each of three discounts and the total', 720, 323),
 };
 
 export function screen(slug) {

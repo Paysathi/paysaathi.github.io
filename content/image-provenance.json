@@ -300,90 +300,6 @@
       "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
       "origin": "WebP export at 720w of \"scheme-parties.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor: items or a stock group, all parties, a party group or a picked list"
     },
-    "fb8b6a415f1dbe299973660761419fa27ba9d81bd1a669f7dc8b4bf2d561def3": {
-      "path": "public/assets/screens/auto-inventory-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "fb8b6a415f1dbe299973660761419fa27ba9d81bd1a669f7dc8b4bf2d561def3",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-inventory.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"auto-inventory.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Inventory: each part with cost as of a date, M1, SP1, M2, SP2"
-    },
-    "8eb534fa8319b9b3a2a6634fa7572b00e9773a72160f5b0ebb39be53aa83213b": {
-      "path": "public/assets/screens/auto-inventory-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "8eb534fa8319b9b3a2a6634fa7572b00e9773a72160f5b0ebb39be53aa83213b",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-inventory.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"auto-inventory.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Inventory: each part with cost as of a date, M1, SP1, M2, SP2"
-    },
-    "343a70480579d8fc8d72d11c48891a28c66a43e26f48eeb7697a249ab1d6e567": {
-      "path": "public/assets/screens/auto-markup-setup-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "343a70480579d8fc8d72d11c48891a28c66a43e26f48eeb7697a249ab1d6e567",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-markup-setup.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"auto-markup-setup.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: AutoParts billing settings: company default markup, per stock group markups for SP1 and SP2"
-    },
-    "3ac3108b3e815388428820d70a28e138dfc627b79e4fdf2b68b605dc8bd47640": {
-      "path": "public/assets/screens/auto-markup-setup-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "3ac3108b3e815388428820d70a28e138dfc627b79e4fdf2b68b605dc8bd47640",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-markup-setup.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"auto-markup-setup.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: AutoParts billing settings: company default markup, per stock group markups for SP1 and SP2"
-    },
-    "ae134cad744b45d546b54583cbc261f926b4ae132d6e583b685d19b3faf7aec6": {
-      "path": "public/assets/screens/auto-price-changes-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "ae134cad744b45d546b54583cbc261f926b4ae132d6e583b685d19b3faf7aec6",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-price-changes.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"auto-price-changes.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Price Changes: last 90 days of purchases, parts that moved over 10% flagged"
-    },
-    "7bcb1e8e11cf7e6c0bdee96bc9bfb6d13a976354ae4e35a6093b1de5778ab88a": {
-      "path": "public/assets/screens/auto-price-changes-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "7bcb1e8e11cf7e6c0bdee96bc9bfb6d13a976354ae4e35a6093b1de5778ab88a",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-price-changes.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"auto-price-changes.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Price Changes: last 90 days of purchases, parts that moved over 10% flagged"
-    },
     "e284f2f35c8a0c16eecbacaf0e1bac58f49274139ee534f5914bb769bf6c0525": {
       "path": "public/assets/screens/auto-group-items-360.webp",
       "kind": "appScreenshot",
@@ -467,90 +383,6 @@
       "reviewedOn": "2026-09-25",
       "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
       "origin": "WebP export at 720w of \"ladder-sheet-empty.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Item Discount sheet: Discount % and two named step fields, empty"
-    },
-    "0a0e6be1e7edb8b208129d0801515e3b02404ef365be1c5bf1c8f9a07a25586c": {
-      "path": "public/assets/screens/ladder-sheet-filled-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "0a0e6be1e7edb8b208129d0801515e3b02404ef365be1c5bf1c8f9a07a25586c",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-sheet-filled.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"ladder-sheet-filled.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Item Discount sheet with three steps typed and the running price after each, total 17.92%"
-    },
-    "40b5d113451ab25bbbd9882012fa16629f434004d4515735b46628cdc92165a9": {
-      "path": "public/assets/screens/ladder-sheet-filled-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "40b5d113451ab25bbbd9882012fa16629f434004d4515735b46628cdc92165a9",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-sheet-filled.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"ladder-sheet-filled.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Item Discount sheet with three steps typed and the running price after each, total 17.92%"
-    },
-    "2f9ac5780bb31ddffed18db201d96c370b20c0eec8f6560cdfe608ef362d2f5d": {
-      "path": "public/assets/screens/ladder-step-names-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "2f9ac5780bb31ddffed18db201d96c370b20c0eec8f6560cdfe608ef362d2f5d",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-step-names.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"ladder-step-names.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Discount step names dialog"
-    },
-    "739f4befec6978d5bae9f5ea57b281bda8e3402ac51d8d8359ee078ebad3c104": {
-      "path": "public/assets/screens/ladder-step-names-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "739f4befec6978d5bae9f5ea57b281bda8e3402ac51d8d8359ee078ebad3c104",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-step-names.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"ladder-step-names.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Discount step names dialog"
-    },
-    "a6e19e2ff201a027954c3e5e68df9da5bc32cd0f6036747875eb2dc74de7b78f": {
-      "path": "public/assets/screens/ladder-summary-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "a6e19e2ff201a027954c3e5e68df9da5bc32cd0f6036747875eb2dc74de7b78f",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-summary.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"ladder-summary.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Invoice Summary with the ladder total on the line, amount and GST from the rounded aggregate"
-    },
-    "898984ed69a588b17b10bf0c7541fcd894b8af42202bb42837ab80f8528f79b4": {
-      "path": "public/assets/screens/ladder-summary-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "898984ed69a588b17b10bf0c7541fcd894b8af42202bb42837ab80f8528f79b4",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-summary.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"ladder-summary.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Invoice Summary with the ladder total on the line, amount and GST from the rounded aggregate"
     },
     "6bc9b9eeb0c20a8cf9802554a956a6b9d37df33a8d6969fb827752a3651f037a": {
       "path": "public/assets/testimonials/Meet_Patel_thumbnail_square.jpg",
@@ -1401,22 +1233,6 @@
       "reason": "Android screenshot by a team member (Palak) of demo company 143 (made-up data) as a salesman, sent by Ronak in chat; screens-raw/2026-11-05/live-tracking-start-day-android-raw.png, status and gesture bars cropped, framed by scripts/phone-frame/frame_capture.py, exported with cwebp at the scripts/exportScreens.mjs settings. Wired into the live-tracking page at Ronak's direction. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
       "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
     },
-    "8f1cab95bffe576ac37505a978be1d69bd2bf93def71318444dcefcc7dbd60f1": {
-      "path": "public/assets/screens/hrms-attendance-today-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-attendance-today-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "00cdaddfbac350c1bba96c592e53c971e61303c0faf83c983df1d34019055330": {
-      "path": "public/assets/screens/hrms-attendance-today-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-attendance-today-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
     "b5ad7d5b269b1167296a59e99981abec3c0a8896905c532006f2566e14560661": {
       "path": "public/assets/screens/hrms-staff-notifications-360.webp",
       "kind": "appScreenshot",
@@ -1528,134 +1344,6 @@
       "knownSensitive": false,
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "ce0d5f88b2ab99947dbce46cb93fb2d387ea86ade7e85a2a08231751c4a6eb01": {
-      "path": "public/assets/screens/custom-fields-setup-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-setup.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "163adcef9660c09e81095ed6f7d9544b681b57544ae8cae2f93707b9043749aa": {
-      "path": "public/assets/screens/custom-fields-setup-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-setup.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "ad08f47d7743bc5469b03594447cdda4766de544dc725c1701e2b30fe09e7170": {
-      "path": "public/assets/screens/custom-fields-unit-rows-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-unit-rows.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "78d4712d6af6b6dc5eace3658faa6494469dfb394ae6fa06c4dff5eab576b741": {
-      "path": "public/assets/screens/custom-fields-unit-rows-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-unit-rows.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "cfe31fc849d32e971c75e619d01ed817043c9337e0785438fb1ea57e3b17f2ac": {
-      "path": "public/assets/screens/custom-fields-unit-picker-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-unit-picker.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q74). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "8fd12b127126cd9bdcdb1a589f8717318f2117e3b7affeac946fad65013cb7d2": {
-      "path": "public/assets/screens/custom-fields-unit-picker-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-unit-picker.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q74). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "58a35fde77c0fb521aa38755681bde27c8eb2658216aa884b71a9d19ed411186": {
-      "path": "public/assets/screens/custom-fields-imei-picker-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-imei-picker.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "a7c9b5257f5d492bcdb9d7d42ed6632f66e81ad6b94fed4afbfd6d57096d4a30": {
-      "path": "public/assets/screens/custom-fields-imei-picker-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-imei-picker.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "18fffe9a6abe18e71eef0c56f9abddd7b33388cef5c10ffda15fc538a99dd5c3": {
-      "path": "public/assets/screens/custom-fields-already-sold-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-already-sold.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "83ea412535ed5de4a1eb420246a53e6993e143cf910cce40895c1d77843618a2": {
-      "path": "public/assets/screens/custom-fields-already-sold-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-already-sold.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "91554b22789a509b0b3eccdff73a2f5af7a424a1091d9f3b01129ea9a8877314": {
-      "path": "public/assets/screens/custom-fields-invoice-print-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-invoice-print.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "cb4a1dd476f5bc44350dd5092cb52e56c6716f8db7d26f63e745fe15fc7b7c4e": {
-      "path": "public/assets/screens/custom-fields-invoice-print-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-invoice-print.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "dedef4c8fa5f4ae3ff508219c1402c2d40288e56fee430aeb978ba94ddc1291e": {
-      "path": "public/assets/screens/custom-fields-units-by-detail-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-units-by-detail.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "ae59cf9c5c29ddf68b53e26a3c83954ca2d6ac17cb2f93fef9344b4c84905255": {
-      "path": "public/assets/screens/custom-fields-units-by-detail-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-units-by-detail.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "ba76adfbf071b9e7d083cd3ac89f185116db005584c54bb27d3975fd415fd338": {
-      "path": "public/assets/screens/custom-fields-unit-history-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-unit-history.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
-    },
-    "8aff88f06266d807283223db5bee14997d55a936b4ab6a3ca2c7e62667fb805f": {
-      "path": "public/assets/screens/custom-fields-unit-history-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Drawn, not captured: a static HTML screen (scratchpad customfields-seo/mock/custom-fields-unit-history.html) using only the Takkada app's own wording from lib/screens/custom_fields, lib/widgets/custom_fields, lib/models/custom_field.dart, lib/widgets/invoice/cart_sheet.dart and lib/screens/invoice_summary_screen.dart on app main 73ac89bbd, and the server's own refusal and print-line wording from supabase-functions migrations 20261050360300 and 20261050360800, rendered in Chrome, put into the site phone frame by scripts/phone-frame/frame_capture.py and exported with the scripts/exportScreens.mjs cwebp settings (q80). Items (E-scooter 48V, Battery 48V 30Ah, Smartphone 128 GB), chassis, motor, battery, charger and IMEI numbers, the godown, the seller and the parties (Ravi Kumar, Om Battery House) are made up; rupee figures are illustrations. No real customer. Demo co143 cannot show this screen because it has no batch-wise items and no company on prod or stage has a custom-field unit yet. Built for the Custom Fields (serial number tracking) feature pages at Ronak's direction (\"cool.. now for custom fields\").",
-      "note": "DRAWN ILLUSTRATION, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Replace with the stage co7088 night capture (Custom Fields add-on on, a batch-wise item group: setup, buy, sell, refusal, PDF, Units by detail, Unit history, production run with parts) and drop the operator exception."
     },
     "dbbf1558c322a50b8bd1f4108e9cc6b05ab3515f988698ea3511579f3a014124": {
       "path": "public/assets/screens/reports-hub-doors-360.webp",
@@ -5511,6 +5199,358 @@
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing was painted over. December was marked confirmed in the demo database for this capture, because the app allows it only on the 31st. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "50aedb0cf23f9e499c12450dbb29a1223c260e6506e6b42b0713cfd80957a5dc": {
+      "path": "public/assets/screens/custom-fields-setup-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "990146687100e1deeb705d74a47695b095dc5d1a3c95b09e7430c477c5914a09": {
+      "path": "public/assets/screens/custom-fields-setup-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "4b7b3fda402a484a8582854650b82b3511d9d6d4f7e7a1c3cccd4c6288433cc5": {
+      "path": "public/assets/screens/custom-fields-unit-rows-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "fae338a120e6cf7013d96f65c2333c4d9fd68806150e563f676ab45ea6eec09e": {
+      "path": "public/assets/screens/custom-fields-unit-rows-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "e54744045f19393b9eb324678a2b8ccc62d2e8be21b67926ad5112800d8d7ba2": {
+      "path": "public/assets/screens/custom-fields-unit-picker-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "0c09b6e79c811b56beffba5b43ed3260c4e55cfe629bb4183a9b56a04f4cb505": {
+      "path": "public/assets/screens/custom-fields-unit-picker-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "816caece1d19d6e980f9ead7db91d4b11fd50d8ff26e0f3717135de16fd9685d": {
+      "path": "public/assets/screens/chassis-invoice-summary-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "c200a31246d83a7ececa2f230ff332511654efa3b47cd33a33a9d3519d1ea322": {
+      "path": "public/assets/screens/chassis-invoice-summary-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "a2d6866ab831c920b3b01b82d82db3127b66e69ffc10e22e38b3f1f48c0bc07b": {
+      "path": "public/assets/screens/custom-fields-imei-picker-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "aa4c789ca0bf528b11af2367994e9e4772a48ebf824e5954c57f8f875be90eca": {
+      "path": "public/assets/screens/custom-fields-imei-picker-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "b44ea0dd63c1f9bf303ed7eeadf8592a24d29ae64d194d8a31fa7f9a00a47ec0": {
+      "path": "public/assets/screens/serial-units-history-list-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "8b9a662d72196e6cf8f364b19007c74e21a8a35232a211af6286afb0fd8ee25f": {
+      "path": "public/assets/screens/serial-units-history-list-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "168a80839f65f6fb2c599fb0b26e0fc571ed44bc8e9a3ff7b2066c22fa92aa7a": {
+      "path": "public/assets/screens/custom-fields-unit-history-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "39ae66e1d30af22941244653ab420794ca77adbde3b87c88fe23dac81e44de6b": {
+      "path": "public/assets/screens/custom-fields-unit-history-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "d40d7d233c89d0578a749d1ed1e3781791ea149e99e286b1ea511e54733b8f87": {
+      "path": "public/assets/screens/imei-unit-history-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "efca295216b0c9b75c58a32c98babde73f53eaf9dc6864de85a0e0efd39afb5e": {
+      "path": "public/assets/screens/imei-unit-history-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "c2f2f150f8c797378aeef4aa5cd5e79951a153fcbb415f21975aafacb6742d46": {
+      "path": "public/assets/screens/custom-fields-already-sold-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ba4f11fff7c0614df398ae1488079cf66fd9e5b5addde18553d05149f4e50060": {
+      "path": "public/assets/screens/custom-fields-already-sold-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "76e962eceac05f33ab220fcc881ebb57ee047898641c1e62a77a9d8f99c1a021": {
+      "path": "public/assets/screens/custom-fields-units-by-detail-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "19ba9ac19bebf8226c13f0290643f30234f1df14e23d234411a4ebb5fb213011": {
+      "path": "public/assets/screens/custom-fields-units-by-detail-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "8447d4a83f617a5d48f9ee0316f60df7d6d77796c4ff45897760ee659c1c2409": {
+      "path": "public/assets/screens/imei-units-by-colour-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "a7be803eb14cce6d0811e61b8e09ddb4b6587bec7a8bf08f2b34658600ab5b47": {
+      "path": "public/assets/screens/imei-units-by-colour-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "4c6c8c63d88d03b756ad15776ea1bbd6942466b52f1d2464d80a7000e7261409": {
+      "path": "public/assets/screens/custom-fields-invoice-print-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 720w. Nothing was painted over; cut from the app's own PDF. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "b44ce2a82891fddd70975626093314e2a80e2cfe33ff512330e138eec76d5f63": {
+      "path": "public/assets/screens/custom-fields-invoice-print-1440.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 1440w. Nothing was painted over; cut from the app's own PDF. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ed9bd8661a0f57daa596b17b56ed1e3ec2d020d5751ff52e033afcc483e9bd86": {
+      "path": "public/assets/screens/hrms-attendance-today-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "bc668d06994eaeefa5bf70937f3599e047989c5318d33952c0904d20a0ccf51b": {
+      "path": "public/assets/screens/hrms-attendance-today-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "1415ff34595945a651eee296362da0efbf1e3726055093b53f05ba68b3037d98": {
+      "path": "public/assets/screens/auto-markup-setup-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "72a87dc2372a11500597ce77e049da4d2b4d2c4f4a0ea83b5b6c1f1b557168a1": {
+      "path": "public/assets/screens/auto-markup-setup-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3aa056ce5a90f32ee8d1e90a9137ab9d8ef31ea8ed98e67c1cd4273f5702902f": {
+      "path": "public/assets/screens/auto-price-changes-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "f6dee7daad8a4aeae4676d746e7bc297129a273c0a676b67eb478e7bf41e61b0": {
+      "path": "public/assets/screens/auto-price-changes-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "6dc0e5cac28fb604dfabed3dce37d48511af08d89ee90975faac081a6644833e": {
+      "path": "public/assets/screens/auto-bill-price-level-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "9fad016d28668fc94ea2f1191bc94ef3cc633eb4b8784ef25dc5a593622f3b54": {
+      "path": "public/assets/screens/auto-bill-price-level-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "1c452ffa87c6d93a6c93d0f75eb130302cf9d0d8e4dbed67fec07c5868967803": {
+      "path": "public/assets/screens/ladder-staff-lock-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "435054a3a140673872a6d9a1a580448f921862c9978242b3a62cac52aaee4c8c": {
+      "path": "public/assets/screens/ladder-staff-lock-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "9a8d1fbd43cf2a55c8ad9fea813f2eb7c27246d6be7d9e5149b09269f4611280": {
+      "path": "public/assets/screens/ladder-step-names-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "76c89e721aa7bad7d44b872737b5bd62c58f68fe4c7ca9d94612cc40d5b82fb5": {
+      "path": "public/assets/screens/ladder-step-names-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "f1bb7274f1da9630bd0f68ec2156942830cd06e872163e44f3bb815be5ff4260": {
+      "path": "public/assets/screens/ladder-sheet-filled-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3494d387b0bfba8aaff73408251f7832e0b44b510e2faaae3e4c9cd0b9ae11ad": {
+      "path": "public/assets/screens/ladder-sheet-filled-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "6db634085591974a136fc0dffbd70e67ca016723b7b16379ac05f59cce549257": {
+      "path": "public/assets/screens/ladder-summary-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "59819babddf88c1e98d836e1ee0039148c4d1f30aba2d24513048a4ecfe2ba43": {
+      "path": "public/assets/screens/ladder-summary-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "31374017ca603f7149b8bce04555dd0069b515c33b1707f30a2d426f477a7062": {
+      "path": "public/assets/screens/ladder-bill-print-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 720w. Nothing was painted over; cut from the app's own PDF. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3f44b73edd8ffd3f7abb93e942fe3e5a90c79bd448b55533813c57ee3f361aaf": {
+      "path": "public/assets/screens/ladder-bill-print-1440.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 1440w. Nothing was painted over; cut from the app's own PDF. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "97257cc728482ecc77e84fe636f614f0114e7b28b5526f1645aa98548a312f4e": {
+      "path": "public/assets/screens/auto-inventory-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "eda0bef461265071eb1097f75c11b8f0700c09fa909492f942cb39270a860c17": {
+      "path": "public/assets/screens/auto-inventory-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     }
   },

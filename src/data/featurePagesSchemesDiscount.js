@@ -385,7 +385,7 @@ export const SCHEMES_DISCOUNT = [
         title: 'Choose the price level on the bill',
         body:
           'A second markup gives a second selling price. The bill opens on the party\'s own level. To change it for this bill, open Filters while adding items and pick another AutoParts price level. All the parts take the new price, except rates you typed yourself. The party\'s own level stays the same.',
-        copyOnly: true,
+        screen: 'auto-bill-price-level',
       },
     ],
     comparison: {
@@ -483,7 +483,7 @@ export const SCHEMES_DISCOUNT = [
         "Up to three discounts on one bill line, applied one after the other. 10% + 5% + 4% comes to 17.92%, rounded to two decimals. Works on invoices, sales orders and quotations. The PDF prints each discount and the total percent, and Tally receives the total as one discount. The owner can name the second and third discount, and can lock the rate and first discount for staff. Discounts by quantity or bill value are in Schemes. Add-on. Can't run together with the FMCG module.",
     },
     footerLabel: 'Ladder discount',
-    hero: { screen: 'ladder-cart' },
+    hero: { screen: 'ladder-bill-print' },
     author: 'founder',
     datePublished: '2026-09-25',
     updated: '2026-12-27',
@@ -515,7 +515,7 @@ export const SCHEMES_DISCOUNT = [
         title: 'Lock the first discount for staff',
         body:
           "Turn on Lock rate and first discount for staff, on the same page. Staff can then change only the second and third discount. Set each item's first discount in First discount by item, and it fills on its own when staff make a bill.",
-        copyOnly: true,
+        screen: 'ladder-staff-lock',
       },
     ],
     comparison: {

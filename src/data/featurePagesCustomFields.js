@@ -101,7 +101,7 @@ export const CUSTOM_FIELDS_PAGES = [
         "Custom Fields add-on for businesses on Tally that sell numbered units: the owner or an admin adds fields to a stock group (text, number, date or pick from a list; Must be filled; Print on the bill) and subgroups inherit them; one field is the Unit no, the batch name in Tally, so Maintain in batches must be on for those items; the purchase invoice, goods receipt, stock journal inward and sales return give one row per unit, with paste for a column of numbers and a flag for a number entered twice; sales orders, challans, invoices, debit notes and stock journals pick from units still in stock in that godown, searchable by any detail; no unit is sold twice, built into two products or booked on two orders in Takkada, and the refusal names the bill that holds it, while a sale typed straight into Tally is matched after Takkada syncs; units carry through order, challan, invoice and return conversions; details print under the item on the sales invoice, order, challan and note PDFs, and the sale goes to Tally through Takkada with each Unit no as the batch and the details in the description lines; Units by detail counts units sold or in stock by any field; Unit history shows one unit's steps with date, bill and party.",
     },
     footerLabel: 'Serial number tracking',
-    hero: { screen: 'custom-fields-unit-picker' },
+    hero: { screen: 'serial-units-history-list' },
     useCases: {
       heading: 'Made for businesses that sell one numbered unit at a time',
       cases: [
@@ -293,7 +293,7 @@ export const CUSTOM_FIELDS_PAGES = [
         'IMEI tracking with the Custom Fields add-on for mobile and electronics shops and distributors on Tally: the IMEI is the Unit no and the batch name in Tally (Maintain in batches on for those items), with fields like colour or storage set per stock group; IMEIs are typed or pasted, one row per phone, on the purchase invoice, goods receipt or sales return, and an IMEI entered twice is flagged; sales orders, challans and invoices offer only phones still in stock in that godown, a phone picked on an order is held for that customer, and no IMEI is sold twice in Takkada (a sale typed straight into Tally is matched after Takkada syncs); the details print under the item on the bill; a credit note offers only the phones on that invoice; Units by detail counts phones sold or in stock by any field; Unit history finds the bill a phone went out on.',
     },
     footerLabel: 'IMEI tracking',
-    hero: { screen: 'custom-fields-unit-rows' },
+    hero: { screen: 'imei-unit-history' },
     useCases: {
       heading: 'Made for shops and distributors that sell phones one IMEI at a time',
       cases: [
@@ -348,7 +348,7 @@ export const CUSTOM_FIELDS_PAGES = [
         title: 'Phones counted by colour or model',
         body:
           'Units by detail counts phones sold between two dates, or in stock now, by any field you set up. Unit history finds one IMEI, with the purchase it came in on, the bill it went out on and the party.',
-        screen: 'custom-fields-units-by-detail',
+        screen: 'imei-units-by-colour',
       },
     ],
     comparison: {
@@ -454,7 +454,7 @@ export const CUSTOM_FIELDS_PAGES = [
         'Chassis and engine number tracking with the Custom Fields add-on for two-wheeler, EV and e-rickshaw dealers and assemblers on Tally: the chassis no is the Unit no and the batch name in Tally (Maintain in batches on), with motor no, colour and battery no as fields; vehicles are picked from those still in stock in the godown on the sales order, challan or invoice, a vehicle picked on an order is held for that customer, and no chassis is sold twice in Takkada (a sale typed straight into Tally is matched after Takkada syncs); the details, with the numbers of the parts inside, print under the item on the sale bill; with the Manufacturing add-on a production run gives each finished vehicle its chassis no and links the batteries and charger that went into it (in-house production, not job work); Units by detail counts vehicles by colour; Unit history finds any chassis or battery number.',
     },
     footerLabel: 'Chassis number tracking',
-    hero: { screen: 'custom-fields-invoice-print' },
+    hero: { screen: 'chassis-invoice-summary' },
     useCases: {
       heading: 'Made for vehicle dealers and assemblers on Tally',
       cases: [

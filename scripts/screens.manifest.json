@@ -428,22 +428,24 @@
   },
   {
     "slug": "auto-inventory",
-    "source": "auto-inventory.png",
-    "shows": "Inventory: each part with cost as of a date, M1, SP1, M2, SP2",
-    "alt": "Inventory with cost as of date, M1, SP1, M2 and SP2 per part",
-    "q": 50
+    "source": "december-2026/auto-inventory.png",
+    "shows": "Inventory, Brake Parts: five parts with part number, cost with its date, two markups and two selling prices, and stock",
+    "alt": "Spare parts with part number, last purchase cost and two selling prices",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "auto-markup-setup",
-    "source": "auto-markup-setup.png",
-    "shows": "AutoParts billing settings: company default markup, per stock group markups for SP1 and SP2",
-    "alt": "AutoParts billing setup with the company default and stock group markups"
+    "source": "december-2026/auto-markup-setup.png",
+    "shows": "AutoParts billing: company default SP1 30% and SP2 25%, Price changes, and Brake Parts and Clutch Parts with their own markups",
+    "alt": "AutoParts billing with a company default markup and a markup for each stock group",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "auto-price-changes",
-    "source": "auto-price-changes.png",
-    "shows": "Price Changes: last 90 days of purchases, parts that moved over 10% flagged",
-    "alt": "Purchase price changes listing parts whose cost moved more than 10%"
+    "source": "december-2026/auto-price-changes.png",
+    "shows": "Purchase price changes: bill SAD/2391 with 6 parts, 2 over 10%, old and new cost, SP1 and SP2 for each",
+    "alt": "Old and new cost of each part after a purchase, with changes over 10% marked",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "auto-group-items",
@@ -465,21 +467,24 @@
   },
   {
     "slug": "ladder-sheet-filled",
-    "source": "ladder-sheet-filled.png",
-    "shows": "Item Discount sheet with three steps typed and the running price after each, total 17.92%",
-    "alt": "Item Discount sheet with three steps typed and the running price after each"
+    "source": "december-2026/ladder-sheet-filled.png",
+    "shows": "Item Discount for PVC Pipe: 10, QD 5, CD 4, price 500 to 450 to 427.50 to 410.40, total 17.92%",
+    "alt": "Item Discount with 10, 5 and 4 typed, the price after each and the total 17.92%",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "ladder-step-names",
-    "source": "ladder-step-names.png",
-    "shows": "Discount step names dialog",
-    "alt": "Discount step names dialog, the names used as invoice columns"
+    "source": "december-2026/ladder-step-names.png",
+    "shows": "Discount step names: second discount QD, third discount CD, Cancel and Save",
+    "alt": "Discount step names with QD and CD typed",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "ladder-summary",
-    "source": "ladder-summary.png",
-    "shows": "Invoice Summary with the ladder total on the line, amount and GST from the rounded aggregate",
-    "alt": "Invoice summary with the ladder total on the line"
+    "source": "december-2026/ladder-summary.png",
+    "shows": "Invoice Summary: two pipe items each with 10% + 5% + 4%, total 17.92%, items before GST 9,192.96, CGST and SGST 827.37 each, total 10,847.70",
+    "alt": "Invoice summary with three discounts and the total discount on each line",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "barcode-scan-bill",
@@ -770,10 +775,10 @@
   },
   {
     "slug": "hrms-attendance-today",
-    "source": "hrms/hrms-attendance-today.png",
-    "shows": "Staff, Today: Leave requests (1) Approve or reject; ATTENDANCE TODAY with Anil More, Deepak Patil, Imran Shaikh, Mohan Jadhav each with P, A, half, Paid leave, Off, Holiday and +OT; Add staff; footer Today 7 present, 2 not marked, Mark all present",
-    "alt": "Takkada Staff screen on a phone with today's attendance: each staff member with Present, Absent, Half day, Paid leave, Off and Holiday buttons and a Mark all present button.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-attendance-today-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-attendance-today.png",
+    "shows": "Staff attendance for today: present, absent and half day picked for some, others not marked, Mark all present",
+    "alt": "Today's staff attendance with present, absent and half day marks and Mark all present",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-attendance-in-out",
@@ -953,60 +958,60 @@
   },
   {
     "slug": "custom-fields-setup",
-    "source": "custom-fields/custom-fields-setup.png",
-    "shows": "Electric scooters field editor: banner Turn on \"Maintain in batches\" in Tally for these items, or their bills cannot be saved: E-scooter 60V; field Chassis no, Type Text, Unit no (the batch name in Tally) ticked, Must be filled, Print on the bill; field Motor no, Type Text, Must be filled, Print on the bill; field Color, Type Pick from a list (cut off at the bottom)",
-    "alt": "Custom fields set up on a stock group: chassis number as the unit number, motor number and colour from a list, with must-be-filled and print-on-the-bill ticks, and a note to turn on Maintain in batches in Tally.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-setup.png",
+    "shows": "Fields for the Electric Scooters group: Chassis no as the unit number, Motor no, and Color picked from Red, Blue, Black, with Must be filled and Print on the bill",
+    "alt": "Fields kept for every unit of a stock group with chassis no as the unit number",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "custom-fields-unit-rows",
-    "source": "custom-fields/custom-fields-unit-rows.png",
-    "shows": "Add Items, Items in bill (1): Smartphone 128 GB, Qty 3 Nos, Rate 13,800.00, Main godown; IMEI (unit 1) 356789104562318 Color Black, IMEI (unit 2) 356789104562326 Color Blue, IMEI (unit 3) 356789104562326 in red with Entered twice, Color Blue; 1 item, Continue",
-    "alt": "Purchase bill line for three phones with one row per phone for the IMEI and colour, and a repeated IMEI marked Entered twice.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-unit-rows.png",
+    "shows": "Purchase of 3 Smartphone 128 GB: one IMEI row per phone with its colour, the third number marked Entered twice",
+    "alt": "Purchase bill with one IMEI row per phone and a repeated number flagged",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "custom-fields-unit-picker",
-    "source": "custom-fields/custom-fields-unit-picker.png",
-    "shows": "Add Items, Items in bill (1): E-scooter 48V, Qty 1 Nos, Rate 72,500.00, Godown Main godown; Pick Chassis no · 1 picked, Search in 'Chassis no or detail', chips Color: Red (on), Color: Blue, Color: Black; XEV24C000187 ticked, XEV24C000190, XEV24C000196, each with Motor no and Color: Red; Description: Chassis no: XEV24C000187 · Motor no: MTR-48V-20931 · Color: Red / Battery no: LFP-0457, LFP-0458 · Charger no: CHG-11902; Continue",
-    "alt": "Picking a scooter on a sales bill from the units in stock, each with its chassis number, motor number and colour, narrowed to red, with the picked scooter's details filled into the description.",
-    "q": 74,
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-unit-picker.png",
+    "shows": "Sales bill: pick Chassis no from red scooters in stock, ACMEV48A0011 ticked with its battery and charger numbers filled in the description",
+    "alt": "Pick a unit on a sales bill from those in stock, narrowed to red",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "custom-fields-imei-picker",
-    "source": "custom-fields/custom-fields-imei-picker.png",
-    "shows": "Add Items, Items in bill (1): Smartphone 128 GB, Qty 1 Nos, Rate 13,800.00, Godown Main godown; Pick IMEI · 1 picked, Search in 'IMEI or detail', chips Color: Black, Color: Blue; 356789104562318 ticked, 356789104562334, 356789104562342, 356789104562359, 356789104562367, each with its Color; Continue",
-    "alt": "Picking a phone on a sales bill from the phones in stock, each listed by its IMEI with its colour.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-imei-picker.png",
+    "shows": "Sales bill for a Smartphone 128 GB: IMEIs in stock with their colours, one ticked and filled in the description",
+    "alt": "Pick a phone on a sales bill from the IMEIs in stock in the godown",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "custom-fields-already-sold",
-    "source": "custom-fields/custom-fields-already-sold.png",
-    "shows": "Invoice Summary: Party Cash; Items: Smartphone 128 GB, 1 Nos, description IMEI: 356789104562318 · Color: Black, Total 13,800.00; snack bar IMEI 356789104562318 is already sold on INV/0033; Create Invoice",
-    "alt": "A sales bill refused because the phone's IMEI is already sold on another invoice, with that invoice number shown.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-already-sold.png",
+    "shows": "Invoice Summary refused: IMEI 001010000000103 is already sold on INV/26-27/0051",
+    "alt": "Sales bill refused because the phone's IMEI is already sold on another bill",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "custom-fields-invoice-print",
-    "source": "custom-fields/custom-fields-invoice-print.png",
-    "shows": "Invoice INV/0033 PDF: Tax Invoice, New Auto Point, Dated 08/11/2026, Buyer (Bill to) Ravi Kumar; E-scooter 48V 1 Nos 72,500.00 with description lines Chassis no: XEV24C000187 · Motor no: MTR-48V-20931 · Color: Red / Battery no: LFP-0457, LFP-0458 · Charger no: CHG-11902; CGST, SGST, Total 76,125.00",
-    "alt": "Sales invoice with the scooter's chassis number, motor number, colour, battery numbers and charger number printed under the item.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-invoice-print.png",
+    "shows": "Top of tax invoice INV/26-27/0048 from the app's own PDF: E-scooter 48V with chassis, motor, colour, battery and charger numbers under the item",
+    "alt": "Sales bill with chassis, motor, battery and charger numbers under the item",
+    "sheet": true,
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing was painted over; cut from the app's own PDF. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "custom-fields-units-by-detail",
-    "source": "custom-fields/custom-fields-units-by-detail.png",
-    "shows": "Units by detail: Sold (on) / In stock; chips Motor no · Electric scooters, Color · Electric scooters (on), Color · Mobiles; dates 01/11/2026 – 10/11/2026; 7 units sold: Red 4, Blue 2, Black 1",
-    "alt": "Units by detail report counting units sold by colour: four red, two blue and one black.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-units-by-detail.png",
+    "shows": "Units by detail, sold this month, Color of Electric Scooters: 7 sold, Red 4, Blue 2, Black 1",
+    "alt": "Scooters sold this month counted by colour",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "custom-fields-unit-history",
-    "source": "custom-fields/custom-fields-unit-history.png",
-    "shows": "Unit history, search LFP-0457: LFP-0457 · Battery 48V 30Ah, Used in a unit, Capacity: 30Ah, Inside XEV24C000187 (E-scooter 48V) · Sold on INV/0033 to Ravi Kumar; 28/10/2026 · In stock · Purchase invoice PUR/0118 · Om Battery House; 05/11/2026 · Used in a unit · Production run 7",
-    "alt": "Unit history of one battery: bought on a purchase bill, fitted in a scooter in a production run, and the scooter it went into sold on INV/0033, with the date and bill for each step.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (custom fields screens on app main 73ac89bbd), not an app capture: no company on prod or stage has a custom-field unit yet and demo company 143 has no batch-wise items, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until the stage co7088 capture replaces it."
+    "source": "december-2026/custom-fields-unit-history.png",
+    "shows": "Unit history of battery BAT-55201: used in a unit, inside scooter ACMEV48A0011, sold on INV/26-27/0048 to Om Sai Traders, with its purchase and production run",
+    "alt": "Battery number traced to the scooter it went into and the bill it was sold on",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "reports-hub-doors",
@@ -2129,5 +2134,55 @@
     "shows": "Government files, December: ESI sheet with 5 staff, professional tax 975 for 5 staff, labour welfare fund 800 for 8 staff",
     "alt": "ESI sheet, professional tax and labour welfare fund totals for the month",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing was painted over. December was marked confirmed in the demo database for this capture, because the app allows it only on the 31st. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "chassis-invoice-summary",
+    "source": "december-2026/chassis-invoice-summary.png",
+    "shows": "Invoice Summary: E-scooter 48V with chassis, motor, colour, battery and charger numbers under it, 65,100, Create Invoice",
+    "alt": "Sales bill summary with a scooter's chassis, motor and battery numbers",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "serial-units-history-list",
+    "source": "december-2026/serial-units-history-list.png",
+    "shows": "Unit history searched for Red: scooters by chassis number, sold or in stock, with date, bill and party",
+    "alt": "Units listed by serial number with their state, dates, bills and parties",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "imei-unit-history",
+    "source": "december-2026/imei-unit-history.png",
+    "shows": "Unit history searched by the start of the IMEI: six Smartphone 128 GB units, one sold on INV/26-27/0049, the rest in stock from PUR/26-27/0042",
+    "alt": "Phones listed by IMEI with the bill each came in on and the bill one was sold on",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "imei-units-by-colour",
+    "source": "december-2026/imei-units-by-colour.png",
+    "shows": "Units by detail, in stock, Color of Mobile Phones: 6 in stock, Black 3 and Blue 3 of Smartphone 128 GB in Main Store",
+    "alt": "Phones in stock counted by colour with the item and godown",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "auto-bill-price-level",
+    "source": "december-2026/auto-bill-price-level.png",
+    "shows": "Filter while adding parts to a bill: AutoParts price level with SP1 and SP2, SP2 picked, Apply",
+    "alt": "Filters open while billing, with two AutoParts price levels to choose from",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "ladder-staff-lock",
+    "source": "december-2026/ladder-staff-lock.png",
+    "shows": "Invoice settings: Discount step names QD, CD; Lock rate and first discount for staff switched on, staff can change only QD and CD; First discount by item",
+    "alt": "Invoice settings with the rate and first discount locked for staff",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "ladder-bill-print",
+    "source": "december-2026/ladder-bill-print.png",
+    "shows": "Top of tax invoice INV/26-27/0050 from the app's own PDF: two pipe items with Disc., QD, CD and Total Disc. columns, 10%, 5%, 4% and 17.92%",
+    "alt": "Printed bill with a separate column for each of three discounts and the total",
+    "sheet": true,
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing was painted over; cut from the app's own PDF. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]
