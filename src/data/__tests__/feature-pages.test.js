@@ -908,6 +908,7 @@ const COPY_ONLY_STEPS = [
   'ask-takkada: Send a reminder from the answer',
   'biz-analyst-alternative: Cancel an e-invoice from the bill',
   'manufacturing-in-tally-prime: See each step reach Tally',
+  'owners-assistant: Switch it on',
   'salesman-location-tracking-app: The salesman taps Start day',
   'share-ledger-statement-whatsapp: Share the PDF on WhatsApp',
   'whatsapp-broadcast-tally: Pick the message and the shops',

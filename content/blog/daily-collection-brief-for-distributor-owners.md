@@ -97,6 +97,8 @@ Most books will not see All clear in the week after you switch Recovery on. The 
 
 Tally keeps the ledgers either way. The daily collection brief only names the slice of those ledgers that a person should touch before lunch.
 
+This brief is about collections only. [Owner's Assistant](/owners-assistant) is a separate add-on that gives the owner one page at 8 am, Monday to Saturday, with yesterday's sales, orders waiting for approval and supplier bills due as well.
+
 ## Frequently Asked Questions
 
 **Q: What should I check every morning to collect payments faster?**

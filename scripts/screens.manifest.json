@@ -2130,5 +2130,124 @@
     "shows": "Permissions of Priya Desai: What can they do, Full access, Sales ticked, View only, Driver, and what Sales allows",
     "alt": "Pick what a team member can do: Full access, Sales, View only or Driver",
     "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-chat-balance-reply",
+    "source": "december-2026/agent-chat-balance-reply.png",
+    "shows": "Gupta Stores asks what is due; the agent answers 88,764 on 3 bills with 58,584 past due, then notes a promise for Friday 01/01/2027. Strip says Agent is replying.",
+    "alt": "WhatsApp chat in Takkada where the agent gives the balance due and notes a promised date",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-requests-inbox",
+    "source": "december-2026/agent-requests-inbox.png",
+    "shows": "Agent requests, Waiting 3: hold new orders from Anand Trading Co, Patel Wholesale says a bill is wrong, Sagar Super Store says it is already paid.",
+    "alt": "Agent requests with an order hold to approve, a disputed bill and a customer who says it is paid",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "sales-order-on-hold",
+    "source": "december-2026/sales-order-on-hold.png",
+    "shows": "Sales order SO/26-27/051 for Mahalaxmi Kirana Mart, On hold, 2,56,756.50 overdue, Release button.",
+    "alt": "Sales order marked On hold because the customer is overdue, with a Release button",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-whatsapp-replies-settings",
+    "source": "december-2026/agent-whatsapp-replies-settings.png",
+    "shows": "Collect settings, WhatsApp replies: agent on, file reading off, hours 9 am to 9 pm, hold after 30 days.",
+    "alt": "WhatsApp replies settings with the agent switched on, reply language and reply hours",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "whatsapp-orders-settings",
+    "source": "december-2026/whatsapp-orders-settings.png",
+    "shows": "Collect settings, WhatsApp orders: agent on, file reading off, Party's last rate on, both price levels off because this Tally has none.",
+    "alt": "WhatsApp orders settings with the agent switched on and the rates it uses",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-order-chat",
+    "source": "december-2026/agent-order-chat.png",
+    "shows": "Shree Ram Kirana orders 5 items; the agent asks which oil, the shop taps Groundnut, the agent lists the order without rates.",
+    "alt": "WhatsApp chat where the agent asks which oil the shop wants and reads the order back",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-requests-new-order",
+    "source": "december-2026/agent-requests-new-order.png",
+    "shows": "Agent requests with New order, 5 items, WA-85, value 31,580, stock short on 2 items, old rate on 1 item, Open order.",
+    "alt": "Agent requests with a new WhatsApp order of 5 items waiting",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-whatsapp-order",
+    "source": "december-2026/agent-whatsapp-order.png",
+    "shows": "Order WA-85: noodles and groundnut oil with last rates, old rate and short stock warnings, value 31,580, Create order, Create invoice, Reject.",
+    "alt": "A shop's WhatsApp order with items, rates and the Create order button",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "running-short-request",
+    "source": "december-2026/running-short-request.png",
+    "shows": "Agent requests with Running short, 5 items to check, 3 from usual suppliers, 2 to choose, 3 finish within 3 days.",
+    "alt": "Running short in Agent requests, with the number of items to check and a Check items button",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "running-short-list",
+    "source": "december-2026/running-short-list.png",
+    "shows": "Running short, 5 items, Basmati Rice and Wheat Flour ticked for Pooja Foods Depot, cheaper supplier note, Make purchase order.",
+    "alt": "Running short list by supplier, with stock, days left and last bill for each item",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "running-short-choose-supplier",
+    "source": "december-2026/running-short-choose-supplier.png",
+    "shows": "Sugar 50kg Bag ticked with 3 past suppliers, Pooja Foods Depot chosen, quantity 31, rate 1,867.87.",
+    "alt": "One item with three past suppliers to choose from, each with rate, date and number of bills",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "running-short-orders-made",
+    "source": "december-2026/running-short-orders-made.png",
+    "shows": "Purchase orders made: PO/26-27/013 and PO/26-27/014, on their way to Tally, nothing sent to suppliers.",
+    "alt": "Two purchase orders made, each with Share, Ordered by phone and Open order buttons",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "owners-assistant-brief",
+    "source": "december-2026/owners-assistant-brief.png",
+    "shows": "Monday 28 December brief: 3 waiting, Saturday sales, usual Saturday, collected, paid, new since Saturday.",
+    "alt": "Owner's Assistant brief with what is waiting for your answer and Saturday's sales",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "owners-assistant-new-since-yesterday",
+    "source": "december-2026/owners-assistant-new-since-yesterday.png",
+    "shows": "New since Saturday: 4 late on their usual order, 1 newly overdue, 2 crossed 30 days, 2 supplier bills due; team lines below.",
+    "alt": "New since Saturday with late buyers, overdue customers and supplier bills due in 7 days",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "owners-assistant-home-card",
+    "source": "december-2026/owners-assistant-home-card.png",
+    "shows": "Home with the Owner's Assistant card: 3 need your answer, 9 new since Saturday.",
+    "alt": "Takkada Home with the Owner's Assistant card saying 3 things need your answer",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name and the Exit demo button were painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-chat-ledger-hinglish",
+    "source": "december-2026/agent-chat-ledger-hinglish.png",
+    "shows": "Deepak General Store asks for the ledger; the agent sends the PDF, asks by which date, and notes Thursday 31/12/2026.",
+    "alt": "WhatsApp chat in Hinglish where the agent sends the ledger PDF and asks for a payment date",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "agent-order-rates",
+    "source": "december-2026/agent-order-rates.png",
+    "shows": "Order WA-85: wheat flour, tea and noodles with the words the shop wrote, last rates with dates, one short stock warning.",
+    "alt": "A shop's WhatsApp order with the shop's words, quantity and last rate for each item",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]

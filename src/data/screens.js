@@ -375,6 +375,23 @@ export const SCREENS = {
   'email-button-on-bill': phone('email-button-on-bill', 'Saved sales invoice with Share and Email invoice buttons'),
   'pharma-purchase-import': phone('pharma-purchase-import', 'Purchase bill filled from a supplier PDF, with medicine lines, quantity and rate'),
   'member-role-pick': phone('member-role-pick', 'Pick what a team member can do: Full access, Sales, View only or Driver'),
+  'agent-chat-balance-reply': phone('agent-chat-balance-reply', 'WhatsApp chat in Takkada where the agent gives the balance due and notes a promised date'),
+  'agent-requests-inbox': phone('agent-requests-inbox', 'Agent requests with an order hold to approve, a disputed bill and a customer who says it is paid'),
+  'sales-order-on-hold': phone('sales-order-on-hold', 'Sales order marked On hold because the customer is overdue, with a Release button'),
+  'agent-whatsapp-replies-settings': phone('agent-whatsapp-replies-settings', 'WhatsApp replies settings with the agent switched on, reply language and reply hours'),
+  'whatsapp-orders-settings': phone('whatsapp-orders-settings', 'WhatsApp orders settings with the agent switched on and the rates it uses'),
+  'agent-order-chat': phone('agent-order-chat', 'WhatsApp chat where the agent asks which oil the shop wants and reads the order back'),
+  'agent-requests-new-order': phone('agent-requests-new-order', 'Agent requests with a new WhatsApp order of 5 items waiting'),
+  'agent-whatsapp-order': phone('agent-whatsapp-order', "A shop's WhatsApp order with items, rates and the Create order button"),
+  'running-short-request': phone('running-short-request', 'Running short in Agent requests, with the number of items to check and a Check items button'),
+  'running-short-list': phone('running-short-list', 'Running short list by supplier, with stock, days left and last bill for each item'),
+  'running-short-choose-supplier': phone('running-short-choose-supplier', 'One item with three past suppliers to choose from, each with rate, date and number of bills'),
+  'running-short-orders-made': phone('running-short-orders-made', 'Two purchase orders made, each with Share, Ordered by phone and Open order buttons'),
+  'owners-assistant-brief': phone('owners-assistant-brief', "Owner's Assistant brief with what is waiting for your answer and Saturday's sales"),
+  'owners-assistant-new-since-yesterday': phone('owners-assistant-new-since-yesterday', 'New since Saturday with late buyers, overdue customers and supplier bills due in 7 days'),
+  'owners-assistant-home-card': phone('owners-assistant-home-card', "Takkada Home with the Owner's Assistant card saying 3 things need your answer"),
+  'agent-chat-ledger-hinglish': phone('agent-chat-ledger-hinglish', 'WhatsApp chat in Hinglish where the agent sends the ledger PDF and asks for a payment date'),
+  'agent-order-rates': phone('agent-order-rates', "A shop's WhatsApp order with the shop's words, quantity and last rate for each item"),
 };
 
 export function screen(slug) {

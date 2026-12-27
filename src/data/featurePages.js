@@ -79,6 +79,7 @@ import { STOCK_COUNT_PAGES } from './featurePagesStockCount.js';
 import { CUSTOM_FIELDS_PAGES } from './featurePagesCustomFields.js';
 import { REPORTS_PAGES } from './featurePagesReports.js';
 import { DECEMBER_PAGES } from './featurePagesDecember.js';
+import { AGENT_PAGES } from './featurePagesAgents.js';
 
 /** @type {FeaturePage[]} */
 const FIRST_BATCH = [
@@ -1612,7 +1613,7 @@ const FIRST_BATCH = [
  * which batch a page came from.
  * @type {FeaturePage[]}
  */
-export const FEATURE_PAGES = [...FIRST_BATCH, ...SECOND_BATCH, ...ALTERNATIVES, ...PERSONAS, ...SCHEMES_DISCOUNT, ...BARCODE, ...AI_AGENT, ...ROUND_THREE, ...HRMS_PAGES, ...STOCK_COUNT_PAGES, ...CUSTOM_FIELDS_PAGES, ...REPORTS_PAGES, ...DECEMBER_PAGES];
+export const FEATURE_PAGES = [...FIRST_BATCH, ...SECOND_BATCH, ...ALTERNATIVES, ...PERSONAS, ...SCHEMES_DISCOUNT, ...BARCODE, ...AI_AGENT, ...ROUND_THREE, ...HRMS_PAGES, ...STOCK_COUNT_PAGES, ...CUSTOM_FIELDS_PAGES, ...REPORTS_PAGES, ...DECEMBER_PAGES, ...AGENT_PAGES];
 
 // Which module a page's copy lives in, so the sitemap's <lastmod> tracks the
 // file that actually changes when the page is edited.
@@ -1627,6 +1628,7 @@ const SOURCE_FILES = new Map([
   ...CUSTOM_FIELDS_PAGES.map((page) => [page.slug, 'src/data/featurePagesCustomFields.js']),
   ...REPORTS_PAGES.map((page) => [page.slug, 'src/data/featurePagesReports.js']),
   ...DECEMBER_PAGES.map((page) => [page.slug, 'src/data/featurePagesDecember.js']),
+  ...AGENT_PAGES.map((page) => [page.slug, 'src/data/featurePagesAgents.js']),
 ]);
 
 /** Path with the leading slash, e.g. '/salesman-app-tally'. */
