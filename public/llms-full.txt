@@ -202,7 +202,7 @@ You can generate GST e-invoices from your phone, and the IRN and signed QR are s
 
 **How it works:**
 - **Make the sales bill**: Pick the customer and add the items with quantity, rate and GST. The bill takes the next number in your own series. If the bill is already made, open it and tap E-Invoice.
-- **Switch on Generate E-Invoice**: On Invoice Summary, switch it on under Send bill and tap Create Invoice. The first time, enter your e-invoice portal username and password and tick Remember. The IRN and signed QR are saved on the bill and print on its PDF.
+- **Log in to the e-invoice portal once**: On Invoice Summary, switch on Generate E-Invoice under Send bill and tap Create Invoice. The first time, enter your e-invoice portal username and password and tick Remember. The IRN and signed QR are saved on the bill and print on its PDF.
 - **Generate e-invoices for a whole van**: On Pro, make the bills for a loaded van in Dispatch. If your e-invoice portal login is saved in Takkada, one button on the same screen then generates their e-invoices. Bills still waiting for Tally are left out. If the GST portal refuses one, you see that bill number and the reason.
 - **Send the bill to the customer**: Tap Share and send the PDF from your own WhatsApp, free. To send bills automatically, you need Pro and the Own WhatsApp number add-on. Switch on Only after e-invoice or e-way bill, and each bill waits until its e-invoice is made.
 
@@ -259,7 +259,7 @@ E-way bills from your phone are made on the e-way bill portal through Takkada. E
 Tally reports on mobile means the reports you open in Tally, read on your phone from the books Takkada syncs. The Reports tab groups them by question: Sales, Customers & orders, Purchase, Stock, Money and Accounts. There are 18 reports on every plan, and 33 when you count add-ons.
 
 **How it works:**
-- **Reports grouped by the question**: Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. Type in Find to jump to a report. Tap the star to keep one on top. With no star, your last 5 opened reports show there.
+- **Reports grouped by the question**: Business overview, Targets & tasks, Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. Type in the search box to jump to a report. Tap the star to keep one on top. With no star, your last 5 opened reports show there.
 - **Who bought what, grouped in one tap**: Sales by Item by item, stock group, customer or month, then an item's customers at their average price. Customer returns (credit notes) are taken off and shown in a Returns column.
 - **Questions answered before the table**: Slipping items, vanished customers, selling below cost and the few items that make 80% of sales, plus four cards on the buying side.
 - **Which stock groups are falling**: Sales Comparison, month by month or quarter by quarter, biggest drop first, with the change in percent.
@@ -744,7 +744,7 @@ Voucher approval before Tally means a team member's invoice, order or receipt wa
 - **Tick what needs approval**: In Settings, open Voucher approval and tick any of the 14 kinds, from sales invoices to GRNs. Then switch on Can approve vouchers for each approver and pick the kinds. One person can approve receipts and another purchase orders.
 - **Staff save the entry**: Save sends the entry to the approver, and nothing goes to Tally yet. The staff member can see that it is waiting.
 - **Check it, then approve or send it back**: You see the party's dues and last payment, and every line with rate and GST. On sales invoices, sales orders, purchase orders, receipts and payments, you can correct the entry before saving. Other kinds are approved as sent, or sent back with a note.
-- **The approved entry goes to Tally**: Once approved, the entry is sent to Tally. The request keeps a history of who sent it, who sent it back and who approved it.
+- **The approved entry goes to Tally**: Once approved, the entry is sent to Tally. The staff member opens My requests, taps Closed and sees that it was approved, with the party, the amount and the items.
 
 **Frequently Asked Questions:**
 - **Q: Which vouchers can be put behind approval?**
@@ -769,7 +769,7 @@ AI collection calls are phone calls that Takkada places to customers with overdu
 
 **How it works:**
 - **Tick the customers to call**: In Collect, open Remind many. Tick overdue customers or a Tally group, up to 50 customers at a time, and tap AI call. Check the total overdue and the charge per minute, then tap Call now.
-- **Turn on automatic calls**: In Collect settings, open AI calls and switch on Call overdue parties automatically. Then open Who gets chased and mark customers High for a call every 3 days, or Low for every 10. Each customer gets 4 calls a month at most. You can change all 3 numbers.
+- **Turn on automatic calls**: In Collect settings, open AI calls and switch on Call overdue parties automatically. Then open Who gets chased and mark customers High for a call every 3 days, or Low for every 10. Both get 4 calls a month at most, and you can change all 3 numbers. Customers marked Gone case are called until they pay.
 - **Read what the customer said**: Each call is saved as Will pay, No answer, Wrong number, Disputes amount, Refused or Other, with a note. If the customer gives an amount and a date, both are saved as a promise. Recordings are deleted after 24 hours.
 - **Call again when a promise is missed**: When a promised date passes, Takkada checks your Tally receipts. If the promised amount has not come, the AI calls again from the next day. You can change the number of days or switch this off.
 
@@ -961,7 +961,7 @@ MRP-based billing for Tally is what Takkada's FMCG module does: each item carrie
 
 **How it works:**
 - **Set the MRP, margin and maximums**: Set the printed MRP, retail margin, the maximum for D1 and D2, and the salesman's commission. Open Billing Module in Settings and go group by group, or set them on the item's own page. Only the owner's login can change them.
-- **The margin comes off the MRP**: Add the item to a bill and the margin comes off by itself. With an MRP of 10 and a 20% margin, the retailer pays 8.33. The bill shows the MRP as the rate and 16.67% as the discount. The rate is then locked for everyone, you included.
+- **The margin comes off the MRP**: Add the item to a bill and the margin comes off by itself. With an MRP of 10 and a 20% margin, the retailer pays 8.33. The bill shows the MRP as the rate and 16.7% as the discount. The rate is then locked for everyone, you included.
 - **Extra discount stops at your maximum**: To give more, the salesman opens Item Discount and types Discount 1 or Discount 2. The maximum for each shows above the boxes. If yours is 5%, a higher figure shows Cannot exceed 5% and is not accepted.
 
 **Frequently Asked Questions:**
@@ -1130,11 +1130,11 @@ Stock control for Tally means knowing what to reorder without counting shelves o
 Takkada has a proof of delivery app for Tally users who send goods on their own vans. The driver marks each shop delivered with a live photo, enters returned quantity with a reason, and records cash, UPI or cheque. You approve the money and Takkada makes the receipts in Tally. It is an add-on to the Pro plan.
 
 **How it works:**
-- **The driver opens the trip**: The driver logs in and sees My trips. A trip shows after you pick the driver on the van and bill the van. Each shop has its items and bill, with Call and Navigate. Shops with a saved location come nearest first.
-- **Take the delivery photo**: Tap Take photo at the shop. Only the live camera works, and the time and location are saved. Enter returned quantity with a reason, such as Damaged or Wrong item, then tap Mark delivered. If the shop is closed, tap Couldn't deliver.
+- **The driver opens the trip**: The driver logs in and sees My trips. A trip shows after you pick the driver on the van and bill the van. Each shop has its items, this bill, old dues and Navigate, and Call if you saved its phone number. Shops with a saved location come nearest first.
+- **Take the delivery photo**: Tap Take photo at the shop. Only the live camera works. Enter returned quantity with a reason, such as Damaged or Wrong item, then tap Mark delivered. If the shop is closed, tap Couldn't deliver. The photo, time, place and returned items show on the bill under Delivery proof.
 - **Collect today's and older bills**: Under Which bills are they paying, the driver ticks today's bill and any old bills. If the shop pays part cash and part UPI, tap Add another mode. UPI and cheque need a photo. Extra money goes to the other old bills first, then stays as advance.
 - **Approve the driver's money**: Money to approve lists each payment with the driver's trip. Tick the ones you agree with, tap Approve, and pick the account for cash, UPI and cheque. Takkada makes the receipts and sends them to Tally. Money that looks already entered is kept apart, so you can check it first.
-- **Decide on each return**: Returns shows one card for each shop. Tap Send again to put the goods on another van with the same bill, or Credit note to open one filled with what came back. You can also tap Cancel bill or No action needed.
+- **Decide on each return**: Returns shows one card for each shop, with the reason and what came back. Tap Credit note to open one filled with those items. If the whole bill came back, tap Cancel bill and the order returns to the Dispatch list. A van loaded from bills or challans also has Send again, to put the goods on another van.
 
 **Frequently Asked Questions:**
 - **Q: What can the driver see in the app?**
@@ -1397,7 +1397,7 @@ A salary slip in Hindi lets staff read their own pay in the language they use ev
 **How it works:**
 - **The working on every line**: Salary after absent days, overtime, PF, professional tax and advance recovered each show how the figure was reached.
 - **Pick Hindi once for each person**: Edit the staff member and pick हिन्दी under Salary slip language. Their confirmed slips then open with वेतन, ओवरटाइम, पीएफ, व्यवसाय कर and एडवांस वसूली lines. A few words, such as state names, stay in English.
-- **Daily-wage slips too**: A daily-wage worker's slip in Hindi shows paid days times the day rate, bonus, ESI and advance recovered.
+- **Daily-wage slips too**: A daily-wage worker's slip in Hindi shows paid days times the day rate, overtime, ESI and professional tax.
 - **Staff are told when it is ready**: Staff get their payslip in the Takkada app and a notification when it is ready.
 
 **Frequently Asked Questions:**
@@ -1643,7 +1643,7 @@ A party-wise item-wise sales report for Tally shows which customer bought which 
 A sales comparison report for Tally puts the same sales side by side for two or more periods. In Takkada, Sales Comparison shows each stock group's sales by month or quarter with the change in percent, sorted by biggest drop or rise. Open a group to compare its items; the running month is marked so far.
 
 **How it works:**
-- **Stock groups side by side, biggest drop first**: Months or quarters as columns, each stock group's net sales in a row. Sort by Latest, Biggest drop or Biggest rise; a group that sold nothing before shows new, and the current month is marked so far. Paints sold 14% less in September than in August, so its Change reads -14%.
+- **Stock groups side by side, biggest drop first**: Months or quarters as columns, each stock group's net sales in a row. Sort by Latest, Biggest drop or Biggest rise; a group that sold nothing before shows new, and the current month is marked so far. Rice & Flour sold 17% less in November than in October, so its Change reads -17%.
 - **Open a group into its items, in rupees or quantity**: The group's items in the same columns, so the item that fell stands out. Switch to quantity to see whether fewer units went out or the same units went at a lower rate. Tap Export at the top right to send the rows on screen in Excel or PDF.
 - **Then see who stopped buying it**: Rows here are stock groups and items, so open the item in Sales by Item for its customers at their average price. Sales by Item takes customer returns (credit notes) off and shows them in a Returns column.
 
