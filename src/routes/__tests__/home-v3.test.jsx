@@ -87,7 +87,7 @@ describe('Home v3 structure (AE1)', () => {
     expect(section.querySelector('.section-label')).toBeNull();
     const more = section.querySelector('.hv3-features-more');
     expect(more.textContent).toContain(homeFeatures.more.text);
-    expect(more.querySelector('a').getAttribute('href')).toBe('/features/');
+    expect(more.querySelector('.hv3-features-more-link').getAttribute('href')).toBe('/features/');
   });
 
   it('lays the cards two to a row and one under 900px, under a divider line', () => {
