@@ -66,7 +66,7 @@ export const ALTERNATIVES = [
       section: 'Key pages',
       title: 'Biz Analyst alternative',
       summary:
-        'Takkada compared with Biz Analyst for Indian distributors on Tally. Both read Tally on mobile, create vouchers and send reminders. Takkada adds a browser version, credit and debit notes, cancellation of an e-invoice or e-way bill from the phone, dispatch loading, and UPI collection matched back into Tally. Biz Analyst bills per device and is offline-capable, which Takkada is not.',
+        'Takkada compared with Biz Analyst for Indian distributors on Tally. Both read Tally on mobile, create vouchers and send reminders. Takkada adds a browser version, credit and debit notes, cancellation of an e-invoice or e-way bill from the phone, dispatch loading, and UPI collection matched back into Tally. Biz Analyst bills per device and works offline. Takkada needs a connection for most work, but keeps a new sales bill, a shop check-in or a delivery proof made without signal and sends it later.',
     },
     footerLabel: 'Biz Analyst alternative',
     hero: { screen: 'customer-analytics' },
@@ -121,16 +121,16 @@ export const ALTERNATIVES = [
         {
           feature: 'Tally data on a phone',
           takkada: 'Yes',
-          others: 'Yes, and the app works offline. Takkada needs a connection.',
+          others: 'Yes, and the app works offline. Takkada needs a connection for most work.',
         },
         {
           feature: 'Automated WhatsApp and SMS reminders',
-          takkada: 'Yes, from Takkada\'s number or your own (paid add-on), with per-party caps and pre-due schedules',
+          takkada: 'Yes, on WhatsApp from your own number (paid add-on), one a day at most per party, with pre-due schedules',
           others: 'Yes',
         },
         {
           feature: 'Voucher creation from mobile into Tally',
-          takkada: 'Yes, 13 voucher types including credit and debit notes',
+          takkada: 'Yes, 15 voucher types including credit and debit notes',
           others: 'Yes, around 8 types. Credit and debit notes not among them.',
         },
         {
@@ -160,7 +160,7 @@ export const ALTERNATIVES = [
         },
         {
           feature: 'How it is billed',
-          takkada: 'Per plan, with extra users and devices priced separately',
+          takkada: 'Per plan, with extra users priced separately',
           others: 'Per mobile device, per Tally licence',
         },
       ],
@@ -183,7 +183,7 @@ export const ALTERNATIVES = [
       },
       {
         q: 'What does Biz Analyst do that Takkada does not?',
-        a: 'Two things worth knowing before you switch. Their app works offline, so a salesman in a village with no signal can still open it and record work, while Takkada needs a connection. And their reseller network is much larger, which means local support in more towns. If either of those is decisive for your team, say so on the demo call and we will tell you straight whether Takkada fits.',
+        a: 'Two things worth knowing before you switch. Their app works offline, so a salesman in a village with no signal can still open it and record work, while Takkada needs a connection for orders and receipts and keeps only a new sales bill, a check-in or a delivery proof to send later. And their reseller network is much larger, which means local support in more towns. If either of those is decisive for your team, say so on the demo call and we will tell you straight whether Takkada fits.',
       },
       {
         q: 'How does the per-device pricing difference actually work out?',
@@ -301,12 +301,12 @@ export const ALTERNATIVES = [
         },
         {
           feature: 'Voucher creation from mobile into Tally',
-          takkada: 'Yes, 13 voucher types including credit and debit notes',
+          takkada: 'Yes, 15 voucher types including credit and debit notes',
           others: 'Yes. Credit and debit notes not found in the release notes.',
         },
         {
           feature: 'Generate e-invoice and e-way bill from the phone',
-          takkada: 'Yes, included from the compliance plan up',
+          takkada: 'Yes, in Growth and Pro, with 300 and 600 free documents a year',
           others: 'Yes, sold as a paid add-on tier',
         },
         {
@@ -326,7 +326,7 @@ export const ALTERNATIVES = [
         },
         {
           feature: 'Invoice dispatched to the retailer automatically',
-          takkada: 'Yes, as the voucher is saved, from Takkada\'s number or your own (paid add-on)',
+          takkada: 'Yes, as the voucher is saved, from your own number (on Pro, with a paid add-on)',
           others: 'Reminders on outstanding bills, not dispatch on save',
         },
         {
@@ -355,7 +355,7 @@ export const ALTERNATIVES = [
       },
       {
         q: 'Livekeeping sells e-invoicing as a separate tier. How is it priced here?',
-        a: 'Livekeeping puts e-invoice and e-way bill generation in an upper add-on tier on top of its base subscription. Takkada includes generation and cancellation from the compliance plan upwards, with no separate compliance charge. Payment collection is the piece sold as an add-on here, and it is available on every plan rather than reserved for the top one. Exact figures for both are on the pricing section.',
+        a: 'Livekeeping puts e-invoice and e-way bill generation in an upper add-on tier on top of its base subscription. Takkada includes generation and cancellation in both plans, with 300 free documents a year in Growth and 600 in Pro. Payment collection is the piece sold as an add-on here, and it is available on every plan rather than reserved for the top one. Exact figures for both are on the pricing section.',
       },
       {
         q: 'Do I have to change anything in my Tally to switch?',

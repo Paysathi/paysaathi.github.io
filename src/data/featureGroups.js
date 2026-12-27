@@ -253,7 +253,7 @@ export const FEATURE_BLURBS = {
   'desktop-billing-tally':
     'A Tally-style keyboard form in the computer browser: Enter to move, Ctrl+A to save.',
   'salesman-location-tracking-app':
-    'Where the team is between Start day and End day, with battery and km on one map. Android only.',
+    'Where the team is between Start day and End day, with battery and km on one map. iPhone records only while Takkada is open.',
   'email-invoice-from-tally':
     'Invoices, reminders and statements in the customer\'s inbox as well as on WhatsApp.',
   'optional-voucher-tally-prime':
@@ -265,13 +265,13 @@ export const FEATURE_BLURBS = {
   'schemes-tally':
     'Buy X get Y free and slab schemes set up once, applied in the cart, costed per scheme and party.',
   'fmcg-module-tally':
-    'MRP, retailer margin, D1 and D2 per item; the rate comes down by itself, with a break-even floor.',
+    'MRP, retailer margin, D1 and D2 per item; the rate comes down by itself, with a maximum on each discount.',
   'autoparts-billing-tally':
     'Selling price from the last purchase cost plus a markup per brand, on two price levels.',
   'ladder-discount-tally':
     'Three discount steps on the line, one aggregate in Tally, every step printed on the PDF.',
   'ai-collection-calls':
-    "An AI call in the party's language for the bills WhatsApp did not move, with what they said saved against the party.",
+    "An AI call in the language you set, for the bills WhatsApp did not move, with what they said saved against the party.",
   'voucher-approval-before-tally':
     "A team member's invoice or order waits for your approval, line by line, before it reaches Tally.",
   'payment-collection-tally':
@@ -317,7 +317,7 @@ export const FEATURE_BLURBS = {
   'custom-invoice-template-tally':
     'The bill that reaches your retailer, carrying your logo, your terms and your UPI details.',
   'credit-note-from-phone':
-    'Credit and debit notes raised against the original invoice while the retailer is standing there.',
+    'Credit notes against the original invoice, and debit notes, raised while the retailer is standing there.',
   'delivery-challan-from-mobile':
     'Challans raised at the loading point, carrying the godown the goods actually left from.',
   'godown-wise-stock-on-mobile':

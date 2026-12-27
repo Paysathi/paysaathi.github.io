@@ -65,7 +65,7 @@ const data = {
     },
     {
       q: 'What plan do I need for field sales invoicing?',
-      a: `Mobile invoicing, e-invoice and e-way bill are included starting on the Growth plan (${formatInr(growth.annualPrice)}/year). Auto invoice dispatch is included on the Pro plan.`,
+      a: `Mobile invoicing, e-invoice and e-way bill are included starting on the Growth plan (${formatInr(growth.annualPrice)}/year). Auto invoice dispatch comes with Pro and also needs the Own WhatsApp number add-on.`,
     },
   ],
   breadcrumb: [

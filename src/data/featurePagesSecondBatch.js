@@ -143,7 +143,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -302,7 +302,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -323,7 +323,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Does the statement go from my own WhatsApp number?',
-        a: 'Shared by hand, it goes from the WhatsApp on your phone, free. Sent automatically, it goes from Takkada\'s WhatsApp number, or from your own WhatsApp Business number with a paid add-on. Distributors ask for it because a message from a number the retailer already has saved gets opened, and an unknown sender often does not.',
+        a: 'Shared by hand, it goes from the WhatsApp on your phone, free. Sent automatically, it goes from your own WhatsApp Business number, a paid add-on. Distributors ask for it because a message from a number the retailer already has saved gets opened, and an unknown sender often does not.',
       },
       {
         q: 'Does sending a statement change anything in my Tally?',
@@ -457,7 +457,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -633,11 +633,11 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Does it work where the mobile signal is weak?',
-        a: 'It loads over an ordinary 4G connection, which is where remote desktop sessions usually become unusable. Visit check-in and check-out are saved on the phone without signal and upload when signal returns. Creating an order, invoice or receipt needs a working data connection. In a dead-signal pocket you will have to move to where there is signal before an order, invoice or receipt goes through.',
+        a: 'It loads over an ordinary 4G connection, which is where remote desktop sessions usually become unusable. Visit check-in and check-out are saved on the phone without signal and upload when signal returns. A new sales invoice made with no internet is also kept on the phone and sent by itself later. Orders and receipts need a connection, so in a dead-signal pocket you will have to move to where there is signal for those.',
       },
       {
         q: 'Does my Tally data leave my machine?',
-        a: 'Your Tally installation stays where it is and stays the system of record. The connector syncs the company data you point it at so the app can show it to you, in the same way any mobile app for Tally has to. Nothing is rewritten in your books except the vouchers you deliberately create from the app.',
+        a: 'Your Tally stays on your computer and stays the system of record. Takkada keeps a synced copy of the company you point it at, so your phone works even when the computer is off. It writes into your books only what you or your team ask for: vouchers, parties, items, credit limits, and entries you edit, cancel or delete.',
       },
     ],
     relatedPosts: [
@@ -682,7 +682,7 @@ export const SECOND_BATCH = [
       'Reduce manual payment follow-ups',
     ],
     answer:
-      'Takkada can send payment reminders automatically against every open invoice in your Tally, from your own WhatsApp number. You set the schedule once, before the due date and after it, and each message carries the invoice and a payment link. Caps per party stop a retailer being messaged into ignoring you, and paid bills drop out on their own.',
+      'Takkada can send payment reminders automatically against every open invoice in your Tally, from your own WhatsApp number. You set the schedule once, before the due date and after it, and each message gives the amount due with a payment link. No party gets more than one automatic reminder a day, and paid bills drop out on their own.',
     waContext: 'feature-send-payment-reminders-automatically',
     waMessage:
       'Hi, I want payment reminders going out to my parties automatically instead of me calling everyone. Can you show me how Takkada sets that up?',
@@ -713,9 +713,9 @@ export const SECOND_BATCH = [
       },
       {
         icon: 'MessageCircle',
-        title: 'The message carries the bill',
+        title: 'The message gives the amount due',
         body:
-          'Each reminder goes out on WhatsApp with the invoice attached, so there is no reply asking which bill you mean and no screenshot to hunt for.',
+          'Each reminder goes out on WhatsApp with the amount due. Switch on Attach a statement and the ledger or pending bills PDF goes with it, so there is no reply asking which bill you mean.',
         image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
         alt: 'A WhatsApp reminder carrying the invoice PDF and a payment link',
         width: 600,
@@ -732,7 +732,7 @@ export const SECOND_BATCH = [
         icon: 'ShieldCheck',
         title: 'Caps keep the relationship intact',
         body:
-          'You set how often any one party can be messaged. A retailer who is chased daily stops reading you altogether, which costs more than the bill you were chasing.',
+          'You set how many days to leave between reminders, and no party gets two automatic reminders in a day. A retailer who is chased daily stops reading you altogether, which costs more than the bill you were chasing.',
         screen: 'reminders',
       },
       {
@@ -754,12 +754,12 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'What the message carries',
-          takkada: 'The invoice PDF and a payment link',
+          takkada: 'The amount due, a payment link, and a ledger or pending bills PDF if you switch it on',
           others: 'Usually text and an amount',
         },
         {
           feature: 'Protecting the party from over-messaging',
-          takkada: 'A cap per party that you set',
+          takkada: 'One automatic reminder a day at most, and you set the days between them',
           others: 'Rarely capped',
         },
         {
@@ -769,21 +769,21 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'Who the message appears to come from',
-          takkada: 'Takkada\'s number, or your own WhatsApp Business number as a paid add-on',
+          takkada: 'Your own WhatsApp Business number, a paid add-on',
           others: 'Usually a shared sender only',
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
-      note: 'Automated WhatsApp reminders go out from Takkada\'s number, or from your own number with a paid add-on. Payment collection is also an add-on, available on every plan.',
+      note: 'Automated WhatsApp reminders go out from your own number, a paid add-on. Payment collection is also an add-on, available on every plan.',
     },
     faqs: [
       {
         q: 'How do I stop chasing customers for payment by phone every day?',
-        a: 'Put the routine chasing on a schedule and keep your calls for the parties that need one. Reminders go out from your open Tally invoices before and after the due date, each carrying the bill and a way to pay. Most retailers settle on a message, so the calling list shrinks to the genuinely difficult accounts.',
+        a: 'Put the routine chasing on a schedule and keep your calls for the parties that need one. Reminders go out from your open Tally invoices before and after the due date, each with the amount due and a way to pay. Most retailers settle on a message, so the calling list shrinks to the genuinely difficult accounts.',
       },
       {
         q: 'Where do the reminders get their list from?',
@@ -791,7 +791,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Will my parties get annoyed at being messaged?',
-        a: 'You control the frequency. Each party has a cap on how often it can be messaged, and the schedule is built around the due date rather than firing at everyone at once. A reminder that arrives twice with the bill attached reads as a business following up. One that arrives daily reads as harassment and gets muted.',
+        a: 'You set the days between reminders. No party gets more than one automatic reminder a day, you can switch reminders off for any party, and the schedule is built around the due date rather than firing at everyone at once. A reminder that arrives twice and names the bill reads as a business following up. One that arrives daily reads as harassment and gets muted.',
       },
       {
         q: 'Can the customer pay straight from the reminder?',
@@ -799,7 +799,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Can reminders come from my own WhatsApp number?',
-        a: 'Yes, with your own WhatsApp Business number, a paid add-on. Without it, automatic reminders go out from Takkada\'s WhatsApp number. Your own number matters more than it sounds, because a retailer opens a message from a number he already has saved and often ignores an unknown sender. Without it you can still share a reminder by hand from your phone.',
+        a: 'Yes. Automatic reminders go only from your own WhatsApp Business number, a paid add-on. Your own number matters more than it sounds, because a retailer opens a message from a number he already has saved and often ignores an unknown sender. Without it you can still share a reminder by hand from your phone.',
       },
     ],
     relatedPosts: [
@@ -867,7 +867,7 @@ export const SECOND_BATCH = [
         {
           title: 'The file your bank gives you',
           points: [
-            { lead: 'CSV, XLS or XLSX', text: 'Up to 10 MB, read by a spreadsheet reader rather than AI, so a statement is never misread.' },
+            { lead: 'PDF, CSV, XLS or XLSX', text: 'Up to 10 MB. Excel and CSV are read straight from the sheet. A PDF takes about a minute to read. Check its lines before you post.' },
             { lead: 'Most bank layouts known', text: 'Columns like Withdrawal Amt., Txn Date and Particulars are recognised by name, with a keyword fallback for the rest.' },
             { lead: 'Passwords and dates handled', text: 'Protected statements open after you type the password. Date order is worked out, or forced to day-first.' },
           ],
@@ -917,9 +917,9 @@ export const SECOND_BATCH = [
       },
       {
         icon: 'CheckCheck',
-        title: 'The bills it clears are proposed for you',
+        title: 'Pick the bills it clears',
         body:
-          'One payment covering three invoices is split across them rather than sitting on account. You see the proposed allocation before it becomes an entry.',
+          'Tick the bills a payment clears, or press Fill oldest first and it is split across them. Until then the money stays On Account.',
         screen: 'bank-statement-resolve',
       },
       {
@@ -948,7 +948,7 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'One payment against several bills',
-          takkada: 'Split across the invoices it settles',
+          takkada: 'Split across the bills you tick, or oldest first in one tap',
           others: 'Posted on account, allocated later by hand',
         },
         {
@@ -968,7 +968,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -985,7 +985,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'What happens when one payment covers several invoices?',
-        a: 'It is split across the bills it settles rather than sitting on account against the party. This is the difference that matters at ageing time, because an unallocated credit leaves old invoices looking open when they have actually been paid, and your oldest slab reads worse than the truth.',
+        a: 'You tick the bills it clears, or press Fill oldest first and the payment is split across them. Until then it stays On Account. Do this before you read the ageing, because an unallocated credit leaves old invoices looking open when they have actually been paid, and your oldest slab reads worse than the truth.',
       },
       {
         q: 'Can it post entries into my Tally without me checking them?',
@@ -1110,7 +1110,7 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'Limiting a member to one warehouse',
-          takkada: 'Stock group scope set per member, separate from ledger access',
+          takkada: 'Tick the godowns each member may see, separate from ledger access',
           others: 'Ledger-level access only, if any',
         },
         {
@@ -1120,7 +1120,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -1141,7 +1141,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Can I stop a branch person from seeing stock at other locations?',
-        a: 'Yes. Stock group visibility is set per member and works independently of ledger access, so someone can be given the stock they handle without being given your parties, or the other way round. Branch staff work their own warehouse and the rest of the network stays out of view.',
+        a: 'Yes. In Member Permissions, switch on Restrict this member to selected godowns and tick the ones he works in. Godown reports, stock journals and challans then show only those. Stock groups are a second, separate limit, and both work independently of ledger access.',
       },
       {
         q: 'Can I create a new godown without going to the desktop?',
@@ -1223,7 +1223,7 @@ export const SECOND_BATCH = [
         icon: 'Wallet',
         title: 'Outstanding kept where it belongs',
         body:
-          'Each company carries its own parties and its own receivables. A retailer who buys from two of your firms shows the right balance under each, instead of one merged figure that is true for neither.',
+          'Each company carries its own parties and its own receivables. A retailer who buys from two of your firms shows the right balance under each. With the Company Group add-on you also see his total across them.',
         screen: 'party-list',
       },
       {
@@ -1247,7 +1247,7 @@ export const SECOND_BATCH = [
       rows: [
         {
           feature: 'How many companies you can hold',
-          takkada: 'Unlimited companies, from the entry plan up',
+          takkada: 'Up to 4 on either plan, more on request',
           others: 'Often limited, or charged per company',
         },
         {
@@ -1257,7 +1257,7 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'Party balances across firms',
-          takkada: 'Kept separate under each company',
+          takkada: 'Separate under each company, or together with the Company Group add-on',
           others: 'Occasionally merged, which suits neither',
         },
         {
@@ -1272,16 +1272,16 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
-      note: 'Unlimited companies are included from the entry plan. Extra users are priced separately.',
+      note: 'Up to 4 companies are included from the entry plan, more on request. Extra users are priced separately.',
     },
     faqs: [
       {
         q: 'Can I run more than one Tally company in the same app?',
-        a: 'Yes, and there is no cap on how many. Each company you connect keeps its own books, parties, stock and reports, and you switch between them without logging out. For an owner running two or three firms this is usually the difference between checking all of them weekly and checking only the largest.',
+        a: 'Yes, up to 4 companies, more on request. Each company you connect keeps its own books, parties, stock and reports, and you switch between them without logging out. For an owner running two or three firms this is usually the difference between checking all of them weekly and checking only the largest.',
       },
       {
         q: 'Do the companies share party balances or stock?',
@@ -1293,7 +1293,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Is there a consolidated view across all my companies?',
-        a: 'Reports run per company, matching how the books are kept in Tally. You move between firms to read each one rather than seeing a single merged total. This is deliberate, because a consolidated figure across separate legal entities is not a number you could take to your CA or defend in an assessment.',
+        a: 'Yes, with the Company Group add-on. It gives one combined dashboard and combined reports for the companies you group. Without it, reports run per company, matching how the books are kept in Tally, and you move between firms to read each one. We share the add-on price on the demo call.',
       },
       {
         q: 'Does each company need its own connector?',
@@ -1427,7 +1427,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -1497,17 +1497,17 @@ export const SECOND_BATCH = [
       'A delivery challan from mobile is raised at the loading point and written into your Tally as a voucher. The godown the goods left from is recorded on it, and a whole beat’s orders can be picked together and loaded onto one van rather than handled one at a time. It converts to an invoice without being rewritten.',
     waContext: 'feature-delivery-challan-from-mobile',
     waMessage:
-      'Hi, I want to raise delivery challans from the phone at the loading point, including in bulk, going into Tally. Can you show me how Takkada does it?',
+      'Hi, I want to raise delivery challans from the phone at the loading point, one by one or for a whole van, going into Tally. Can you show me how Takkada does it?',
     seo: {
       title: 'Delivery Challan From Mobile, Into Tally | Takkada',
       description:
-        'Raise a delivery challan on the phone and have it written into Tally. Bulk challans for a full dispatch round, with the godown carried on each one.',
+        'Raise a delivery challan on the phone and have it written into Tally. The godown is recorded on it, and it becomes the invoice without retyping.',
     },
     llms: {
       section: 'Features',
       title: 'Delivery challan from mobile',
       summary:
-        'Delivery challans raised from a phone at the loading point and written into Tally as vouchers, carrying the godown the goods left from, raisable in bulk for a whole dispatch round, and convertible into an invoice without re-entry.',
+        'Delivery challans raised from a phone at the loading point and written into Tally as vouchers, carrying the godown the goods left from, made together for a whole van from Dispatch with an add-on to Pro, and convertible into an invoice without re-entry.',
     },
     footerLabel: 'Delivery challans',
     hero: { screen: 'dispatch-beats' },
@@ -1534,7 +1534,7 @@ export const SECOND_BATCH = [
         icon: 'ListChecks',
         title: 'A whole round in one go',
         body:
-          'When twenty deliveries leave together, the challans can be raised as a batch instead of one at a time. Dispatch day stops being a queue at one screen.',
+          'When twenty deliveries leave on one van, press Make challans in Dispatch and they are raised together. This is an add-on to Pro. Dispatch day stops being a queue at one screen.',
         screen: 'review-invoices',
       },
       {
@@ -1562,7 +1562,7 @@ export const SECOND_BATCH = [
       overline: 'THE SHEET',
       heading: 'One loading sheet per van, printed from the phone',
       body:
-        'Before the challans exist, the godown works from this. The load list by item, grouped by category with a subtotal each, a tick box on every line and the drops it goes to. Under it the same load as a grid, shop by item, so the driver ticks each drop off at the gate. Printed from the phone, or saved as a PDF on the desktop.',
+        'Before the challans exist, the godown works from this. The load list by item, grouped by category with a subtotal each, a tick box on every line and the drops it goes to. One slip per shop prints with it, for signing. Switch on Load grid to print the same load shop by item too. Printed from the phone, or saved as a PDF on the desktop.',
     },
     comparison: {
       heading: 'What dispatch paperwork has to keep up with',
@@ -1575,7 +1575,7 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'A full round at once',
-          takkada: 'Challans raised in bulk',
+          takkada: 'Make challans for a whole van in Dispatch, an add-on to Pro',
           others: 'One at a time',
         },
         {
@@ -1595,7 +1595,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -1608,7 +1608,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Can I raise several challans at once for a dispatch round?',
-        a: 'Yes. When a batch of deliveries goes out together, the challans can be raised in bulk instead of one at a time. On a heavy dispatch day this is the difference between the paperwork keeping pace with the loading and a queue forming at whichever screen can produce the documents.',
+        a: 'Yes, for one van, with an add-on to Pro. Load the orders on the van in Dispatch, key back what went, and press Make challans. We share the price on the demo call. On a heavy dispatch day this is the difference between the paperwork keeping pace with the loading and a queue forming at whichever screen can produce the documents.',
       },
       {
         q: 'Does the challan record which godown the goods left from?',
@@ -1655,24 +1655,24 @@ export const SECOND_BATCH = [
     answerPoints: [
       'Create credit notes for sales returns, discounts and other adjustments.',
       'Create debit notes for purchase returns and additional charges.',
-      'Link notes to the original invoice and party.',
+      'Link a credit note to its original invoice.',
       'Sync all entries to Tally as vouchers.',
     ],
     answer:
-      'Credit and debit notes from your phone are raised against the original invoice and written into your Tally as vouchers. Goods returned at the shop, a rate difference agreed on the road, or a scheme payout owed to a retailer stops waiting for someone to reach the desktop. Purchase returns and extra charges go through as debit notes.',
+      'Credit and debit notes from your phone are written into your Tally as vouchers, a credit note against its original invoice. Goods returned at the shop, a rate difference agreed on the road, or a scheme payout owed to a retailer stops waiting for someone to reach the desktop. Purchase returns and extra charges go through as debit notes.',
     waContext: 'feature-credit-note-from-phone',
     waMessage:
       'Hi, I want my team raising credit and debit notes from the phone against the original invoice, going into Tally. Can you show me how Takkada does it?',
     seo: {
       title: 'Credit and Debit Notes From Your Phone | Takkada',
       description:
-        'Raise credit and debit notes on the phone against the original invoice. Returns, rate differences and scheme payouts recorded in Tally the day they happen.',
+        'Raise credit and debit notes on the phone. Returns, rate differences and scheme payouts recorded in Tally the day they happen.',
     },
     llms: {
       section: 'Features',
       title: 'Credit and debit notes from your phone',
       summary:
-        'Credit and debit notes raised on a phone against the original invoice and written into Tally as vouchers, covering goods returns, rate differences and scheme payouts, with the party ledger and receivables moving at the same time.',
+        'Credit and debit notes raised on a phone, credit notes against the original invoice, and written into Tally as vouchers, covering goods returns, rate differences and scheme payouts, with the party ledger and receivables moving at the same time.',
     },
     footerLabel: 'Credit and debit notes',
     hero: { screen: 'credit-note' },
@@ -1723,12 +1723,12 @@ export const SECOND_BATCH = [
       rows: [
         {
           feature: 'Note types you can raise from the phone',
-          takkada: 'Credit and debit notes, among 13 voucher types',
+          takkada: 'Credit and debit notes, among 15 voucher types',
           others: 'A narrower set, usually built around sales',
         },
         {
           feature: 'Linking it to the original invoice',
-          takkada: 'Raised against the bill it adjusts',
+          takkada: 'A credit note is raised against the bill it adjusts',
           others: 'Sometimes a standalone entry',
         },
         {
@@ -1748,7 +1748,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -1761,7 +1761,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'What is the difference between a credit note and a debit note here?',
-        a: 'A credit note reduces what a customer owes you, typically for a return or an agreed rate difference. A debit note raises what you are owed, or records an amount you are charging back to a supplier. Both are raised the same way from the app and both are written into your Tally against the right party.',
+        a: 'A credit note reduces what a customer owes you, typically for a return or an agreed rate difference. A debit note raises what you are owed, or records an amount you are charging back to a supplier. Both are written into your Tally against the right party. On a credit note you can also pick the invoice it is against. The debit note form on the phone has no such picker.',
       },
       {
         q: 'Does the credit note affect the outstanding straight away?',
@@ -1860,7 +1860,7 @@ export const SECOND_BATCH = [
         icon: 'Send',
         title: 'It reaches him on WhatsApp',
         body:
-          'Within seconds of the invoice being saved, on the number he actually reads. Auto dispatch can send every invoice this way without anyone pressing send, from Takkada\'s number or from your own WhatsApp number with a paid add-on.',
+          'Within seconds of the invoice being saved, on the number he actually reads. Auto dispatch can send every invoice this way without anyone pressing send, from your own WhatsApp number, a paid add-on.',
         image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
         alt: 'An invoice PDF and a pay-now link delivered to a customer on WhatsApp',
         width: 600,
@@ -1895,7 +1895,7 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'Sending every invoice without pressing send',
-          takkada: 'Auto dispatch on save, from Takkada\'s number or your own (paid add-on)',
+          takkada: 'Auto dispatch on save on Pro, from your own WhatsApp number (paid add-on)',
           others: 'Usually manual',
         },
         {
@@ -1905,7 +1905,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -1926,11 +1926,11 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Can every invoice go out automatically in this format?',
-        a: 'Yes, with auto invoice dispatch switched on. It sends from Takkada\'s WhatsApp number, or from your own number with a paid add-on. Each invoice is sent to the party on WhatsApp as it is saved, without anyone pressing send. Without it you still share the PDF by hand from the app in a tap, which most distributors start with before turning the automatic dispatch on for the whole book.',
+        a: 'Yes, with auto invoice dispatch, which comes with Pro and sends from your own WhatsApp number, a paid add-on. Each invoice is sent to the party on WhatsApp as it is saved, without anyone pressing send. Without it you still share the PDF by hand from the app in a tap, which most distributors start with before turning the automatic dispatch on for the whole book.',
       },
       {
         q: 'How much can the template be changed?',
-        a: 'The template is set up for your business rather than edited by you screen by screen, so tell us the format you print today and it gets matched. Distributors usually want their letterhead, their terms and their bank block in the places their customers are used to, and that is what the setup covers.',
+        a: 'You change most of it yourself in Settings: which columns and blocks print, text size, titles, logo and signature. To match the bill you print today, send a photo or PDF of it from the app and our team sets up the same design. Distributors usually want their letterhead, their terms and their bank block in the places their customers are used to, and that is what the setup covers.',
       },
     ],
     relatedPosts: [
@@ -2101,7 +2101,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -2259,7 +2259,7 @@ export const SECOND_BATCH = [
         icon: 'CheckCheck',
         title: 'It lands with you, and you decide',
         body:
-          'The order arrives in your inbox against the party it matched in your books, so you know who sent it before you open it. Approve it and it becomes a sales order in your Tally. Nobody retypes the lines, and the rates were yours the whole way.',
+          'The order arrives in your inbox against the party it matched in your books, so you know who sent it before you open it. Approve it and it becomes a sales order or an invoice in your Tally. Nobody retypes the lines, and the rates were yours the whole way.',
         image: '/assets/screenshots/order-link-inbox-mockup.webp',
         alt: 'Merchant inbox listing incoming customer orders, each with its item count, value before GST and the party it matched in the books',
         width: 600,
@@ -2283,12 +2283,12 @@ export const SECOND_BATCH = [
         {
           feature: 'What price he sees',
           takkada:
-            'Your Tally rates, a price level, rates you set on the link, or no prices at all',
+            'Your Tally rates, the last rate you billed, a price level, rates you set on the link, or no prices at all',
           others: 'Usually one list, the same for every buyer',
         },
         {
           feature: 'Rates for a particular party',
-          takkada: 'A personal link carries that party’s own rates and names him on arrival',
+          takkada: 'A personal link (a second add-on) carries that party’s own rates and names him on arrival',
           others: 'Not offered on a public catalogue',
         },
         {
@@ -2298,12 +2298,12 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'What the order becomes',
-          takkada: 'A sales order in your Tally once you approve it',
+          takkada: 'A sales order or an invoice in your Tally once you approve it',
           others: 'A record in the app, often re-entered by hand',
         },
       ],
       disclaimer:
-        'Checked on 11 August 2026 against the Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 11 August 2026 against the Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -2325,11 +2325,11 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Which prices does the customer see on the link?',
-        a: 'You choose per link. It can show the rates sitting in your Tally, the rates from a price level you already maintain, rates you set on the link itself, or no prices at all if you would rather confirm them yourself. Whichever you pick, the price is worked out on the server from your books, both while he browses and again when he sends the order.',
+        a: 'You choose per link. It can show the rates sitting in your Tally, the last rate you billed each item at, the rates from a price level you already maintain, rates you set on the link itself, or no prices at all if you would rather confirm them yourself. Whichever you pick, the price is worked out on the server from your books, both while he browses and again when he sends the order.',
       },
       {
         q: 'Can a particular retailer see his own rates?',
-        a: 'Yes. A link can be tied to one party in your books, and that link carries that party’s rates and arrives already named as him, so he never fills in who he is. Your other customers get a different link, and neither one can see what the other pays.',
+        a: 'Yes, with the Personal party links add-on, which sits on top of the order link. We share the price on the demo call. A link is tied to one party in your books, carries that party’s rates and arrives already named as him, so he never fills in who he is. Your other customers get a different link, and neither one can see what the other pays.',
       },
       {
         q: 'What happens if somebody I do not know opens the link?',
@@ -2454,7 +2454,7 @@ export const SECOND_BATCH = [
         },
         {
           feature: 'What the approver sees',
-          takkada: "The party's dues and every line, editable",
+          takkada: "The party's dues and every line, editable on orders, sales invoices, receipts and payments",
           others: 'A summary, or the ledger afterwards',
         },
         {
@@ -2469,7 +2469,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 20 September 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 20 September 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',
@@ -2482,11 +2482,11 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Who can approve?',
-        a: 'Every business admin, and any member you switch on with Can approve vouchers in Member Permissions. The person who made the entry cannot approve his own. A member without the switch still sees his own requests and where each one stands.',
+        a: 'Every business admin with full access, and any member or limited admin you switch on with Can approve vouchers in Member Permissions, for the kinds you choose. An approver\'s own entry of those kinds saves straight away. A member without the switch still sees his own requests and where each one stands.',
       },
       {
         q: 'Can the approver change the entry?',
-        a: "Yes. The review opens the same form the maker filled, with the party's dues alongside, so a wrong rate or quantity is corrected there and then. The maker is told the request was approved with changes rather than finding out from the ledger.",
+        a: "Yes, on sales invoices, sales orders, purchase orders, receipts and payments. Other kinds are approved as sent, or sent back for a change. For those 5, the review opens the same form the maker filled, with the party's dues alongside, so a wrong rate or quantity is corrected there and then. The maker is told the request was approved with changes rather than finding out from the ledger.",
       },
       {
         q: 'What happens when it is sent back?',
@@ -2624,7 +2624,7 @@ export const SECOND_BATCH = [
         },
       ],
       disclaimer:
-        'Checked on 20 September 2026 against the two Tally mobile apps distributors most often weigh against Takkada. We re-check this every fortnight, because their products move.',
+        'Checked on 20 September 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
     },
     planPointer: {
       plan: 'Growth',

@@ -22,7 +22,7 @@ quotes:
   - Calculate
   - Distance is calculated automatically by the GST portal from your e-invoice.
   - Vehicle Number
-  - Please enter vehicle number for road transport
+  - Via transporter
   - Please enter both pincodes to calculate distance
   - E-way bill generated successfully
   - Failed to generate e-way bill
@@ -68,7 +68,7 @@ quoteSources:
     - lib/screens/generate_e_way_bill_screen.dart
   Vehicle Number:
     - lib/screens/generate_e_way_bill_screen.dart
-  Please enter vehicle number for road transport:
+  Via transporter:
     - lib/screens/generate_e_way_bill_screen.dart
   Please enter both pincodes to calculate distance:
     - lib/screens/generate_e_way_bill_screen.dart
@@ -143,7 +143,7 @@ either direction.
   "View e-WayBill Guide" if you do not have one yet.
 - The invoice must be saved, and above the amount at which the app offers the
   action.
-- You need the vehicle number before you start, if the goods are going by road.
+- Keep the vehicle number ready. If you do not have it, you need the transporter’s ID.
 - Generating an e-way bill and generating an e-invoice are two separate acts.
   Doing one does not do the other.
 
@@ -179,15 +179,15 @@ pincode is blank you get "Please enter both pincodes to calculate distance".
 
 ## When a vehicle number applies
 
-For goods moving by road, the vehicle number is required. Leave it empty and the
-app stops you before anything is sent, with
-"Please enter vehicle number for road transport".
+For goods moving by road, enter the vehicle number. If you do not know it, tap
+"Via transporter" and enter the transporter’s ID. The transporter adds the
+vehicle on the portal before the goods move.
 
 Consignments recorded through a stock journal can carry a transport mode other
 than road; on those, the vehicle number is only demanded when the mode is road,
 and the details already recorded on the journal are used. For an ordinary sales
-invoice, the app submits the consignment as road transport with a regular
-vehicle, so a vehicle number is always needed.
+invoice, the app submits the consignment as road transport, with the vehicle
+number or the transporter’s ID.
 
 ## Read the result
 

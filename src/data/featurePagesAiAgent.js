@@ -41,7 +41,7 @@ export const AI_AGENT = [
       'Make faster, data-informed business decisions',
     ],
     answer:
-      'Takkada works as an AI agent for Tally Prime inside Claude. Ask who owes you or what is due today, and it reads your synced Tally books. Ask it to remind every late party, post a week of supplier bills or five bank statements at once, and it shows a preview first. Nothing happens until you reply confirm.',
+      'The Takkada app has an AI agent for Tally Prime, also inside Claude. Ask who owes you or what is due today, and it reads your synced Tally books. Ask it to remind every late party, post a week of supplier bills or five bank statements at once, and it shows a preview first. Nothing happens until you reply confirm.',
     waContext: 'feature-ai-agent-for-tally-prime',
     waMessage:
       'Hi, I want to ask my Tally books questions from Claude or ChatGPT and send reminders from there. Can you show me how the Takkada AI assistant works?',
@@ -54,7 +54,7 @@ export const AI_AGENT = [
       section: 'Features',
       title: 'AI agent for Tally Prime (Claude connector)',
       summary:
-        'A Takkada connector for Claude, with ChatGPT under review. Reads the synced Tally books: receivables and payables with ageing, party statements, daybook, registers, trial balance, P&L and balance sheet, stock, item-wise party history and the daily collections brief. Proposes writes (receipts, payments, journals, sales and purchase invoices, orders, parties, items, purchase bill and bank statement import, e-invoice, e-way bill, WhatsApp reminders, payment links, ledger statements) that run only after the user confirms; entries can be undone by cancellation. Business admins only, on the AI assistant add-on.',
+        'A Takkada connector for Claude, with ChatGPT under review. Reads the synced Tally books: receivables and payables with ageing, party statements, daybook, registers, trial balance, P&L and balance sheet, stock, item-wise party history and the daily collections brief. Proposes writes (receipts, payments, journals, sales and purchase invoices, orders, parties, items, purchase bill and bank statement import, e-invoice, e-way bill, WhatsApp reminders, payment links, ledger statements) that run only after the user confirms; bills, orders, notes, receipts and payments can be undone by cancellation. Business admins only. Free for every company until 1 April 2027.',
     },
     footerLabel: 'AI agent for Tally',
     hero: { screen: 'ai-chat-owes' },
@@ -142,7 +142,7 @@ export const AI_AGENT = [
     planPointer: {
       plan: 'Growth',
       note:
-        'The AI assistant is an add-on on every plan, starting here. Ask your partner for the add-on price.',
+        'The AI assistant is free for every company on both plans until 1 April 2027. After that it is an add-on.',
     },
     faqs: [
       {
@@ -155,7 +155,7 @@ export const AI_AGENT = [
       },
       {
         q: 'Can the AI change my books without asking me?',
-        a: 'No. Every entry and every WhatsApp message is shown to you as a preview first, and nothing is saved or sent until you reply confirm. An entry the assistant made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. Only the business admin of a company can connect it.',
+        a: 'No. Every entry and every WhatsApp message is shown to you as a preview first, and nothing is saved or sent until you reply confirm. A bill, order, note, receipt or payment it made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. A journal, contra or expense entry cannot be undone from the assistant yet. Only the business admin of a company can connect it.',
       },
       {
         q: 'Can I import several bank statements or purchase bills at once?',

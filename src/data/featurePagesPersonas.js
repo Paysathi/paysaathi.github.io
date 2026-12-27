@@ -166,7 +166,7 @@ export const PERSONAS = [
       },
       {
         q: 'Can my godown staff count stock without seeing the book figure?',
-        a: 'Yes, with the Physical Stock Count add-on. You give one stock group in one godown to one person, they count item names and units on the phone without the book stock, you review every difference, and approval makes the stock journal for Tally at cost rate. Batch-wise items are counted but left out of the journal; adjust those in Tally by batch.',
+        a: 'Yes, with the Physical Stock Count add-on. You tick the stock groups in one godown and give the count to one person, they count item names and units on the phone without the book stock, you review every difference, and approval makes the stock journal for Tally at cost rate. Batch-wise items are counted but left out of the journal; adjust those in Tally by batch.',
       },
     ],
     relatedPosts: [
@@ -238,7 +238,7 @@ export const PERSONAS = [
         icon: 'CalendarClock',
         title: 'The chasing runs on a schedule, not on your memory',
         body:
-          'Reminders go out before the due date and after it, on the terms you set per party, with a cap so a good chemist is never pestered. The ledger goes with the message, so the reply is about paying rather than about which bill you mean.',
+          'Reminders go out before the due date and after it, on the schedule you set, and you can switch them off for any party. Switch on Attach a statement and the ledger goes with the message, so the reply is about paying rather than about which bill you mean.',
         screen: 'reminder-schedule',
       },
       {
@@ -304,7 +304,7 @@ export const PERSONAS = [
     faqs: [
       {
         q: 'Our chemists take 60 to 75 days. Does an app change that?',
-        a: 'It changes the part you control. The reminder going out three days before the due date, every time, without anyone remembering to send it, is what moves a payment from the sixth week to the fourth. The ledger attached to the message removes the usual round of "which bill is this". None of that forces a slow payer to pay, and we would not claim otherwise, but the days lost to nobody having asked yet do come back.',
+        a: 'It changes the part you control. The reminder going out three days before the due date, every time, without anyone remembering to send it, is what moves a payment from the sixth week to the fourth. The ledger, if you attach it to the message, removes the usual round of "which bill is this". None of that forces a slow payer to pay, and we would not claim otherwise, but the days lost to nobody having asked yet do come back.',
       },
       {
         q: 'Can I cancel an e-invoice from the phone if the order is called off?',
@@ -360,20 +360,20 @@ export const PERSONAS = [
     ],
     // 54 words.
     answer:
-      'A Tally app for agri-input distributors has to follow the crop cycle. Takkada shows debtor ageing on slabs you set, so a season-long receivable reads correctly instead of looking overdue from week five. Orders, invoices and scheme credit notes go in from the phone, and UPI collection posts into Tally at zero MDR.',
+      'A Tally app for agri-input distributors has to follow the crop cycle. Takkada shows debtor ageing on slabs you set, so a season-long receivable reads correctly instead of looking overdue from week five. Orders, invoices and credit notes go in from the phone, and UPI collection posts into Tally at zero MDR.',
     waContext: 'feature-tally-app-for-agri-input-distributors',
     waMessage:
       'Hi, we distribute seed and fertiliser and our krishi kendra receivables run across a crop cycle. Can you show me how Takkada handles ageing, schemes and collections?',
     seo: {
       title: 'Tally App for Agri-Input Distributors | Takkada',
       description:
-        'Tally app for agri-input distributors: debtor ageing on crop-cycle slabs, scheme credit notes from the phone, zero-MDR UPI collection, receipts into Tally.',
+        'Tally app for agri-input distributors: debtor ageing on crop-cycle slabs, credit notes from the phone, zero-MDR UPI collection, receipts into Tally.',
     },
     llms: {
       section: 'Key pages',
       title: 'Tally app for agri-input distributors',
       summary:
-        'Takkada for fertiliser, seed and crop-protection distributors on Tally, whose dealer receivables run across a sowing-to-harvest cycle rather than a 30 or 60 day calendar: debtor ageing on custom slabs, scheme and discount credit notes raised from the phone, godown-wise stock across branches, reminders timed to the season, and UPI collection at zero MDR reconciled into Tally.',
+        'Takkada for fertiliser, seed and crop-protection distributors on Tally, whose dealer receivables run across a sowing-to-harvest cycle rather than a 30 or 60 day calendar: debtor ageing on custom slabs, credit notes raised from the phone, godown-wise stock across branches, reminders timed to the season, and UPI collection at zero MDR reconciled into Tally.',
     },
     footerLabel: 'Agri-input distributors',
     hero: { screen: 'sales-analytics' },
@@ -398,9 +398,9 @@ export const PERSONAS = [
       },
       {
         icon: 'ListChecks',
-        title: 'The season settlement is a credit note, not an argument',
+        title: 'Raise the season credit note from the phone',
         body:
-          'Scheme and quantity discounts are worked out and raised as credit notes from the app, written back into Tally against the dealer. The conversation at the end of the season starts from the same number on both sides.',
+          'Once you have worked out what a dealer has earned, type the credit note in the app and it is written back into Tally against him. Both sides then see the same number in his ledger.',
         screen: 'credit-note',
 
       },
@@ -408,7 +408,7 @@ export const PERSONAS = [
         icon: 'MessageCircle',
         title: 'Reminders that arrive when the money exists',
         body:
-          'Schedules are set per party, so a dealer waiting on the mandi is not chased every week from the day of dispatch. When the season turns, the reminder goes out with the ledger attached and the payment link on it.',
+          'Switch reminders off for a dealer waiting on the mandi, so he is not chased every week from the day of dispatch. When the season turns, switch them on. The reminder carries the payment link, and the ledger if you switch on Attach a statement.',
         screen: 'reminder-schedule',
       },
       {
@@ -429,7 +429,7 @@ export const PERSONAS = [
           others: 'Usually fixed at 30, 60 and 90 days',
         },
         {
-          feature: 'Scheme and discount credit notes from mobile',
+          feature: 'Credit notes from mobile',
           takkada: 'Yes, written back against the dealer in Tally',
           others: 'Credit notes are commonly missing from mobile entry',
         },
@@ -439,8 +439,8 @@ export const PERSONAS = [
           others: 'Company-level stock, rarely per godown',
         },
         {
-          feature: 'Reminder timing per party',
-          takkada: 'Schedules and caps you set for each dealer',
+          feature: 'Holding reminders for one party',
+          takkada: 'Switch reminders on or off for each dealer',
           others: 'One schedule for everybody, or manual sends',
         },
         {
@@ -464,7 +464,7 @@ export const PERSONAS = [
       },
       {
         q: 'Can we raise the season scheme settlement from the app?',
-        a: 'Scheme and quantity discount payouts can be calculated and raised as credit notes from the app, and they are written back into Tally against the dealer like any other voucher. The value of doing it there rather than on a spreadsheet is that both sides end the season looking at the same figure in the same ledger, which is where most of the argument usually comes from.',
+        a: 'You can raise the credit note from the app, and it is written back into Tally against the dealer like any other voucher. You work out the scheme amount yourself and type it in. You and the dealer then work from the same figure.',
       },
       {
         q: 'We stock at several depots. Does it handle godown-wise?',

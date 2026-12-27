@@ -114,10 +114,10 @@ export const homeFeatures = {
       line: 'Overdue parties get reminded without you picking up the phone.',
       points: [
         'Automated WhatsApp reminders on the days you choose, bill-date wise or due-date wise.',
-        'Each reminder carries the pending bills and the ledger as attachments, with a pay link.',
-        'Goes out from Takkada\'s WhatsApp number, or from your own number with a paid add-on.',
+        'Each reminder can carry the pending bills or the ledger as a PDF, with a pay link.',
+        'Goes out from your own WhatsApp number, a paid add-on.',
         'A party that has paid drops out of the next reminder.',
-        'Set a cap so no party is messaged too often.',
+        'A party gets at most one automatic reminder a day.',
       ],
       href: '/send-payment-reminders-automatically',
     },
@@ -157,9 +157,9 @@ export const homeFeatures = {
       line: 'Modules for the way distributors actually sell.',
       points: [
         'A customer order link and personal party links: retailers order from your catalogue at your rates, with nothing installed.',
-        'Trade schemes, buy X get Y or slab discounts, applied on every bill that qualifies, with scheme credit notes.',
-        'Ladder discount by quantity or bill value.',
-        'FMCG billing and auto parts billing engines, each one of the modules you can pick in Enterprise.',
+        'Trade schemes, buy X get Y or slab discounts, applied on every bill that qualifies.',
+        'Ladder discount: up to 3 discounts on one line, like 10 + 5 + 2.',
+        'FMCG billing or auto parts billing, each an add-on on either plan.',
       ],
       href: '/order-booking-app-tally',
     },
@@ -171,7 +171,7 @@ export const homeFeatures = {
       points: [
         'When a customer pays on the UPI link, the payment matches itself to the right invoice.',
         'The receipt entry is posted in Tally automatically.',
-        'Import your bank statement as CSV, and AI reads every line and matches each entry to a party and a bill for you.',
+        'Import your bank statement as PDF, Excel or CSV. Takkada reads every line and suggests the party, and you approve before it posts.',
       ],
       href: '/auto-reconciliation-tally',
     },
@@ -182,9 +182,9 @@ export const homeFeatures = {
 // behaviors plus the download. The deep safety story lives in #data-safety.
 export const tallyTrust = {
   overline: 'The Tally Connector',
-  heading: 'Your books stay on your PC.',
+  heading: 'Your Tally stays on your computer.',
   subtitle:
-    'A small Windows program sits next to your Tally and syncs both ways in real time. Your books never leave your computer.',
+    'A small Windows program sits next to your Tally and syncs both ways in real time. Takkada keeps a synced copy, so your phone works even when the computer is off.',
   points: [
     {
       icon: 'refresh',
@@ -194,7 +194,7 @@ export const tallyTrust = {
     {
       icon: 'shield',
       title: 'Nothing writes without you',
-      description: 'Tracking and reminders are read-only. Vouchers post only when you or your team create them.',
+      description: 'Tracking and reminders are read-only. Vouchers post when you or your team create them. Online payments and bill matching post on their own only if you switch that on.',
     },
     {
       icon: 'monitor',
@@ -210,7 +210,7 @@ export const homeFaqItems = [
   {
     question: 'Do I need to replace Tally?',
     answer:
-      'No. Takkada sits on top of your existing Tally installation. Your data stays in Tally. Nothing migrates, nothing moves.',
+      'No. Takkada sits on top of your existing Tally installation. Your Tally stays on your computer and stays the main record. Takkada keeps a synced copy, so your phone works even when the computer is off.',
   },
   {
     question: 'Will my current invoice format and numbering stay the same?',
@@ -507,7 +507,7 @@ export const differentiators = {
     {
       stop: 'The pattern stops at the invoice PDF',
       others: 'The invoice is on your phone, and sending it is still your job. Party by party, attachment by attachment.',
-      takkada: 'The PDF reaches the customer on WhatsApp the moment the invoice posts in Tally, from Takkada\'s number or from your own (paid add-on), with a Pay now link attached. You send nothing.',
+      takkada: 'The PDF reaches the customer on WhatsApp the moment the invoice posts in Tally, from your own WhatsApp number (paid add-on), with a Pay now link attached. You send nothing.',
     },
     {
       stop: 'The pattern stops at showing what is due',
@@ -539,15 +539,15 @@ export const trustSection = {
   points: [
     {
       icon: 'database',
-      title: 'Your books never leave your Tally',
+      title: 'Your Tally stays on your computer',
       body:
-        'Takkada syncs with the Tally installed on your own computer. Your data files stay where they are today. Stop using Takkada and your Tally keeps working exactly as before.',
+        'Takkada syncs with the Tally installed on your own computer. Your data files stay where they are, and Takkada keeps a synced copy, so your phone works even when the computer is off. Stop using Takkada and your Tally keeps working exactly as before.',
     },
     {
       icon: 'shield',
       title: 'Nothing writes to Tally without you',
       body:
-        'Receivables tracking and reminders are read-only. A voucher posts into Tally only when you or your team create it in the app, and every entry shows who made it.',
+        'Receivables tracking and reminders are read-only. A voucher posts into Tally when you or your team create it in the app. Receipts for online payments and bill matching post on their own only if you switch them on.',
     },
     {
       icon: 'badge',
@@ -663,7 +663,7 @@ export const pricing = {
         { label: 'Auto invoice dispatch: Tally invoices go out on WhatsApp by themselves (needs Own WhatsApp number)', from: 1 },
         { label: 'Dispatch Load: build a van load from orders, print the loading sheet, bill it', from: 1 },
         { label: 'Team Sales and field visit check-in / check-out', from: 1 },
-        { label: 'Live tracking: salesmen on a map. Android only.', from: 1 },
+        { label: 'Live tracking: salesmen on a map. iPhone records only while Takkada is open.', from: 1 },
         { label: 'Tally drafts: check entries, then post to Tally', from: 1 },
       ],
     },
@@ -772,7 +772,7 @@ export const faqItems = [
   },
   {
     question: 'Is there a free trial?',
-    answer: 'We offer a personalized demo where we show you exactly how Takkada works with your business data. Book a demo to get started.',
+    answer: 'Yes. Every plan comes with a 7-day free trial, no card required. You can also book a demo and see it on your own data.',
   },
 ];
 

@@ -388,7 +388,7 @@ export const REPORTS_PAGES = [
       },
       {
         q: 'Can I compare sales by customer or by salesman?',
-        a: 'No. Rows in Sales Comparison are stock groups and their items. To see sales by customer, open Sales by Item and group it by Customer, which shows each customer with the change against the previous period.',
+        a: 'Yes, on the Trend page, which shows customers, salesmen or states by month, quarter or year. It comes with the MIS Insights add-on, and we share the price on the demo call. In Sales Comparison the rows are stock groups and their items. To see sales by customer without the add-on, open Sales by Item and group it by Customer, which shows each customer with the change against the previous period.',
       },
       {
         q: 'Can I compare quantity instead of value?',

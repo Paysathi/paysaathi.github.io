@@ -35,7 +35,7 @@ function AiAssistant() {
         <h2>Who can connect</h2>
         <ul>
           <li>The <strong>business admin</strong> of a Takkada company. Staff and salesman logins are refused.</li>
-          <li>The company needs the <strong>AI assistant add-on</strong>. Ask us at <a href={`mailto:${contactInfo.email}`}>{contactInfo.email}</a> to turn it on.</li>
+          <li>The AI assistant is <strong>switched on and free</strong> for every company until 1 April 2027. If yours is off, write to <a href={`mailto:${contactInfo.email}`}>{contactInfo.email}</a>.</li>
           <li>You sign in with your Takkada mobile number and a one-time code. There is no password or API key to manage.</li>
         </ul>
 
@@ -72,7 +72,7 @@ function AiAssistant() {
           <li><strong>Send on WhatsApp:</strong> payment reminders, payment links, and ledger statements.</li>
         </ul>
         <p>
-          Every entry and every message is shown to you as a preview first. Nothing is saved or sent until you reply &ldquo;confirm&rdquo;. An entry the assistant made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. Confirmed entries reach Tally through the Takkada desktop connector, the same way entries made in the Takkada app do.
+          Every entry and every message is shown to you as a preview first. Nothing is saved or sent until you reply &ldquo;confirm&rdquo;. A bill, order, note, receipt or payment it made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. A journal, contra or expense entry cannot be undone from the assistant yet. Confirmed entries reach Tally through the Takkada desktop connector, the same way entries made in the Takkada app do.
         </p>
 
         <h2>Good questions to start with</h2>
@@ -95,7 +95,7 @@ function AiAssistant() {
 
         <h2>If something goes wrong</h2>
         <ul>
-          <li><strong>&ldquo;Not entitled&rdquo; or an upgrade message:</strong> that company does not have the AI assistant add-on yet.</li>
+          <li><strong>&ldquo;Not entitled&rdquo; or an upgrade message:</strong> the AI assistant is switched off for that company. Write to us and we will check.</li>
           <li><strong>&ldquo;This token was not issued to a takkada MCP connection&rdquo;:</strong> remove the connector and add it again.</li>
           <li><strong>Sign-in refused:</strong> only business admins can connect.</li>
         </ul>

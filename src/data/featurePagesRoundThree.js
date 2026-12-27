@@ -275,7 +275,7 @@ export const ROUND_THREE = [
         {
           who: "An owner who wants drivers kept out of the books",
           today: "The driver carries printed bills and calls the office for anything else.",
-          with: "The driver sees his own trips only, with no registers, party balances or reports.",
+          with: "The driver sees his own trips and the unpaid bills of those shops, with no registers or reports.",
         },
       ],
       stops: [
@@ -312,7 +312,7 @@ export const ROUND_THREE = [
         icon: 'CheckCheck',
         title: 'The office approves it into Tally',
         body:
-          'Cash with drivers lists each collection by driver, with the UPI screen or cheque photo beside it. Approve asks which account the money went into and makes the receipt in Tally against the bill, naming the driver and the trip, so nobody keys it. Reject asks for a reason. The invoice carries the photo, the time and the map pin.',
+          'Money to approve lists each collection by driver, with the UPI screen or cheque photo beside it. Approve asks which account the money went into and makes the receipt in Tally against the bill, naming the driver and the trip, so nobody keys it. Reject asks for a reason. The invoice carries the photo, the time and the map pin.',
         screen: 'pod-office-approval',
       },
     ],
@@ -343,7 +343,7 @@ export const ROUND_THREE = [
         },
         {
           feature: "The driver's access",
-          takkada: 'His own trips only. No registers, party balances or reports.',
+          takkada: 'His own trips, and the unpaid bills of the shops on them. No registers or reports.',
           others: "A printed copy of the day's bills.",
         },
       ],
@@ -358,7 +358,7 @@ export const ROUND_THREE = [
     faqs: [
       {
         q: 'Does the driver see my parties and reports?',
-        a: 'No. The Driver role sees only his own delivery trips: the drops, the photos and the cash he collected. Registers, party balances and reports stay closed to him. A driver login uses a user seat like any other team member.',
+        a: 'Only what he needs to deliver and collect. The Driver role sees his own trips and, at each shop on them, its unpaid bills. Registers and reports stay closed to him. A driver login uses a user seat like any other team member.',
       },
       {
         q: 'Can the driver use a photo from the gallery?',
@@ -366,7 +366,7 @@ export const ROUND_THREE = [
       },
       {
         q: 'How does the cash on the van reach Tally?',
-        a: 'The office opens Cash with drivers, picks the account the money went into and approves. That makes a normal receipt in Tally, with a narration naming the driver and the trip. Until it is approved the cash is not in Tally, and a rejection has to carry a reason.',
+        a: 'The office opens Money to approve, picks the account the money went into and approves. That makes a normal receipt in Tally, with a narration naming the driver and the trip. Until it is approved the cash is not in Tally, and a rejection has to carry a reason.',
       },
       {
         q: 'Do returns create a credit note in Tally?',
@@ -378,7 +378,7 @@ export const ROUND_THREE = [
       },
       {
         q: 'Who can approve the driver cash?',
-        a: 'Members with full access, or the approvers you have set when voucher approvals are on. Each approval names the account the money went into, and each rejection carries a reason, so the trail still reads cleanly at month end.',
+        a: 'Members with full access, and anyone you give the Returns and driver cash switch. When receipts need voucher approval, that person must be an approver too. Each approval names the account the money went into, and each rejection carries a reason, so the trail still reads cleanly at month end.',
       },
     ],
     relatedPosts: [
@@ -703,7 +703,7 @@ export const ROUND_THREE = [
       },
       {
         q: 'Which documents can have their own names?',
-        a: 'Sales invoices, sales orders, quotations, delivery challans, purchase invoices, purchase orders, receipts, payments, credit notes and debit notes. Each can carry several names. Journals, contra, stock journals, goods receipts and expenses keep their usual voucher types.',
+        a: 'Sales invoices, sales orders, quotations, delivery challans, purchase invoices, purchase orders, receipts, payments, credit notes and debit notes. Each can carry several names. Journals, contra, goods receipts and expenses keep their usual voucher types. A new stock journal can use a stock journal type you already made in Tally.',
       },
       {
         q: 'Can I use a voucher type I already made in Tally?',
@@ -754,7 +754,7 @@ export const ROUND_THREE = [
       section: 'Features',
       title: 'Desktop billing for Tally (Desktop Entry)',
       summary:
-        'Desktop Entry add-on: a computer layout in the web browser at app.takkada.com with a sidebar, wide registers and one keyboard-first entry form for quotations, sales orders, delivery challans, sales invoices, credit notes, receipts, purchase orders, goods receipts, purchase invoices, debit notes, payments, stock journals, expenses, contra and journals. Enter moves on, Ctrl+A saves, F8/F9 pick sales or purchase vouchers, Alt+O pulls pending order or challan lines. Every save runs the same path to Tally as the phone app. Shown only for companies with the add-on, on a wide window with a mouse; never switched on by screen size.',
+        'Desktop Entry add-on: a computer layout in the web browser at app.takkada.com with a top menu bar or a side bar, wide registers and one keyboard-first entry form for quotations, sales orders, delivery challans, sales invoices, credit notes, receipts, purchase orders, goods receipts, purchase invoices, debit notes, payments, stock journals, expenses, contra and journals. Enter moves on, Ctrl+A saves, F8/F9 pick sales or purchase vouchers, Alt+O pulls pending order or challan lines. Every save runs the same path to Tally as the phone app. Shown only for companies with the add-on, on a wide window with a mouse; never switched on by screen size.',
     },
     footerLabel: 'Desktop billing',
     hero: { screen: 'desktop-entry-invoice' },
@@ -858,7 +858,7 @@ export const ROUND_THREE = [
       },
       {
         q: 'Is Desktop Entry the same as Web view?',
-        a: 'No. Web view lets you log in from a computer browser and shows the ordinary app screens. Desktop Entry is the computer layout itself: the sidebar, the wide registers and the keyboard entry form. A company with Desktop Entry does not need Web view switched on as well.',
+        a: 'No. Web view lets you log in from a computer browser and shows the ordinary app screens. Desktop Entry is the computer layout itself: the menu bar across the top, the wide registers and the keyboard entry form. You can change to a side bar in App preferences. A company with Desktop Entry does not need Web view switched on as well.',
       },
       {
         q: 'Which keys does it use?',
@@ -887,29 +887,29 @@ export const ROUND_THREE = [
     overline: 'LIVE TRACKING',
     headline: 'Where your salesmen went today, on one map, before the evening call.',
     subheadline:
-      "Tally holds the orders and receipts your salesmen bring back; where they went and how far is whatever they say on the evening call. Live Tracking records location only between Start day and End day on the salesman's Android phone, and lays his route beside his orders and receipts.",
+      "Tally holds the orders and receipts your salesmen bring back; where they went and how far is whatever they say on the evening call. Live Tracking records location only between Start day and End day on the salesman's phone, and lays his route beside his orders and receipts.",
     answerPoints: [
       'Location and battery recorded only during the working day',
       'A Team Map of who is on duty and who stopped reporting',
       'Kilometres travelled and the route for each day',
-      'Android phones only; the iPhone app does not track',
+      'Works on Android and iPhone; iPhone only while Takkada is open',
     ],
     // 52 words.
     answer:
-      "Takkada's Live Tracking works as a salesman location tracking app for distributors on Tally. On the salesman's Android phone, Start day begins recording location and battery every few minutes and End day stops it. The Team Map shows who is on duty, where they were last seen, battery and kilometres covered today.",
+      "Takkada's Live Tracking works as a salesman location tracking app for distributors on Tally. On the salesman's Android phone, or an iPhone with Takkada open, Start day begins recording location and battery every few minutes and End day stops it. The Team Map shows who is on duty, where they were last seen, battery and kilometres covered today.",
     waContext: 'feature-salesman-location-tracking-app',
     waMessage:
       'Hi, I want to see where my salesmen are during the day and how many km they covered. Can you show me Takkada Live Tracking on Android?',
     seo: {
       title: 'Salesman Location Tracking App for Tally Distributors',
       description:
-        'Salesman location tracking during the working day only: Start day to End day on Android, a Team Map with last seen, battery and km. Nothing after hours.',
+        'Salesman location tracking during the working day only: Start day to End day, a Team Map with last seen, battery and km. Nothing after hours.',
     },
     llms: {
       section: 'Features',
       title: 'Salesman location tracking app (Live Tracking)',
       summary:
-        "Live Tracking add-on: a Start day / End day duty window on the salesman's Android phone records location and battery every 2, 5, 10 or 15 minutes (or every 200 m), with a notification showing the whole time and an automatic stop time. The Team Map shows who is on duty, last seen, battery, km today and who stopped reporting; a day view shows the route, gaps, check-in pins, orders and receipts. Offline points queue for 48 hours. Android only, never iPhone; the map also opens in a computer browser with Web view. Locations kept 90 days.",
+        "Live Tracking add-on: a Start day / End day duty window on the salesman's phone records location and battery, with an automatic stop time. Android records every 2, 5, 10 or 15 minutes (or every 200 m) and shows a notification the whole time. iPhone records only while Takkada is open. The Team Map shows who is on duty, last seen, battery, km today and who stopped reporting; a day view shows the route, gaps, check-in pins, orders and receipts. Offline points queue for 48 hours. Android records in the background; iPhone records only while Takkada is open; the map also opens in a computer browser with Web view. Locations kept 90 days.",
     },
     footerLabel: 'Live tracking',
     hero: { screen: 'live-tracking-map' },
@@ -947,7 +947,7 @@ export const ROUND_THREE = [
         icon: 'MapPin',
         title: 'He starts the day, tracking starts',
         body:
-          'The home screen carries a Start your day card. The first time, he sees what is recorded and agrees to it. From Start day to End day the phone reports where it is, and a notification stays on the whole time, so nothing runs out of sight.',
+          'The home screen carries a Start your day card. The first time, he sees what is recorded and agrees to it. From Start day to End day the phone reports where it is. On Android, a notification stays on the whole time.',
         screen: 'live-tracking-start-day',
       },
       {
@@ -994,7 +994,7 @@ export const ROUND_THREE = [
         },
         {
           feature: 'When it records',
-          takkada: 'Only between Start day and End day, with a notification on his phone the whole time.',
+          takkada: 'Only between Start day and End day. Android shows a notification the whole time.',
           others: 'Whenever he chooses to share.',
         },
         {
@@ -1004,21 +1004,21 @@ export const ROUND_THREE = [
         },
       ],
       disclaimer:
-        'Tally keeps the books and was never meant to record where a salesman went. Live Tracking records on Android phones only, includes visit check-in and check-out, writes nothing to Tally, and keeps locations for 90 days.',
+        'Tally keeps the books and was never meant to record where a salesman went. Live Tracking records in the background on Android, and on iPhone only while Takkada is open. It includes visit check-in and check-out, writes nothing to Tally, and keeps locations for 90 days.',
     },
     planPointer: {
       plan: 'Pro',
       note:
-        'Live Tracking is included in the Pro plan. It records on Android phones only; the Team Map also opens in a computer browser with Web login.',
+        'Live Tracking is included in the Pro plan. iPhone records only while Takkada is open. The Team Map also opens in a computer browser with Web login.',
     },
     faqs: [
       {
         q: 'Does it track my salesman after working hours?',
-        a: 'No. Recording runs only between Start day and End day, and a notification stays on the phone the whole time. If he forgets to end the day, it stops by itself at the time the admin sets, eight in the evening unless changed. Owners and admins are not tracked.',
+        a: 'No. Recording runs only between Start day and End day. On Android, a notification stays on the phone the whole time. If he forgets to end the day, it stops by itself at the time the admin sets, eight in the evening unless changed. Owners and admins are not tracked.',
       },
       {
         q: 'Does it work on iPhone?',
-        a: 'No. Live Tracking records on Android phones only, and the iPhone app does not show it at all. The Team Map can be opened on an Android phone, or in a computer browser when Web view is on for the company.',
+        a: 'Yes, but an iPhone records only while Takkada is open on the screen. Android phones keep recording in the background. The iPhone app has Start day, End day and the Team Map. The map also opens in a computer browser when Web view is on for the company.',
       },
       {
         q: 'What happens when there is no network?',
@@ -1049,9 +1049,9 @@ export const ROUND_THREE = [
     slug: 'email-invoice-from-tally',
     searchPhrase: 'Email invoices from Tally',
     overline: 'EMAIL INVOICES',
-    headline: 'Customers who ask for invoices by email get them with each automatic WhatsApp send.',
+    headline: 'Email invoices and reminders to customers from your own mailbox.',
     subheadline:
-      "The purchase desk of a chain reads email before WhatsApp, and today each invoice, reminder and statement it wants is e-mailed by hand from the Tally computer. With Email on, the invoice PDF, the reminder and the statement that go out on WhatsApp reach the inbox too, from the same automatic send.",
+      "The purchase desk of a chain reads email before WhatsApp, and today each invoice, reminder and statement it wants is e-mailed by hand from the Tally computer. With the Email add-on, you connect your mailbox once and email invoices, reminders and statements from the app, with automatic sending for invoices and reminders.",
     answerPoints: [
       'Invoices emailed with the PDF attached',
       'Payment reminders and statements emailed with a Pay now link',
@@ -1060,20 +1060,20 @@ export const ROUND_THREE = [
     ],
     // 49 words.
     answer:
-      "Email invoices from Tally automatically with Takkada's Email add-on: every automatic invoice, payment reminder and statement that goes out on WhatsApp also goes by email. The PDF is attached, the address comes from the party's Tally ledger, and replies reach your own business email. Nobody has to press send.",
+      "Email invoices from Tally with Takkada's Email add-on, from your own mailbox. Tap Email on an invoice, receipt or reminder, or switch on automatic sending. Email has its own switches, separate from WhatsApp, and they start switched off. The PDF is attached, and the address comes from the party's Tally ledger.",
     waContext: 'feature-email-invoice-from-tally',
     waMessage:
       'Hi, some of my customers want invoices and reminders on email, not only WhatsApp. Can you show me how Takkada emails them from my Tally?',
     seo: {
       title: 'Email Invoices From Tally: PDF, Reminders, Statements',
       description:
-        'Email invoices from Tally to customers who live in their inbox: the invoice PDF, payment reminders and statements, sent with WhatsApp, replies to your email.',
+        'Email invoices from Tally to customers who live in their inbox: the invoice PDF, payment reminders and statements, sent from your own mailbox.',
     },
     llms: {
       section: 'Features',
       title: 'Email invoices from Tally',
       summary:
-        "Email add-on: each automatic invoice (with Auto Invoice Dispatch), due and overdue payment reminder and ledger statement that goes out on WhatsApp is also emailed, PDF attached, with the same words and a Pay now link. The address comes from the party's Tally ledger or is added in the app and written back to Tally. Sent as the company via Takkada; Reply-To and a copy go to the business email. Sent even when WhatsApp fails. No manual email button; receipts and credit notes are not emailed.",
+        "Email add-on, sent from the company's own mailbox (Gmail, Zoho or another, connected once in Settings, Email; Outlook and Microsoft 365 not yet). Once a kind is switched on, an Email button sits next to invoices, orders, quotations, receipts, credit notes, reminders and statements. Invoices, receipts, credit notes and reminders can also go automatically, each with its own switch, separate from WhatsApp and off until the owner turns it on. PDF attached, with a Pay now link. The address comes from the party's Tally ledger or is added in the app and written back to Tally. Copies and replies go to the business email.",
     },
     footerLabel: 'Email invoices',
     hero: { screen: 'email-invoices' },
@@ -1086,7 +1086,7 @@ export const ROUND_THREE = [
         {
           who: "A distributor supplying chains and modern trade",
           today: "Their purchase desk wants invoices by email, sent by hand from the Tally computer.",
-          with: "The invoice PDF goes by email with each automatic WhatsApp send, with nobody at the office.",
+          with: "The invoice PDF goes by email on its own once you switch it on, with nobody at the office.",
         },
         {
           who: "Customers who miss WhatsApp messages",
@@ -1105,13 +1105,13 @@ export const ROUND_THREE = [
         "Typing a customer's email address into each mail",
       ],
     },
-    walkthroughHeading: 'One send, on WhatsApp and in the inbox',
+    walkthroughHeading: 'From your mailbox to the customer’s inbox',
     walkthrough: [
       {
         icon: 'Send',
         title: 'The invoice reaches the inbox',
         body:
-          'When Auto Invoice Dispatch sends an invoice on WhatsApp, the same invoice goes by email with the PDF attached. It is sent as your company name via Takkada, and a copy goes to your business email.',
+          'Tap Email on an invoice, or switch on Email invoices automatically, and it goes with the PDF attached. It is sent from your own mailbox, and a copy goes to your business email.',
         screen: 'email-inbox-invoice',
       },
       {
@@ -1143,7 +1143,7 @@ export const ROUND_THREE = [
       rows: [
         {
           feature: 'Sending the invoice',
-          takkada: 'Automatic, with the WhatsApp send from Auto Invoice Dispatch, PDF attached.',
+          takkada: 'With the Email button, or automatically once you switch it on. PDF attached.',
           others: 'E-mailed from the voucher by somebody at the Tally computer, once mail is set up there.',
         },
         {
@@ -1153,7 +1153,7 @@ export const ROUND_THREE = [
         },
         {
           feature: 'Who has to be at the office',
-          takkada: 'Nobody. The email goes with the automatic WhatsApp send.',
+          takkada: 'Nobody, once automatic emails are switched on.',
           others: 'Somebody at the Tally computer, for every email.',
         },
         {
@@ -1163,7 +1163,7 @@ export const ROUND_THREE = [
         },
       ],
       disclaimer:
-        'Tally Prime can e-mail a voucher once mail is set up on the Tally machine. Takkada sends from its own mail server as your company, so nothing is set up in Tally.',
+        'Tally Prime can e-mail a voucher once mail is set up on the Tally machine. Takkada sends from your own mailbox, which you connect once in Settings, Email. Nothing is set up in Tally.',
     },
     planPointer: {
       plan: 'Growth',
@@ -1173,7 +1173,7 @@ export const ROUND_THREE = [
     faqs: [
       {
         q: 'Can Takkada email invoices automatically?',
-        a: "Yes, with the Email add-on and Auto Invoice Dispatch both on. Each invoice that goes out on WhatsApp is also emailed, with the PDF attached, to the address on the party's Tally ledger. One send makes at most one email, so a retry never doubles it.",
+        a: "Yes, with the Email add-on. Switch on Email invoices automatically in Settings, Email. It works without the automatic WhatsApp send. Each invoice is emailed with the PDF attached, to the address on the party's Tally ledger. One send makes at most one email, so a retry never doubles it.",
       },
       {
         q: 'Which email address does it use?',
@@ -1181,15 +1181,15 @@ export const ROUND_THREE = [
       },
       {
         q: 'Who is the email from, and where do replies go?',
-        a: "It is sent as your company name via Takkada, from a Takkada no-reply address. Reply-To is the business email in your seller details, and that address gets a copy of every email, so a customer's reply lands with you.",
+        a: "It is sent from your own mailbox. You connect Gmail, Zoho or another mailbox once in Settings, Email, and nothing is sent until then. Outlook and Microsoft 365 mailboxes cannot be connected yet. Copies and replies go to the business email in your seller details.",
       },
       {
         q: 'Can I email one invoice by hand?',
-        a: 'Not today. Email goes out with the automatic sends: invoices through Auto Invoice Dispatch, and reminders and statements with their WhatsApp message. An invoice shared by hand on WhatsApp is not emailed, and receipts and credit notes are not emailed.',
+        a: 'Yes, with the Email add-on. Switch on each kind in Settings, Email, and an Email button shows next to your invoices, orders, quotations, receipts, credit notes, reminders and statements. Connect your mailbox there once. If a customer has no email address, the button lets you add one.',
       },
       {
         q: 'Does the customer need a WhatsApp number to get the email?',
-        a: 'The email travels with the WhatsApp send, so the party needs a valid mobile number in Tally for anything to go out. If the WhatsApp message then fails or is blocked, the email still goes.',
+        a: 'No. A customer with only an email address still gets the invoice and the reminder by email. If he has both, WhatsApp and email go separately, so the email still goes when the WhatsApp message fails or is blocked.',
       },
     ],
     relatedPosts: [

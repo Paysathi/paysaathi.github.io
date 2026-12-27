@@ -568,7 +568,7 @@ export const CUSTOM_FIELDS_PAGES = [
       },
       {
         q: 'Is this two-wheeler showroom software?',
-        a: 'It is billing and stock on top of your Tally, with the Custom Fields add-on keeping each vehicle\'s numbers. It has no workshop, service job or registration module, so a showroom that needs those keeps its dealer system for them. Spares and accessories bill from the same app.',
+        a: 'It is billing and stock on top of your Tally, with the Custom Fields add-on keeping each vehicle\'s numbers. It has no workshop job cards and does not handle vehicle registration, so a showroom that needs those keeps its dealer system for them. Spares and accessories bill from the same app.',
       },
       {
         q: 'How much does chassis number tracking cost?',

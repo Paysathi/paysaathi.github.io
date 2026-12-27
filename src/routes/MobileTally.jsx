@@ -37,8 +37,8 @@ const data = {
     },
     {
       icon: Shield,
-      title: 'Read-only — your Tally stays untouched',
-      body: 'Read-only tracking does not write anything to Tally. Your data, your formats, your numbering — exactly as they are.',
+      title: 'View rights for people who should not make entries',
+      body: 'A person with view rights can read and share, and writes nothing to Tally. Your formats and numbering stay exactly as they are.',
     },
   ],
   scenario:

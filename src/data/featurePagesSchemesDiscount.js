@@ -126,11 +126,11 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         q: 'What if two schemes apply to the same item?',
-        a: 'The line shows both by name, for example Scheme: Diwali + Festival. For a buy X get Y free scheme, the value of one free item is set when the scheme is written, and it is used only to compare schemes when more than one could apply to the same line.',
+        a: 'The app stops you when you start a second scheme on the same item for the same dealers, so two item schemes never clash on a bill. An item scheme and an invoice value discount can still both apply to one line.',
       },
       {
         q: 'Do schemes apply on sales orders and credit notes?',
-        a: 'Only on sales invoices. Orders and credit notes take no scheme pass, so a free quantity is never promised on an order that may be billed after the scheme ends, and a return never earns a free item or a slab discount of its own.',
+        a: 'On sales invoices and sales orders. The bill or challan made from an order keeps the scheme the order had. Quotations and credit notes take no scheme, so a return never earns a free item or a slab discount of its own.',
       },
       {
         q: 'What happens to old bills when a scheme is archived?',
@@ -156,20 +156,20 @@ export const SCHEMES_DISCOUNT = [
     ],
     // 58 words.
     answer:
-      "MRP-based billing for Tally is what Takkada's FMCG module does: each stock item carries its printed MRP, the retailer's margin, two sequential trade discounts and an item-wise salesman commission. When a salesman bills, the rate comes down from MRP through the margin and both discounts. Any extra discount he types is checked against that line's break-even before saving.",
+      "MRP-based billing for Tally is what Takkada's FMCG module does: each stock item carries its printed MRP, the retailer's margin, two sequential trade discounts and an item-wise salesman commission. When a salesman bills, the rate comes down from MRP through the margin and both discounts. An extra discount above the maximum you set is refused as he types.",
     waContext: 'feature-fmcg-module-tally',
     waMessage:
-      'Hi, I distribute FMCG and my rates come from MRP, margin and trade discounts. Can you show me how the FMCG module prices a bill and stops a salesman going below break-even?',
+      'Hi, I distribute FMCG and my rates come from MRP, margin and trade discounts. Can you show me how the FMCG module prices a bill and stops a salesman giving more discount than I allow?',
     seo: {
       title: 'MRP-Based Billing for Tally Distributors | Takkada',
       description:
-        "FMCG billing from the phone: MRP, retailer margin, D1 and D2 set once per item, the rate computed per line, and every extra discount checked against break-even.",
+        "FMCG billing from the phone: MRP, retailer margin, D1 and D2 set once per item, the rate computed per line, and a maximum on every extra discount.",
     },
     llms: {
       section: 'Features',
       title: 'FMCG module: MRP-based billing on Tally',
       summary:
-        "MRP-driven billing for FMCG distributors on Tally. Each stock item carries printed MRP, retailer margin (a divisor), two sequential trade discounts (D1, D2) and an item-wise salesman commission. The rate is computed per line; any extra customer discount is checked against the line's break-even; Tally receives list rate and one discount percentage.",
+        "MRP-driven billing for FMCG distributors on Tally. Each stock item carries printed MRP, retailer margin (a divisor), two sequential trade discounts (D1, D2) and an item-wise salesman commission. The rate is computed per line; an extra customer discount above the maximum set for the item is refused; Tally receives list rate and one discount percentage.",
     },
     footerLabel: 'FMCG module',
     hero: { screen: 'fmcg-margin-sheet' },
@@ -194,9 +194,9 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         icon: 'ShieldCheck',
-        title: 'Extra discount is checked against break-even',
+        title: 'Extra discount stops at your maximum',
         body:
-          'If the salesman offers something on top, the Item Discount sheet shows the maximum for that item and how much headroom is left. A line pushed past break-even is flagged before the bill is saved.',
+          'If the salesman offers something on top, the Item Discount sheet shows the maximum for each of the two discounts. If yours is 5%, a higher figure shows Cannot exceed 5% and is not accepted.',
         screen: 'fmcg-margin-sheet',
       },
     ],
@@ -211,7 +211,7 @@ export const SCHEMES_DISCOUNT = [
         },
         {
           feature: "A floor on the salesman's discount",
-          takkada: 'Max % shown on the sheet; a line past break-even is flagged before save.',
+          takkada: 'Max % shown on the sheet; a figure above it is refused as he types.',
           others: 'Found in the evening, when the bill is already with the retailer.',
         },
         {
@@ -244,7 +244,7 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         q: 'What does the salesman see when he tries to give more?',
-        a: 'The Item Discount sheet shows the maximum for the item as a hint and the headroom that remains after what he has typed. If his figure crosses break-even the line is marked, so the owner can see it on review before it posts to Tally.',
+        a: 'The Item Discount sheet shows the maximum you set for each of the two discounts. If yours is 5% and he types more, the app says Cannot exceed 5% and does not accept it.',
       },
       {
         q: 'Does the MRP go into Tally?',
@@ -283,7 +283,7 @@ export const SCHEMES_DISCOUNT = [
       section: 'Features',
       title: 'AutoParts billing: cost-plus pricing on Tally',
       summary:
-        "Cost-plus pricing for parts distributors on Tally. The latest purchase cost is read from Tally per base unit, ex-GST; a markup set at company, stock group or item level gives the selling price; a second markup gives a second price level. A Price Changes screen lists parts whose cost moved. Cost and markup are withheld from members without full access.",
+        "Cost-plus pricing for parts distributors on Tally. The latest purchase cost is read from Tally per base unit, ex-GST; a markup set at company, stock group or item level gives the selling price; a second markup gives a second price level. A Price Changes screen lists parts whose cost moved. Cost and markup are shown only to full-access members and to staff who may see purchase bills or purchase orders.",
     },
     footerLabel: 'AutoParts billing',
     hero: { screen: 'auto-inventory' },
@@ -310,7 +310,7 @@ export const SCHEMES_DISCOUNT = [
         icon: 'Lock',
         title: 'Two levels, one per kind of customer',
         body:
-          'A second markup gives a second selling price. Name the levels what you call them, assign each party to one, and the bill picks the right price without the salesman choosing. Cost and markup stay hidden from anyone without full access.',
+          'A second markup gives a second selling price. Name the levels what you call them, assign each party to one, and the bill opens at that level\'s price. You can change the level on a single bill. Cost and markup stay hidden from staff who cannot see purchases.',
         screen: 'auto-group-items',
       },
     ],
@@ -330,7 +330,7 @@ export const SCHEMES_DISCOUNT = [
         },
         {
           feature: 'Keeping cost away from the counter',
-          takkada: 'Cost and markup withheld for anyone who is not full access.',
+          takkada: 'Cost and markup shown only to full-access members and staff you allow to see purchases.',
           others: 'Anyone at the Tally machine can open the purchase register.',
         },
         {
@@ -362,7 +362,7 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         q: 'What does the salesman see?',
-        a: "The selling price for the party's level, the unit and the GST basis. Cost and markup are withheld unless the member has full access; the app does not derive one from the other on the phone, so a screenshot of the cart gives nothing away.",
+        a: "The selling price for the party's level, the unit and the GST basis. Cost and markup are withheld unless the member has full access or may see purchase bills or purchase orders; the app does not derive one from the other on the phone, so a screenshot of the cart gives nothing away.",
       },
     ],
     relatedPosts: [],
@@ -373,13 +373,13 @@ export const SCHEMES_DISCOUNT = [
     slug: 'ladder-discount-tally',
     searchPhrase: 'ladder discount in Tally',
     overline: 'LADDER DISCOUNT',
-    headline: 'Apply slab-based discounts automatically while billing.',
+    headline: 'Apply up to three discounts on one bill line.',
     subheadline:
-      'Set different discount levels based on purchase quantity or value. Let the applicable discount be calculated automatically so your customers get the right offer without manual calculations.',
+      'Type up to three discounts on a line, one after the other, like 10 + 5 + 2, and the app works out the total. For discounts by quantity or bill value, use Schemes.',
     answerPoints: [
-      'Set up multiple discount slabs',
-      'Define discounts based on quantity or value',
-      'Apply eligible discounts during billing',
+      'Type up to 3 discounts on a line',
+      'See the total percent as you type',
+      'Print each step on the invoice PDF',
       'Reduce manual discount calculations',
     ],
     // 60 words.
@@ -391,13 +391,13 @@ export const SCHEMES_DISCOUNT = [
     seo: {
       title: 'Ladder Discount in Tally from Mobile | Takkada',
       description:
-        'Up to three discount steps on an invoice line, compounded into one aggregate that Tally takes, with each step and its price printed on the invoice PDF.',
+        'Up to three discount steps on an invoice line, compounded into one aggregate that Tally takes, with each step and the total percent printed on the invoice PDF.',
     },
     llms: {
       section: 'Features',
       title: 'Ladder discount on Tally invoices',
       summary:
-        'Stepped trade discounts for distributors on Tally. Up to three named discount steps per invoice line compound into a single aggregate percentage, rounded half-up to two decimals; the aggregate is what Tally receives and what the taxable value is computed from. The invoice PDF prints each step and the price after it. Works on sales orders too.',
+        'Stepped trade discounts for distributors on Tally. Up to three named discount steps per invoice line compound into a single aggregate percentage, rounded half-up to two decimals; the aggregate is what Tally receives and what the taxable value is computed from. The invoice PDF prints each step and the total percent. Works on sales orders too.',
     },
     footerLabel: 'Ladder discount',
     hero: { screen: 'ladder-cart' },
@@ -424,7 +424,7 @@ export const SCHEMES_DISCOUNT = [
         icon: 'FileCheck2',
         title: 'The PDF shows the steps, Tally gets one cell',
         body:
-          'The invoice PDF adds a column per step with the price after each, so the retailer can check it against the scheme letter. The voucher in Tally carries the list rate and 16.21 in the discount cell.',
+          'The invoice PDF adds a column per step and one for the total percent, so the retailer can check it against the scheme letter. The voucher in Tally carries the list rate and 16.21 in the discount cell.',
         screen: 'ladder-step-names',
       },
     ],
@@ -444,7 +444,7 @@ export const SCHEMES_DISCOUNT = [
         },
         {
           feature: 'The retailer checking the bill',
-          takkada: 'Each step and the price after it printed on the PDF.',
+          takkada: 'Each step and the total percent printed on the PDF.',
           others: 'A single percentage he has to trust or recompute.',
         },
         {
@@ -476,7 +476,7 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         q: "Can the ladder be combined with the FMCG module's D1 and D2?",
-        a: 'They solve different problems. The FMCG module sets the rate from MRP and margin per item; the ladder describes the discount on a line in steps. Which one a business uses depends on how its trade quotes prices, and the demo is the place to settle that for your setup.',
+        a: 'No. A company can have ladder discount or the FMCG module, but the two cannot run together. The FMCG module sets the rate from MRP and margin per item; the ladder describes the discount on a line in steps. The demo is the place to settle which one fits how your trade quotes prices.',
       },
     ],
     relatedPosts: [],

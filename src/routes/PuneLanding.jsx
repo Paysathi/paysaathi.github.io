@@ -182,7 +182,7 @@ const PUNE_INDUSTRIES = [
   {
     icon: Building2,
     title: 'Real Estate & Construction',
-    body: 'Track site-wise material movement, contractor and supplier payments, milestone billing, and real-time cash flow visibility across multiple ongoing projects.',
+    body: 'Keep each site as a godown in Tally, then track material moved between sites, supplier payments and customer dues.',
   },
   {
     icon: PackageCheck,
@@ -208,7 +208,7 @@ const PUNE_FAQS = [
   },
   {
     q: 'Can we send WhatsApp invoices and payment reminders from our own number?',
-    a: 'Yes. Invoices, ledger statements, and payment reminders can go out automatically through Takkada or straight from your own verified business WhatsApp number.',
+    a: 'Yes. Automatic invoices and payment reminders go out from your own verified business WhatsApp number, a paid add-on. A reminder can carry the party\'s ledger.',
   },
   {
     q: 'Does Takkada cover salesman access, dispatch, and delivery tracking?',
@@ -416,7 +416,7 @@ export default function PuneLanding() {
               <h2 className="pune-custom-title">Have Custom ERP Requirements?</h2>
               <p className="pune-custom-body">
                 We will design Takkada according to your diverse business needs. Whether you need
-                custom billing counters, multi-level voucher approvals, BOM manufacturing runs,
+                custom billing counters, voucher approvals by kind, BOM manufacturing runs,
                 barcode label designers, party-specific ordering portals, or consolidated reports
                 across companies, Value Data System and the Takkada team configure the product around
                 your workflow.

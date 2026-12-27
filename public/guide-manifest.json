@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "appRevision": "8444b1e82e199f3b5767f74cb201c8ca8a8cff9b",
-  "siteRevision": "28856167acbe3d9e902cf267c43f7abf5286ad46",
+  "siteRevision": "2de6851b27512a1711cbc83cbd3b65d832f351f1",
   "guides": [
     {
       "id": "bills-and-outstanding",
@@ -57,7 +57,7 @@
       "path": "/guide/e-way-bill",
       "featureKey": "einvoice_ewaybill_mobile",
       "checkedAgainstAppOn": "2026-09-07",
-      "contentSha256": "d88b96f3264c5eb57859dfcce14382b07c52bd7ab4ba867434c989b04a136730"
+      "contentSha256": "d027e1e948c8b116fbfa515c68ff6cfc04eaaeb8d64ec36c487c15b079dcd665"
     },
     {
       "id": "gst-on-the-bill",
@@ -161,7 +161,7 @@
       "path": "/guide/whatsapp-invoice-delivery",
       "featureKey": "auto_invoice_dispatch",
       "checkedAgainstAppOn": "2026-09-07",
-      "contentSha256": "22cfba346c4f0d007fc15516e2a80ab4027783fffd26677f282f22ac7f760e59"
+      "contentSha256": "bbff8e7247348d4573d2ccd3faa37250d0012a53656556c2f8d133443f1ad8de"
     },
     {
       "id": "whatsapp-reminders",
@@ -169,7 +169,7 @@
       "path": "/guide/whatsapp-reminders",
       "featureKey": null,
       "checkedAgainstAppOn": "2026-09-07",
-      "contentSha256": "2c1705ce2a1ead93bea9843d4007b9da0000c9fcdb57f6b201d9286544fadc4a"
+      "contentSha256": "53ff085e863ca531a4ffe56c7224c30241c4e0eb6788e63acf063da014ba52fc"
     }
   ]
 }

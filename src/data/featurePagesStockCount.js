@@ -77,7 +77,7 @@ export const STOCK_COUNT_PAGES = [
     subheadline:
       'Most counts happen with the stock summary in hand, so the counter writes what the book already says and the shortage stays hidden. The Physical Stock Count add-on gives each count to one person, keeps the book figure off their screen, and puts every gap in front of you to accept or send back.',
     answerPoints: [
-      'One stock group in one godown, given to one person',
+      'One or more stock groups in one godown, given to one person',
       'The counter sees item names and units, never the book stock',
       'Book stock, counted and difference side by side for your review',
       'Approve, and the stock journal for Tally is made at cost rate',
@@ -96,7 +96,7 @@ export const STOCK_COUNT_PAGES = [
       section: 'Features',
       title: 'Physical stock verification for Tally',
       summary:
-        'Physical Stock Count add-on for businesses on Tally: assign one stock group or subgroup in one godown to one team member (up to 500 items, zero-stock items included); the counter sees item names and units but not book stock, which is hidden from them in Takkada while the count is open; book stock is frozen when they submit and items that move afterwards are marked Moved after count; the owner reviews book stock, counted, difference and rate, accepts each line or sends one item back for a blind recount; the person who counted cannot approve; approval makes the stock journal for Tally (shortages out, extra stock in) at cost rate; batch-wise items are counted but left out of the journal.',
+        'Physical Stock Count add-on for businesses on Tally: assign any number of stock groups or subgroups in one godown to one team member (up to 500 items in all, zero-stock items included); the counter sees item names and units but not book stock, which is hidden from them in Takkada while the count is open; book stock is frozen when they submit and items that move afterwards are marked Moved after count; the owner reviews book stock, counted, difference and rate, accepts each line or sends one item back for a blind recount; the person who counted cannot approve; approval makes the stock journal for Tally (shortages out, extra stock in) at cost rate; batch-wise items are counted but left out of the journal.',
     },
     footerLabel: 'Physical stock count',
     hero: { screen: 'stock-count-review' },
@@ -131,9 +131,9 @@ export const STOCK_COUNT_PAGES = [
     walkthrough: [
       {
         icon: 'ListChecks',
-        title: 'One group, one godown, one person',
+        title: 'Your groups, one godown, one person',
         body:
-          'Pick a stock group or a subgroup, the godown and the person, and assign the count. Every item in the group goes on the list, zero-stock items too, so the list itself gives nothing away. A count holds up to 500 items, and you cannot assign one to yourself.',
+          'Tick the stock groups or subgroups, pick the godown and the person, and assign the count. Every item in those groups goes on the list, zero-stock items too, so the list itself gives nothing away. A count holds up to 500 items, and you cannot assign one to yourself.',
         screen: 'stock-count-assign',
       },
       {
@@ -178,7 +178,7 @@ export const STOCK_COUNT_PAGES = [
       rows: [
         {
           feature: 'Who counts',
-          takkada: 'One person you pick, on their own Takkada login, for one group in one godown.',
+          takkada: 'One person you pick, on their own Takkada login, for the groups you tick in one godown.',
           others: 'Whoever has the time, working from a printed stock summary.',
         },
         {
@@ -232,7 +232,7 @@ export const STOCK_COUNT_PAGES = [
       },
       {
         q: 'Can I count all my godowns in one go?',
-        a: 'One count is one stock group or subgroup in one godown, up to 500 items, and the same item cannot be on two open counts in the same godown. For a full year-end count, make one count per group and godown and give them to different people.',
+        a: 'One count is one godown, with as many stock groups or subgroups as you tick, up to 500 items in all. The same item cannot be on two open counts in the same godown. For a full year-end count, make a count for each godown, split it where the groups you ticked come to more than 500 items, and give them to different people.',
       },
       {
         q: 'Can I review the count on a computer?',
@@ -310,7 +310,7 @@ export const STOCK_COUNT_PAGES = [
         icon: 'ListChecks',
         title: 'Assigned in three picks',
         body:
-          'A stock group, a godown and a person. The count shows on the Stock count tile on their home screen, with Open and Closed tabs, and the tile shows how many counts are waiting for them.',
+          'The stock groups, a godown and a person. The count shows on the Stock count tile on their home screen, with Open and Closed tabs, and the tile shows how many counts are waiting for them.',
         screen: 'stock-count-assign',
       },
       {
@@ -394,7 +394,7 @@ export const STOCK_COUNT_PAGES = [
       },
       {
         q: 'How many items can one count have?',
-        a: 'Up to 500. Pick a subgroup for a bigger group, and note that the same item cannot sit on two open counts in the same godown. Zero-stock items are included, so the list gives nothing away.',
+        a: 'Up to 500 in all. Tick several small groups together, or pick a subgroup of a big one, and note that the same item cannot sit on two open counts in the same godown. Zero-stock items are included, so the list gives nothing away.',
       },
       {
         q: 'Can I cancel a count after assigning it?',

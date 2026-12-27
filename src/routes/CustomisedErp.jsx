@@ -67,7 +67,7 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Proof of Delivery (POD) Mobile App',
-        description: 'Delivery driver app with geo-tagged delivery photos, digital sign-off, and cash or UPI collection approval by the office.',
+        description: 'Delivery driver app with a photo that carries the time and place, returns noted at the shop, and cash or UPI collection approved by the office.',
         featureLink: '/delivery-challan-from-mobile',
       },
       {
@@ -77,7 +77,7 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Pre-Tally Voucher Approval Workflows',
-        description: 'Hold orders or credit bills for manager sign-off on discounts or credit limit breaches before entries post to Tally.',
+        description: 'Choose which kinds of voucher need approval, and they wait for your approver before they post to Tally.',
         featureLink: '/voucher-approval-before-tally',
       },
     ],
@@ -190,7 +190,7 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Multi-User Team Logins',
-        description: 'Add dedicated logins for billing clerks, dispatch managers, accountants, and field staff with individual activity logs.',
+        description: 'Add dedicated logins for billing clerks, dispatch managers, accountants, and field staff, each with their own access rights.',
       },
       {
         title: 'AI Business Assistant for Tally',

@@ -33,7 +33,7 @@ const data = {
     {
       icon: MessageCircle,
       title: 'WhatsApp invoices, reminders and UPI collection',
-      body: 'Invoices and payment reminders go out on WhatsApp, from Takkada\'s number or from your own with a paid add-on. With Payment Collection, the retailer pays on a UPI link at 0% MDR and the receipt matches back into Tally.',
+      body: 'Invoices and payment reminders go out on WhatsApp, automatically from your own number with a paid add-on. With Payment Collection, the retailer pays on a UPI link at 0% MDR and the receipt matches back into Tally.',
     },
   ],
   scenario:
@@ -70,7 +70,7 @@ const data = {
     },
     {
       q: 'What happens to my existing Tally data?',
-      a: 'Nothing. Takkada reads from and writes to your existing Tally. Your data, formats, and numbering all stay exactly where they are.',
+      a: 'Your Tally stays on your computer. Takkada reads from it and writes to it, and keeps a synced copy, so your phone works even when the computer is off. Your formats and numbering stay as they are.',
     },
     {
       q: 'Can I try before I pay?',
