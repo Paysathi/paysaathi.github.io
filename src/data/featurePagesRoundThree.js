@@ -717,7 +717,7 @@ export const ROUND_THREE = [
         title: 'Name it, give it a prefix',
         body:
           'In Settings, Custom voucher names, pick the document, type the name and a number prefix, and the screen shows what the first one will be numbered: VB-1 for Vehicle Booking. Sales and purchase names can carry their own ledger.',
-        screen: 'voucher-names-list',
+        screen: 'voucher-names-vehicle-booking',
       },
       {
         icon: 'ShieldCheck',

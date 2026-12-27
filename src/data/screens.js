@@ -215,7 +215,7 @@ export const SCREENS = {
   'manufacturing-run-short-check': phone('manufacturing-run-short-check', 'New production run warning that one raw material is short before saving'),
   'voucher-names-create-in-tally': phone('voucher-names-create-in-tally', 'New Sales Invoice type with its own number prefix and Create in Tally'),
   'voucher-names-series': phone('voucher-names-series', 'New voucher type refused because another type already uses the same number prefix'),
-  'voucher-names-pick-at-billing': phone('voucher-names-pick-at-billing', "Starting a new sales invoice asks which one: Proforma Invoice or Service Invoice"),
+  'voucher-names-pick-at-billing': phone('voucher-names-pick-at-billing', 'Starting a sales invoice asks which type: Service or Export Invoice'),
   // A desktop capture (2880x1800, the empty bottom strip cut to 2880x1712), so
   // a wide sheet at 720x428, not a phone.
   'desktop-entry-invoice': sheet('desktop-entry-invoice', 'New sales invoice on a computer with three items, a free-item scheme and the total', 720, 434),
@@ -420,6 +420,8 @@ export const SCREENS = {
   'thermal-bill-slip': sheet('thermal-bill-slip', 'Thermal bill slip with items, discount, GST, round off and total', 720, 922),
   'thermal-bill-upi-qr': sheet('thermal-bill-upi-qr', 'Bottom of a thermal bill slip with the total and a Scan to pay QR', 720, 666),
   'thermal-receipt-slip': sheet('thermal-receipt-slip', 'Thermal receipt slip with the amount, mode and the 3 bills it is against', 720, 921),
+  'price-level-rates-sent': phone('price-level-rates-sent', 'New price level rates saved and being sent to Tally'),
+  'voucher-names-vehicle-booking': phone('voucher-names-vehicle-booking', 'New sales order type Vehicle Booking with prefix VB- and first number VB-1'),
 };
 
 export function screen(slug) {

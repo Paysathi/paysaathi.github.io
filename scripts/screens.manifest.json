@@ -640,10 +640,10 @@
   },
   {
     "slug": "voucher-names-pick-at-billing",
-    "source": "voucher-names-pick-at-billing.png",
-    "shows": "Home screen of Shreeji Distributors (Demo) dimmed under a sheet: New Sales Invoice, which one? Proforma Invoice, Service Invoice",
-    "alt": "Starting a new sales invoice asks which one: Proforma Invoice or Service Invoice",
-    "operatorException": "2026-11-05: captured from demo company 143 (made-up data) for the round-three feature pages and published at Ronak's direction in place of the stand-in screens he rejected. The source here is the raw capture screens-raw/2026-11-05/voucher-names-pick-at-billing.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/voucher-names-pick-at-billing.png",
+    "shows": "New Sales Invoice, which one? sheet with Service and Export Invoice over the home page of Acme Industries",
+    "alt": "Starting a sales invoice asks which type: Service or Export Invoice",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Exit demo and the mark (Demo) were painted over in the header behind the sheet. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "desktop-entry-invoice",
@@ -1902,5 +1902,19 @@
     "alt": "Thermal receipt slip with the amount, mode and the 3 bills it is against",
     "sheet": true,
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was removed and the name centred again. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "price-level-rates-sent",
+    "source": "december-2026/price-level-rates-sent.png",
+    "shows": "Price levels, Retail: Retail, Sending to Tally, 3 items, saved 27/12/2026; items with rate and discount %, Save",
+    "alt": "New price level rates saved and being sent to Tally",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "voucher-names-vehicle-booking",
+    "source": "december-2026/voucher-names-vehicle-booking.png",
+    "shows": "New Sales Order type: name Vehicle Booking, number prefix VB-, The first one will be numbered VB-1, Create in Tally",
+    "alt": "New sales order type Vehicle Booking with prefix VB- and first number VB-1",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]

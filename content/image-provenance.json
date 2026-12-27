@@ -1405,22 +1405,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "af9d5e2cb1cedfba440dcf67cdea4eb6f2a663081187cbe7829f20174e6fc368": {
-      "path": "public/assets/screens/voucher-names-pick-at-billing-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/voucher-names-pick-at-billing.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "6df658fe713c01a4bea588366cc6c940318aa90a1f72c108460f46dc9f9b2ea0": {
-      "path": "public/assets/screens/voucher-names-pick-at-billing-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/voucher-names-pick-at-billing.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
     "7c3377b7e501cc4cfeb9519791c8fd039718a6c99fe41077a2ebd960d5c078e3": {
       "path": "public/assets/screens/live-tracking-map-360.webp",
       "kind": "appScreenshot",
@@ -5083,6 +5067,54 @@
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 1440w. The mark (Demo) after the company name was removed and the name centred again. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "0ce4e7144d5837d2df770ec14258d475d5c26bfe77bd6d83c795187af8ce8fff": {
+      "path": "public/assets/screens/price-level-rates-sent-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ac4863b209c53eb082735ffadc9b4cedafce65651d678e380cfb68d7857f423e": {
+      "path": "public/assets/screens/price-level-rates-sent-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "372d3948b697d65a383b99f60dc7f66e45ac7793cb4ea50c9778a0c3e60922c4": {
+      "path": "public/assets/screens/voucher-names-vehicle-booking-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "c73284e4748f5cc6102bea076d9e934655376b5e2ea69784f2732ae9aaff00c7": {
+      "path": "public/assets/screens/voucher-names-vehicle-booking-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "72633f5f07033b220159002ba6e0541f61ef605d2aa77edecdd0b7960489ecb7": {
+      "path": "public/assets/screens/voucher-names-pick-at-billing-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Exit demo and the mark (Demo) were painted over in the header behind the sheet. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "00b9c3c62248553c176c7afc37b2c799fb837f363e543721d412a8ae367056b2": {
+      "path": "public/assets/screens/voucher-names-pick-at-billing-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Exit demo and the mark (Demo) were painted over in the header behind the sheet. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     }
   },

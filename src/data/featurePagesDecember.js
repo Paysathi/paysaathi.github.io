@@ -1546,7 +1546,7 @@ export const DECEMBER_PAGES = [
         title: 'Change the rates',
         body:
           'In Items, tap Price levels and pick a level. Type the new rate and discount for each item and tap Save. The rates go to Tally and apply from today. Enter rates before GST. If you leave Rate empty, that item is skipped.',
-        screen: 'price-level-editor',
+        screen: 'price-level-rates-sent',
       },
       {
         icon: 'Lock',
