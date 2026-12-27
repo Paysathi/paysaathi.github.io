@@ -481,6 +481,31 @@ describe('walkthrough card CSS', () => {
   });
 });
 
+describe('the steps grid never leaves a hole', () => {
+  const span = { 1: 6, 2: 3, 3: 2 };
+  it.each(FEATURE_PAGES.filter((p) => p.walkthrough?.length).map((p) => [p.slug, p]))(
+    '%s: every row is full and holds one kind of card',
+    (_slug, page) => {
+      const { container } = renderPage(page);
+      const cards = [...container.querySelectorAll('.feature-step')];
+      if (!container.querySelector('.feature-steps--rows')) {
+        expect(cards.some((c) => c.classList.contains('feature-step--copy'))).toBe(false);
+        expect(cards.length === 4 || cards.length === 5 || cards.length % 3 === 0).toBe(true);
+        return;
+      }
+      let filled = 0;
+      let kind = null;
+      for (const card of cards) {
+        const copy = card.classList.contains('feature-step--copy');
+        if (filled > 0) expect(copy).toBe(kind);
+        kind = copy;
+        filled = (filled + span[card.className.match(/feature-step--row(\d)/)[1]]) % 6;
+      }
+      expect(filled).toBe(0);
+    }
+  );
+});
+
 describe('call recording section', () => {
   it.each(FEATURE_PAGES.filter((p) => p.listen).map((p) => [p.slug, p]))(
     '%s: renders a paused player that fetches nothing until it is asked to',
