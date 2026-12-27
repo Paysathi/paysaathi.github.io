@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import Link from './SiteLink.jsx';
 import {
   Activity,
@@ -120,6 +120,31 @@ function PlanPointer({ planPointer }) {
   );
 }
 
+/* A card's class for how many cards share its row, so every row is full. Steps
+ * with a picture and steps without one are very different heights, so they never
+ * share a row: neighbours of one kind form a run, and each run fills its own
+ * rows. The order of the steps never changes. Returns null when the plain grid
+ * (3, 4, 5 or a multiple of 3 pictures) already fills its rows. */
+function stepRows(steps) {
+  const has = steps.map((step) => Boolean(stepShot(step)));
+  if (has.every(Boolean) && (has.length <= 5 || has.length % 3 === 0)) return null;
+  const classes = [];
+  while (classes.length < has.length) {
+    const start = classes.length;
+    let end = start;
+    while (has[end] === has[start]) end += 1;
+    const odd = (end - start) % 2 === 1;
+    for (let left = end - start; left > 0; ) {
+      const row = left === 4 || left === 2 ? 2 : Math.min(left, 3);
+      for (let i = 0; i < row; i += 1) classes.push(` feature-step--row${row}`);
+      left -= row;
+    }
+    // Two columns on a tablet: the odd one out takes the row.
+    if (odd) classes[end - 1] += ' feature-step--odd';
+  }
+  return classes;
+}
+
 function FeaturePage({ page }) {
   const [faqIndex, setFaqIndex] = useState(-1);
 
@@ -130,6 +155,7 @@ function FeaturePage({ page }) {
   // A desktop capture is wider than tall; it gets a wider column and a card
   // instead of a phone's silhouette shadow (feature-page.css).
   const wideHero = shot && shot.width > shot.height;
+  const rows = page.walkthrough ? stepRows(page.walkthrough) : null;
   const faqItems = page.faqs.map((f) => ({ question: f.q, answer: f.a }));
   const trail = [
     { name: 'Home', url: `${SITE_URL}/` },
@@ -285,8 +311,11 @@ function FeaturePage({ page }) {
               <span className="section-label">{page.overline}</span>
               <h2 className="section-title">{page.walkthroughHeading}</h2>
             </div>
-            <div className="feature-steps" data-steps={page.walkthrough.length}>
-              {page.walkthrough.map((step) => {
+            <div
+              className={rows ? 'feature-steps feature-steps--rows' : 'feature-steps'}
+              data-steps={page.walkthrough.length}
+            >
+              {page.walkthrough.map((step, i) => {
                 const Icon = ICONS[step.icon];
                 const stepImg = stepShot(step);
                 const wide = stepImg && stepImg.width > stepImg.height;
@@ -294,11 +323,11 @@ function FeaturePage({ page }) {
                   <article
                     key={step.title}
                     className={
-                      !stepImg
+                      (!stepImg
                         ? 'feature-step feature-step--copy'
                         : wide
                           ? 'feature-step feature-step--wide'
-                          : 'feature-step'
+                          : 'feature-step') + (rows?.[i] ?? '')
                     }
                   >
                     {/* Media band first and fixed-height (feature-page.css), so
@@ -524,6 +553,25 @@ function FeaturePage({ page }) {
             )}
           </div>
         </section>
+      )}
+
+      {/* ── Related pages of this site (2026-12-27). Kept apart from the blog
+          list above: these are other parts of the app, not reading. ── */}
+      {page.relatedPages?.length > 0 && (
+        <nav className="feature-related-pages" aria-label="Related pages">
+          <div className="container">
+            <p className="feature-see-also">
+              Related pages:{' '}
+              {page.relatedPages.map((related, i) => (
+                <Fragment key={related.slug}>
+                  {i > 0 && ', '}
+                  <Link to={`/${related.slug}`}>{related.label}</Link>
+                </Fragment>
+              ))}
+              .
+            </p>
+          </div>
+        </nav>
       )}
 
       {/* ── CTA band ── */}

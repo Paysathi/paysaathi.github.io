@@ -64,6 +64,8 @@ A: No. The selling price is rounded to two decimals.
 
 A: No. If the person billing types a different rate, the line keeps that rate, unless the owner has locked rates for staff.
 
+If you keep price levels in Tally instead, you can [change those rates on the phone](/price-list-tally/).
+
 ## Talk to us
 
 WhatsApp us at [https://wa.me/917019152071](https://wa.me/917019152071) with your current price sheet and we will show you how it maps to group markups.

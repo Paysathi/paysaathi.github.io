@@ -65,13 +65,13 @@ const KEY_CAPABILITIES = [
     title: 'Automated Payment Reminders',
     description:
       'Send scheduled reminders by bill date or due date with pending bills, ledger PDFs, and a direct UPI pay link attached.',
-    href: '/send-payment-reminders-automatically',
+    href: '/payment-reminder-tally',
   },
   {
     icon: PhoneCall,
     title: 'AI Voice Calling',
     description:
-      'Automated AI follow-up calls speak with overdue buyers in natural Indian languages and log every payment promise automatically.',
+      'AI calls customers about overdue bills in the language you set. The amount and date they promise is saved.',
     href: '/ai-collection-calls',
   },
   {
@@ -99,15 +99,15 @@ const KEY_CAPABILITIES = [
     icon: WhatsAppIcon,
     title: 'Own-Number WhatsApp Messaging',
     description:
-      'Dispatch invoices, ledger statements, and payment reminders directly from your own verified business WhatsApp number.',
-    href: '/share-ledger-statement-whatsapp',
+      'With a paid add-on, invoices, statements and payment reminders go from your own WhatsApp Business number.',
+    href: '/own-whatsapp-number-tally',
   },
   {
     icon: Truck,
     title: 'Dispatch & Delivery Module',
     description:
-      'Build route loading sheets, capture geo-tagged Proof of Delivery photos at the retailer door, log returns, and approve driver collections.',
-    href: '/proof-of-delivery-app-tally',
+      'Load a van from pending orders and print the loading sheet. The driver takes a photo at each shop, notes returns and records the money, and the office approves it.',
+    href: '/dispatch-app-tally',
   },
 ];
 
@@ -182,12 +182,12 @@ const PUNE_INDUSTRIES = [
   {
     icon: Building2,
     title: 'Real Estate & Construction',
-    body: 'Track site-wise material movement, contractor and supplier payments, milestone billing, and real-time cash flow visibility across multiple ongoing projects.',
+    body: 'Keep each site as a godown in Tally, then track material moved between sites, supplier payments and customer dues.',
   },
   {
     icon: PackageCheck,
     title: 'FMCG, Pharma & Auto Parts',
-    body: 'Handle batch and expiry billing, vehicle part cross-referencing, salesman beat planning, retailer order links, and van loading sheets from phone.',
+    body: 'Bill by batch and expiry, find a part by its part number, plan salesman beats, take orders from a link and print van loading sheets.',
   },
   {
     icon: Landmark,
@@ -208,7 +208,7 @@ const PUNE_FAQS = [
   },
   {
     q: 'Can we send WhatsApp invoices and payment reminders from our own number?',
-    a: 'Yes. Invoices, ledger statements, and payment reminders can go out automatically through Takkada or straight from your own verified business WhatsApp number.',
+    a: 'Yes. Automatic invoices and payment reminders go out from your own verified business WhatsApp number, a paid add-on. A reminder can carry the party\'s ledger.',
   },
   {
     q: 'Does Takkada cover salesman access, dispatch, and delivery tracking?',
@@ -216,7 +216,7 @@ const PUNE_FAQS = [
   },
   {
     q: 'What if our business has custom ERP requirements?',
-    a: 'Tell us what your workflow needs. Beyond standard billing, inventory, reports, AI calling, and dispatch, we design custom modules, approval flows, and industry-specific billing setups around your diverse business processes.',
+    a: 'Tell us what your workflow needs. Beyond standard billing, inventory, reports, AI calling and dispatch, you can choose which kinds of voucher need approval and who approves each kind. For anything the app does not have, we tell you on the call if we can build it.',
   },
   {
     q: 'Do we have to replace our existing Tally setup to use Takkada?',
@@ -416,7 +416,7 @@ export default function PuneLanding() {
               <h2 className="pune-custom-title">Have Custom ERP Requirements?</h2>
               <p className="pune-custom-body">
                 We will design Takkada according to your diverse business needs. Whether you need
-                custom billing counters, multi-level voucher approvals, BOM manufacturing runs,
+                custom billing counters, voucher approvals by kind, BOM manufacturing runs,
                 barcode label designers, party-specific ordering portals, or consolidated reports
                 across companies, Value Data System and the Takkada team configure the product around
                 your workflow.

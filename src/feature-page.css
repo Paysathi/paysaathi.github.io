@@ -123,12 +123,6 @@
   grid-column: span 3;
 }
 
-/* A step still waiting for its capture (round three, 2026-11-05) is copy only.
- * Beside a step with a phone it would stretch to the phone's height and read as
- * an empty white box, so it keeps its own height instead. */
-.feature-step--copy {
-  align-self: start;
-}
 
 .feature-step-shot {
   display: flex;
@@ -182,6 +176,72 @@
   font-size: 15px;
   line-height: 1.6;
   color: var(--color-text-secondary);
+}
+
+/* Rows by hand (2026-12-27): a page where some steps have no picture, or whose
+ * count does not fill rows of three. stepRows() in FeaturePage.jsx names how
+ * many cards share each row, so a text card never sits beside a phone. A card
+ * alone in its row puts the phone beside its text. */
+.feature-steps.feature-steps--rows[data-steps] .feature-step.feature-step--row1 {
+  grid-column: span 6;
+}
+
+.feature-steps.feature-steps--rows[data-steps] .feature-step.feature-step--row2 {
+  grid-column: span 3;
+}
+
+.feature-steps.feature-steps--rows[data-steps] .feature-step.feature-step--row3 {
+  grid-column: span 2;
+}
+
+@media (min-width: 768px) {
+  .feature-step--row1:not(.feature-step--copy) {
+    flex-direction: row;
+  }
+
+  .feature-step--row1 .feature-step-shot {
+    flex: 0 0 42%;
+  }
+
+  .feature-step--row1:not(.feature-step--copy) .feature-step-copy {
+    align-self: center;
+    max-width: 560px;
+    padding: 28px 40px;
+  }
+
+  .feature-step--row1.feature-step--copy .feature-step-copy {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 20px;
+  }
+
+  .feature-step--row1.feature-step--copy .tally-card-icon {
+    grid-row: span 2;
+  }
+
+  .feature-step--row1.feature-step--copy h3 {
+    margin-top: 0;
+  }
+
+  .feature-step--row1.feature-step--copy p {
+    max-width: 760px;
+  }
+}
+
+@media (max-width: 900px) {
+  .feature-steps.feature-steps--rows[data-steps] .feature-step.feature-step--row3 {
+    grid-column: span 3;
+  }
+
+  .feature-steps.feature-steps--rows[data-steps] .feature-step.feature-step--odd {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 767px) {
+  .feature-steps.feature-steps--rows[data-steps] .feature-step.feature-step {
+    grid-column: span 6;
+  }
 }
 
 /* ── The sheet ──

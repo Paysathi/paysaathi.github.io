@@ -115,7 +115,7 @@ Counting tells you whether the books are right. Knowing what to buy before a she
 
 ## Where Takkada fits
 
-Check the book side first with [godown-wise stock on your phone](/godown-wise-stock-on-mobile/). For the count, Takkada's Physical Stock Count add-on gives one stock group in one godown to one person, who sees item names and units and never what the books say. Anything sold or moved after they submit is marked Moved after count, and you accept each difference or send one item back for a recount. See the [physical stock verification for Tally](/physical-stock-verification-tally/) page for the full flow and the [stock count app](/stock-count-app/) page for the counter's side.
+Check the book side first with [godown-wise stock on your phone](/godown-wise-stock-on-mobile/). For the count, Takkada's Physical Stock Count add-on gives one stock group in one godown to one person, who sees item names and units and never what the books say. Anything sold or moved after they submit is marked Moved after count, and you accept each difference or send one item back for a recount. See the [physical stock verification for Tally](/physical-stock-verification-tally/) page for the full flow and the [stock count app](/physical-stock-verification-tally/) page for the counter's side.
 
 ## Further reading
 

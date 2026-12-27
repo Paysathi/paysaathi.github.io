@@ -106,16 +106,18 @@ export const REPORTS_PAGES = [
   {
     ...SHARED,
     slug: 'party-wise-item-wise-sales-report-tally',
+    updated: '2026-12-27',
     searchPhrase: 'Party-wise item-wise sales report for Tally',
     overline: 'ITEM AND PARTY SALES',
-    headline: 'Which customer bought which item, how much and at what price, from your Tally books.',
+    headline: 'See which customer bought which item, and at what price.',
     subheadline:
-      "In Tally that means the item in Stock Summary on one side, the party's ledger on the other, and an export or a TDL to join them. Sales by Item puts the two together on the phone: group your sales by item, stock group, customer or month in one tap, then open any item to see who bought it and at what average price.",
+      'Group your Tally sales by item, stock group, customer or month in Sales by Item. Open an item to see who bought it and the average price each customer paid.',
     answerPoints: [
-      'Quantity, net amount, average price and the change against last period',
-      'Group by Item, Group, Customer or Month; Category, Area, Voucher Type or Cost Centre when your Tally uses them',
-      'An item, then its customers at their average price, then the invoices',
-      'Purchases by Item, supplier by supplier, with the gap to your selling price',
+      'See quantity, net amount and average price',
+      'Group by Item, Group, Customer or Month',
+      'Open an item to see its customers and invoices',
+      'Compare supplier rates in Purchases by Item',
+      'Open a customer into items, with MIS Insights',
     ],
     answer:
       "A party-wise item-wise sales report for Tally shows which customer bought which item, how much and at what price. In Takkada, Sales by Item groups your Tally sales by item, stock group, customer or month in one tap; open an item to see its customers at their average price, then each customer's invoices.",
@@ -131,7 +133,7 @@ export const REPORTS_PAGES = [
       section: 'Features',
       title: 'Party-wise item-wise sales report for Tally',
       summary:
-        'Sales by Item and Purchases by Item for businesses on Tally, on every plan: per item quantity, net amount after line discount and before GST, average price and the change against the previous month, quarter or financial year; one-tap grouping by Item, Group (stock group), Customer or Month, plus Category, Area, Voucher Type and Cost Centre when the Tally books use them; grouped rows show quantity in each unit; tap an item for its customers at their average price, then a customer for the invoices; Purchases by Item shows each item\'s suppliers, average rate and the gap to the selling price; Excel and PDF export; Sales by Item takes customer returns (credit notes) off and shows them in a Returns column, and Purchases by Item does the same with debit notes; owners and full-access team members see item-wise sales.',
+        'Sales by Item and Purchases by Item for businesses on Tally, on every plan: per item quantity, net amount after line discount and before GST, average price and the change against the previous month, quarter or financial year; one-tap grouping by Item, Group (stock group), Customer or Month, plus Category, Area, Voucher Type and Cost Centre when the Tally books use them; grouped rows show quantity in each unit; tap an item for its customers at their average price, then a customer for the invoices; Purchases by Item shows each item\'s suppliers, average rate and the gap to the selling price; Excel and PDF export; with the MIS Insights add-on, the Trend page opens each customer into stock groups and items, month by month; Sales by Item takes customer returns (credit notes) off and shows them in a Returns column, and Purchases by Item does the same with debit notes; owners and full-access team members see item-wise sales.',
     },
     footerLabel: 'Party and item sales',
     hero: { screen: 'sales-by-item-grouped' },
@@ -175,7 +177,7 @@ export const REPORTS_PAGES = [
         title: 'One tap to group',
         body:
           'All items, or group by Item, Group, Customer or Month; Category, Area, Voucher Type and Cost Centre appear when your Tally uses them. Grouped rows show quantity in each unit, such as 120 Box and 40 Pcs, never one added-up figure.',
-        screen: 'sales-by-item-grouped',
+        screen: 'sales-by-item-by-customer',
       },
       {
         icon: 'ListChecks',
@@ -183,6 +185,13 @@ export const REPORTS_PAGES = [
         body:
           'Tap an item for the customers who bought it and their average price this period, then a customer for the invoices. Goods your customers returned (credit notes) are taken off and shown in a Returns column.',
         screen: 'sales-by-item-customers',
+      },
+      {
+        icon: 'BookOpen',
+        title: 'Customer, group and item in one table',
+        body:
+          'On the Trend page, set Rows to Customer, then add Stock group and Item under Then by. Open a customer to see groups, and a group to see items, month by month. Choose gross sales, sales returns or net sales. Part of the MIS Insights add-on. Ask us to switch it on for your business.',
+        screen: 'mis-trend-customer-items',
       },
       {
         icon: 'Truck',
@@ -239,6 +248,10 @@ export const REPORTS_PAGES = [
         a: 'Yes. Tap the item in Sales by Item and you see every customer who bought it this period, with the quantity and their average price. Tap a customer to see the invoices behind that figure, for the month, the quarter or the financial year.',
       },
       {
+        q: 'Can I see customer, group and item in one report?',
+        a: 'Yes, on the Trend page in Reports. Open a customer into stock groups and then items, up to 4 levels, month by month. Excel keeps the rows you opened. It needs Full access. Part of the MIS Insights add-on. Ask us to switch it on for your business. We share the price on the demo call.',
+      },
+      {
         q: 'Are sales returns taken off these figures?',
         a: 'Yes. Sales by Item takes goods your customers returned on credit notes off each item and shows them in a Returns column, and Purchases by Item does the same with debit notes. The Insights cards read sales and purchases before returns.',
       },
@@ -261,16 +274,18 @@ export const REPORTS_PAGES = [
   {
     ...SHARED,
     slug: 'sales-comparison-report-tally',
+    updated: '2026-12-27',
     searchPhrase: 'Sales comparison report for Tally',
     overline: 'SALES COMPARISON',
     headline: 'See which stock groups are falling, month against month, biggest drop first.',
     subheadline:
-      'Tally can repeat a report period by period in columns, but it leaves the change for you to work out and keeps its own row order. Sales Comparison puts each stock group\'s sales side by side by month or quarter, shows the change in percent, sorts by the biggest drop or rise, and opens any group into its items.',
+      "Sales Comparison puts each stock group's sales side by side by month or quarter. Sort by Biggest drop or Biggest rise, then open a group to see its items.",
     answerPoints: [
-      'Stock groups side by side, by month or by financial-year quarter',
-      'Rupees or quantity',
+      'Compare stock groups by month or quarter',
+      'Switch between rupees and quantity',
       'Sort by Latest, Biggest drop or Biggest rise',
-      'The running month marked so far',
+      'See the running month marked so far',
+      'Send the table in Excel or PDF',
     ],
     answer:
       "A sales comparison report for Tally puts the same sales side by side for two or more periods. In Takkada, Sales Comparison shows each stock group's sales by month or quarter with the change in percent, sorted by biggest drop or rise. Open a group to compare its items; the running month is marked so far.",
@@ -286,7 +301,7 @@ export const REPORTS_PAGES = [
       section: 'Features',
       title: 'Sales comparison report for Tally',
       summary:
-        'Sales Comparison for businesses on Tally, on every plan: net sales per stock group side by side for a run of months or financial-year quarters, opening each group into its items; switch between rupees and quantity; sort by Latest, Biggest drop or Biggest rise; a Change column with the whole-percent change between the last two periods, or new when the earlier period was nil; the running month marked so far; rows are stock groups and items only, so sales by customer are read in Sales by Item grouped by Customer.',
+        'Sales Comparison for businesses on Tally, on every plan: net sales per stock group side by side for a run of months or financial-year quarters, opening each group into its items; switch between rupees and quantity; sort by Latest, Biggest drop or Biggest rise; a Change column with the whole-percent change between the last two periods, or new when the earlier period was nil; the running month marked so far; Excel and PDF of the rows on screen; rows are stock groups and items only, so sales by customer are read in Sales by Item grouped by Customer.',
     },
     footerLabel: 'Sales comparison',
     hero: { screen: 'sales-comparison' },
@@ -322,14 +337,14 @@ export const REPORTS_PAGES = [
         icon: 'LayoutGrid',
         title: 'Stock groups side by side, biggest drop first',
         body:
-          'Months or quarters as columns, each stock group\'s net sales in a row. Sort by Latest, Biggest drop or Biggest rise; a group that sold nothing before shows new, and the current month is marked so far. Paints sold 14% less in September than in August, so its Change reads -14%.',
-        screen: 'sales-comparison',
+          "Months or quarters as columns, each stock group's net sales in a row. Sort by Latest, Biggest drop or Biggest rise; a group that sold nothing before shows new, and the current month is marked so far. Rice & Flour sold 17% less in November than in October, so its Change reads -17%.",
+        screen: 'sales-comparison-desktop',
       },
       {
         icon: 'BarChart3',
         title: 'Open a group into its items, in rupees or quantity',
         body:
-          "The group's items in the same columns, so the item that fell stands out. Switch to quantity to see whether fewer units went out or the same units went at a lower rate.",
+          "The group's items in the same columns, so the item that fell stands out. Switch to quantity to see whether fewer units went out or the same units went at a lower rate. Tap Export at the top right to send the rows on screen in Excel or PDF.",
         screen: 'sales-comparison-items',
       },
       {
@@ -388,11 +403,15 @@ export const REPORTS_PAGES = [
       },
       {
         q: 'Can I compare sales by customer or by salesman?',
-        a: 'No. Rows in Sales Comparison are stock groups and their items. To see sales by customer, open Sales by Item and group it by Customer, which shows each customer with the change against the previous period.',
+        a: 'Yes, on the Trend page, which shows customers, salesmen or states by month, quarter or year. With Month chosen, tap Years side by side to compare up to 3 years. Part of the MIS Insights add-on. Ask us to switch it on for your business. We share the price on the demo call. Without it, open Sales by Item and group by Customer.',
       },
       {
         q: 'Can I compare quantity instead of value?',
         a: 'Yes. Switch between rupees and quantity at the top of Sales Comparison. Quantity shows whether fewer units went out, which tells a real drop in demand apart from the same units sold at a lower rate.',
+      },
+      {
+        q: 'Can I send Sales Comparison in Excel or PDF?',
+        a: 'Yes. Tap Export at the top right and choose Excel or PDF. The file has the rows on your screen, with the same months and sorting. To send the items of one group, open the group first and then tap Export.',
       },
       {
         q: 'What does new mean in the Change column?',
@@ -409,16 +428,17 @@ export const REPORTS_PAGES = [
   {
     ...SHARED,
     slug: 'invoice-wise-profit-tally',
+    updated: '2026-12-27',
     searchPhrase: 'Invoice-wise profit for Tally',
     overline: 'PROFIT ON EACH INVOICE',
     headline: 'Open a sales invoice and see what you made on every line.',
     subheadline:
-      'Tally shows profit per invoice once you turn it on in the Sales Register. Takkada puts cost and margin on the invoice itself, line by line, for the people you allow, using each item\'s cost for that financial year as your Tally values it.',
+      "See cost and margin on each line of a saved sales invoice, at each item's cost as your Tally values it. You choose who can see them.",
     answerPoints: [
-      'Cost, Margin and Margin % on each line of a saved sales invoice',
-      'Margin % on the invoice is on selling price',
-      'The owner turns on Show margin on invoice; you choose who sees profit',
-      'A missing cost can be typed for that invoice only, never sent to Tally',
+      'See cost, margin and margin % on each line',
+      'Choose who can see profit',
+      'Type a missing cost for one invoice only',
+      'List the profit on every bill with MIS Insights',
     ],
     answer:
       "Invoice-wise profit for Tally means what each sales invoice left after the cost of the goods. In Takkada, open any saved sales invoice to see cost and margin on each line, once the owner turns on Show margin on invoice. Cost is the item's cost for that financial year as your Tally values it.",
@@ -434,7 +454,7 @@ export const REPORTS_PAGES = [
       section: 'Features',
       title: 'Invoice-wise profit for Tally',
       summary:
-        "Cost and margin on each line of a saved sales invoice for businesses on Tally: shown once the owner turns on Show margin on invoice, and only to people allowed to see profit; Margin and Margin % per line, with Margin % on the selling price; cost is the item's cost for that financial year as the company's Tally values it; a missing or wrong cost can be typed for one line, used for that invoice only and not sent to Tally; reached from the invoice or from Sales by Item, item, customer, invoice; Sales by Item shows customer returns (credit notes) in a Returns column.",
+        "Cost and margin on each line of a saved sales invoice for businesses on Tally: shown once the owner turns on Show margin on invoice, and only to people allowed to see profit; Margin and Margin % per line, with Margin % on the selling price; cost is the item's cost for that financial year as the company's Tally values it; a missing or wrong cost can be typed for one line, used for that invoice only and not sent to Tally; reached from the invoice or from Sales by Item, item, customer, invoice; with the MIS Insights add-on, Gross profit lists sales, cost and profit for every bill and names lines with no cost; Sales by Item shows customer returns (credit notes) in a Returns column.",
     },
     footerLabel: 'Profit on each invoice',
     hero: { screen: 'invoice-margin' },
@@ -471,7 +491,7 @@ export const REPORTS_PAGES = [
         title: 'Cost and margin on each line, for the people you allow',
         body:
           "Cost, Margin and Margin % on each line of a saved sales invoice. Margin % on the invoice is on selling price, so a line sold for 100 that cost 80 shows 20%. Cost is the item's cost for that financial year as your Tally values it. The owner turns on Show margin on invoice, and only members allowed to see profit see it.",
-        screen: 'invoice-margin',
+        screen: 'invoice-margin-desktop',
       },
       {
         icon: 'ListChecks',
@@ -486,6 +506,13 @@ export const REPORTS_PAGES = [
         body:
           'Sales by Item, an item, its customers at their average price, then the invoice with its margin. Sales by Item takes customer returns (credit notes) off and shows them in a Returns column.',
         screen: 'sales-by-item-customers',
+      },
+      {
+        icon: 'LayoutGrid',
+        title: 'Profit on every bill in one list',
+        body:
+          'In Reports, open Gross profit and group it by Bill. Each bill shows sales, cost, gross profit and percent, and the list goes to Excel. If a line has no cost, the bill shows the amount and the number of lines. Part of the MIS Insights add-on. Ask us to switch it on for your business.',
+        screen: 'mis-gross-profit-bills',
       },
     ],
     comparison: {
@@ -529,6 +556,10 @@ export const REPORTS_PAGES = [
       {
         q: 'How do I check invoice-wise profit in Tally Prime?',
         a: 'Open the Sales Register, go into a month and press F7 (Show Profit). Each invoice then shows Transaction Value, Gross Revenue, Cost and Gross Profit, and a loss shows with a minus sign. In Takkada, open the saved sales invoice itself to see cost and margin line by line.',
+      },
+      {
+        q: 'Can I see the profit on every bill in one list?',
+        a: 'Yes, in Gross profit under Reports. Group it by Bill, or by customer, item, salesman or state, up to 3 together. You can count profit percent on selling price or on cost, and leave out voucher types such as samples. It needs Full access. Part of the MIS Insights add-on. Ask us to switch it on for your business. We share the price on the demo call.',
       },
       {
         q: 'What cost does Takkada use for the margin?',
@@ -619,7 +650,7 @@ export const REPORTS_PAGES = [
         title: 'Four sales questions on one screen',
         body:
           "Slipping items, Vanished customers, Selling below cost and What's carrying me. Each card answers its question in one line before you read a table, for the period you pick.",
-        screen: 'insights-sales',
+        screen: 'insights-sales-lower',
       },
       {
         icon: 'MessageCircle',

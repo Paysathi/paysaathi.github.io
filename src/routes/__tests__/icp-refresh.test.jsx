@@ -10,7 +10,7 @@ vi.mock('vite-react-ssg', () => ({
   ClientOnly: ({ children }) => children,
 }));
 
-import MobileTally from '../MobileTally';
+import WhatsAppInvoice from '../WhatsAppInvoice';
 
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
 
@@ -19,17 +19,17 @@ afterEach(cleanup);
 function renderPage() {
   return render(
     <MemoryRouter>
-      <MobileTally />
+      <WhatsAppInvoice />
     </MemoryRouter>
   );
 }
 
-// Phase 3 row 8. /mobile-tally is one of the six older feature pages that pull
-// zero search entries. The refresh gave it the two things the ranking blog
-// posts have and it did not, and fixed two live copy defects it had been
-// carrying. These assertions are what stop either regressing.
+// Written for /mobile-tally (Phase 3 row 8), which was folded into
+// /tally-on-mobile on 2026-12-27. /whatsapp-invoice-tally is the page on the
+// same template that carries an answer block and related posts now, so the same
+// checks run on it.
 
-describe('/mobile-tally after the Phase 3 refresh', () => {
+describe('/whatsapp-invoice-tally on the older page template', () => {
   it('opens with a front-loaded answer directly under the h1', () => {
     const { container } = renderPage();
     const answer = container.querySelector('.feature-answer');
@@ -80,8 +80,11 @@ describe('/mobile-tally after the Phase 3 refresh', () => {
     // ("a UPI credit of ₹38,000"). §3 is the narrower rule: a price must be
     // derived from the rate card, never typed. The defect this catches is the
     // one that was live here, a hand-written extra-user rate in an answer.
+    // The FAQ prints prices through formatInr, so the check is on the source:
+    // no rupee figure may be typed into the page file.
     const faq = container.querySelector('.faq-list');
     expect(faq).not.toBeNull();
-    expect(faq.textContent).not.toMatch(/₹/);
+    const source = readFileSync(resolve(repoRoot, 'src/routes/WhatsAppInvoice.jsx'), 'utf-8');
+    expect(source).not.toMatch(/₹|\\u20B9/);
   });
 });

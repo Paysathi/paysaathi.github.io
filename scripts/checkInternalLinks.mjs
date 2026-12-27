@@ -7,7 +7,7 @@
 //    (or the SiteLink component), never by editing dist/.
 // 2. Every URL in the sitemap must be linked from at least one OTHER page.
 //    A sitemap-only page is an orphan; the audit found three
-//    (/mobile-tally/, /whatsapp-invoice-tally/, /tally-mobile-app-comparison/).
+//    (/whatsapp-invoice-tally/, /tally-mobile-app-comparison/).
 //    Pages with fewer than three inbound pages are printed as a warning.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';

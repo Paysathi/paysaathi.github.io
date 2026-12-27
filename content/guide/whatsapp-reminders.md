@@ -25,7 +25,7 @@ quotes:
   - No mobile number
   - Attach ledger statement
   - Only remind on or after the due date
-  - Send reminders now
+  - Remind many
   - Chase selected customers straight away
   - No overdue parties
   - Reminders off
@@ -80,7 +80,7 @@ quoteSources:
     - lib/screens/payment_reminders_settings_screen.dart
   Only remind on or after the due date:
     - lib/screens/payment_reminders_settings_screen.dart
-  Send reminders now:
+  Remind many:
     - lib/screens/send_reminders_now_screen.dart
   Chase selected customers straight away:
     - lib/screens/payment_reminders_settings_screen.dart
@@ -206,7 +206,7 @@ to take you back:
 
 ## Send a reminder right now
 
-1. Open "Send reminders now" — described on the settings screen as
+1. Open "Remind many" — described on the settings screen as
    "Chase selected customers straight away".
 2. The list shows customers who currently owe overdue money. Search if it is
    long.

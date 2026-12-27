@@ -21,7 +21,7 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Automobile Spare Parts Billing',
-        description: 'Work out selling prices directly from landed container costs, part-number cross-referencing, and rapid vehicle model lookups.',
+        description: 'Selling price worked out from your last purchase cost plus a markup. Find a part by name or part number while billing.',
         featureLink: '/autoparts-billing-tally',
       },
       {
@@ -53,12 +53,12 @@ const ERP_CATEGORIES = [
     features: [
       {
         title: 'Customer Self-Order Catalog Links',
-        description: 'Share a digital catalog link where your retailers browse live inventory, select quantities, and submit orders for your approval into Tally.',
+        description: 'Share a link where retailers see your items with photos and send an order. You check it, then make the sales order or invoice in Tally.',
         featureLink: '/order-booking-app-tally',
       },
       {
         title: 'Personalized Party Links',
-        description: 'Generate dedicated ordering links for specific parties with their pre-negotiated rates, outstanding balance, and order history.',
+        description: 'Make a link for one customer with their own rates and a link discount. It can also show your schemes.',
       },
       {
         title: 'Field Sales Reps & Beat Management',
@@ -67,8 +67,8 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Proof of Delivery (POD) Mobile App',
-        description: 'Delivery driver app with geo-tagged delivery photos, digital sign-off, and cash or UPI collection approval by the office.',
-        featureLink: '/delivery-challan-from-mobile',
+        description: 'Delivery driver app with a photo that carries the time and place, returns noted at the shop, and cash or UPI collection approved by the office.',
+        featureLink: '/proof-of-delivery-app-tally',
       },
       {
         title: 'Photo-to-Order Conversion',
@@ -77,7 +77,7 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Pre-Tally Voucher Approval Workflows',
-        description: 'Hold orders or credit bills for manager sign-off on discounts or credit limit breaches before entries post to Tally.',
+        description: 'Choose which kinds of voucher need approval, and they wait for your approver before they post to Tally. A different person can approve each kind.',
         featureLink: '/voucher-approval-before-tally',
       },
     ],
@@ -95,8 +95,8 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Automatic WhatsApp Payment Reminders',
-        description: 'Automated WhatsApp reminder schedules based on invoice age and due dates, sent with party outstanding statements attached.',
-        featureLink: '/send-payment-reminders-automatically',
+        description: 'WhatsApp reminders before and after the due date, from your own number. You can attach the statement.',
+        featureLink: '/payment-reminder-tally',
       },
       {
         title: 'Dedicated Business WhatsApp API',
@@ -109,7 +109,7 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'AI Voice Calling for Payment Follow-Ups',
-        description: 'Automated conversational AI voice calls that speak with overdue parties in natural Indian languages and record payment commitments.',
+        description: 'AI calls customers about overdue bills in the language you set, from 12 languages. The amount and date they promise is saved.',
         featureLink: '/ai-collection-calls',
       },
       {
@@ -159,8 +159,8 @@ const ERP_CATEGORIES = [
         featureLink: '/barcode-in-tally-prime',
       },
       {
-        title: 'Multi-Godown Stock & Transit Visibility',
-        description: 'Live stock balances across main warehouses, transit vans, and retail outlets. Refresh balances whenever Tally is updated.',
+        title: 'Stock in Every Godown',
+        description: 'See the stock of each item in each godown, with batches where you keep them. It updates when your Tally syncs.',
         featureLink: '/godown-wise-stock-on-mobile',
       },
       {
@@ -169,7 +169,8 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Dispatch Load & Van Loading Sheets',
-        description: 'Aggregate multiple delivery orders into route-wise loading sheets. Print loading summaries and dispatch invoices together.',
+        description: 'Tick pending orders, add them to a van and print the loading sheet. Then make the bills for all the shops from one screen.',
+        featureLink: '/dispatch-app-tally',
       },
     ],
   },
@@ -186,11 +187,12 @@ const ERP_CATEGORIES = [
       },
       {
         title: 'Granular Role-Based Access Control (RBAC)',
-        description: 'Control what each team member sees. Restrict salesmen to assigned parties, godown staff to stock, and hide profit margins.',
+        description: 'Control what each team member sees. Limit a person to chosen parties or godowns, and hide profit and cost.',
+        featureLink: '/team-permissions-tally',
       },
       {
         title: 'Multi-User Team Logins',
-        description: 'Add dedicated logins for billing clerks, dispatch managers, accountants, and field staff with individual activity logs.',
+        description: 'Add dedicated logins for billing clerks, dispatch managers, accountants, and field staff, each with their own access rights.',
       },
       {
         title: 'AI Business Assistant for Tally',
@@ -227,9 +229,8 @@ export default function CustomisedErp() {
               Customised ERP for Indian Distributors &amp; Wholesalers
             </h1>
             <p className="erp-hero-lead">
-              Every distribution business runs differently. Pick the exact modules, workflows, and
-              integrations you need — synced live with TallyPrime and Tally.ERP 9, without the
-              constraints of fixed packages.
+              Pick the modules you need, such as FMCG billing, schemes, van loading or
+              manufacturing. They work with your TallyPrime or Tally.ERP 9.
             </p>
 
             <div className="erp-hero-ctas">

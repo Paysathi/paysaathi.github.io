@@ -9,7 +9,6 @@ vi.mock('vite-react-ssg', () => ({
   ClientOnly: ({ children }) => children,
 }));
 
-import MobileTally from '../MobileTally';
 import AutoReconciliation from '../AutoReconciliation';
 import WhatsAppInvoice from '../WhatsAppInvoice';
 import ForDistributors from '../ForDistributors';
@@ -18,7 +17,6 @@ import { routeMetadata } from '../../data/siteMetadata';
 afterEach(cleanup);
 
 const ROUTES = [
-  { name: 'MobileTally', Comp: MobileTally, canonical: 'https://takkada.com/mobile-tally/', routePath: '/mobile-tally' },
   { name: 'AutoReconciliation', Comp: AutoReconciliation, canonical: 'https://takkada.com/auto-reconciliation-tally/', routePath: '/auto-reconciliation-tally' },
   { name: 'WhatsAppInvoice', Comp: WhatsAppInvoice, canonical: 'https://takkada.com/whatsapp-invoice-tally/', routePath: '/whatsapp-invoice-tally' },
   { name: 'ForDistributors', Comp: ForDistributors, canonical: 'https://takkada.com/for-distributors/', routePath: '/for-distributors' },

@@ -91,7 +91,7 @@ The dashboard is the morning. Reminders are the rest of the week, and they are a
 
 There are four presets. Every day. Every 2 days. Every 3 days, which is the default. Every 7 days. Each preset has its own before-due nudge and overdue schedule. There is also a custom cadence: 1 day before due, on the due date, then every N days, with N between 1 and 90.
 
-The Tuesday decision for that Guwahati book is usually whether the default of every 3 days is still right. A book that has slipped, DSO up, 90-plus growing, often moves to every 2 days for a month. A quiet book stays on every 3 or every 7. The setting is the same kind of once-and-done choice as [scheduled payment reminders](/blog/scheduled-payment-reminders-tally/), sitting next to the option to [send payment reminders automatically](/send-payment-reminders-automatically) off Tally due dates.
+The Tuesday decision for that Guwahati book is usually whether the default of every 3 days is still right. A book that has slipped, DSO up, 90-plus growing, often moves to every 2 days for a month. A quiet book stays on every 3 or every 7. The setting is the same kind of once-and-done choice as [scheduled payment reminders](/blog/scheduled-payment-reminders-tally/), sitting next to the option to [send payment reminders automatically](/payment-reminder-tally) off Tally due dates.
 
 WhatsApp reminders can carry a UPI payment link once payment collection is active, after KYC. They do not carry a link on every reminder by default. When collection is on, the rail is 0% MDR on UPI collections, no transaction cap, no monthly fee. Across the platform that is 100+ businesses.
 

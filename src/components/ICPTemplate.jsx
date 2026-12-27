@@ -89,6 +89,13 @@ function ICPTemplate({
                   </div>
                   <h3>{c.title}</h3>
                   <p>{c.body}</p>
+                  {c.link && (
+                    <p className="trust-store-links">
+                      <Link to={c.link.to}>
+                        {c.link.label} <ArrowRight size={13} />
+                      </Link>
+                    </p>
+                  )}
                 </div>
               );
             })}
@@ -97,14 +104,16 @@ function ICPTemplate({
       </section>
 
       {/* ── Scenario ── */}
-      <section className="icp-scenario-section" id="scenario">
-        <div className="container">
-          <div className="icp-scenario-inner">
-            <span className="section-label">A day in the life</span>
-            <p className="icp-scenario-body">{scenario}</p>
+      {scenario && (
+        <section className="icp-scenario-section" id="scenario">
+          <div className="container">
+            <div className="icp-scenario-inner">
+              <span className="section-label">A day in the life</span>
+              <p className="icp-scenario-body">{scenario}</p>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* ── Testimonial ── */}
       {testimonial && (

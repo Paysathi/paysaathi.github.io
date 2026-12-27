@@ -55,7 +55,7 @@ The aim is to send the right message at each stage on time, rather than simply m
 
 ## Set It Once, Then It Runs
 
-The work a person does here is one-time. The owner picks the cadence (how many days before due, how many touches, when to escalate) and after that the schedule runs itself for every invoice, forever, off the Tally due dates. New invoices join the schedule automatically as they are raised. Paid invoices drop off it. There is no daily list to work through. From that point the app can [send payment reminders automatically](/send-payment-reminders-automatically) against every open bill in the book, including the ones raised tomorrow.
+The work a person does here is one-time. The owner picks the cadence (how many days before due, how many touches, when to escalate) and after that the schedule runs itself for every invoice, forever, off the Tally due dates. New invoices join the schedule automatically as they are raised. Paid invoices drop off it. There is no daily list to work through. From that point the app can [send payment reminders automatically](/payment-reminder-tally) against every open bill in the book, including the ones raised tomorrow.
 
 That is what makes it autopilot rather than a to-do list. The decision is the cadence, made once. The chasing is the execution, done by the clock. This mirrors the wider [collections-on-autopilot loop](/blog/tally-collections-on-autopilot/), where the reminder is the first step and reconciliation is the last.
 

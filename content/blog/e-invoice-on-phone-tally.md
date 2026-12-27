@@ -135,4 +135,4 @@ A: Yes. The QR is signed by the NIC IRP, not by the software that requested it. 
 - Tally Prime Mobile App: What Exists, What Does Not
 - GST Compliance on Mobile for Distributors
 
-Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).
+Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada). To make the bill first, see [billing from the phone](/sales-bill-from-phone/).

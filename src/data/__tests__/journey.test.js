@@ -142,7 +142,7 @@ describe('journey data', () => {
     // Alt text is what somebody saw when they opened the screenshot, so it is
     // the honest test of which screens show an invoice being made.
     const makesInvoice = (slug) =>
-      /creating .*invoices?|invoices? (is|are|being) (created|made)|before the invoice is created/i.test(
+      /creating .*invoices?|invoices? (is|are|being) (created|made)|before (the invoice is|they are) created/i.test(
         SCREENS[slug].alt
       );
     const bill = STOPS.find((s) => s.id === 'bill');

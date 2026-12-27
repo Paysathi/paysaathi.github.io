@@ -49,7 +49,7 @@ Under the item name the PDF prints `B2409 · Mfg 01-Sep-2026 · Exp 31-Jan-2028`
 
 ## What it covers today
 
-Price by batch works on the sales invoice. Quotations, sales orders and credit notes do not take the batch picker. Batches themselves come from your Tally purchases and opening stock; the app reads them and does not create them. Purchase bill import does not read batch or expiry either, so that stays a Tally step.
+[Price by batch](/batch-expiry-tally/) works on the sales invoice. Quotations, sales orders and credit notes do not take the batch picker. Batches themselves come from your Tally purchases and opening stock; the app reads them and does not create them. Purchase bill import does not read batch or expiry either, so that stays a Tally step.
 
 Or print the batch on the box: [barcode in Tally Prime](/barcode-in-tally-prime) stickers carry it, and one scan books it.
 

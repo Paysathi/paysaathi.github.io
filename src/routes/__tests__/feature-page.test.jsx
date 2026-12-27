@@ -391,7 +391,7 @@ describe('exported sheet section', () => {
 
 describe('in-detail section', () => {
   it.each(FEATURE_PAGES.filter((p) => p.detail).map((p) => [p.slug, p]))(
-    '%s: renders one card per topic and links the full guide',
+    '%s: renders one card per topic and links the full guide when it has one',
     (_slug, page) => {
       const { container } = renderPage(page);
       const section = container.querySelector('#detail');
@@ -408,7 +408,8 @@ describe('in-detail section', () => {
         });
       });
       const link = section.querySelector('.feature-detail-more a');
-      expect(link.getAttribute('href')).toBe(`/guide/${page.detail.guide.slug}/`);
+      if (page.detail.guide) expect(link.getAttribute('href')).toBe(`/guide/${page.detail.guide.slug}/`);
+      else expect(link).toBeNull();
     }
   );
   it('a page without detail data renders no detail section', () => {
@@ -478,6 +479,31 @@ describe('walkthrough card CSS', () => {
       /\.feature-steps\[data-steps='5'\] \.feature-step:nth-child\(n \+ 4\) \{\s*grid-column: span 3;/
     );
   });
+});
+
+describe('the steps grid never leaves a hole', () => {
+  const span = { 1: 6, 2: 3, 3: 2 };
+  it.each(FEATURE_PAGES.filter((p) => p.walkthrough?.length).map((p) => [p.slug, p]))(
+    '%s: every row is full and holds one kind of card',
+    (_slug, page) => {
+      const { container } = renderPage(page);
+      const cards = [...container.querySelectorAll('.feature-step')];
+      if (!container.querySelector('.feature-steps--rows')) {
+        expect(cards.some((c) => c.classList.contains('feature-step--copy'))).toBe(false);
+        expect(cards.length === 4 || cards.length === 5 || cards.length % 3 === 0).toBe(true);
+        return;
+      }
+      let filled = 0;
+      let kind = null;
+      for (const card of cards) {
+        const copy = card.classList.contains('feature-step--copy');
+        if (filled > 0) expect(copy).toBe(kind);
+        kind = copy;
+        filled = (filled + span[card.className.match(/feature-step--row(\d)/)[1]]) % 6;
+      }
+      expect(filled).toBe(0);
+    }
+  );
 });
 
 describe('call recording section', () => {

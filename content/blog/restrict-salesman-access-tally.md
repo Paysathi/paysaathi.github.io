@@ -128,4 +128,4 @@ A: In Tally alone the two are hard to separate cleanly, because the report right
 
 A: On Takkada, role-based access comes with every plan, from Momentum at ₹4,500 per year for the business, with GST extra, and each additional user beyond the included one is an add-on your Tally partner prices. A three-year term is 25% off and billed once. So an owner with three salesmen is looking at the plan plus three user seats, rather than a per-salesman licence for the accounting software itself.
 
-Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).
+Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada). The page on [what each staff member can see and do](/team-permissions-tally/) lists the switches.

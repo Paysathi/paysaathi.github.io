@@ -35,7 +35,6 @@ const SETS = {
     ['feature-share-ledger-statement-whatsapp', '/share-ledger-statement-whatsapp'],
     ['feature-debtor-ageing-report-on-phone', '/debtor-ageing-report-on-phone'],
     ['feature-tally-on-mobile-without-remote-access', '/tally-on-mobile-without-remote-access'],
-    ['feature-send-payment-reminders-automatically', '/send-payment-reminders-automatically'],
     ['feature-bank-statement-import-tally', '/bank-statement-import-tally'],
     ['feature-godown-wise-stock-on-mobile', '/godown-wise-stock-on-mobile'],
     ['feature-multi-company-tally-reports', '/multi-company-tally-reports'],

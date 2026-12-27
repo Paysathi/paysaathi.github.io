@@ -53,8 +53,6 @@ export const WHATSAPP_MESSAGES = {
     'Hi, I used the business loan EMI calculator on takkada.com and want to see Takkada on mobile.',
   'final-cta':
     'Hi, I want to set up Takkada for my business. What is the next step?',
-  'icp-mobile-tally':
-    'Hi, I want to see my Tally receivables on my phone. Can you show me how Takkada does it?',
   'icp-for-distributors':
     'Hi, I run a distribution business with a big receivable book. I want to see how Takkada handles collections.',
   'icp-whatsapp-invoice':
@@ -118,7 +116,6 @@ const CONTEXT_FOR_PATH = {
   '/become-a-partner': 'partners',
   '/customised-erp': 'customised-erp',
   '/pune': 'pune',
-  '/mobile-tally': 'icp-mobile-tally',
   '/for-distributors': 'icp-for-distributors',
   '/whatsapp-invoice-tally': 'icp-whatsapp-invoice',
   '/auto-reconciliation-tally': 'icp-auto-reconciliation',

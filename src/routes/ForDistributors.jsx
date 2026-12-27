@@ -1,4 +1,4 @@
-import { BarChart3, MessageCircle, Smartphone, Truck } from 'lucide-react';
+import { BarChart3, MapPin, MessageCircle, ShieldCheck, Smartphone, Truck } from 'lucide-react';
 import ICPTemplate from '../components/ICPTemplate';
 import { appLinks } from '../data/siteContent';
 
@@ -18,7 +18,7 @@ const data = {
     {
       icon: Smartphone,
       title: 'Mobile invoicing including e-invoice and e-way bill',
-      body: 'Raise any voucher type from your phone. Generate IRN and e-way bill in seconds. The truck does not wait.',
+      body: 'Make sales bills, orders, challans, receipts and credit notes from your phone. Make the e-invoice and e-way bill from the same bill.',
     },
     {
       icon: BarChart3,
@@ -26,14 +26,27 @@ const data = {
       body: '20+ Tally reports, godown-wise stock and party outstanding, for every company you run. Check them at the counter or at dinner, without the office desktop.',
     },
     {
+      icon: MapPin,
+      title: 'A route for each salesman',
+      body: 'Make a route of shops and set its days and salesman. He sees only the parties you give him, takes orders and checks in with a photo that shows the place and time. Comes with Pro.',
+      link: { to: '/salesman-app-tally', label: 'See the salesman app' },
+    },
+    {
       icon: Truck,
-      title: 'Salesmen and dispatch from the same app',
-      body: 'Each salesman sees only his own parties, books orders and checks in at each visit with a geo-tagged photo. The godown builds the van load and prints the loading sheet from the app.',
+      title: 'Vans loaded from pending orders',
+      body: 'Tick pending orders, add them to a van and print the loading sheet. Then make the bills for all the shops from one screen. Comes with Pro.',
+      link: { to: '/dispatch-app-tally', label: 'See dispatch' },
+    },
+    {
+      icon: ShieldCheck,
+      title: 'Credit limits and follow-ups',
+      body: 'Stop sales bills that cross a customer’s credit limit. With the Recovery dashboard add-on, save each call and see who promised to pay today.',
+      link: { to: '/credit-control-tally', label: 'See credit control' },
     },
     {
       icon: MessageCircle,
       title: 'WhatsApp invoices, reminders and UPI collection',
-      body: 'Invoices and payment reminders go out on WhatsApp, from Takkada\'s number or from your own with a paid add-on. With Payment Collection, the retailer pays on a UPI link at 0% MDR and the receipt matches back into Tally.',
+      body: 'Invoices and payment reminders go out on WhatsApp, automatically from your own number with a paid add-on. With Payment Collection, the retailer pays on a UPI link at 0% MDR and the receipt matches back into Tally.',
     },
   ],
   scenario:
@@ -54,7 +67,7 @@ const data = {
     },
     {
       q: 'Can salesmen use Takkada?',
-      a: 'Yes. Takkada supports role-based access for field sales teams to check in at retail shops, book orders, raise invoices, and record collections.',
+      a: 'Yes. Each salesman gets his own login. He sees the shops on his route, checks in, takes orders and makes receipts. You choose what else he can open. Routes and check-in come with Pro. Each added login is charged yearly.',
     },
     {
       q: 'Can distributors collect payments through Takkada?',
@@ -70,11 +83,11 @@ const data = {
     },
     {
       q: 'What happens to my existing Tally data?',
-      a: 'Nothing. Takkada reads from and writes to your existing Tally. Your data, formats, and numbering all stay exactly where they are.',
+      a: 'Your Tally stays on your computer. Takkada reads from it and writes to it, and keeps a synced copy, so your phone works even when the computer is off. Your formats and numbering in Tally stay as they are.',
     },
     {
       q: 'Can I try before I pay?',
-      a: 'Every plan has a 7-day free trial, no card required. You can also see a 15-minute live demo. Book it using the button below.',
+      a: 'Yes. You get a 7-day free trial, and no card is needed. It includes 10 document imports, such as supplier bills or bank statements. You can also book a demo first.',
     },
   ],
   breadcrumb: [

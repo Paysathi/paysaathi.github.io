@@ -50,7 +50,7 @@ Packing staff then update the order status to **Packed**, **Out for delivery**, 
 
 When customers pay through a bank transfer, office staff use [bank statement import](/bank-statement-import-tally/) to match each payment to the right party and post the receipt into Tally. As soon as the receipt is saved, the customer's pending balance updates on their order link.
 
-In **Collect**, the owner checks overdue balances and sends WhatsApp reminders with the ledger attached. When fresh stock arrives, the owner can also send a new stock update in **Broadcasts** so buyers can open their link and order right away.
+In **Collect**, the owner checks overdue balances and sends WhatsApp reminders with the ledger attached. When fresh stock arrives, the owner can also send a new stock update in [**Broadcasts**](/whatsapp-broadcast-tally/) so buyers can open their link and order right away.
 
 ## Frequently Asked Questions
 

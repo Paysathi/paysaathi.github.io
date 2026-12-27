@@ -27,117 +27,182 @@ export const SCHEMES_DISCOUNT = [
     slug: 'schemes-tally',
     searchPhrase: 'scheme management for Tally',
     overline: 'SCHEMES',
-    headline: 'Manage product schemes and offers directly from Tally.',
+    headline: 'Set up schemes once and apply them while billing.',
     subheadline:
-      'Set up and manage product schemes to offer the right deals to your customers. Keep track of discounts and special offers while creating sales orders and bills.',
+      "Takkada adds the free goods or discount when a bill or sales order qualifies. You can also track what each supplier's scheme still owes you.",
     answerPoints: [
-      'Create and manage product schemes',
-      'Set scheme conditions and offers',
-      'Apply eligible schemes during billing',
-      'Manage promotional offers through Tally',
+      'Give free goods on a set quantity',
+      'Set discounts by quantity or by bill value',
+      'Apply the same schemes on sales orders',
+      "Track what a supplier's deal still owes you",
+      'See what each scheme cost you',
     ],
-    // 60 words.
     answer:
-      'Scheme management for Tally in Takkada covers four kinds of billing-time offer: buy X get X free, buy X get Y free, quantity slab and invoice value discount. Each is set once with its items, parties and dates. The cart adds the free line or the slab percentage while the salesman bills, and a report totals what each scheme cost.',
+      'Takkada does scheme management for Tally in five kinds: a free item, a different item free, a quantity discount, a bill value discount and a supplier deal. You set the items, dealers and dates once. When a bill or sales order qualifies, the free goods or discount are added to it. Schemes is an add-on to Growth or Pro.',
     waContext: 'feature-schemes-tally',
     waMessage:
-      'Hi, my companies run buy X get Y and slab schemes and my salesmen apply them by memory. Can you show me how schemes work in Takkada and how the free items reach Tally?',
+      'Hi, I use Tally and run schemes for my dealers. Please show me how free goods and quantity discounts are added to a bill in Takkada, and tell me the price.',
     seo: {
       title: 'Scheme Management for Tally Distributors | Takkada',
       description:
-        'Buy X get Y free, quantity slab and invoice value schemes set up once, applied by the app while the salesman bills, and reported by cost per scheme and party.',
+        'Scheme management for Tally: free goods, quantity and bill value discounts added on bills and sales orders, supplier deals tracked, and the cost of each scheme.',
     },
     llms: {
       section: 'Features',
       title: 'Schemes on Tally billing',
       summary:
-        'Four kinds of billing-time scheme for distributors on Tally: buy X get X free, buy X get Y free, quantity slab discount and invoice value discount. Set up once with items, parties and dates; applied automatically in the cart; the free item reaches Tally as a zero-rate line; a Scheme cost report totals what each scheme gave away per party.',
+        'Five kinds of scheme for distributors on Tally: free item, a different item free, quantity discount, bill value discount, and supplier deals. A scheme has its items, dealers and dates, and is applied by itself on sales invoices and sales orders. The free item reaches Tally as a line with zero rate. A second running scheme on the same item and dealers cannot be started. Supplier deals show earned, received and pending. Reports show the cost of each scheme and what suppliers owe. Add-on to Growth or Pro.',
     },
     footerLabel: 'Schemes',
     hero: { screen: 'scheme-free-noodles' },
     author: 'founder',
     datePublished: '2026-09-25',
-    updated: '2026-09-25',
-    walkthroughHeading: 'Write the scheme once, bill it a hundred times',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How schemes work',
     walkthrough: [
       {
         icon: 'ListChecks',
-        title: 'Four kinds, set up from Settings',
+        title: 'Pick the kind of scheme',
         body:
-          'Buy X get X free. Buy X get Y free. Quantity slab discount. Invoice value discount. Name it, pick the items or a stock group, choose all parties, a party group or a picked list, and set the dates it runs. A switch turns it off without deleting it.',
+          'In Settings, open Schemes and tap New scheme. Choose Free item, A different item free, Quantity discount, Bill value discount or Supplier deal. Each kind has an example under it, such as buy 10 packets and get 1 free.',
         screen: 'scheme-list-kinds',
       },
       {
-        icon: 'PackageCheck',
-        title: 'The cart applies it while the salesman types',
+        icon: 'CalendarClock',
+        title: 'Set items, dealers and dates',
         body:
-          'Quantity crosses 10 and a read-only free line appears under the item, marked Free, Buy 10 get 1. Quantity crosses a slab and the line reads Scheme: Slab 4% with the benefit shown on the line. Tap the tag to remove the scheme from this one invoice.',
+          'Pick the items or an item group, choose all dealers, a group or single dealers, and set the dates. Takkada shows the scheme back in plain words with an example. Save it as a draft, or tap Save and start.',
+        screen: 'scheme-clash-warning',
+      },
+      {
+        icon: 'PackageCheck',
+        title: 'Bill as usual',
+        body:
+          "When the quantity qualifies, the free item shows as a line marked FREE, or the discount shows on the item with the scheme's name. Tap the name if you want to remove the scheme from that bill. It works the same way on a sales order.",
         screen: 'scheme-free-rice',
       },
       {
-        icon: 'BarChart3',
-        title: 'The Scheme cost report says what it cost',
+        icon: 'Wallet',
+        title: 'Track a supplier deal',
         body:
-          "One row per scheme per party for any period: invoices, free quantity and the value given away. The total at the bottom is the number to put against the company's scheme claim.",
-        screen: 'scheme-slab-applied',
+          "Enter what the supplier promised: a fixed rate, a piece target or a value target. Takkada counts your purchases in those dates and shows Earned, Received and Pending. When the supplier's credit note is in Tally as a debit note, tap Tag credit note.",
+        screen: 'supplier-deal-detail',
       },
     ],
     comparison: {
-      heading: 'Schemes on the phone, against the scheme letter on the wall',
-      othersLabel: 'Tally on the office desktop',
+      heading: 'Running schemes with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Free goods on a qualifying bill',
-          takkada: 'Added as a zero-rate line the moment the quantity qualifies.',
-          others: 'The salesman remembers, or the retailer reminds him.',
+          feature: 'Free goods on a bill',
+          takkada: 'Added when the quantity qualifies',
+          others: 'Your staff adds the free quantity',
         },
         {
-          feature: 'Slab discounts by quantity or bill value',
-          takkada: 'Slabs typed once; the right percentage lands on the line by itself.',
-          others: 'A printed table and a discount typed by hand per line.',
+          feature: 'Discount by quantity',
+          takkada: 'Picked from the slabs you set',
+          others: 'From a price level with quantity slabs, or typed by your staff',
         },
         {
-          feature: 'Which parties get it',
-          takkada: 'All parties, a Tally ledger group, or a picked list, per scheme.',
-          others: 'Whoever asks for it.',
+          feature: 'Who gets the scheme',
+          takkada: 'Only the dealers you chose',
+          others: 'A price level set on the party, or your staff remembers',
         },
         {
-          feature: 'What the scheme cost this month',
-          takkada: 'Scheme cost report, per scheme and party, with a total.',
-          others: 'Free items hidden inside sales vouchers; a spreadsheet to find them.',
+          feature: 'Two schemes on one item',
+          takkada: "The second one can't be started for the same dealers",
+          others: 'Your staff has to notice',
+        },
+        {
+          feature: 'What suppliers owe you',
+          takkada: 'Earned, received and pending for each deal',
+          others: 'Your staff keeps an Excel sheet',
+        },
+        {
+          feature: 'Cost of a scheme',
+          takkada: 'Scheme cost report, by scheme and customer',
+          others: 'Your staff adds it up from the bills',
         },
       ],
-      disclaimer:
-        'Comparison describes a desktop-only Tally setup without a mobile companion. Your own workflow may differ.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Schemes is an add-on to any plan with invoice creation from the phone, which starts here. The add-on is priced on the demo call.',
+        'Schemes is an add-on to Growth or Pro. We share its price on the demo call. The price below is for the Growth plan alone.',
     },
     faqs: [
       {
         q: 'How does the free item reach Tally?',
-        a: 'As its own line on the sales voucher, with the free quantity and a rate of zero, so stock moves out in Tally the way it left the godown. The line description names the scheme, Free under Buy 10 get 1, so anyone reading the voucher later knows why it is there.',
+        a:
+          'It goes as a separate line on the sales voucher, with the free quantity and a rate of zero, so your stock in Tally goes down correctly. If Tally refuses it, the voucher type may not allow zero value entries. Tally Sync tells you which setting to change.',
       },
       {
-        q: 'Can a salesman give a scheme to a party who does not qualify?',
-        a: 'No. The scheme is worked out on the server from the party, the date and the lines; the phone only shows the answer. He can remove a scheme from an invoice, and he cannot add one. The save is checked again against the running schemes before the voucher is written.',
+        q: 'What if an item is already in another scheme?',
+        a:
+          "Takkada names the running scheme and won't start the new one for the same item and dealers. You can still save it as a draft and start it after the first one ends. An item scheme and a bill value discount can both apply on one bill.",
       },
       {
-        q: 'What if two schemes apply to the same item?',
-        a: 'The line shows both by name, for example Scheme: Diwali + Festival. For a buy X get Y free scheme, the value of one free item is set when the scheme is written, and it is used only to compare schemes when more than one could apply to the same line.',
+        q: 'What happens to the scheme when an order is billed?',
+        a:
+          "The bill or challan made from the order keeps the scheme the order had. If you bill only part of the order, the free goods come with the bill that completes it. Quotations and credit notes don't take schemes.",
       },
       {
-        q: 'Do schemes apply on sales orders and credit notes?',
-        a: 'Only on sales invoices. Orders and credit notes take no scheme pass, so a free quantity is never promised on an order that may be billed after the scheme ends, and a return never earns a free item or a slab discount of its own.',
+        q: "Can a salesman give a scheme to a dealer who doesn't qualify?",
+        a:
+          "No. Takkada checks the dealer, date, item and quantity, and adds the scheme only if they match. A salesman can remove a scheme from a bill but can't add one.",
       },
       {
-        q: 'What happens to old bills when a scheme is archived?',
-        a: 'Nothing. Archiving stops the scheme applying to new bills and takes it off the list. Bills already made keep their free lines and discounts, and the Scheme cost report still shows them for the period they were billed in.',
+        q: 'How do I see what a scheme cost me?',
+        a:
+          'Open the Scheme cost report and pick the dates. It lists each scheme and customer with the number of invoices, the free quantity and the discount given. You can export it to Excel or PDF.',
+      },
+      {
+        q: 'Can I stop a scheme before its end date?',
+        a:
+          "Yes. Switch it off in the Schemes list, or archive it if you don't need it any more. Bills already made are not changed, and they still show in the Scheme cost report.",
+      },
+      {
+        q: 'Does a supplier deal make an entry in Tally?',
+        a:
+          "No. It only tracks what you should get. You book the supplier's credit note in Tally as a debit note, then tag it to the deal. If you track by target, the supplier owes nothing until the first target is reached, and the top target reached pays on everything bought.",
+      },
+      {
+        q: 'Can I tell my dealers about a scheme on WhatsApp?',
+        a:
+          'Yes, with a WhatsApp broadcast to the dealers who agreed. Pick a scheme running today, and each dealer gets it with an Order Now button. Dealers who are not in the scheme are left out. It needs Own WhatsApp number, the customer order link and Personal party links, which are add-ons.',
       },
     ],
-    relatedPosts: [],
+    relatedPosts: [
+      {
+        slug: 'ladder-discount-fmcg-company-schemes',
+        title: 'Ladder Discount for FMCG Distributors Passing Company Schemes',
+      },
+      {
+        slug: 'scheme-credit-note-gst-distributors',
+        title:
+          'Scheme Credit Note GST Treatment: When a Payout Reduces Tax and When It Only Moves Money',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'whatsapp-broadcast-tally',
+        label: 'WhatsApp broadcasts',
+      },
+      {
+        slug: 'fmcg-module-tally',
+        label: 'FMCG module',
+      },
+      {
+        slug: 'ladder-discount-tally',
+        label: 'Ladder discount',
+      },
+      {
+        slug: 'order-booking-app-tally',
+        label: 'Customer order link',
+      },
+    ],
     priority: 0.8,
   },
 
@@ -151,78 +216,79 @@ export const SCHEMES_DISCOUNT = [
     answerPoints: [
       'Manage FMCG products and stock',
       'Handle retailer orders and sales',
-      'Apply product schemes and discounts',
-      'Simplify day-to-day FMCG billing',
+      'Set MRP and retail margin for each item',
+      'Stop discounts above the maximum you set',
     ],
     // 58 words.
     answer:
-      "MRP-based billing for Tally is what Takkada's FMCG module does: each stock item carries its printed MRP, the retailer's margin, two sequential trade discounts and an item-wise salesman commission. When a salesman bills, the rate comes down from MRP through the margin and both discounts. Any extra discount he types is checked against that line's break-even before saving.",
+      "MRP-based billing for Tally is what Takkada's FMCG module does: each item carries its printed MRP, the retailer's margin, a maximum for two trade discounts and the salesman's commission. When a salesman bills, the margin comes off the MRP on its own. The two discounts are typed on the line, and anything above your maximum is refused.",
     waContext: 'feature-fmcg-module-tally',
     waMessage:
-      'Hi, I distribute FMCG and my rates come from MRP, margin and trade discounts. Can you show me how the FMCG module prices a bill and stops a salesman going below break-even?',
+      'Hi, I distribute FMCG and my rates come from MRP, margin and trade discounts. Can you show me how the FMCG module prices a bill and stops a salesman giving more discount than I allow?',
     seo: {
       title: 'MRP-Based Billing for Tally Distributors | Takkada',
       description:
-        "FMCG billing from the phone: MRP, retailer margin, D1 and D2 set once per item, the rate computed per line, and every extra discount checked against break-even.",
+        "MRP-based billing for Tally: set MRP, retail margin and a maximum for two discounts per item. The margin comes off on its own and the rate stays locked.",
     },
     llms: {
       section: 'Features',
       title: 'FMCG module: MRP-based billing on Tally',
       summary:
-        "MRP-driven billing for FMCG distributors on Tally. Each stock item carries printed MRP, retailer margin (a divisor), two sequential trade discounts (D1, D2) and an item-wise salesman commission. The rate is computed per line; any extra customer discount is checked against the line's break-even; Tally receives list rate and one discount percentage.",
+        "MRP-driven billing for FMCG distributors on Tally. Each stock item carries printed MRP, retailer margin (a divisor), a maximum for two trade discounts (D1, D2) and an item-wise salesman commission. The margin comes off the MRP by itself when the item is added, and the rate is then locked for everyone. D1 and D2 are typed on the line and refused above the maximum. Works on the phone and in computer billing. Tally receives the rate and one discount percentage.",
     },
     footerLabel: 'FMCG module',
     hero: { screen: 'fmcg-margin-sheet' },
     author: 'founder',
     datePublished: '2026-09-25',
-    updated: '2026-09-25',
-    walkthroughHeading: 'One line on one bill, from the box to the book',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How MRP-based billing works',
     walkthrough: [
       {
         icon: 'LayoutGrid',
-        title: 'Set five numbers per item, once',
+        title: 'Set the MRP, margin and maximums',
         body:
-          "Printed MRP, retail margin, D1, D2 and the salesman's commission on that item. Set them by stock group in one screen, or on the item itself. The margin is the one the owner controls; the rest can be delegated.",
-        screen: 'fmcg-config-bikaji',
+          "Set the printed MRP, retail margin, the maximum for D1 and D2, and the salesman's commission. Open Billing Module in Settings and go group by group, or set them on the item's own page. Only the owner's login can change them.",
+        screen: 'fmcg-config-group',
       },
       {
         icon: 'Activity',
-        title: 'The rate comes down on its own',
+        title: 'The margin comes off the MRP',
         body:
-          "MRP divided by the margin gives the retailer's base rate. D1 and D2 come off after that, one after the other. The salesman adds the item and sees the billed rate without touching a calculator.",
-        screen: 'fmcg-config-chocolates',
+          'Add the item to a bill and the margin comes off by itself. With an MRP of 10 and a 20% margin, the retailer pays 8.33. The bill shows the MRP as the rate and 16.7% as the discount. The rate is then locked for everyone, you included.',
+        screen: 'fmcg-margin-on-bill',
       },
       {
         icon: 'ShieldCheck',
-        title: 'Extra discount is checked against break-even',
+        title: 'Extra discount stops at your maximum',
         body:
-          'If the salesman offers something on top, the Item Discount sheet shows the maximum for that item and how much headroom is left. A line pushed past break-even is flagged before the bill is saved.',
-        screen: 'fmcg-margin-sheet',
+          'To give more, the salesman opens Item Discount and types Discount 1 or Discount 2. The maximum for each shows above the boxes. If yours is 5%, a higher figure shows Cannot exceed 5% and is not accepted.',
+        screen: 'fmcg-discount-over-maximum',
       },
     ],
     comparison: {
-      heading: 'MRP-based billing on the phone, against Tally alone',
-      othersLabel: 'Tally on the office desktop',
+      heading: 'MRP-based billing with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
           feature: 'Rate from MRP and margin',
-          takkada: "Computed per line from the item's MRP, margin, D1 and D2.",
-          others: 'A price list typed into a price level, redone when MRP changes.',
+          takkada: 'The margin comes off the MRP when you add the item.',
+          others: 'Rates typed into a price level, and typed again when the MRP changes.',
         },
         {
-          feature: "A floor on the salesman's discount",
-          takkada: 'Max % shown on the sheet; a line past break-even is flagged before save.',
-          others: 'Found in the evening, when the bill is already with the retailer.',
+          feature: 'A maximum on the discount',
+          takkada: 'Maximum shown on the sheet. A higher figure is refused.',
+          others: 'No maximum on the discount box.',
         },
         {
           feature: 'Who may change the margin',
-          takkada: 'Owner or admin only. Others see the field and its limit, disabled.',
-          others: 'Whoever has the Tally machine open.',
+          takkada: 'Only the business admin.',
+          others: 'Anyone allowed to change price levels.',
         },
         {
-          feature: 'Salesman commission on the line',
-          takkada: 'Item-wise %, on the ex-GST value after discount, into Team Sales.',
-          others: 'A month-end spreadsheet.',
+          feature: 'Salesman commission on each item',
+          takkada: 'Percent for each item, shown in Team Sales.',
+          others: 'Worked out in a separate sheet.',
         },
       ],
       disclaimer:
@@ -240,11 +306,19 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         q: 'What are D1 and D2?',
-        a: 'Two trade discount stages applied one after the other, after the margin. Most FMCG structures have a scheme discount and a distributor discount; D1 and D2 hold those. Either can be left blank, and a blank stage is simply skipped when the rate is worked out.',
+        a: 'They are two extra discounts, taken one after the other after the margin. You set the maximum for each on the item. They do not come off by themselves. The person making the bill types them in Item Discount, and an empty box means 0%.',
+      },
+      {
+        q: 'Can anyone change the rate on a bill?',
+        a: 'No, not once the retail margin is on the line. The rate is locked for everyone, the owner too, on invoices, orders and quotations. Only the two discounts can change the price, up to the maximum you set. To change the rate itself, change the MRP or margin on the item.',
+      },
+      {
+        q: 'Does it work on computer billing?',
+        a: 'Yes. The computer form takes off the same margin, locks the rate and checks the same two maximums as the phone. You need the Desktop Entry add-on, and it opens in a browser without the web login in Pro. We share the add-on price on the demo call.',
       },
       {
         q: 'What does the salesman see when he tries to give more?',
-        a: 'The Item Discount sheet shows the maximum for the item as a hint and the headroom that remains after what he has typed. If his figure crosses break-even the line is marked, so the owner can see it on review before it posts to Tally.',
+        a: 'The Item Discount sheet shows the maximum you set for each of the two discounts. If yours is 5% and he types more, the app says Cannot exceed 5% and does not accept it.',
       },
       {
         q: 'Does the MRP go into Tally?',
@@ -261,16 +335,16 @@ export const SCHEMES_DISCOUNT = [
     overline: 'AUTOPARTS BILLING',
     headline: 'Make automobile spare parts billing faster and easier',
     subheadline:
-      'Manage spare part details and create bills efficiently with a dedicated auto parts billing workflow. Find the right parts and handle customer transactions with greater ease.',
+      'Set a markup on your last purchase cost and Takkada works out the selling price. Choose the price level on each bill, and find parts by name or part number.',
     answerPoints: [
-      'Manage automobile spare part details',
-      'Search and select parts while billing',
-      'Create customer invoices quickly',
+      'Set a markup by company, group or part',
+      'Find a part by name or part number',
+      'Choose the price level on each bill',
       'Keep billing records updated in Tally',
     ],
     // 59 words.
     answer:
-      "Cost-plus pricing for Tally in Takkada's AutoParts billing reads each part's latest purchase cost from Tally, ex-GST and per base unit, and applies a markup set at the company, the stock group or the item, whichever is most specific. Two markups give two selling prices, one per price level, and the party's level decides which one the bill takes.",
+      "Cost-plus pricing for Tally in Takkada's AutoParts billing reads each part's latest purchase cost from Tally, ex-GST and per base unit, and applies a markup set at the company, the stock group or the item, whichever is most specific. Two markups give two selling prices, and you can choose the price level on each bill.",
     waContext: 'feature-autoparts-billing-tally',
     waMessage:
       'Hi, I sell auto parts and my selling price is cost plus a markup that differs by brand. Can you show me how AutoParts billing in Takkada handles price changes when a new consignment lands?',
@@ -283,60 +357,61 @@ export const SCHEMES_DISCOUNT = [
       section: 'Features',
       title: 'AutoParts billing: cost-plus pricing on Tally',
       summary:
-        "Cost-plus pricing for parts distributors on Tally. The latest purchase cost is read from Tally per base unit, ex-GST; a markup set at company, stock group or item level gives the selling price; a second markup gives a second price level. A Price Changes screen lists parts whose cost moved. Cost and markup are withheld from members without full access.",
+        "Cost-plus pricing for parts distributors on Tally. The latest purchase cost is read from Tally per base unit, ex-GST; a markup set at company, stock group or item level gives the selling price; a second markup gives a second price level, chosen on each bill, order or quotation. A Price Changes screen lists parts whose cost moved. Cost and markup are shown only to full-access members and to staff who may see purchase bills or purchase orders.",
     },
     footerLabel: 'AutoParts billing',
     hero: { screen: 'auto-inventory' },
     author: 'founder',
     datePublished: '2026-09-25',
-    updated: '2026-09-25',
-    walkthroughHeading: 'A consignment lands, the prices move, the bills follow',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How AutoParts billing works',
     walkthrough: [
       {
         icon: 'LayoutGrid',
-        title: 'Set the markup where it belongs',
+        title: 'Set your markup',
         body:
-          'One company default. A different figure on a stock group where the brand demands it. An override on the odd item. The most specific one wins, and an item can be excluded so the ordinary rate applies.',
+          'In AutoParts billing, set a company default markup. You can then set a different one for a stock group or for a single item. Takkada uses the item\'s markup first, then the group\'s, then the default. If you exclude an item, it is billed at its normal price.',
         screen: 'auto-markup-setup',
       },
       {
         icon: 'Activity',
-        title: 'Cost is read from the purchase, not typed',
+        title: 'Check what changed after a purchase',
         body:
-          'The latest purchase voucher in Tally gives the per-unit cost, ex-GST. When a new consignment books at a new cost, the selling price recalculates and the Price Changes screen lists every part that moved and by how much.',
+          'Takkada reads the cost per unit, without GST, from the latest purchase bill in Tally. When the cost changes, the selling price changes too. Tap Price changes to see the old and new cost of each part for the last 90 days. Changes over 10% are marked.',
         screen: 'auto-price-changes',
       },
       {
         icon: 'Lock',
-        title: 'Two levels, one per kind of customer',
+        title: 'Choose the price level on the bill',
         body:
-          'A second markup gives a second selling price. Name the levels what you call them, assign each party to one, and the bill picks the right price without the salesman choosing. Cost and markup stay hidden from anyone without full access.',
-        screen: 'auto-group-items',
+          'A second markup gives a second selling price. The bill opens on the party\'s own level. To change it for this bill, open Filters while adding items and pick another AutoParts price level. All the parts take the new price, except rates you typed yourself. The party\'s own level stays the same.',
+        screen: 'auto-bill-price-level',
       },
     ],
     comparison: {
-      heading: 'Cost-plus on the phone, against the counter book',
-      othersLabel: 'Tally on the office desktop',
+      heading: 'Cost-plus pricing with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Selling price when cost changes',
-          takkada: 'Recalculated from the new purchase; the change is listed part by part.',
-          others: 'A price list edited by hand, usually a few consignments late.',
+          feature: 'Selling price when the cost changes',
+          takkada: 'Worked out again from the new purchase, and listed part by part.',
+          others: 'You change the price list yourself.',
         },
         {
-          feature: 'Different margins for different brands',
-          takkada: 'Markup per stock group, with item overrides where needed.',
-          others: "In the owner's head, or a separate price level per brand.",
+          feature: 'Different markups for different brands',
+          takkada: 'One markup for each stock group, and another for an item if needed.',
+          others: 'You type the rates into the price list for each group.',
         },
         {
-          feature: 'Keeping cost away from the counter',
-          takkada: 'Cost and markup withheld for anyone who is not full access.',
-          others: 'Anyone at the Tally machine can open the purchase register.',
+          feature: 'Hiding cost from staff',
+          takkada: 'Cost and markup shown only to full-access members and staff you allow to see purchases.',
+          others: "Set in Tally's user security.",
         },
         {
-          feature: 'Why a bill was priced the way it was',
-          takkada: 'Cost, markup and purchase date kept on the line, for the life of the invoice.',
-          others: 'Reconstructed from memory when the customer asks.',
+          feature: 'How a bill was priced',
+          takkada: 'Cost, markup and purchase date are kept on the line.',
+          others: 'The bill has the rate and discount.',
         },
       ],
       disclaimer:
@@ -348,6 +423,14 @@ export const SCHEMES_DISCOUNT = [
         'AutoParts billing is an add-on to any plan with invoice creation from the phone, which starts here. The add-on is priced on the demo call.',
     },
     faqs: [
+      {
+        q: 'Can I change the price level on one bill?',
+        a: 'Yes, on a bill, order or quotation. Open Filters while adding items and pick the other AutoParts price level. If you choose a level on an order, the challan and bill made from it keep that level. The computer form has the same box, with the Desktop Entry add-on.',
+      },
+      {
+        q: 'Can I search by part number?',
+        a: 'Yes. Type the part number, the name or the alias from Tally in the item search. The part number and alias also show in grey under each item, so you can tell two parts with similar names apart before you add one.',
+      },
       {
         q: 'Which purchase sets the cost?',
         a: "The most recent purchase voucher for that part in Tally, per base unit, ex-GST. If you buy the same part from several suppliers, a preferred supplier can be set so the cost follows that supplier's bills rather than whichever arrived last.",
@@ -362,7 +445,7 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         q: 'What does the salesman see?',
-        a: "The selling price for the party's level, the unit and the GST basis. Cost and markup are withheld unless the member has full access; the app does not derive one from the other on the phone, so a screenshot of the cart gives nothing away.",
+        a: 'The selling price for the price level on the bill, the unit and whether GST is included. Cost and markup show only to members with full access and to staff who can see purchase bills or purchase orders.',
       },
     ],
     relatedPosts: [],
@@ -373,113 +456,165 @@ export const SCHEMES_DISCOUNT = [
     slug: 'ladder-discount-tally',
     searchPhrase: 'ladder discount in Tally',
     overline: 'LADDER DISCOUNT',
-    headline: 'Apply slab-based discounts automatically while billing.',
+    headline: 'Apply up to three discounts on one bill line.',
     subheadline:
-      'Set different discount levels based on purchase quantity or value. Let the applicable discount be calculated automatically so your customers get the right offer without manual calculations.',
+      'Type discounts like 10 + 5 + 4 on a line and Takkada shows the total, 17.92%. The bill prints each discount, and Tally gets the total.',
     answerPoints: [
-      'Set up multiple discount slabs',
-      'Define discounts based on quantity or value',
-      'Apply eligible discounts during billing',
-      'Reduce manual discount calculations',
+      'Type up to 3 discounts on a line',
+      'See the price after each discount',
+      'Name the second and third discount yourself',
+      'Print each discount and the total percent',
+      'Stop staff from changing the first discount',
     ],
-    // 60 words.
     answer:
-      'A ladder discount in Tally through Takkada is up to three named discount steps on an invoice line, applied one after the other. The app compounds them into a single aggregate percentage, rounded to two decimals, and that aggregate is the discount on the Tally voucher and the figure the taxable value is computed from. The PDF prints every step.',
+      'A ladder discount in Tally through Takkada is up to 3 discounts on one bill line, applied one after the other. With 10%, 5% and 4%, the total comes to 17.92%. Takkada works this out as you type. The bill PDF prints each discount and the total, and Tally gets the total as one discount.',
     waContext: 'feature-ladder-discount-tally',
     waMessage:
-      'Hi, my trade quotes discounts in steps like 10 + 5 + 2 and Tally takes one number. Can you show me how the ladder discount prints the steps and what reaches the voucher?',
+      'Hi, my trade gives discounts like 10 + 5 + 4 on one line. Can you show me how Takkada works out the total and sends it to Tally?',
     seo: {
-      title: 'Ladder Discount in Tally from Mobile | Takkada',
+      title: 'Ladder Discount in Tally: 3 Discounts on a Line | Takkada',
       description:
-        'Up to three discount steps on an invoice line, compounded into one aggregate that Tally takes, with each step and its price printed on the invoice PDF.',
+        'Ladder discount in Tally: type up to 3 discounts on a bill line, like 10 + 5 + 4. Takkada works out the total percent, prints each one and sends it to Tally.',
     },
     llms: {
       section: 'Features',
       title: 'Ladder discount on Tally invoices',
       summary:
-        'Stepped trade discounts for distributors on Tally. Up to three named discount steps per invoice line compound into a single aggregate percentage, rounded half-up to two decimals; the aggregate is what Tally receives and what the taxable value is computed from. The invoice PDF prints each step and the price after it. Works on sales orders too.',
+        "Up to three discounts on one bill line, applied one after the other. 10% + 5% + 4% comes to 17.92%, rounded to two decimals. Works on invoices, sales orders and quotations. The PDF prints each discount and the total percent, and Tally receives the total as one discount. The owner can name the second and third discount, and can lock the rate and first discount for staff. Discounts by quantity or bill value are in Schemes. Add-on. Can't run together with the FMCG module.",
     },
     footerLabel: 'Ladder discount',
-    hero: { screen: 'ladder-cart' },
+    hero: { screen: 'ladder-bill-print' },
     author: 'founder',
     datePublished: '2026-09-25',
-    updated: '2026-09-25',
-    walkthroughHeading: 'Three steps on the line, one number in the book',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How ladder discount works',
     walkthrough: [
       {
         icon: 'ListChecks',
-        title: 'Type the steps as the trade says them',
+        title: 'Type the discounts on the line',
         body:
-          'Scheme 5%, then trade 10%, then cash 2%. Each step is its own field, 0 to 99.99, and a step you do not need stays blank. The line shows 5% + 10% + 2%, total 16.21%, as you type.',
+          "Tap the discount on an item to open Item Discount. Type 10, 5 and 4 in the three boxes. Takkada shows the price after each discount and the total, 17.92%. Leave a box empty if you don't need it.",
         screen: 'ladder-sheet-filled',
       },
       {
         icon: 'CheckCheck',
-        title: 'The aggregate owns the money',
+        title: 'Check the total on the summary',
         body:
-          'The steps compound into one percentage, rounded half-up to two decimals. The taxable value, the GST and the total are all computed from that rounded aggregate, so the app, the database and Tally reach the same paisa.',
+          'The invoice summary shows 10% + 5% + 4% and the total on the line. GST is worked out on the price after the total discount. Tally gets the rate and one discount, 17.92%.',
         screen: 'ladder-summary',
       },
       {
         icon: 'FileCheck2',
-        title: 'The PDF shows the steps, Tally gets one cell',
+        title: 'Name the discounts on your bill',
         body:
-          'The invoice PDF adds a column per step with the price after each, so the retailer can check it against the scheme letter. The voucher in Tally carries the list rate and 16.21 in the discount cell.',
+          'In Settings, open Invoices and tap Discount step names. Type your own names for the second and third discount, such as QD and CD, up to 16 letters. They become the column headings on the bill PDF.',
         screen: 'ladder-step-names',
+      },
+      {
+        icon: 'Lock',
+        title: 'Lock the first discount for staff',
+        body:
+          "Turn on Lock rate and first discount for staff, on the same page. Staff can then change only the second and third discount. Set each item's first discount in First discount by item, and it fills on its own when staff make a bill.",
+        screen: 'ladder-staff-lock',
       },
     ],
     comparison: {
-      heading: 'Stepped discounts on the phone, against Tally alone',
-      othersLabel: 'Tally on the office desktop',
+      heading: 'Three discounts in Tally and in Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Discount quoted in steps',
-          takkada: 'Three fields on the line; the total is worked out and shown.',
-          others: 'One discount column, so someone compounds on a calculator first.',
+          feature: 'Discount boxes on a line',
+          takkada: '3',
+          others: '1',
         },
         {
-          feature: 'Rounding that matches Tally',
-          takkada: 'Aggregate rounded half-up to two decimals in integer paise, as Tally does.',
-          others: 'Correct in Tally; the spreadsheet beside it is often a paisa off.',
+          feature: 'Working out 10 + 5 + 4',
+          takkada: 'Shown as you type',
+          others: 'Done on a calculator first',
         },
         {
-          feature: 'The retailer checking the bill',
-          takkada: 'Each step and the price after it printed on the PDF.',
-          others: 'A single percentage he has to trust or recompute.',
+          feature: 'What the customer sees',
+          takkada: 'Each discount and the total percent',
+          others: 'One percent',
         },
         {
-          feature: 'Reports and reconciliation',
-          takkada: 'Read the aggregate, the same figure Tally holds.',
-          others: 'Fine, once the compounded figure was typed correctly.',
+          feature: 'Staff changing the first discount',
+          takkada: 'Locked if you turn on the switch',
+          others: 'Staff can type any percent',
         },
       ],
-      disclaimer:
-        'Comparison describes a desktop-only Tally setup without a mobile companion. Your own workflow may differ.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada, a TDL or any other add-on.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Ladder discount is an add-on to any plan with invoice creation from the phone, which starts here. The add-on is priced on the demo call.',
+        'Ladder discount is an add-on to Growth or Pro. We share the price on the demo call. The price below is for the Growth plan alone.',
     },
     faqs: [
       {
-        q: 'How many steps can a line have?',
-        a: 'Up to three, each between 0 and 99.99%. Most trades use two. A blank step is skipped, and a line with no steps is an ordinary single-discount line, so the ladder costs nothing on items that do not need it.',
+        q: 'Can I set discounts by quantity or bill value?',
+        a:
+          'Use Schemes for that. There you set quantity slabs or a discount on the bill value, with dates and the customers who get it. Ladder discount is for discounts you type on the line, one after the other.',
       },
       {
-        q: 'Does Tally see three discounts?',
-        a: "No. Tally's discount cell holds one two-decimal figure, and that is exactly what it receives. Sending three would need a customised Tally, and the aggregate reproduces the taxable value to the paisa without one.",
+        q: 'How is the total worked out?',
+        a:
+          'Each discount is taken from the price left after the one before it. At a rate of 100, 10% leaves 90, 5% leaves 85.50 and 4% leaves 82.08. So the total is 17.92%. Takkada rounds the total to two decimals.',
       },
       {
-        q: 'What if my Excel gives a different total?',
-        a: "On a half boundary, Excel's floating point often rounds down where Tally rounds up. 10% + 5% + 3% is the common case: Excel says 17.06, Tally and the app say 17.07. The app is built to agree with Tally, since that is where the voucher lives.",
+        q: 'Does Tally show three discounts?',
+        a:
+          "No. The Tally voucher shows the rate and the total discount, such as 17.92%. You don't need a TDL in Tally for this. The three discounts stay on the bill in Takkada and on the PDF you give your customer.",
       },
       {
-        q: "Can the ladder be combined with the FMCG module's D1 and D2?",
-        a: 'They solve different problems. The FMCG module sets the rate from MRP and margin per item; the ladder describes the discount on a line in steps. Which one a business uses depends on how its trade quotes prices, and the demo is the place to settle that for your setup.',
+        q: 'Where can I use it?',
+        a:
+          'You can use it on invoices, sales orders and quotations. If you make a bill from an order, the discounts come along. Purchase bills and credit notes take one discount on each line.',
+      },
+      {
+        q: 'Can I use it with the FMCG module?',
+        a:
+          "No. A company can have ladder discount or the FMCG module, and the two can't run together. Take the FMCG module if your rate starts from MRP and the retailer's margin. Ladder discount is for you if you give two or three discounts on your own rate.",
+      },
+      {
+        q: 'Can staff still give extra discount after I lock it?',
+        a:
+          "Yes, in the second and third boxes. The rate and the first discount are fixed for them. If you have not set a first discount for an item, staff see 0%. The lock does not apply to the owner's login.",
       },
     ],
-    relatedPosts: [],
+    relatedPosts: [
+      {
+        slug: 'what-is-ladder-discount',
+        title: 'What Is Ladder Discount? Meaning, Formula and Worked Example',
+      },
+      {
+        slug: 'ladder-discount-in-tally-invoices',
+        title: '10% + 5% + 2%, Shown and Totalled Right: Ladder Discount in Tally Invoices',
+      },
+      {
+        slug: 'how-to-set-up-named-ladder-discounts',
+        title: 'How to Set Up Named Ladder Discounts on an Invoice',
+      },
+      {
+        slug: 'compound-discount-calculator-vs-invoice',
+        title: 'Calculating Compound Discount on a Calculator vs on the Invoice',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'schemes-tally',
+        label: 'Schemes',
+      },
+      {
+        slug: 'fmcg-module-tally',
+        label: 'FMCG module',
+      },
+      {
+        slug: 'autoparts-billing-tally',
+        label: 'AutoParts billing',
+      },
+    ],
     priority: 0.8,
   },
 ];

@@ -147,7 +147,7 @@ export const STOPS = [
     label: 'Send',
     when: "1:31 PM · On the retailer's phone",
     headline: 'The invoice reaches the customer on WhatsApp without anyone pressing send.',
-    body: 'The PDF, the amount and a pay link go out in one message, on their own, from Takkada\'s number or from your own WhatsApp number (paid add-on).',
+    body: 'The PDF, the amount and a pay link go out in one message, on their own, from your own WhatsApp number (paid add-on).',
     screens: [],
     message: {
       from: 'Shreeji Distributors',
@@ -162,8 +162,8 @@ export const STOPS = [
     sheet: null,
     // The homepage shows the retailer's WhatsApp message here, not a phone.
     // The features hub has no room for that bubble at thumbnail size, so its
-    // Send section shows the invoice summary with the WhatsApp switch on.
-    hubScreen: 'invoice-summary-send',
+    // Send section shows the WhatsApp settings with automatic invoices on.
+    hubScreen: 'whatsapp-auto-send-invoice',
     stamp: { text: 'WHATSAPP ✓✓', tone: 'green' },
     status: 'DELIVERED ON WHATSAPP',
     features: [
@@ -177,13 +177,13 @@ export const STOPS = [
     label: 'Remind',
     when: 'Day 28 · 10:00 AM',
     headline: "The reminder goes out. You don't make the call.",
-    body: 'Overdue parties get a WhatsApp reminder with the amount and a pay link, on the schedule you set, from Takkada\'s number or from your own (paid add-on).',
+    body: 'Overdue parties get a WhatsApp reminder with the amount and a pay link, on the schedule you set, from your own WhatsApp number (paid add-on).',
     screens: ['reminders', 'reminder-schedule'],
     sheet: null,
     stamp: { text: 'REMINDED', tone: 'ink' },
     status: 'REMINDED ON DAY 28',
     features: [
-      { label: 'Automatic reminders', slug: 'send-payment-reminders-automatically' },
+      { label: 'Payment reminders', slug: 'payment-reminder-tally' },
       { label: 'Reminder schedule', slug: 'scheduled-payment-reminders-tally' },
       { label: 'UPI collection, zero MDR', slug: 'nil-mdr-upi-collection-on-tally-invoices' },
     ],
@@ -193,8 +193,8 @@ export const STOPS = [
     label: 'Recover',
     when: 'Day 30 · 11:00 AM',
     headline: 'No reply to the reminder, so Takkada makes the call.',
-    body: "An AI call in the party's own language asks for the payment and saves what they said against the party. AI calling is charged on connected minutes. With the Recovery dashboard on, your team's own follow-ups sit in the same log, and the recovery board shows who recovered what.",
-    screens: ['followup-log', 'recovery-team'],
+    body: "An AI call in the language you set asks for the payment and saves what they said against the party. AI calling is charged on connected minutes. With the Recovery dashboard on, your team's own follow-ups sit in the same log, and the recovery board shows who recovered what.",
+    screens: ['recovery-team', 'followup-log'],
     sheet: null,
     stamp: { text: 'PAID', tone: 'red', size: 'lg' },
     status: 'PROMISED ON THE CALL · PAID BY UPI',
@@ -210,7 +210,7 @@ export const STOPS = [
     when: 'Day 31 · 9:00 PM',
     headline: 'The receipt is already in Tally. The 9 PM reconciliation is gone.',
     body: "The payment settles against the right invoice and shows in tonight's reports. Export the day's salesman sheet and share it as it is.",
-    screens: ['settlements'],
+    screens: ['receipt-against-bills'],
     sheet: 'sheet-salesman',
     stamp: { text: 'IN TALLY ✓', tone: 'green' },
     status: 'RECEIPT POSTED IN TALLY · NOTHING RE-TYPED',

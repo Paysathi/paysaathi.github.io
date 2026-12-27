@@ -72,7 +72,7 @@ The before-due and on-due messages are why custom still has a spine. A cadence t
 
 Company-wide still applies. Custom is one N for the firm. If a single chemist needs a different rhythm, that is the follow-up log and the owner, not a second N.
 
-To [send payment reminders automatically](/send-payment-reminders-automatically) is this cadence running off Tally due dates. A [Payment reminder from Tally](/payment-reminder-tally) still starts from the invoice. Frequency is only how often that reminder is allowed to leave.
+To [send payment reminders automatically](/payment-reminder-tally) is this cadence running off Tally due dates. A [Payment reminder from Tally](/payment-reminder-tally) still starts from the invoice. Frequency is only how often that reminder is allowed to leave.
 
 ## UPI links once collection is active
 

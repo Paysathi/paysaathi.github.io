@@ -135,4 +135,4 @@ A: Yes, if both are connected to the same Tally voucher. Good companion apps loc
 - E-Way Bill on Phone: Clear ₹50,000+ Shipments Without the Office
 - Tally Mobile App India: Five Ways Distributors Bridge the Desk-to-Field Gap
 
-Takkada helps Indian distributors using Tally stay GST compliant from mobile, generate e-invoices and e-way bills in the field, and keep every voucher clean for month-end filing. Book a free demo.
+Takkada helps Indian distributors using Tally stay GST compliant from mobile, generate e-invoices and e-way bills in the field, and keep every voucher clean for month-end filing. Book a free demo. The [month's GST pack for your CA](/gst-workbench-tally/) has a page of its own.

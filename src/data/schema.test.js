@@ -130,7 +130,7 @@ describe('pricing data (Customer Price List, 24 November 2026)', () => {
       expect(row, `no matrix row for ${capability}`).toBeDefined();
       expect(row.from).toBe(proIndex);
     }
-    for (const capability of [/Reports\+/, /Role-based access/, /E-Invoice/, /Import supplier bills/, /Bank statement import/]) {
+    for (const capability of [/20\+ business reports \(MIS reports are an add-on\)/, /Role-based access/, /E-Invoice/, /Import supplier bills/, /Bank statement import/]) {
       const row = allRows.find((r) => capability.test(r.label));
       expect(row, `no matrix row for ${capability}`).toBeDefined();
       expect(row.from).toBe(growthIndex);

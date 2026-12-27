@@ -144,4 +144,4 @@ A: Tally has a credit limit field at the ledger master level and can warn when a
 - Aging Report in Tally: How Distributors Read It and Act On It
 - The Working Capital Problem for Indian Wholesalers in 2027
 
-Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).
+Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada). The page on [credit limits and follow-ups](/credit-control-tally/) shows how a bill is refused at the limit.

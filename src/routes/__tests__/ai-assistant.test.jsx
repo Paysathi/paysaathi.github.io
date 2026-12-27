@@ -8,7 +8,7 @@ vi.mock('vite-react-ssg', () => ({
 }));
 
 import { PhoneModalProvider } from '../../context/PhoneModalContext';
-import AiAssistant, { MCP_SERVER_URL } from '../AiAssistant';
+import AiAssistant from '../AiAssistant';
 import LegalPrivacy from '../LegalPrivacy';
 import { routeMetadata } from '../../data/siteMetadata';
 
@@ -20,13 +20,15 @@ const renderIn = (el) => render(
     </MemoryRouter>
   ).container;
 
-// Claude's and ChatGPT's app directories link to /ai-assistant as the connector's docs, and
+// Claude's app directory links to /ai-assistant for the connector's docs, and
 // Anthropic rejects a connector whose privacy policy does not cover it. Both pages must stay.
 describe('AI assistant docs page', () => {
-  it('is in the sitemap and shows the live server URL', () => {
+  it('is in the sitemap, says how to get the setup steps and shows no web address', () => {
     expect(routeMetadata.some((r) => r.path === '/ai-assistant')).toBe(true);
-    expect(MCP_SERVER_URL).toBe('https://mcp.takkada.com/functions/v1/mcp-server');
-    expect(renderIn(<AiAssistant />).textContent).toContain(MCP_SERVER_URL);
+    // The article only: the structured data beside it holds the page's own address.
+    const text = renderIn(<AiAssistant />).querySelector('article').textContent;
+    expect(text).toContain('Ask us for the setup steps');
+    expect(text).not.toContain('://');
     expect(document.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(
       'https://takkada.com/ai-assistant/'
     );

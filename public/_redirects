@@ -19,3 +19,11 @@
 /blog/livekeeping-alternative-for-distributors/   /livekeeping-alternative/   301
 /customized-erp                                  /customised-erp/            301
 /customized-erp/                                 /customised-erp/            301
+#
+# 2026-12-27. Three pages that repeated a neighbour were folded into it.
+/mobile-tally                                    /tally-on-mobile/           301
+/mobile-tally/                                   /tally-on-mobile/           301
+/send-payment-reminders-automatically            /payment-reminder-tally/    301
+/send-payment-reminders-automatically/           /payment-reminder-tally/    301
+/stock-count-app                                 /physical-stock-verification-tally/   301
+/stock-count-app/                                /physical-stock-verification-tally/   301
