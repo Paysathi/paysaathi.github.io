@@ -209,7 +209,10 @@ function Home({ seo = HOME_SEO }) {
             })}
           </div>
           <div className="hv3-features-more reveal">
-            <p>{homeFeatures.more.text}</p>
+            <p>
+              {homeFeatures.more.text} <em>{homeFeatures.more.highlight}</em>
+            </p>
+            <WhatsAppCTA context="home-team" />
             <Link to={homeFeatures.more.href} className="hv3-features-more-link">
               <LayoutGrid size={17} aria-hidden="true" />
               {homeFeatures.more.linkLabel}

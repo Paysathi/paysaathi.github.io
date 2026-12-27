@@ -205,6 +205,11 @@ export default function FeaturesCatalog() {
           <span>Mobile-First</span>
           <span>E-Invoicing & E-way Bill</span>
         </div>
+
+        <p className="tk-custom">
+          Are you a Distributor or Manufacturer looking to automate your workflow?{' '}
+          <Link to="/customised-erp">Explore Takkada's customised solution</Link>
+        </p>
       </div>
     </section>
   );
