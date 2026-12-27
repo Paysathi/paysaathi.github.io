@@ -300,14 +300,14 @@ export const ROUND_THREE = [
         icon: 'Route',
         title: 'The driver opens the trip',
         body:
-          'The driver logs in and sees My trips. A trip shows after you pick the driver on the van and bill the van. Each shop has its items and bill, with Call and Navigate. Shops with a saved location come nearest first.',
+          'The driver logs in and sees My trips. A trip shows after you pick the driver on the van and bill the van. Each shop has its items, this bill, old dues and Navigate, and Call if you saved its phone number. Shops with a saved location come nearest first.',
         screen: 'pod-trip-navigate',
       },
       {
         icon: 'Camera',
         title: 'Take the delivery photo',
         body:
-          "Tap Take photo at the shop. Only the live camera works, and the time and location are saved. Enter returned quantity with a reason, such as Damaged or Wrong item, then tap Mark delivered. If the shop is closed, tap Couldn't deliver.",
+          "Tap Take photo at the shop. Only the live camera works. Enter returned quantity with a reason, such as Damaged or Wrong item, then tap Mark delivered. If the shop is closed, tap Couldn't deliver. The photo, time, place and returned items show on the bill under Delivery proof.",
         screen: 'pod-photo-proof',
       },
       {

@@ -177,7 +177,7 @@ export const REPORTS_PAGES = [
         title: 'One tap to group',
         body:
           'All items, or group by Item, Group, Customer or Month; Category, Area, Voucher Type and Cost Centre appear when your Tally uses them. Grouped rows show quantity in each unit, such as 120 Box and 40 Pcs, never one added-up figure.',
-        screen: 'sales-by-item-grouped',
+        screen: 'sales-by-item-by-customer',
       },
       {
         icon: 'ListChecks',
@@ -491,7 +491,7 @@ export const REPORTS_PAGES = [
         title: 'Cost and margin on each line, for the people you allow',
         body:
           "Cost, Margin and Margin % on each line of a saved sales invoice. Margin % on the invoice is on selling price, so a line sold for 100 that cost 80 shows 20%. Cost is the item's cost for that financial year as your Tally values it. The owner turns on Show margin on invoice, and only members allowed to see profit see it.",
-        screen: 'invoice-margin',
+        screen: 'invoice-margin-desktop',
       },
       {
         icon: 'ListChecks',
@@ -650,7 +650,7 @@ export const REPORTS_PAGES = [
         title: 'Four sales questions on one screen',
         body:
           "Slipping items, Vanished customers, Selling below cost and What's carrying me. Each card answers its question in one line before you read a table, for the period you pick.",
-        screen: 'insights-sales',
+        screen: 'insights-sales-lower',
       },
       {
         icon: 'MessageCircle',

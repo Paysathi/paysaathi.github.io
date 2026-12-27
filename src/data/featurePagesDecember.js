@@ -219,14 +219,14 @@ export const DECEMBER_PAGES = [
         title: 'Pick the batch on the bill',
         body:
           'On the item line, open the Batch box and tap Pick. Each batch shows its stock, MRP, Mfg and expiry. Set quantities yourself, or tap Fill oldest first. Filling starts from the nearest expiry and skips expired batches.',
-        screen: 'batch-pick-sheet',
+        screen: 'batch-box-open',
       },
       {
         icon: 'Wallet',
         title: 'Set a price for each batch',
         body:
           'Turn on Price by batch in Settings, Invoices. Then open the item, go to the Godown tab and tap Set price on a batch. If a batch has no saved price, the bill takes its MRP, then the last sold price, then the item rate. Mfg and expiry print on the bill.',
-        screen: 'price-level-staff-switch',
+        screen: 'item-batches',
       },
       {
         icon: 'BarChart3',
@@ -409,7 +409,7 @@ export const DECEMBER_PAGES = [
         title: "Open Today's brief",
         body:
           "Today's brief is made each morning. It lists promises due today, follow-ups due, missed promises and the top overdue customers. Tap Share on WhatsApp to send it to your team.",
-        copyOnly: true,
+        screen: 'todays-brief',
       },
       {
         icon: 'BarChart3',
@@ -767,7 +767,7 @@ export const DECEMBER_PAGES = [
         title: 'Open GST and pick the month',
         body:
           'Tap GST on Home and pick the month. If you have more than one GST number, choose the number first. The page shows Sales, Tax, Credit and Net payable. Credit is as per your books, and your CA confirms it.',
-        screen: 'gst-workbench-month',
+        screen: 'gst-workbench-pick-month',
       },
       {
         icon: 'ListChecks',
@@ -1141,7 +1141,7 @@ export const DECEMBER_PAGES = [
         title: 'Make purchase orders by supplier',
         body:
           'Beside Orders to ship, open PO assist. It looks at your last 90 days of sales, your stock and your open purchase orders. You see how much of each item to buy for the next 30 days. Change either number, tick the items and make one purchase order for each supplier.',
-        copyOnly: true,
+        screen: 'po-assist-basket',
       },
     ],
     comparison: {
@@ -1888,7 +1888,7 @@ export const DECEMBER_PAGES = [
         title: 'Record the cheque',
         body:
           'On Home, open Pending cheques and tap Record cheque. Pick the customer and enter the amount, cheque number, cheque date and the bank to deposit it in. Tap Pick bills to choose the invoices it pays.',
-        screen: 'cheque-record',
+        screen: 'cheque-pick-bills',
       },
       {
         icon: 'CheckCheck',

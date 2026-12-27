@@ -401,7 +401,7 @@ export const PERSONAS = [
         title: 'Set the ageing days to your crop cycle',
         body:
           'In Reports, open Collections and tap Ageing periods. Change the days from 30, 60 and 90 to the ones that fit your season. The Excel and PDF use the same days.',
-        screen: 'receivables-report',
+        screen: 'ageing-periods-editor',
       },
       {
         icon: 'ListChecks',

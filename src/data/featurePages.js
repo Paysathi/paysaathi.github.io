@@ -520,7 +520,7 @@ const FIRST_BATCH = [
         title: 'Remind for some bills only',
         body:
           "Open the customer's bills and tick the ones you want. Tap Send on WhatsApp to send from your business number, or Send from my WhatsApp to use your phone. The reminder is for those bills only.",
-        screen: 'receivables-report',
+        screen: 'party-bills-ticked',
       },
       {
         icon: 'BookOpen',
@@ -692,7 +692,7 @@ const FIRST_BATCH = [
         title: 'Switch on Generate E-Invoice',
         body:
           'On Invoice Summary, switch it on under Send bill and tap Create Invoice. The first time, enter your e-invoice portal username and password and tick Remember. The IRN and signed QR are saved on the bill and print on its PDF.',
-        screen: 'invoice-summary-send',
+        screen: 'e-invoice-login',
       },
       {
         icon: 'Truck',
@@ -842,7 +842,7 @@ const FIRST_BATCH = [
         title: 'Start from the sales bill',
         body:
           'Open a sales bill above 50,000 rupees and tap E-Way Bill. The pincodes come from your business and the customer. If the customer has no address, type the delivery address on the form. It goes on this e-way bill only.',
-        screen: 'eway-bill-form',
+        screen: 'sales-bill-eway-button',
       },
       {
         icon: 'Truck',
@@ -1284,7 +1284,7 @@ const FIRST_BATCH = [
         title: 'Upload the bill',
         body:
           'Tap + and scan the bill with the camera, or choose a photo or a PDF, up to 5 MB. For an Excel or CSV bill, open your purchase bills and tap Import from PDF, photo or Excel.',
-        screen: 'import-picker',
+        screen: 'import-purchase-menu',
       },
       {
         icon: 'FileCheck2',

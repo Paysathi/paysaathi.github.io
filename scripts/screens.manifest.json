@@ -43,9 +43,10 @@
   },
   {
     "slug": "recovery-team",
-    "source": "Recovery dashboard team logging.png",
-    "shows": "Recovery, Team tab",
-    "alt": "Recovery board showing amount recovered per team member"
+    "source": "december-2026/recovery-team.png",
+    "shows": "Team board: recovered 4,93,442, still out, 10 dealers worked, four members with recovered, outstanding and days, and Nobody has chased",
+    "alt": "Team board with money recovered, outstanding and days for each person",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. One team member had no name in the demo, only a made-up phone number; a made-up name was put there. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "settlements",
@@ -90,17 +91,19 @@
   },
   {
     "slug": "sheet-loading",
-    "source": "Picking List.png",
-    "shows": "Printed loading sheet",
-    "alt": "Printed loading sheet with load list by item",
-    "sheet": true
+    "source": "december-2026/sheet-loading.png",
+    "shows": "Loading sheet of van GJ 01 ZZ 4321, 27/12/2026: load list by item with tick boxes, subtotals by group, drops, dispatched",
+    "alt": "Loading sheet for one van: items with tick boxes, group subtotals and drops",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over; cropped to the summary. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "sheet-salesman",
-    "source": "salesman wise summary report names.png",
-    "shows": "Exported Team Sales sheet: each member with sales count, sales, receipts count, collected and commission; the nine rows the demo data printed as \"Member\" carry placeholder names",
-    "alt": "Exported team sales sheet by member",
-    "sheet": true
+    "source": "december-2026/sheet-salesman.png",
+    "shows": "Page 1 of the Team Sales PDF, December 2026: seven members with sales, receipts, collected and commission, and the total",
+    "alt": "Team Sales sheet: each member's sales, receipts, collected and commission, with totals",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over; cropped to the summary. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "field-visits",
@@ -110,9 +113,10 @@
   },
   {
     "slug": "receivables-report",
-    "source": "Bills Recievables Report.png",
-    "shows": "One party's receivables: total, ageing buckets 31-60, 61-90 and 90+, open bills, Share PDF and Send on WhatsApp",
-    "alt": "A party's receivables broken into ageing buckets with its open bills and a Share PDF action"
+    "source": "december-2026/receivables-report.png",
+    "shows": "Mahalaxmi Kirana Mart bills page: Bills to send with All, 90+, 60-90 and 30-60, open bills with days past due, Share PDF, Send on WhatsApp, Send from my WhatsApp",
+    "alt": "One customer's open bills in age groups, with days past due",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "customer-analytics",
@@ -520,48 +524,6 @@
     "alt": "A4 sticker sheet with item name, box quantity, MRP, batch and dates above each barcode",
     "sheet": true,
     "operatorException": "2026-10-25: published at the operator's direction without a demo-company-143 capture record; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "ai-chat-owes",
-    "source": "AI chat owes.png",
-    "shows": "AI assistant chat: 'Who owes me more than 1 lakh and hasn't paid in 30 days?' answered with five demo customers, amounts and oldest-overdue days",
-    "alt": "AI assistant answering who owes more than one lakh and has not paid in 30 days, with five customers, amounts and days overdue",
-    "operatorException": "2026-10-25: built when the operator asked for this page to be made 'on your own'. A drawn chat illustration of the AI assistant, not an app capture; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "ai-chat-brief",
-    "source": "AI chat brief.png",
-    "shows": "AI assistant chat: today's collections brief with promises due, missed promises, follow-ups and yesterday's receipts",
-    "alt": "AI assistant reading out today's collections brief: promises due, promises missed, follow-ups and yesterday's receipts",
-    "operatorException": "2026-10-25: built when the operator asked for this page to be made 'on your own'. A drawn chat illustration of the AI assistant, not an app capture; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "ai-chat-remindall",
-    "source": "AI chat remindall.png",
-    "shows": "AI assistant chat: 'Remind everyone more than 60 days late, with a pay link', preview of 11 demo customers and totals, confirm, 11 reminders sent",
-    "alt": "AI assistant preparing WhatsApp reminders for eleven late customers at once, sent only after confirm",
-    "operatorException": "2026-10-25: built when the operator asked for this page to be made 'on your own'. A drawn chat illustration of the AI assistant, not an app capture; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "ai-chat-statements",
-    "source": "AI chat statements.png",
-    "shows": "AI assistant chat: ledger statements with a Pay Now button for the top 10 demo dealers, preview with amounts, confirm, 10 statements sent",
-    "alt": "AI assistant sending ledger statements with a Pay Now button to the ten biggest balances after one confirm",
-    "operatorException": "2026-10-25: built when the operator asked for this page to be made 'on your own'. A drawn chat illustration of the AI assistant, not an app capture; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "ai-chat-bills",
-    "source": "AI chat bills.png",
-    "shows": "AI assistant chat: four supplier bill files attached, preview of three bills with totals and one skipped as already in Takkada, one item question, confirm all, 3 saved",
-    "alt": "AI assistant reading four supplier bills at once, skipping one already posted, asking one item question, then saving after confirm",
-    "operatorException": "2026-10-25: built when the operator asked for this page to be made 'on your own'. A drawn chat illustration of the AI assistant, not an app capture; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "ai-chat-banks",
-    "source": "AI chat banks.png",
-    "shows": "AI assistant chat: five September bank statements attached (HDFC, SBI, ICICI, Axis, Kotak), rows and matched counts per bank, 8 rows need an answer",
-    "alt": "AI assistant matching five bank statements at once, with rows matched per bank and the few it needs answered",
-    "operatorException": "2026-10-25: built when the operator asked for this page to be made 'on your own'. A drawn chat illustration of the AI assistant, not an app capture; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "stock-control-reorder",
@@ -1075,10 +1037,10 @@
   },
   {
     "slug": "insights-vanished",
-    "source": "reports/insights-vanished.png",
-    "shows": "Vanished customers list: 4 customers bought an item in Aug 2026 and none of it this period; columns Customer, Item; Patel Paints Wall Putty 20 kg, Shree Ganesh Hardware PVC Pipe 1 inch 6 m, Ravi Traders Exterior Emulsion 20 L, Mehta Sanitary Ball Valve 1 inch; row sheet for Patel Paints: Wall Putty 20 kg · ₹ 36,600 last period, nothing this period; Call 98765 43210; Send from my WhatsApp",
-    "alt": "A list of customers who bought an item last month and none of it this month, with Call and Send from my WhatsApp open for one of them.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (report screens on app main 73ac89bbd), not an app capture: the only captures of these reports are of a stage book copied from a real business or of another brand's app, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until a demo company 143 capture replaces it."
+    "source": "december-2026/insights-vanished.png",
+    "shows": "Sales by Item, Insights, last month: Vanished customers, 18 customers bought an item in October and none of it this period, five customers with item and amount",
+    "alt": "Vanished customers list with the item each one stopped buying",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "insights-below-cost",
@@ -1131,10 +1093,10 @@
   },
   {
     "slug": "stock-ledger",
-    "source": "reports/stock-ledger.png",
-    "shows": "Wall Putty 20 kg, Stock ledger; 1-Oct-26 to 31-Oct-26; All godowns; Opening 160, Inwards 240, Outwards 265, Closing 135; Opening Balance 160; Om Distributors Purchase +200; Ravi Traders Sales -60; Shop Stock Journal +40 -40 (Main godown, Shop); Mehta Sanitary Sales -80; Lakshmi Stores Sales -25 (Shop); Ravi Traders Sales INV/0412 -40; Shree Ganesh Hardware Sales -20 (Shop), Bal 135; Totals (Bag) Inwards 400, Outwards 265, Closing 135",
-    "alt": "An item's stock ledger for October across all godowns: opening, each purchase, transfer and sale, and closing.",
-    "operatorException": "2026-11-10: drawn from the Takkada app's own wording (report screens on app main 73ac89bbd), not an app capture: the only captures of these reports are of a stage book copied from a real business or of another brand's app, and app captures are night-only; each file is on the unproven backlog in content/image-provenance.json until a demo company 143 capture replaces it."
+    "source": "december-2026/stock-ledger.png",
+    "shows": "Mango Juice 1L stock ledger, this FY, all godowns: opening 0, inwards 330, outwards 66, closing 264, eight vouchers with party, number, godown and balance",
+    "alt": "Stock ledger of one item with opening, inwards, outwards and closing",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Three demo supplier names that are real brands were changed to made-up names. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "monthly-pl-bs",
@@ -1603,10 +1565,10 @@
   {
     "slug": "desktop-entry-actions-keys",
     "source": "december-2026/desktop-entry-actions-keys.png",
-    "shows": "New Sales Invoice on a computer with the Actions panel open: Alt+C, F2, Alt+M and F8 / F9 among the keys, two items on the bill behind it",
+    "shows": "New Sales Invoice on a computer with the Actions panel open: Change date F2, More details, and Document type F8 / F9 among the keys; two items on the bill behind it",
     "alt": "Actions panel on a new sales bill listing the keyboard keys",
     "sheet": true,
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Dem... after the company name was painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Dem... after the company name was painted over, and two small notes that the demo has no e-invoice login. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "email-connect-mailbox",
@@ -1625,7 +1587,7 @@
   {
     "slug": "stock-control-item-late",
     "source": "december-2026/stock-control-item-late.png",
-    "shows": "Reorder details for Poha 25kg Bag: suggested order 20 Bag, supplier Gujarat Oils & Grains, Supplier late 5 days past expected, 10 Bag on the way",
+    "shows": "Reorder details for Poha 25kg Bag: stock 0, lead time 6 days, suggested order 60 Bag with its working, supplier Gujarat Oils & Grains 5 days past expected, 10 Bag on the way",
     "alt": "One item's reorder details with a late order and the supplier to chase",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
@@ -1663,5 +1625,181 @@
     "shows": "Count 915 review: Besan 25kg Bag System 18, Counted 15, Difference -3, Moved after count, rate 1174, Accept and Recount; other items below",
     "alt": "Stock count review with one item marked Moved after count",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "collections-ageing-breakdown",
+    "source": "december-2026/collections-ageing-breakdown.png",
+    "shows": "Collections, Outstanding: 34,68,798.58, Not due and Overdue, Breakdown with 0-30, 30-60, 60-90 and 90+ amounts, first customers with their own ages",
+    "alt": "Outstanding total split by age, from 0-30 to 90+ days",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "insights-sales-lower",
+    "source": "december-2026/insights-sales-lower.png",
+    "shows": "Sales by Item, Insights: Selling below cost with 2 items and What's carrying me, 12 items make 80% of your sales",
+    "alt": "Items sold below cost and the few items that make 80% of sales",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "sales-by-item-by-customer",
+    "source": "december-2026/sales-by-item-by-customer.png",
+    "shows": "Sales by Item, All items, grouped by Customer: sales, returns and net, eight customers with quantity in each unit and amount",
+    "alt": "Sales by Item grouped by customer, with quantity in each unit",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "party-bills-ticked",
+    "source": "december-2026/party-bills-ticked.png",
+    "shows": "Anand Trading Co bills page: 2 of 4 bills ticked, 1,24,257, days past due on each, Share PDF and Send from my WhatsApp",
+    "alt": "Two of 4 bills ticked for one customer, with the WhatsApp buttons",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "party-share-statement",
+    "source": "december-2026/party-share-statement.png",
+    "shows": "Balaji Traders page with statement dates 01/10/2026 to 31/12/2026, opening balance, sales, receipts and credit notes for them, Share Statement button",
+    "alt": "Customer's page with the statement dates and the Share Statement button",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "party-ledger-entries",
+    "source": "december-2026/party-ledger-entries.png",
+    "shows": "Balaji Traders entries: All, Invoices, Receipts and Credit notes chips; one unpaid invoice, three receipts and one credit note with dates and amounts",
+    "alt": "Customer's ledger with invoices, receipts and credit notes by date",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The demo bank account's name, a real bank, was changed to Current A/c on three receipts. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "cheque-pick-bills",
+    "source": "december-2026/cheque-pick-bills.png",
+    "shows": "Select Invoices for Nakoda Kirana Centre: 2 of 6 unpaid bills ticked, 38,068.80, Done",
+    "alt": "Two unpaid bills ticked for a cheque, with the total at the bottom",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "challan-list",
+    "source": "december-2026/challan-list.png",
+    "shows": "Delivery Challan register, December: five open challans with customer, number, date, amount and destination, New Challan button",
+    "alt": "Delivery challans of this month with customer, date and amount",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "challan-source",
+    "source": "december-2026/challan-source.png",
+    "shows": "New Delivery Challan: What is this challan for? From a Sales Order, From a Sales Invoice, Without a source, Bulk delivery challans",
+    "alt": "New delivery challan from a sales order, a sales invoice or without a source",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "invoice-settings-details",
+    "source": "december-2026/invoice-settings-details.png",
+    "shows": "Settings, Invoices: seller details, what the invoice prints, titles, thermal printer, terms, logo and signature",
+    "alt": "Invoice settings with titles, terms, company logo and signature",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "order-import-menu",
+    "source": "december-2026/order-import-menu.png",
+    "shows": "Sales Order register with the menu open: Import from photo; made-up orders behind it",
+    "alt": "Sales orders with the menu open on Import from photo",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "ageing-periods-editor",
+    "source": "december-2026/ageing-periods-editor.png",
+    "shows": "Ageing periods sheet over Collections: Due date or Bill date, dividers 45, 90 and 120, groups 0-45, 45-90, 90-120 and 120+",
+    "alt": "Ageing periods in Collections set to 45, 90 and 120 days",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "gst-workbench-pick-month",
+    "source": "december-2026/gst-workbench-pick-month.png",
+    "shows": "GST Workbench with Select GST month open on November 2026",
+    "alt": "Picking the month in GST Workbench",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "import-purchase-menu",
+    "source": "december-2026/import-purchase-menu.png",
+    "shows": "Purchase Invoice register with the menu open: Import from PDF, photo or Excel; two Gujarat Oils & Grains bills behind it",
+    "alt": "Purchase bills with the menu open on Import from PDF, photo or Excel",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "invoice-print-blocks",
+    "source": "december-2026/invoice-print-blocks.png",
+    "shows": "What the invoice prints: Batch, Part No. and unit switches, Blocks with Consignee, Remarks, Bank details, Declaration, Jurisdiction and Company's PAN",
+    "alt": "Invoice print switches for batch, part number, bank details, declaration and PAN",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "sales-bill-eway-button",
+    "source": "december-2026/sales-bill-eway-button.png",
+    "shows": "Om Sai Traders bill INV/26-27/0004, 1,32,581, with Share, Request, E-Invoice and E-Way Bill at the bottom",
+    "alt": "A saved sales bill above 50,000 rupees with the E-Way Bill button",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "e-invoice-login",
+    "source": "december-2026/e-invoice-login.png",
+    "shows": "Generate E-Invoice for INV/26-27/0004: empty Username and Password, Remember e-invoice credentials ticked",
+    "alt": "E-invoice form with portal username, password and the Remember tick",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "credit-note-particulars",
+    "source": "december-2026/credit-note-particulars.png",
+    "shows": "Create Credit Note for Gupta Stores, Particulars: against invoice INV/26-27/0034, ledger Sales - Trading 1200, total 1,260 with 5% GST",
+    "alt": "Credit note for a rate difference with a ledger, an amount and GST",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "item-batches",
+    "source": "december-2026/item-batches.png",
+    "shows": "Mango Juice 1L, Godown tab: Main Store 228 Pack in four batches with MRP, Mfg, Exp, Expired and Expires in days, a selling price on one and Set price on others; Shop Counter 36",
+    "alt": "Item page with batches in a godown, expiry marks and a price on one batch",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "order-link-items",
+    "source": "december-2026/order-link-items.png",
+    "shows": "Customer orders, Items: 19 of 20 items on this link, groups with switches (one off), Staples & Grains open with items, stock and switches",
+    "alt": "Items tab of the order link with stock groups switched on or off",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "batch-box-open",
+    "source": "december-2026/batch-box-open.png",
+    "shows": "Items in bill: Mango Juice 1L, 30 Pack, Batch box open with MJ typed, batches MJ2620 (18 left) and MJ2622 (108 left) with price, MRP, Mfg and Exp, and the Pick button",
+    "alt": "Batch box open on a bill line, with stock, MRP and dates for each batch",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "challan-item-godown",
+    "source": "december-2026/challan-item-godown.png",
+    "shows": "Create Delivery Challan, step 2 Items: Wheat Flour with godown Main Store, Detergent Powder with the godown list open: Main Store, Naroda Warehouse, Shop Counter",
+    "alt": "Challan items with a godown picked on each line",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "todays-brief",
+    "source": "december-2026/todays-brief.png",
+    "shows": "Today's brief 27/12/2026: four promises due today with amounts, three follow-ups due, top overdue customers, share button",
+    "alt": "Today's brief with promises due, follow-ups due and top overdue customers",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "po-assist-basket",
+    "source": "december-2026/po-assist-basket.png",
+    "shows": "PO assist, last 90 days, buy for next 30: items with sold, need, stock and open PO; two suppliers with quantities and totals, Create PO for each",
+    "alt": "PO assist with 2 items ticked and a purchase order for each supplier",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Three demo supplier names that are real brands were changed to made-up names. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "invoice-margin-desktop",
+    "source": "december-2026/invoice-margin-desktop.png",
+    "shows": "Invoice INV/26-27/0004 on a computer: items, totals, and the Cost and margin table with sale value, cost, margin and margin % on three lines",
+    "alt": "Cost, margin and margin % on each line of a bill, on a computer",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Dem... after the company name was painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]

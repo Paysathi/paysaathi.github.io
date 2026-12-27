@@ -52,7 +52,8 @@ export const AI_AGENT = [
         "Takkada works with Claude. It reads the synced copy of Tally: receivables and payables with ageing, party statements, daybook, registers, full vouchers, trial balance, P&L and balance sheet, item and brand sales, godown stock, dispatch and the day's collections. Gross profit and month by month trends need the MIS Insights add-on. It prepares receipts, payments, journals, invoices, orders, quotations, credit and debit notes, new parties and items, supplier bill and bank statement imports, e-invoice, e-way bill, WhatsApp reminders, payment links and statements, which run only after the user confirms. Bills, orders, notes, receipts, payments and whole imports can be undone by cancellation. Business admins only. Free for every company until 1 April 2027.",
     },
     footerLabel: 'AI agent for Tally',
-    hero: { screen: 'ai-chat-owes' },
+    // The chat pictures here were drawn, not captured, so they came off. Owed: a real recorded Claude chat.
+    pendingScreens: ['claude-chat-owes'],
     author: 'founder',
     datePublished: '2026-10-25',
     updated: '2026-12-27',
@@ -63,35 +64,35 @@ export const AI_AGENT = [
         title: 'Ask about dues, sales or stock',
         body:
           'Ask who owes more than 1 lakh and has not paid in 30 days. Claude lists each customer with the amount and days late. You can also ask for October sales of one brand, the stock in one godown, or everything on one bill.',
-        screen: 'ai-chat-owes',
+        copyOnly: true,
       },
       {
         icon: 'CalendarClock',
         title: 'See whom to call today',
         body:
           'Ask what is due today. You get payments promised for today, promises missed, follow-ups due, customers to chase and what came in yesterday. This needs the Recovery dashboard add-on.',
-        screen: 'ai-chat-brief',
+        copyOnly: true,
       },
       {
         icon: 'Send',
         title: 'Send reminders to late customers',
         body:
           'Ask Claude to remind every customer more than 60 days late. The preview lists each customer, the amount and anyone left out. Reply confirm and the reminders go on WhatsApp. This needs the Own WhatsApp number add-on.',
-        screen: 'ai-chat-remindall',
+        copyOnly: true,
       },
       {
         icon: 'FileCheck2',
         title: 'Import supplier bills',
         body:
           'Attach supplier bills as PDFs or photos, several in one chat. Each bill is matched to your supplier and items, and its total is checked. If an item is not clear, Claude asks you. A bill you have already saved is refused.',
-        screen: 'ai-chat-bills',
+        copyOnly: true,
       },
       {
         icon: 'Wallet',
         title: 'Import bank statements',
         body:
           "Attach a statement of up to 300 lines. Claude prepares receipts, payments and contra entries, and asks you about lines it can't match. If you import the wrong statement, ask Claude to undo it. Every entry from that import is cancelled.",
-        screen: 'ai-chat-banks',
+        copyOnly: true,
       },
     ],
     comparison: {

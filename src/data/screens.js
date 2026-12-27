@@ -41,10 +41,7 @@ export const SCREENS = {
   reminders: phone('reminders', 'History of WhatsApp payment reminders, sent today and yesterday'),
   'reminder-schedule': phone('reminder-schedule', 'Payment reminder schedule set to every 3 days, sent at 5:30 pm'),
   'followup-log': phone('followup-log', 'Logging a follow-up call with a promise to pay by a date'),
-  'recovery-team': phone(
-    'recovery-team',
-    'Recovery board showing amount recovered per team member'
-  ),
+  'recovery-team': phone('recovery-team', 'Team board with money recovered, outstanding and days for each person'),
   settlements: phone('settlements', 'Payments settled to the bank this week, each with its UTR and invoice'),
   'party-list': phone('party-list', 'Party list in Takkada with the amount to collect from each customer'),
   'document-import': phone(
@@ -58,10 +55,7 @@ export const SCREENS = {
     'field-visits',
     'Field visits feed listing each dealer call with who went, how long they stayed and the outcome'
   ),
-  'receivables-report': phone(
-    'receivables-report',
-    "A party's receivables broken into ageing buckets with its open bills and a Share PDF action"
-  ),
+  'receivables-report': phone('receivables-report', "One customer's open bills in age groups, with days past due"),
   // The filename says "Customer Analytics"; the screen is "Went Quiet".
   'customer-analytics': phone('customer-analytics', 'Customers who stopped ordering, with days silent and money at risk'),
   'payment-behaviour': phone('payment-behaviour', 'How many days each customer takes to pay, with collected and overdue'),
@@ -187,8 +181,8 @@ export const SCREENS = {
     'bank-statement-resolve',
     'Resolving bank statement lines: pick the party, allocate to bills, then post'
   ),
-  'sheet-loading': sheet('sheet-loading', 'Printed loading sheet with load list by item', 720, 335),
-  'sheet-salesman': sheet('sheet-salesman', 'Exported team sales sheet by member', 720, 440),
+  'sheet-loading': sheet('sheet-loading', 'Loading sheet for one van: items with tick boxes, group subtotals and drops', 720, 381),
+  'sheet-salesman': sheet('sheet-salesman', "Team Sales sheet: each member's sales, receipts, collected and commission, with totals", 720, 281),
   // Barcode labels page (2026-10-25). Captured on stage demo companies and
   // composited from them, not from demo company 143; see the unproven
   // backlog in content/image-provenance.json for why they ship anyway.
@@ -201,12 +195,6 @@ export const SCREENS = {
   'barcode-sticker-sheet': sheet('barcode-sticker-sheet', 'A4 sticker sheet with item name, box quantity, MRP, batch and dates above each barcode', 720, 617),
   // AI assistant page (2026-10-25). Drawn chat illustrations, not app captures:
   // see their unprovenAllowlist records in content/image-provenance.json.
-  'ai-chat-owes': phone('ai-chat-owes', 'AI assistant answering who owes more than one lakh and has not paid in 30 days, with five customers, amounts and days overdue'),
-  'ai-chat-brief': phone('ai-chat-brief', "AI assistant reading out today's collections brief: promises due, promises missed, follow-ups and yesterday's receipts"),
-  'ai-chat-remindall': phone('ai-chat-remindall', "AI assistant preparing WhatsApp reminders for eleven late customers at once, sent only after confirm"),
-  'ai-chat-statements': phone('ai-chat-statements', "AI assistant sending ledger statements with a Pay Now button to the ten biggest balances after one confirm"),
-  'ai-chat-bills': phone('ai-chat-bills', "AI assistant reading four supplier bills at once, skipping one already posted, asking one item question, then saving after confirm"),
-  'ai-chat-banks': phone('ai-chat-banks', "AI assistant matching five bank statements at once, with rows matched per bank and the few it needs answered"),
   // Round-three feature pages (2026-11-05). Captured from demo company 143
   // (made-up data), 1080x2238 sources, so the 360w export is 360x746 like the
   // rest. Awaiting Ronak's review: each file sits on the unproven backlog in
@@ -306,7 +294,7 @@ export const SCREENS = {
   'sales-by-item-grouped': phone('sales-by-item-grouped', "Last month's sales by stock group, with items and customers in each"),
   'sales-by-item-customers': phone('sales-by-item-customers', "One item's customers with average price, money lost and profit for each"),
   'insights-sales': phone('insights-sales', 'Items selling less than last month and customers who stopped buying them'),
-  'insights-vanished': phone('insights-vanished', 'A list of customers who bought an item last month and none of it this month, with Call and Send from my WhatsApp open for one of them.'),
+  'insights-vanished': phone('insights-vanished', 'Vanished customers list with the item each one stopped buying'),
   'insights-below-cost': phone('insights-below-cost', 'Two items sold below purchase price, with Excel and PDF export'),
   'insights-purchase': phone('insights-purchase', 'Items that cost more, were over-bought, or vary in rate by supplier'),
   'sales-comparison': phone('sales-comparison', 'Stock groups compared with the month before, biggest drop first'),
@@ -314,7 +302,7 @@ export const SCREENS = {
   'invoice-margin': phone('invoice-margin', 'Sales bill showing cost and margin on each line and the total known margin'),
   'invoice-add-cost': phone('invoice-add-cost', 'Add cost box for one bill line with cost per carton and line cost'),
   'customers-waiting': phone('customers-waiting', 'Items on order, one opened to show the customers waiting for it'),
-  'stock-ledger': phone('stock-ledger', "An item's stock ledger for October across all godowns: opening, each purchase, transfer and sale, and closing."),
+  'stock-ledger': phone('stock-ledger', 'Stock ledger of one item with opening, inwards, outwards and closing'),
   'monthly-pl-bs': phone('monthly-pl-bs', "Profit and loss for December beside the year's total"),
   // December 2026 captures from the stage test site, demo company 112 (made-up
   // names and figures). Reviewed by nobody at Takkada yet: see their
@@ -393,6 +381,31 @@ export const SCREENS = {
   'pod-money-to-approve': phone('pod-money-to-approve', "Money to approve: a driver's payments ticked, with one Approve button and the total"),
   'pod-returns-to-decide': phone('pod-returns-to-decide', 'Returns: goods that came back and a bill not delivered, with Credit note and Cancel bill'),
   'stock-count-moved': phone('stock-count-moved', 'Stock count review with one item marked Moved after count'),
+  'collections-ageing-breakdown': phone('collections-ageing-breakdown', 'Outstanding total split by age, from 0-30 to 90+ days'),
+  'insights-sales-lower': phone('insights-sales-lower', 'Items sold below cost and the few items that make 80% of sales'),
+  'sales-by-item-by-customer': phone('sales-by-item-by-customer', 'Sales by Item grouped by customer, with quantity in each unit'),
+  'party-bills-ticked': phone('party-bills-ticked', 'Two of 4 bills ticked for one customer, with the WhatsApp buttons'),
+  'party-share-statement': phone('party-share-statement', "Customer's page with the statement dates and the Share Statement button"),
+  'party-ledger-entries': phone('party-ledger-entries', "Customer's ledger with invoices, receipts and credit notes by date"),
+  'cheque-pick-bills': phone('cheque-pick-bills', 'Two unpaid bills ticked for a cheque, with the total at the bottom'),
+  'challan-list': phone('challan-list', 'Delivery challans of this month with customer, date and amount'),
+  'challan-source': phone('challan-source', 'New delivery challan from a sales order, a sales invoice or without a source'),
+  'invoice-settings-details': phone('invoice-settings-details', 'Invoice settings with titles, terms, company logo and signature'),
+  'order-import-menu': phone('order-import-menu', 'Sales orders with the menu open on Import from photo'),
+  'ageing-periods-editor': phone('ageing-periods-editor', 'Ageing periods in Collections set to 45, 90 and 120 days'),
+  'gst-workbench-pick-month': phone('gst-workbench-pick-month', 'Picking the month in GST Workbench'),
+  'import-purchase-menu': phone('import-purchase-menu', 'Purchase bills with the menu open on Import from PDF, photo or Excel'),
+  'invoice-print-blocks': phone('invoice-print-blocks', 'Invoice print switches for batch, part number, bank details, declaration and PAN'),
+  'sales-bill-eway-button': phone('sales-bill-eway-button', 'A saved sales bill above 50,000 rupees with the E-Way Bill button'),
+  'e-invoice-login': phone('e-invoice-login', 'E-invoice form with portal username, password and the Remember tick'),
+  'credit-note-particulars': phone('credit-note-particulars', 'Credit note for a rate difference with a ledger, an amount and GST'),
+  'item-batches': phone('item-batches', 'Item page with batches in a godown, expiry marks and a price on one batch'),
+  'order-link-items': phone('order-link-items', 'Items tab of the order link with stock groups switched on or off'),
+  'batch-box-open': phone('batch-box-open', 'Batch box open on a bill line, with stock, MRP and dates for each batch'),
+  'challan-item-godown': phone('challan-item-godown', 'Challan items with a godown picked on each line'),
+  'todays-brief': phone('todays-brief', "Today's brief with promises due, follow-ups due and top overdue customers"),
+  'po-assist-basket': phone('po-assist-basket', 'PO assist with 2 items ticked and a purchase order for each supplier'),
+  'invoice-margin-desktop': sheet('invoice-margin-desktop', 'Cost, margin and margin % on each line of a bill, on a computer', 720, 372),
 };
 
 export function screen(slug) {

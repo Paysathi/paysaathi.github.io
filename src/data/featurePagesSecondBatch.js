@@ -92,10 +92,7 @@ export const SECOND_BATCH = [
         title: 'Send the unpaid bills on WhatsApp',
         body:
           'Open the customer\'s bills, tick the ones to send and tap Send from my WhatsApp. With the UPI payment collection add-on, the message has a link to pay.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'An invoice PDF and a pay-now link delivered to a customer on WhatsApp',
-        width: 600,
-        height: 1243,
+        screen: 'party-bills-ticked',
       },
       {
         icon: 'CheckCheck',
@@ -238,7 +235,7 @@ export const SECOND_BATCH = [
         'Send any party a ledger statement for any date range as a PDF on WhatsApp, generated from Tally. With the Own WhatsApp number add-on it can go by itself whenever the ledger changes. A UPI link to pay goes when the customer\'s bills are sent, with the UPI payment collection add-on.',
     },
     footerLabel: 'Ledger on WhatsApp',
-    hero: { screen: 'statement-settings' },
+    hero: { screen: 'party-share-statement' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
@@ -249,7 +246,7 @@ export const SECOND_BATCH = [
         title: 'Open the customer\'s ledger',
         body:
           'You see the invoices, receipts and notes of that customer with their dates, from the synced copy of your Tally.',
-        screen: 'party-detail',
+        screen: 'party-ledger-entries',
       },
       {
         icon: 'ListChecks',
@@ -273,7 +270,7 @@ export const SECOND_BATCH = [
         title: 'Send the bills with a link to pay',
         body:
           'With the UPI payment collection add-on, open the customer\'s bills, tick them and tap Send from my WhatsApp. The message has a UPI link for those bills, at 0% MDR.',
-        copyOnly: true,
+        screen: 'party-bills-ticked',
       },
       {
         icon: 'CalendarClock',
@@ -397,7 +394,7 @@ export const SECOND_BATCH = [
         'Bill-by-bill receivables ageing built from Tally and read on a phone: parties grouped into age slabs, the overdue invoices behind each one, and the ledger or a payment link sent from the same screen.',
     },
     footerLabel: 'Debtor ageing',
-    hero: { screen: 'receivables-report' },
+    hero: { screen: 'collections-ageing-breakdown' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
@@ -422,10 +419,7 @@ export const SECOND_BATCH = [
         title: 'Send the bills to the customer',
         body:
           'Tick the bills and tap Share PDF or Send from my WhatsApp. With the UPI payment collection add-on, the message has a link to pay.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'An invoice PDF and a pay-now link delivered to a customer on WhatsApp',
-        width: 600,
-        height: 1243,
+        screen: 'party-bills-ticked',
       },
       {
         icon: 'Send',
@@ -1446,7 +1440,7 @@ export const SECOND_BATCH = [
         'Delivery challans raised from a phone at the loading point and written into Tally as vouchers, carrying the godown the goods left from, made together for a whole van from Dispatch with an add-on to Pro, and convertible into an invoice without re-entry.',
     },
     footerLabel: 'Delivery challans',
-    hero: { screen: 'dispatch-beats' },
+    hero: { screen: 'challan-list' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
@@ -1457,14 +1451,14 @@ export const SECOND_BATCH = [
         title: 'Make the challan',
         body:
           'Tap New Challan and choose From a Sales Order, From a Sales Invoice or Without a source. An order or a bill brings in the customer and items. Add the vehicle number and destination, and save. The challan goes to your Tally.',
-        screen: 'sales-order-detail',
+        screen: 'challan-source',
       },
       {
         icon: 'PackageCheck',
         title: 'Pick the godown',
         body:
           'Choose the godown on each item from the list in your Tally. It goes to Tally with the challan, so the stock comes off the right godown.',
-        screen: 'godown-items',
+        screen: 'challan-item-godown',
       },
       {
         icon: 'ListChecks',
@@ -1638,7 +1632,7 @@ export const SECOND_BATCH = [
         title: 'Add the items or an amount',
         body:
           'For a return, open Items and add what came back with quantity and rate. For items kept in batches, pick the batch. For a rate difference, open Particulars, choose a ledger and type the amount. GST is worked out on both.',
-        screen: 'credit-note',
+        screen: 'credit-note-particulars',
       },
       {
         icon: 'FileCheck2',
@@ -1794,7 +1788,7 @@ export const SECOND_BATCH = [
         title: 'Switch columns and blocks on or off',
         body:
           "In Settings, Invoices, open What the invoice prints. Under Columns you can switch on MRP, GST rate, Discount %, Tax amount, Batch or Part No. Blocks has Bank details, Declaration, Remarks and Company's PAN. Text size has 3 choices.",
-        screen: 'invoice-print-options',
+        screen: 'invoice-print-blocks',
       },
       {
         icon: 'QrCode',
@@ -1808,7 +1802,7 @@ export const SECOND_BATCH = [
         title: 'Add your logo, signature and title',
         body:
           'Settings, Invoices also has Company Logo, Signature, and Terms and conditions. In Titles on printed vouchers, type your own words for 10 kinds of paper, such as Estimate for a quotation. This changes the print only, and Tally stays the same.',
-        screen: 'invoice-settings',
+        screen: 'invoice-settings-details',
       },
       {
         icon: 'Camera',
@@ -2010,7 +2004,7 @@ export const SECOND_BATCH = [
         title: 'Photograph the page',
         body:
           'Take a photo of the whole page in good light. If the customer sent a printed order as a PDF or photo, choose that file, up to 5 MB. Handwritten and printed orders go through the same steps.',
-        screen: 'import-picker',
+        screen: 'order-import-menu',
       },
       {
         icon: 'ListChecks',
@@ -2198,7 +2192,7 @@ export const SECOND_BATCH = [
         title: 'Choose items and photos',
         body:
           'On the Items tab, switch whole groups or categories on or off. You can give an item a simple name for customers, and the name in Tally stays the same. To show pictures, switch on Item photos in Business details and add photos to your items.',
-        copyOnly: true,
+        screen: 'order-link-items',
       },
       {
         icon: 'ListChecks',

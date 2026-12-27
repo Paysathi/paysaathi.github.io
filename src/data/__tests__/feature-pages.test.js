@@ -890,7 +890,9 @@ describe('report gallery', () => {
 // no-Tally company) and six of the nine copy-only steps. pod-cash-on-van, the
 // last one, is phone-app only (kIsWeb gate in pod_drop_screen.dart); Ronak
 // took it on his iPhone as the demo van's driver. Nothing is owed now.
-const OWED_CAPTURES = new Set([]);
+// The AI agent page: its five chat pictures were drawn, so they came off (Ronak, 2026-12-27).
+// It is owed one recording of a real Claude chat.
+const OWED_CAPTURES = new Set(['claude-chat-owes']);
 
 // A step with no capture of its own stays copy, by decision rather than as a
 // wait: a borrowed screen is what Ronak rejected. The set is closed so a copy-only
@@ -898,13 +900,17 @@ const OWED_CAPTURES = new Set([]);
 // Filled on 2026-12-27: no real picture shows what these steps say yet. Take a
 // step off this list when its picture comes.
 const COPY_ONLY_STEPS = [
+  'ai-agent-for-tally-prime: Ask about dues, sales or stock',
+  'ai-agent-for-tally-prime: Import bank statements',
+  'ai-agent-for-tally-prime: Import supplier bills',
+  'ai-agent-for-tally-prime: See whom to call today',
+  'ai-agent-for-tally-prime: Send reminders to late customers',
   'ask-takkada: Record a receipt or payment',
   'ask-takkada: Send a reminder from the answer',
   'autoparts-billing-tally: Choose the price level on the bill',
   'bank-statement-import-tally: Post many lines together',
   'bank-statement-import-tally: Remove lines already in Tally',
   'biz-analyst-alternative: Cancel an e-invoice from the bill',
-  "credit-control-tally: Open Today's brief",
   'custom-invoice-template-tally: Print a QR for the bill amount',
   "desktop-billing-tally: Open the owner's dashboard",
   'e-way-bill-from-phone: Or make it while saving the bill',
@@ -912,11 +918,8 @@ const COPY_ONLY_STEPS = [
   'how-takkada-works-with-tally: Check Tally Sync',
   'ladder-discount-tally: Lock the first discount for staff',
   'manufacturing-in-tally-prime: See each step reach Tally',
-  'mis-insights-tally: Make purchase orders by supplier',
   'multi-company-tally-reports: Make a company group',
-  'order-booking-app-tally: Choose items and photos',
   'salesman-location-tracking-app: The salesman taps Start day',
-  'share-ledger-statement-whatsapp: Send the bills with a link to pay',
   'thermal-printing-tally: Let the customer pay from the slip',
   'thermal-printing-tally: Print receipts and order slips',
   'whatsapp-broadcast-tally: Pick the message and the shops',
@@ -928,7 +931,7 @@ describe('pages owed captures', () => {
   const owed = FEATURE_PAGES.filter((p) => p.pendingScreens?.length);
 
   it('are exactly the round-three pages still waiting on a capture', () => {
-    expect(owed.map((p) => p.slug).sort()).toEqual([]);
+    expect(owed.map((p) => p.slug).sort()).toEqual(['ai-agent-for-tally-prime']);
   });
 
   it('owe only the captures that were briefed, each once across the site', () => {
