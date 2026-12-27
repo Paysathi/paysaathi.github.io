@@ -184,7 +184,7 @@ export const tallyTrust = {
   overline: 'The Tally Connector',
   heading: 'Your Tally stays on your computer.',
   subtitle:
-    'A small Windows program sits next to your Tally and syncs both ways in real time. Takkada keeps a synced copy, so your phone works even when the computer is off.',
+    'A small Windows program sits next to your Tally and syncs both ways in real time. Takkada keeps a synced copy.',
   points: [
     {
       icon: 'refresh',

@@ -218,7 +218,7 @@ export const PERSONAS = [
       section: 'Key pages',
       title: 'Tally app for pharma distributors',
       summary:
-        'Takkada for pharma distributors on Tally, where margins are thin and chemist credit runs 60 to 90 days: e-invoice with IRN and e-way bill raised and cancelled from the phone, pre-due and post-due WhatsApp reminder schedules with per-party caps, ledger statements shared on demand, UPI collection at zero MDR, and receipts reconciled into Tally automatically.',
+        'Takkada for pharma distributors on Tally, where margins are thin and chemist credit runs 60 to 90 days: e-invoice with IRN and e-way bill raised and cancelled from the phone, pre-due and post-due WhatsApp reminder schedules, one a day at most per party, ledger statements shared on demand, UPI collection at zero MDR, and receipts reconciled into Tally automatically.',
     },
     footerLabel: 'Pharma distributors',
     hero: { screen: 'maker-checker' },
@@ -274,7 +274,7 @@ export const PERSONAS = [
         },
         {
           feature: 'Reminder control per party',
-          takkada: 'Pre-due and post-due schedules with a per-party cap',
+          takkada: 'Pre-due and post-due schedules, one a day at most',
           others: 'Reminders exist. Schedules and caps usually do not.',
         },
         {

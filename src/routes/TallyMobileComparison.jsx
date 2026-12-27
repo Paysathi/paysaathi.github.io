@@ -67,7 +67,7 @@ const decisionGuide = [
   {
     title: 'Your team raises invoices outside the office',
     body:
-      'All three create vouchers from mobile now, and all three generate an e-invoice and an e-way bill. Takkada makes 15 voucher types, including credit and debit notes, and sets access per salesman down to the warehouse his stock movements may touch.',
+      'All three create vouchers from mobile now, and all three generate an e-invoice and an e-way bill. Takkada makes over 15 voucher types, including credit and debit notes, and sets access per salesman down to the warehouse his stock movements may touch.',
   },
   {
     title: 'Something goes wrong after the document is raised',

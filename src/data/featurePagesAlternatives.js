@@ -130,7 +130,7 @@ export const ALTERNATIVES = [
         },
         {
           feature: 'Voucher creation from mobile into Tally',
-          takkada: 'Yes, 15 voucher types including credit and debit notes',
+          takkada: 'Yes, over 15 voucher types including credit and debit notes',
           others: 'Yes, around 8 types. Credit and debit notes not among them.',
         },
         {
@@ -301,7 +301,7 @@ export const ALTERNATIVES = [
         },
         {
           feature: 'Voucher creation from mobile into Tally',
-          takkada: 'Yes, 15 voucher types including credit and debit notes',
+          takkada: 'Yes, over 15 voucher types including credit and debit notes',
           others: 'Yes. Credit and debit notes not found in the release notes.',
         },
         {

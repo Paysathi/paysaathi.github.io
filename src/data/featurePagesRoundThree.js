@@ -909,7 +909,7 @@ export const ROUND_THREE = [
       section: 'Features',
       title: 'Salesman location tracking app (Live Tracking)',
       summary:
-        "Live Tracking add-on: a Start day / End day duty window on the salesman's phone records location and battery, with an automatic stop time. Android records every 2, 5, 10 or 15 minutes (or every 200 m) and shows a notification the whole time. iPhone records only while Takkada is open. The Team Map shows who is on duty, last seen, battery, km today and who stopped reporting; a day view shows the route, gaps, check-in pins, orders and receipts. Offline points queue for 48 hours. Android records in the background; iPhone records only while Takkada is open; the map also opens in a computer browser with Web view. Locations kept 90 days.",
+        "Live Tracking add-on: a Start day / End day duty window on the salesman's phone records location and battery, with an automatic stop time. Android records every 2, 5, 10 or 15 minutes (or every 200 m) and shows a notification the whole time. iPhone records only while Takkada is open. The Team Map shows who is on duty, last seen, battery, km today and who stopped reporting; a day view shows the route, gaps, check-in pins, orders and receipts. Offline points queue for 48 hours. The map also opens in a computer browser with Web view. Locations kept 90 days.",
     },
     footerLabel: 'Live tracking',
     hero: { screen: 'live-tracking-map' },

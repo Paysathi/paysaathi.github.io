@@ -41,7 +41,7 @@ export const AI_AGENT = [
       'Make faster, data-informed business decisions',
     ],
     answer:
-      'The Takkada app has an AI agent for Tally Prime, also inside Claude. Ask who owes you or what is due today, and it reads your synced Tally books. Ask it to remind every late party, post a week of supplier bills or five bank statements at once, and it shows a preview first. Nothing happens until you reply confirm.',
+      'Takkada has an AI agent for Tally Prime, also inside Claude. Ask who owes you or what is due today, and it reads your synced Tally books. Ask it to remind every late party, post a week of supplier bills or five bank statements at once, and it shows a preview first. Nothing happens until you reply confirm.',
     waContext: 'feature-ai-agent-for-tally-prime',
     waMessage:
       'Hi, I want to ask my Tally books questions from Claude or ChatGPT and send reminders from there. Can you show me how the Takkada AI assistant works?',
@@ -155,7 +155,7 @@ export const AI_AGENT = [
       },
       {
         q: 'Can the AI change my books without asking me?',
-        a: 'No. Every entry and every WhatsApp message is shown to you as a preview first, and nothing is saved or sent until you reply confirm. A bill, order, note, receipt or payment it made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. A journal, contra or expense entry cannot be undone from the assistant yet. Only the business admin of a company can connect it.',
+        a: 'No. Every entry and every WhatsApp message is shown to you as a preview first, and nothing is saved or sent until you reply confirm. A bill, order, note, receipt or payment the assistant made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. A journal, contra or expense entry cannot be undone from the assistant yet. Only the business admin of a company can connect it.',
       },
       {
         q: 'Can I import several bank statements or purchase bills at once?',

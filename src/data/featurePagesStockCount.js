@@ -112,7 +112,7 @@ export const STOCK_COUNT_PAGES = [
         {
           who: 'An auto parts trader with a thousand small items',
           today: 'One big count a year over a Sunday, and it never quite finishes.',
-          with: 'One group at a time, up to 500 items in a count, spread through the year.',
+          with: 'A few groups at a time, up to 500 items in a count, spread through the year.',
         },
         {
           who: 'A wholesaler whose shortages never seem to show up',

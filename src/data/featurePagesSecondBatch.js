@@ -717,7 +717,7 @@ export const SECOND_BATCH = [
         body:
           'Each reminder goes out on WhatsApp with the amount due. Switch on Attach a statement and the ledger or pending bills PDF goes with it, so there is no reply asking which bill you mean.',
         image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'A WhatsApp reminder carrying the invoice PDF and a payment link',
+        alt: 'A WhatsApp reminder with the amount due and a payment link',
         width: 600,
         height: 1243,
       },
@@ -730,7 +730,7 @@ export const SECOND_BATCH = [
       },
       {
         icon: 'ShieldCheck',
-        title: 'Caps keep the relationship intact',
+        title: 'One automatic reminder a day at most',
         body:
           'You set how many days to leave between reminders, and no party gets two automatic reminders in a day. A retailer who is chased daily stops reading you altogether, which costs more than the bill you were chasing.',
         screen: 'reminders',
@@ -1258,7 +1258,7 @@ export const SECOND_BATCH = [
         {
           feature: 'Party balances across firms',
           takkada: 'Separate under each company, or together with the Company Group add-on',
-          others: 'Occasionally merged, which suits neither',
+          others: 'Occasionally merged',
         },
         {
           feature: 'Who can see which business',
@@ -1285,7 +1285,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Do the companies share party balances or stock?',
-        a: 'No. Each stays its own set of books, the way it is in Tally. A retailer who buys from two of your firms carries a separate balance under each, because merging them would produce a number that is not true in either company and could not be reconciled against either ledger.',
+        a: 'No. Each stays its own set of books, the way it is in Tally. A retailer who buys from two of your firms carries a separate balance under each.',
       },
       {
         q: 'Can I give my accountant access to all firms but staff to one?',
@@ -1608,7 +1608,7 @@ export const SECOND_BATCH = [
       },
       {
         q: 'Can I raise several challans at once for a dispatch round?',
-        a: 'Yes, for one van, with an add-on to Pro. Load the orders on the van in Dispatch, key back what went, and press Make challans. We share the price on the demo call. On a heavy dispatch day this is the difference between the paperwork keeping pace with the loading and a queue forming at whichever screen can produce the documents.',
+        a: 'Yes, for one van, with an add-on to Pro. Load the orders on the van in Dispatch, key back what went, and press Make challans. We share the price on the demo call.',
       },
       {
         q: 'Does the challan record which godown the goods left from?',
@@ -1662,7 +1662,7 @@ export const SECOND_BATCH = [
       'Credit and debit notes from your phone are written into your Tally as vouchers, a credit note against its original invoice. Goods returned at the shop, a rate difference agreed on the road, or a scheme payout owed to a retailer stops waiting for someone to reach the desktop. Purchase returns and extra charges go through as debit notes.',
     waContext: 'feature-credit-note-from-phone',
     waMessage:
-      'Hi, I want my team raising credit and debit notes from the phone against the original invoice, going into Tally. Can you show me how Takkada does it?',
+      'Hi, I want my team raising credit and debit notes from the phone, going into Tally. Can you show me how Takkada does it?',
     seo: {
       title: 'Credit and Debit Notes From Your Phone | Takkada',
       description:
@@ -1723,7 +1723,7 @@ export const SECOND_BATCH = [
       rows: [
         {
           feature: 'Note types you can raise from the phone',
-          takkada: 'Credit and debit notes, among 15 voucher types',
+          takkada: 'Credit and debit notes, among over 15 voucher types',
           others: 'A narrower set, usually built around sales',
         },
         {
@@ -1757,7 +1757,7 @@ export const SECOND_BATCH = [
     faqs: [
       {
         q: 'Can I raise a credit note in Tally from my phone?',
-        a: 'Yes. The note is raised against the original invoice and written into your Tally as a voucher, with the item lines and the GST on them. Sales returns, rate differences and scheme payouts get recorded the day they are agreed rather than accumulating as notes on paper for someone to enter later.',
+        a: 'Yes. The credit note is raised against the original invoice and written into your Tally as a voucher, with the item lines and the GST on them. Sales returns, rate differences and scheme payouts get recorded the day they are agreed rather than accumulating as notes on paper for someone to enter later.',
       },
       {
         q: 'What is the difference between a credit note and a debit note here?',
@@ -2189,7 +2189,7 @@ export const SECOND_BATCH = [
     // an AI-search engine lifts, and it opens with the search phrase verbatim
     // because src/data/__tests__/feature-pages.test.js asserts exactly that.
     answer:
-      'Takkada is an order booking app for Tally where your retailer needs nothing installed. You send him a link on WhatsApp. He opens your catalogue at your rates, puts in quantities, and sends the order. You approve it with one tap and it becomes a sales order in your Tally.',
+      'Takkada is an order booking app for Tally where your retailer needs nothing installed. You send him a link on WhatsApp. He opens your catalogue at your rates, puts in quantities, and sends the order. You approve it and it becomes a sales order or an invoice in your Tally.',
     waContext: 'feature-order-booking-app-tally',
     waMessage:
       'Hi, I want my retailers ordering from a link instead of sending voice notes at night. Can you show me how the Takkada ordering link works?',
@@ -2312,7 +2312,7 @@ export const SECOND_BATCH = [
       // it, because the thing it produces is a sales order, so the pointer
       // names that plan (CLAUDE.md §3).
       note:
-        'The Customer Order Link is an add-on you switch on per business, and it needs a plan under it: an approved order becomes a sales order in your Tally, which starts here. Ask your partner for the add-on price.',
+        'The Customer Order Link is an add-on you switch on per business, and it needs a plan under it: an approved order becomes a sales order or an invoice in your Tally, which starts here. Ask your partner for the add-on price.',
     },
     faqs: [
       {

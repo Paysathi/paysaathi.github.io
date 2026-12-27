@@ -275,7 +275,7 @@ const FIRST_BATCH = [
       },
       {
         q: 'Does it work when the shop has no network?',
-        a: 'Visit check-in and check-out are saved on the phone without signal and upload when signal returns. A new sales invoice made with no internet is kept on the phone and sent by itself later. Orders and receipts need a connection. On ordinary 4G in a market street it works normally. In a dead-signal pocket the salesman has to move to where there is signal before an order or receipt goes through.',
+        a: 'Visit check-in and check-out are saved on the phone without signal and upload when signal returns. A new sales invoice made with no internet is kept on the phone and sent by itself later. Orders and receipts need a connection. On ordinary 4G they go through normally. In a dead-signal pocket the salesman has to move to where there is signal before an order or receipt goes through.',
       },
       {
         q: 'How does commission get calculated?',
@@ -479,7 +479,7 @@ const FIRST_BATCH = [
       'A payment reminder from Tally goes out on your own WhatsApp number, on a schedule you set. Pre-due nudges before the date, firmer ones after it, with the ledger or pending bills PDF if you switch it on. Per-party caps stop the same retailer being messaged twice in one day.',
     waContext: 'feature-payment-reminder-tally',
     waMessage:
-      'Hi, I want automatic WhatsApp payment reminders going out against my Tally outstanding. Can you show me how the schedules and the caps work?',
+      'Hi, I want automatic WhatsApp payment reminders going out against my Tally outstanding. Can you show me how the schedules work?',
     seo: {
       title: 'Payment Reminder From Tally on WhatsApp | Takkada',
       description:
@@ -517,7 +517,7 @@ const FIRST_BATCH = [
       },
       {
         icon: 'ShieldCheck',
-        title: 'Caps keep it from becoming spam',
+        title: 'One automatic reminder a day at most',
         body:
           'A limit per party per day, and parties you can hold back entirely. Your biggest retailer does not get four messages because four of his bills came due together.',
         screen: 'reminders',
@@ -795,7 +795,7 @@ const FIRST_BATCH = [
       section: 'Features',
       title: 'E-way bills from your phone',
       summary:
-        'E-way bill generation for Tally users from a mobile phone: raised off the invoice with distance and vehicle details prefilled, no e-way bill portal login, the number written back onto the same Tally voucher, and cancellation from the app inside the government window.',
+        'E-way bill generation for Tally users from a mobile phone: raised off the invoice with the distance prefilled, no e-way bill portal login, the number written back onto the same Tally voucher, and cancellation from the app inside the government window.',
     },
     footerLabel: 'E-way bill from phone',
     hero: { screen: 'van-loading' },
@@ -806,14 +806,14 @@ const FIRST_BATCH = [
     walkthrough: [
       {
         icon: 'Truck',
-        title: 'It starts from the dispatch you already made',
+        title: 'It starts from the invoice you already made',
         body:
           'The sales invoice is the source, or the transfer when goods move between your own godowns. Party, items and value are already there, so nobody is retyping a consignment into a second screen while a driver waits.',
         screen: 'dispatch-beats',
       },
       {
         icon: 'MapPin',
-        title: 'Distance and vehicle come prefilled',
+        title: 'Distance comes prefilled',
         body:
           'The distance between the two pin codes is worked out for you and the vehicle number fills in if it is on the invoice. If not, raise the bill on the transporter’s ID.',
         image: '/assets/screenshots/add-items-mockup.webp',
@@ -1118,7 +1118,7 @@ const FIRST_BATCH = [
     faqs: [
       {
         q: 'Which Tally reports can I actually read on my phone?',
-        a: "The Reports tab has six doors. Sales holds Sales by Item, Sales Analytics and Sales Comparison; Customers & orders holds Customer Analytics, Cross-sell Gaps and Customers waiting; Purchase holds Purchases by Item and Purchase Analytics; Stock holds Reorder & slow stock; Money holds Collections, Bills Receivable and Bills Payable; Accounts holds Trial Balance, Profit & Loss, Balance Sheet, Monthly P&L & Balance Sheet and the Daybook. Stock by godown is the Godown stock report under Stock, and each item's stock ledger opens from the Stock button on the home screen.",
+        a: "The Reports tab has six doors. Sales holds Sales by Item, Sales Analytics and Sales Comparison; Customers & orders holds Customer Analytics, Cross-sell Gaps and Customers waiting; Purchase holds Purchases by Item and Purchase Analytics; Stock holds Godown stock and Reorder & slow stock; Money holds Collections, Bills Receivable and Bills Payable; Accounts holds Trial Balance, Profit & Loss, Balance Sheet, Monthly P&L & Balance Sheet and the Daybook. Each item's stock ledger opens from the Stock button on the home screen.",
       },
       {
         q: 'Which reports are new in the Takkada app?',

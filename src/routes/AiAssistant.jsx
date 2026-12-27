@@ -72,7 +72,7 @@ function AiAssistant() {
           <li><strong>Send on WhatsApp:</strong> payment reminders, payment links, and ledger statements.</li>
         </ul>
         <p>
-          Every entry and every message is shown to you as a preview first. Nothing is saved or sent until you reply &ldquo;confirm&rdquo;. A bill, order, note, receipt or payment it made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. A journal, contra or expense entry cannot be undone from the assistant yet. Confirmed entries reach Tally through the Takkada desktop connector, the same way entries made in the Takkada app do.
+          Every entry and every message is shown to you as a preview first. Nothing is saved or sent until you reply &ldquo;confirm&rdquo;. A bill, order, note, receipt or payment the assistant made can be undone: it is cancelled, the cancellation reaches Tally too, and nothing is deleted. A journal, contra or expense entry cannot be undone from the assistant yet. Confirmed entries reach Tally through the Takkada desktop connector, the same way entries made in the Takkada app do.
         </p>
 
         <h2>Good questions to start with</h2>

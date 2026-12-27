@@ -130,7 +130,7 @@ export const SCHEMES_DISCOUNT = [
       },
       {
         q: 'Do schemes apply on sales orders and credit notes?',
-        a: 'On sales invoices and sales orders. The bill or challan made from an order keeps the scheme the order had. Quotations and credit notes take no scheme, so a return never earns a free item or a slab discount of its own.',
+        a: 'Schemes apply on sales invoices and sales orders. The bill or challan made from an order keeps the scheme the order had. Quotations and credit notes take no scheme, so a return never earns a free item or a slab discount of its own.',
       },
       {
         q: 'What happens to old bills when a scheme is archived?',
@@ -210,7 +210,7 @@ export const SCHEMES_DISCOUNT = [
           others: 'A price list typed into a price level, redone when MRP changes.',
         },
         {
-          feature: "A floor on the salesman's discount",
+          feature: "A maximum on the salesman's discount",
           takkada: 'Max % shown on the sheet; a figure above it is refused as he types.',
           others: 'Found in the evening, when the bill is already with the retailer.',
         },
