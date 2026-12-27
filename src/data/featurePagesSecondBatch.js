@@ -599,10 +599,7 @@ export const SECOND_BATCH = [
         title: 'Make a bill and send it',
         body:
           'Make the sales invoice on the phone and send its PDF on WhatsApp. You can send a statement from the party page too. A UPI pay link on the bill needs the UPI payment collection add-on.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'An invoice PDF and a pay-now link delivered to a customer on WhatsApp',
-        width: 600,
-        height: 1243,
+        screen: 'invoice-summary',
       },
     ],
     comparison: {
@@ -2041,7 +2038,7 @@ export const SECOND_BATCH = [
         title: 'Make the challan or invoice from it',
         body:
           'Open the order and make a delivery challan or an invoice. The customer and items are already filled.',
-        screen: 'dispatch-beats',
+        screen: 'sales-order-detail',
       },
     ],
     comparison: {

@@ -582,7 +582,7 @@ export const DECEMBER_PAGES = [
         title: 'Set the route and print the sheet',
         body:
           'Drag the shops into delivery order, then enter the vehicle number, driver and salesman. Tap the print icon and choose Load list (one row per item), Load grid (shops down, items across) or Drop slips (one for each shop to sign). Takkada remembers your choice.',
-        screen: 'van-loading',
+        screen: 'van-print-options',
       },
       {
         icon: 'PackageCheck',
@@ -2077,7 +2077,7 @@ export const DECEMBER_PAGES = [
         title: 'Check stock and pick batches',
         body:
           "Items can show their stock while you bill. Switch on Don't allow booking beyond available stock, and a bill cannot take more than what is left after pending orders. For items kept in batches, Fill oldest first picks the batches and skips expired ones.",
-        screen: 'godown-stock',
+        screen: 'batch-pick-sheet',
       },
       {
         icon: 'FileCheck2',

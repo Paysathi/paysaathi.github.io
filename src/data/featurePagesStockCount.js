@@ -156,7 +156,7 @@ export const STOCK_COUNT_PAGES = [
         title: 'Check every difference',
         body:
           'Book stock is frozen the moment the counter submits. You see book stock, counted, difference and the rate for each item, and anything sold, bought or moved after the count is marked Moved after count, so a sale is not read as a shortage.',
-        screen: 'stock-count-review',
+        screen: 'stock-count-moved',
       },
       {
         icon: 'Activity',

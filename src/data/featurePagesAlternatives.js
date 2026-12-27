@@ -80,7 +80,7 @@ export const ALTERNATIVES = [
         title: 'Cancel an e-invoice from the bill',
         body:
           'Make the e-invoice and the e-way bill from the phone. If an e-invoice is wrong, open the bill within 24 hours, tap Cancel GST doc and pick a reason. The bill is cancelled too, so make a new one.',
-        screen: 'invoice-correct-menu',
+        copyOnly: true,
       },
       {
         icon: 'Lock',
@@ -94,10 +94,7 @@ export const ALTERNATIVES = [
         title: 'Send from your own WhatsApp number',
         body:
           'With the Own WhatsApp number add-on, reminders go out from your business number on the days you set. On Pro, new invoices go from it too. Without the add-on, you send by hand from your phone.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'An invoice going out on WhatsApp with a UPI payment link attached to it',
-        width: 600,
-        height: 1243,
+        screen: 'whatsapp-number-connect',
       },
       {
         icon: 'CheckCheck',
@@ -270,10 +267,7 @@ export const ALTERNATIVES = [
         title: 'New invoices go on WhatsApp by themselves',
         body:
           'On Pro, with the Own WhatsApp number add-on, a new Tally invoice goes to the customer on WhatsApp as a PDF. If you have UPI payment collection, the payment link goes with it.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'An invoice PDF dispatched to a retailer on WhatsApp with a payment link',
-        width: 600,
-        height: 1243,
+        screen: 'whatsapp-auto-send-invoice',
       },
       {
         icon: 'QrCode',

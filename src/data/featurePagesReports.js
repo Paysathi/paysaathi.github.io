@@ -337,8 +337,8 @@ export const REPORTS_PAGES = [
         icon: 'LayoutGrid',
         title: 'Stock groups side by side, biggest drop first',
         body:
-          'Months or quarters as columns, each stock group\'s net sales in a row. Sort by Latest, Biggest drop or Biggest rise; a group that sold nothing before shows new, and the current month is marked so far. Paints sold 14% less in September than in August, so its Change reads -14%.',
-        screen: 'sales-comparison',
+          "Months or quarters as columns, each stock group's net sales in a row. Sort by Latest, Biggest drop or Biggest rise; a group that sold nothing before shows new, and the current month is marked so far. Rice & Flour sold 17% less in November than in October, so its Change reads -17%.",
+        screen: 'sales-comparison-desktop',
       },
       {
         icon: 'BarChart3',

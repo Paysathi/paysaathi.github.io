@@ -96,7 +96,7 @@ export const BARCODE = [
         title: 'Receive against the order by scanning',
         body:
           "Make the GRN from the purchase order and scan the boxes as they come off the truck. Each scan fills the received quantity. The app then tells you which ordered lines nobody scanned.",
-        copyOnly: true,
+        screen: 'barcode-grn-scan',
       },
     ],
     sheet: {

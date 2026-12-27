@@ -706,10 +706,7 @@ const FIRST_BATCH = [
         title: 'Send the bill to the customer',
         body:
           'Tap Share and send the PDF from your own WhatsApp, free. To send bills automatically, you need Pro and the Own WhatsApp number add-on. Switch on Only after e-invoice or e-way bill, and each bill waits until its e-invoice is made.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'Registered invoice PDF delivered to a buyer on WhatsApp',
-        width: 600,
-        height: 1243,
+        screen: 'whatsapp-auto-send-invoice',
       },
     ],
     comparison: {
@@ -1110,7 +1107,7 @@ const FIRST_BATCH = [
       heading: 'Every report on the phone, the new ones first',
       intro: 'The first twelve were added between September and November 2026. Tap any figure in the app and it opens into the vouchers behind it.',
       items: [
-        { screen: 'reports-hub-doors', title: 'Reports by question', body: 'Six doors and a Find box. Open the one that matches what you are asking.' },
+        { screen: 'reports-hub-doors', title: 'Reports by question', body: 'Reports in groups, with a search box. Open the group that matches what you are asking.' },
         { screen: 'sales-by-item-grouped', title: 'Grouped item sales', body: 'Item, group, customer or month in one tap. Open it before a scheme review.' },
         { screen: 'sales-by-item-customers', title: 'Who bought each item', body: 'Every customer of one item at their average price. Use it before a rate revision.' },
         { screen: 'insights-sales', title: 'Sales insights', body: 'Slipping items, vanished customers, below-cost sales and the items that make 80%.' },

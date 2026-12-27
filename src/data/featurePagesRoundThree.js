@@ -100,7 +100,7 @@ export const ROUND_THREE = [
         title: 'See what to order this week',
         body:
           'Reorder Now lists every item that will run out before new stock can arrive, the most overdue first. Each row shows the stock, the quantity on the way, the supplier\'s lead time and a quantity to order. If an order is late, the row shows by how many days. Tap it to see which supplier to chase.',
-        screen: 'stock-control-reorder-list',
+        screen: 'stock-control-item-late',
       },
       {
         icon: 'PackageCheck',
@@ -301,7 +301,7 @@ export const ROUND_THREE = [
         title: 'The driver opens the trip',
         body:
           'The driver logs in and sees My trips. A trip shows after you pick the driver on the van and bill the van. Each shop has its items and bill, with Call and Navigate. Shops with a saved location come nearest first.',
-        screen: 'pod-driver-drops',
+        screen: 'pod-trip-navigate',
       },
       {
         icon: 'Camera',
@@ -322,14 +322,14 @@ export const ROUND_THREE = [
         title: "Approve the driver's money",
         body:
           "Money to approve lists each payment with the driver's trip. Tick the ones you agree with, tap Approve, and pick the account for cash, UPI and cheque. Takkada makes the receipts and sends them to Tally. Money that looks already entered is kept apart, so you can check it first.",
-        screen: 'pod-office-approval',
+        screen: 'pod-money-to-approve',
       },
       {
         icon: 'PackageCheck',
         title: 'Decide on each return',
         body:
-          'Returns shows one card for each shop. Tap Send again to put the goods on another van with the same bill, or Credit note to open one filled with what came back. You can also tap Cancel bill or No action needed.',
-        screen: 'credit-note',
+          'Returns shows one card for each shop, with the reason and what came back. Tap Credit note to open one filled with those items. If the whole bill came back, tap Cancel bill and the order returns to the Dispatch list. A van loaded from bills or challans also has Send again, to put the goods on another van.',
+        screen: 'pod-returns-to-decide',
       },
     ],
     comparison: {
@@ -880,7 +880,7 @@ export const ROUND_THREE = [
         title: 'Type the bill with Tally keys',
         body:
           'Press F8 for sales vouchers and F9 for purchase vouchers. Enter moves to the next box, F2 changes the date and Alt+C makes a new party or item. On a MacBook, use Option 8 and Option 9 for F8 and F9.',
-        screen: 'desktop-entry-invoice',
+        screen: 'desktop-entry-actions-keys',
       },
       {
         icon: 'Link2',
@@ -1080,7 +1080,7 @@ export const ROUND_THREE = [
         title: 'The salesman taps Start day',
         body:
           'The home screen shows Start your day. The first time, the salesman reads what is recorded and agrees to it. The phone then shares its location until End day. On Android, a notification stays on the whole time.',
-        screen: 'live-tracking-start-day',
+        copyOnly: true,
       },
       {
         icon: 'LayoutGrid',
@@ -1248,7 +1248,7 @@ export const ROUND_THREE = [
         title: 'Connect your mailbox once',
         body:
           'Open Settings, Email. For Gmail or Google Workspace, tap Connect with Google. With Zoho and others, enter your email and an app password. Takkada sends you a test email. Nothing goes to customers until a mailbox is connected.',
-        screen: 'email-invoices',
+        screen: 'email-connect-mailbox',
       },
       {
         icon: 'BookOpen',

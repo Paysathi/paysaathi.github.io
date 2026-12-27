@@ -473,10 +473,10 @@
   },
   {
     "slug": "barcode-scan-bill",
-    "source": "Barcode scan into bill.png",
-    "shows": "Scan labels sheet over Add Items: four scans logged, Sugar 50kg Bag total 2, Biscuits Family Pack batch B-26, Tea Powder",
+    "source": "december-2026/barcode-scan-bill.png",
+    "shows": "Scan labels sheet with an app-printed Sugar 50kg Bag sticker in the camera box: Added 1 Bag, total 2, and four scans listed",
     "alt": "Scan labels sheet on a bill, each scanned sticker adding its box quantity",
-    "operatorException": "2026-10-25: published at the operator's direction without a demo-company-143 capture record; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "barcode-purchase-print",
@@ -494,17 +494,17 @@
   },
   {
     "slug": "barcode-overstock",
-    "source": "Barcode over stock note.png",
-    "shows": "Scan labels: two scans of Biscuits Family Pack batch B-26 to a total of 12, orange note Only 8 left in B-26",
+    "source": "december-2026/barcode-overstock.png",
+    "shows": "Scan labels sheet with an app-printed Mango Juice 1L sticker of 12: Added 12 Pack, Batch MJ2620, total 24, Only 18 left in MJ2620",
     "alt": "Scanning past the stock in a batch shows how many are left in it",
-    "operatorException": "2026-10-25: published at the operator's direction without a demo-company-143 capture record; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "barcode-link-maker-code",
-    "source": "Barcode not a takkada label link.png",
-    "shows": "Scan labels: a maker EAN scanned, Not a Takkada label, with Link to an item and Type a code",
-    "alt": "A maker barcode scanned, with the option to link it to an item",
-    "operatorException": "2026-10-25: published at the operator's direction without a demo-company-143 capture record; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/barcode-link-maker-code.png",
+    "shows": "Scan labels sheet with barcode 2012345678903 in the camera box: No item has this code, Link to an item, and the scans listed",
+    "alt": "A maker's barcode scanned, with the button to link it to an item",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "barcode-grn-po",
@@ -587,11 +587,10 @@
   },
   {
     "slug": "stock-control-supplier-performance",
-    "source": "stock-control-supplier-performance.png",
-    "shows": "Stock Control, Suppliers tab, one supplier: usually 13 days, 9 in 10 orders within 20 days, worst 24 days, ordered qty arrived 89%; days to arrive by year chart marked Getting slower; items below",
-    "alt": "One supplier's delivery record: usually 13 days, 9 in 10 orders within 20 days, worst 24 days, 89% of the ordered quantity arrived, getting slower",
-    "operatorException": "2026-11-05: captured from demo company 143 (made-up data) for the round-three feature pages and published at Ronak's direction in place of the stand-in screens he rejected. The source here is the raw capture screens-raw/2026-11-05/stock-control-supplier-performance.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 76
+    "source": "december-2026/stock-control-supplier-performance.png",
+    "shows": "Suppliers, Gujarat Oils & Grains: usually 7 days, 9 in 10 within 8.7 days, worst 12 days, ordered qty arrived 95%, and the same by sub-group",
+    "alt": "One supplier's usual delivery days, worst case and share of quantity that arrived",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "stock-control-season-plan",
@@ -609,11 +608,10 @@
   },
   {
     "slug": "pod-photo-proof",
-    "source": "pod-photo-proof.png",
-    "shows": "Invoice screen with a Delivery proof card: the delivery photo, Delivered with date and time, van and driver, quantities accepted per item, Where the photo was taken",
-    "alt": "Invoice with a delivery proof card: the delivery photo, the time, the van and driver, the quantities accepted, and where the photo was taken",
-    "operatorException": "2026-11-05: captured from demo company 143 (made-up data) for the round-three feature pages and published at Ronak's direction in place of the stand-in screens he rejected. The source here is the raw capture screens-raw/2026-11-05/pod-photo-proof.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 76
+    "source": "december-2026/pod-photo-proof.png",
+    "shows": "Deepak General Store bill, Delivery proof: made-up box photo, delivered 27 Dec 11:24 AM, van, driver Mahesh, 84 accepted, 2 returned (damaged), Where the photo was taken",
+    "alt": "Delivery proof on a bill: the photo, time, driver, returned quantity and place",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "pod-cash-on-van",
@@ -1586,5 +1584,84 @@
     "shows": "WhatsApp settings: What your business sends, each kind of message with its switch, and the start of Broadcasts.",
     "alt": "WhatsApp settings with a switch for each kind of message",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "sales-comparison-desktop",
+    "source": "december-2026/sales-comparison-desktop.png",
+    "shows": "Sales Comparison inside Staples & Grains, June to November 2026, sorted by biggest drop: Rice & Flour -17%, Pulses -42%, Sugar, Salt & Spices +201%, with totals",
+    "alt": "Stock groups with 6 months side by side and the change, on a computer",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Dem... after the company name was painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "whatsapp-auto-send-invoice",
+    "source": "december-2026/whatsapp-auto-send-invoice.png",
+    "shows": "Settings, WhatsApp: Invoices, Auto-send invoice and Only after e-invoice or e-way bill switched on; receipts and credit notes not automatic",
+    "alt": "WhatsApp settings with automatic invoices on, only after the e-invoice is made",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "desktop-entry-actions-keys",
+    "source": "december-2026/desktop-entry-actions-keys.png",
+    "shows": "New Sales Invoice on a computer with the Actions panel open: Alt+C, F2, Alt+M and F8 / F9 among the keys, two items on the bill behind it",
+    "alt": "Actions panel on a new sales bill listing the keyboard keys",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Dem... after the company name was painted over. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "email-connect-mailbox",
+    "source": "december-2026/email-connect-mailbox.png",
+    "shows": "Settings, Email with the Connect your email form open: accounts@example.com typed, App password empty, Connect and send test email",
+    "alt": "Connect your email form with an email address and an app password box",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "barcode-grn-scan",
+    "source": "december-2026/barcode-grn-scan.png",
+    "shows": "New GRN against a Gujarat Oils & Grains order after scanning: 2 ordered lines were not scanned, Besan 35 Bag and Masala Mix 42 Carton filled by the scans",
+    "alt": "Goods receipt filled by scanning, with a note of ordered lines not scanned",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "stock-control-item-late",
+    "source": "december-2026/stock-control-item-late.png",
+    "shows": "Reorder details for Poha 25kg Bag: suggested order 20 Bag, supplier Gujarat Oils & Grains, Supplier late 5 days past expected, 10 Bag on the way",
+    "alt": "One item's reorder details with a late order and the supplier to chase",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "van-print-options",
+    "source": "december-2026/van-print-options.png",
+    "shows": "What to print sheet over van GJ 01 ZZ 4321: Load list and Drop slips on, Load grid off, Remembered for this company, Print",
+    "alt": "What to print: Load list, Load grid and Drop slips for a van",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "pod-trip-navigate",
+    "source": "december-2026/pod-trip-navigate.png",
+    "shows": "Driver's trip GJ 01 ZZ 4321: three numbered shops with address, items, this bill, old dues and a Navigate button each",
+    "alt": "Driver's trip with two shops, items, this bill, old dues and Navigate",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "pod-money-to-approve",
+    "source": "december-2026/pod-money-to-approve.png",
+    "shows": "Money to approve: driver Mahesh, van GJ 01 ZZ 4321, UPI 45,000 and Cash 28,500 ticked, Approve 2, total 73,500",
+    "alt": "Money to approve: a driver's payments ticked, with one Approve button and the total",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "pod-returns-to-decide",
+    "source": "december-2026/pod-returns-to-decide.png",
+    "shows": "Returns, To decide 2: Deepak General Store with 2 of 31 Besan damaged and Credit note; Sardar Provision not delivered, Shop closed, with Credit note, No action needed and Cancel bill",
+    "alt": "Returns: goods that came back and a bill not delivered, with Credit note and Cancel bill",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "stock-count-moved",
+    "source": "december-2026/stock-count-moved.png",
+    "shows": "Count 915 review: Besan 25kg Bag System 18, Counted 15, Difference -3, Moved after count, rate 1174, Accept and Recount; other items below",
+    "alt": "Stock count review with one item marked Moved after count",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]
