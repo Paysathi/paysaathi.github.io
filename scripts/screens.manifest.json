@@ -79,9 +79,9 @@
   {
     "slug": "salesman-summary",
     "source": "december-2026/salesman-summary.png",
-    "shows": "Team, Leaderboard, December 2026: four salesmen with sales, collections, targets, commission and Customers, Returns, Items sold links.",
+    "shows": "Team page for December 2026: Rajesh Patel, Amit Soni, Priya Desai and Nikhil Joshi with sales, collected, target and commission",
     "alt": "Salesman leaderboard with sales, collections, target and commission for the month",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: one or more made-up names were replaced with other made-up names. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "sales-analytics",
@@ -101,10 +101,10 @@
   {
     "slug": "sheet-salesman",
     "source": "december-2026/sheet-salesman.png",
-    "shows": "Page 1 of the Team Sales PDF, December 2026: seven members with sales, receipts, collected and commission, and the total",
+    "shows": "Team Sales sheet for December 2026 from the app's own PDF: six made-up salesmen with sales, receipts, collected and commission, totals 15,59,487 and 9,67,024",
     "alt": "Team Sales sheet: each member's sales, receipts, collected and commission, with totals",
     "sheet": true,
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over; cropped to the summary. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing was painted over; cut from the app's own PDF. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "receivables-report",
@@ -298,9 +298,9 @@
   {
     "slug": "report-export",
     "source": "december-2026/report-export.png",
-    "shows": "Export to Excel and Export to PDF sheet over the report",
-    "alt": "Export a collections report to Excel or PDF",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "shows": "Sales by Item with the Export sheet open: Export to Excel, Export to PDF",
+    "alt": "Export a report to Excel or PDF",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "bank-statement-review",
@@ -1511,9 +1511,9 @@
   {
     "slug": "sales-by-item-by-customer",
     "source": "december-2026/sales-by-item-by-customer.png",
-    "shows": "Sales by Item, All items, grouped by Customer: sales, returns and net, eight customers with quantity in each unit and amount",
+    "shows": "Sales by Item, This month, by customer: 14.85 L sales, 17 K returns, customers with quantities and amounts",
     "alt": "Sales by Item grouped by customer, with quantity in each unit",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "party-bills-ticked",
