@@ -469,7 +469,9 @@ function FeaturePage({ page }) {
         </section>
       )}
 
-      {/* ── Comparison table. Real <table>, competitors unnamed. ── */}
+      {/* ── Comparison table. Real <table>, competitors unnamed. The roles look
+          redundant but phones lay the rows out as a grid (styles.css), and some
+          browsers stop announcing a table once its display changes. ── */}
       <section className="comparison-section feature-comparison" id="comparison">
         <div className="container">
           <div className="section-header">
@@ -477,28 +479,28 @@ function FeaturePage({ page }) {
             <h2 className="section-title">{page.comparison.heading}</h2>
           </div>
           <div className="comparison-table-wrapper">
-            <table className="comparison-table feature-comparison-table">
-              <thead>
-                <tr>
-                  <th className="comparison-th comparison-th--feature" scope="col">
+            <table className="comparison-table feature-comparison-table" role="table">
+              <thead role="rowgroup">
+                <tr role="row">
+                  <th className="comparison-th comparison-th--feature" scope="col" role="columnheader">
                     What you need
                   </th>
-                  <th className="comparison-th comparison-th--takkada" scope="col">
+                  <th className="comparison-th comparison-th--takkada" scope="col" role="columnheader">
                     {page.comparison.takkadaLabel ?? 'Takkada'}
                   </th>
-                  <th className="comparison-th" scope="col">
+                  <th className="comparison-th" scope="col" role="columnheader">
                     {page.comparison.othersLabel}
                   </th>
                 </tr>
               </thead>
-              <tbody>
+              <tbody role="rowgroup">
                 {page.comparison.rows.map((row) => (
-                  <tr key={row.feature} className="comparison-row">
-                    <th className="comparison-td comparison-td--feature" scope="row">
+                  <tr key={row.feature} className="comparison-row" role="row">
+                    <th className="comparison-td comparison-td--feature" scope="row" role="rowheader">
                       {row.feature}
                     </th>
-                    <td className="comparison-td comparison-td--takkada-value">{row.takkada}</td>
-                    <td className="comparison-td">{row.others}</td>
+                    <td className="comparison-td comparison-td--takkada-value" role="cell">{row.takkada}</td>
+                    <td className="comparison-td" role="cell">{row.others}</td>
                   </tr>
                 ))}
               </tbody>

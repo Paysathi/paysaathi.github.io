@@ -4834,6 +4834,9 @@ body:has(.features-hub-hero) .site-nav:not(.scrolled):not(.menu-open) .nav-logo-
 }
 
 .comparison-table-wrapper {
+  /* Keeps the absolutely placed .sr-only labels inside the scroll box. Without
+     it they widen the whole page. */
+  position: relative;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   border-radius: var(--radius-lg);
@@ -4927,6 +4930,89 @@ body:has(.features-hub-hero) .site-nav:not(.scrolled):not(.menu-open) .nav-logo-
 @media (max-width: 767px) {
   .comparison-section {
     padding: 56px 0;
+  }
+
+  /* Phones: what the row is about gets the full width, the answers sit side by
+     side under it, so no column is ever out of sight. */
+  .comparison-table {
+    display: block;
+    min-width: 0;
+  }
+
+  .comparison-table thead,
+  .comparison-table tbody {
+    display: block;
+  }
+
+  .comparison-table tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .comparison-table--ticks tr {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* The ticks table is taller than a phone screen, so its column names stay
+     pinned under the menu bar (56px on phones, as in feature-page.css). Nothing
+     overflows here any more, so the wrapper need not be a scroll box, which
+     would stop the pinning. */
+  .comparison-table-wrapper {
+    overflow: visible;
+  }
+
+  .comparison-table--ticks thead {
+    position: sticky;
+    top: 56px;
+    z-index: 2;
+    background: var(--color-bg);
+  }
+
+  .comparison-table .comparison-th--takkada {
+    border-top-left-radius: var(--radius-lg);
+  }
+
+  .comparison-table .comparison-th:last-child {
+    border-top-right-radius: var(--radius-lg);
+  }
+
+  .comparison-table {
+    border-radius: var(--radius-lg);
+  }
+
+  .comparison-row:last-child .comparison-td:nth-child(2) {
+    border-bottom-left-radius: var(--radius-lg);
+  }
+
+  .comparison-table .comparison-th,
+  .comparison-table .comparison-td {
+    min-width: 0;
+    padding: 12px 14px;
+    overflow-wrap: break-word;
+  }
+
+  .comparison-table--ticks .comparison-th {
+    padding: 12px 4px;
+  }
+
+  /* The heading over the row names has no column left to sit on: read out, not
+     shown. Same recipe as .sr-only. */
+  .comparison-table .comparison-th--feature {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
+
+  .comparison-table .comparison-td--feature {
+    position: static;
+    grid-column: 1 / -1;
+    padding-bottom: 4px;
+    font-weight: 600;
   }
 }
 /* ── Partners page ── */
