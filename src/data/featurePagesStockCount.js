@@ -31,13 +31,13 @@ const BATCH_SENTENCE =
 
 const PLAN_POINTER = {
   plan: 'Growth',
-  note: 'Physical Stock Count is an add-on, priced by your partner. Ask them for the add-on price, or message us and we will switch it on for your company.',
+  note: 'Physical Stock Count is an add-on. We share its price on the demo call. The price below is for the Growth plan alone.',
 };
 
 const SHARED = {
   author: 'founder',
   datePublished: '2026-11-10',
-  updated: '2026-11-10',
+  updated: '2026-12-27',
   planPointer: PLAN_POINTER,
   priority: 0.8,
 };
@@ -73,17 +73,18 @@ export const STOCK_COUNT_PAGES = [
     searchPhrase: 'Physical stock verification for Tally',
     overline: 'PHYSICAL STOCK COUNT',
     headline:
-      'Your staff count the godown without seeing the book figure, and you check every difference before anything is sent to Tally.',
+      'Count godown stock on the phone and approve every difference.',
     subheadline:
-      'Most counts happen with the stock summary in hand, so the counter writes what the book already says and the shortage stays hidden. The Physical Stock Count add-on gives each count to one person, keeps the book figure off their screen, and puts every gap in front of you to accept or send back.',
+      'Staff type what is on the shelf without seeing the book stock. You check each difference, and Takkada makes the stock journal for Tally.',
     answerPoints: [
-      'One or more stock groups in one godown, given to one person',
-      'The counter sees item names and units, never the book stock',
-      'Book stock, counted and difference side by side for your review',
-      'Approve, and the stock journal for Tally is made at cost rate',
+      'Give stock groups in one godown to one person',
+      'Hide the book stock from the person counting',
+      'Count cartons and loose pieces in separate boxes',
+      'Tap Accept all, or send one item back',
+      'Approve and make the stock journal for Tally',
     ],
     answer:
-      "Physical stock verification for Tally means counting what is really in each godown and correcting Tally's book stock where the two differ. With Takkada's Physical Stock Count add-on, one person counts a stock group on the phone without seeing the book figure, you review every difference, and approval makes the stock journal for Tally at cost rate.",
+      "Physical stock verification for Tally means counting what is really in each godown and correcting Tally's book stock where the two differ. With Takkada's Physical Stock Count add-on, one person counts the stock groups you tick, on the phone, without seeing the book figure. You review every difference, and approval makes the stock journal for Tally at cost rate.",
     waContext: 'feature-physical-stock-verification-tally',
     waMessage:
       'Hi, our godown count never matches Tally and the staff count with the stock summary in hand. Can you show me the Physical Stock Count add-on and switch it on for our company?',
@@ -131,16 +132,16 @@ export const STOCK_COUNT_PAGES = [
     walkthrough: [
       {
         icon: 'ListChecks',
-        title: 'Your groups, one godown, one person',
+        title: 'Give the count to one person',
         body:
-          'Tick the stock groups or subgroups, pick the godown and the person, and assign the count. Every item in those groups goes on the list, zero-stock items too, so the list itself gives nothing away. A count holds up to 500 items, and you cannot assign one to yourself.',
+          'Tick the stock groups or subgroups, pick the godown and the person, and assign the count. Every item in those groups goes on the list, even items with zero stock. A count holds up to 500 items, and you cannot assign one to yourself.',
         screen: 'stock-count-assign',
       },
       {
         icon: 'Lock',
         title: 'Counted blind on the phone',
         body:
-          'The counter sees item names and units with a box for each and types what is on the shelf. They save as they go, the screen shows how many items are left, and anything not on the list goes in a note for you.',
+          'The counter sees item names and units with a box for each and types what is on the shelf. An item kept as carton of 12 pieces gets two boxes, one for cartons and one for loose pieces. They save as they go, the screen shows how many items are left, and anything not on the list goes in a note for you.',
         screen: 'stock-count-blind-entry',
       },
       {
@@ -152,7 +153,7 @@ export const STOCK_COUNT_PAGES = [
       },
       {
         icon: 'CheckCheck',
-        title: 'Every difference in front of you',
+        title: 'Check every difference',
         body:
           'Book stock is frozen the moment the counter submits. You see book stock, counted, difference and the rate for each item, and anything sold, bought or moved after the count is marked Moved after count, so a sale is not read as a shortage.',
         screen: 'stock-count-review',
@@ -161,7 +162,7 @@ export const STOCK_COUNT_PAGES = [
         icon: 'Activity',
         title: 'Send one item back for a recount',
         body:
-          'Accept a difference, or send just that item back. The counter sees only the items sent back, with empty boxes, so the first number cannot steer the second. The person who counted cannot review or approve their own count.',
+          'Tap Accept on one item, or Accept all for every difference still waiting. To check an item again, tap Recount and only that item goes back. The counter sees only the items sent back, with empty boxes, so the first number cannot steer the second. The person who counted cannot review or approve their own count.',
         screen: 'stock-count-recount',
       },
       {
@@ -235,176 +236,27 @@ export const STOCK_COUNT_PAGES = [
         a: 'One count is one godown, with as many stock groups or subgroups as you tick, up to 500 items in all. The same item cannot be on two open counts in the same godown. For a full year-end count, make a count for each godown, split it where the groups you ticked come to more than 500 items, and give them to different people.',
       },
       {
+        q: 'Can we count cartons and loose pieces separately?',
+        a: 'Yes, for items whose unit in Tally is like carton of 12 pieces. The counter types cartons in one box and loose pieces in the other. If they type 14 loose pieces, it becomes 1 carton and 2 pieces. Your review shows book stock and counted stock in cartons and pieces too.',
+      },
+      {
+        q: 'What does Accept all do?',
+        a: 'It accepts every difference you have not decided on yet. An item you sent for recount stays with the counter, and you cannot approve until it comes back. Batch-wise items are left out, because you adjust those in Tally by batch. Check the shortage and excess value before you approve.',
+      },
+      {
+        q: 'What does the person counting need?',
+        a: 'They need their own Takkada login and an internet connection. Each extra login is an Extra user on your plan. You cannot give a count to yourself. If you gave it to the wrong person, cancel the count any time before you approve it. Nothing goes to Tally.',
+      },
+      {
         q: 'Can I review the count on a computer?',
         a: 'Yes. You can review and approve on the phone or in the Takkada web app. With the Desktop entry add-on the review opens as a table, where A accepts the highlighted line and R sends it back for a recount.',
       },
       {
         q: 'How much does the Physical Stock Count add-on cost?',
-        a: 'It is an add-on on top of a Takkada plan, priced by your partner, and it is switched on for each company separately. Ask your partner for the price, or message us on WhatsApp and we will switch it on for your company.',
+        a: 'It is an add-on to Growth or Pro, and we share its price on the demo call. It is switched on for each company separately. If your staff count on their own phones, each of them also needs an Extra user login, which is on our price list.',
       },
     ],
-    relatedPosts: [POST.checklist, POST.entry, POST.shortage],
+    relatedPosts: [POST.checklist, POST.entry, POST.shortage, POST.format, POST.hinglish],
   },
 
-  {
-    ...SHARED,
-    slug: 'stock-count-app',
-    searchPhrase: 'Stock count app',
-    overline: 'STOCK COUNT APP',
-    headline: 'Hand the count to your staff on their phone, and keep the book figure for your own review.',
-    subheadline:
-      'A counter who can see what the books say tends to write it down. In Takkada the count is a list of item names and units with an empty box beside each, and the numbers meet the book stock only on your review screen.',
-    answerPoints: [
-      'Item names and units with an empty box, nothing else',
-      'Save as you go, submit when every item has a number',
-      'Anything not on the list goes in a note for you',
-      'You review and approve; the counter cannot approve their own count',
-    ],
-    answer:
-      'A stock count app lets your staff count the shelf on a phone while you check the result. In Takkada, the counter sees item names and units with an empty box for each, never the book stock. You see book stock, counted and difference side by side, send any item back for a fresh count, and approve the rest.',
-    waContext: 'feature-stock-count-app',
-    waMessage:
-      'Hi, I want my staff to count the godown on their phones without seeing the stock figure. Can you show me the Takkada stock count and switch it on for our company?',
-    seo: {
-      title: 'Stock Count App for Staff: They Count Blind, You Approve',
-      description:
-        'Stock count app for businesses on Tally: staff see item names and units, never book stock. You review each difference, recount doubtful items and approve.',
-    },
-    llms: {
-      section: 'Features',
-      title: 'Stock count app for staff',
-      summary:
-        "The counter's side of the Physical Stock Count add-on for businesses on Tally: counts assigned to a team member on their own login and listed on a Stock count tile with open and closed tabs; a list of item names and units with an empty box for each and no book stock; save as you go and submit once every item has a number; a note for items not on the list; recounts that show only the items sent back, with empty boxes; review and approval by the owner or a full-access member, never the person who counted; the stock journal made for Tally at cost rate on approval; batch-wise items are counted but left out of the journal.",
-    },
-    footerLabel: 'Stock count app',
-    hero: { screen: 'stock-count-blind-entry' },
-    useCases: {
-      heading: 'Made for owners who cannot count every shelf themselves',
-      cases: [
-        {
-          who: 'A shop owner with two helpers in the godown',
-          today: 'The helpers count from a printed list that already shows the book figure.',
-          with: 'Each helper gets a list of item names and units with an empty box for every item.',
-        },
-        {
-          who: 'A distributor whose salesman also helps in the godown',
-          today: 'Counting means he either stops billing or sees every stock figure while he counts.',
-          with: 'Only the items on his count are hidden from him, and he keeps billing.',
-        },
-        {
-          who: 'An owner who checks the godown from another city',
-          today: 'The count reaches you as a photo of a paper sheet a week later.',
-          with: 'The submitted count waits on the Stock count tile, with book stock frozen at the minute it was submitted.',
-        },
-      ],
-      stops: [
-        'Printing count sheets',
-        'Typing a paper count into Excel',
-        'Recounting a whole shelf for one doubtful figure',
-        'Checking a count against the stock summary by hand',
-      ],
-    },
-    walkthroughHeading: 'What the counter sees, and what you see',
-    walkthrough: [
-      {
-        icon: 'ListChecks',
-        title: 'Assigned in three picks',
-        body:
-          'The stock groups, a godown and a person. The count shows on the Stock count tile on their home screen, with Open and Closed tabs, and the tile shows how many counts are waiting for them.',
-        screen: 'stock-count-assign',
-      },
-      {
-        icon: 'Lock',
-        title: 'Names, units and an empty box',
-        body:
-          'The counter types what is on the shelf for each item, zero included, saves as they go and submits once every item has a number. Anything on the shelf that is not on the list goes in a note for you; you add the item in Tally.',
-        screen: 'stock-count-blind-entry',
-      },
-      {
-        icon: 'ShieldCheck',
-        title: 'Their stock stays hidden until the count closes',
-        body:
-          "While the count is open, those items' stock reads Being counted for the counter across Takkada. Cancel the count and nothing is posted, and the counter sees the stock again.",
-        screen: 'stock-count-being-counted',
-      },
-      {
-        icon: 'CheckCheck',
-        title: 'You review; they cannot',
-        body:
-          'The owner or a full-access member sees book stock, counted, difference and rate for every item. The person who counted cannot review or approve their own count.',
-        screen: 'stock-count-review',
-      },
-      {
-        icon: 'Activity',
-        title: 'A recount starts from an empty box',
-        body: `Send one item back and the counter sees only that item, with an empty box, so the first number cannot steer the second. Approval then makes the stock journal for Tally at cost rate. ${BATCH_SENTENCE}`,
-        screen: 'stock-count-recount',
-      },
-    ],
-    comparison: {
-      heading: 'Counting with a printed sheet, and with Takkada',
-      takkadaLabel: 'Tally with Takkada',
-      othersLabel: 'Printed count sheet',
-      rows: [
-        {
-          feature: 'What the counter is given',
-          takkada: 'Item names and units with an empty box each.',
-          others: 'The stock summary, book figure included.',
-        },
-        {
-          feature: 'Saving progress',
-          takkada: 'Saved as they go; the screen shows how many items are left.',
-          others: 'Pages on a clipboard.',
-        },
-        {
-          feature: 'Items not on the list',
-          takkada: 'Written in a note for you to add in Tally.',
-          others: 'Scribbled in the margin.',
-        },
-        {
-          feature: 'Who checks the count',
-          takkada: 'You or a full-access member, never the person who counted.',
-          others: 'Often the same person who counted.',
-        },
-        {
-          feature: 'A doubtful figure',
-          takkada: 'That one item goes back with an empty box.',
-          others: 'Counted again with the first number in mind.',
-        },
-        {
-          feature: 'After approval',
-          takkada: 'The stock journal made for Tally, at cost rate.',
-          others: 'Typed into Tally at the computer.',
-        },
-      ],
-      disclaimer: `The counter needs a data connection while counting and their own Takkada login; each extra person is an Extra user on your plan. ${BATCH_SENTENCE}`,
-    },
-    faqs: [
-      {
-        q: 'Does the person counting need their own login?',
-        a: 'Yes. The count is assigned to another member of your team on their own Takkada login, and you cannot assign a count to yourself. Each extra person is an Extra user on your plan.',
-      },
-      {
-        q: 'Can the counter see the book stock anywhere?',
-        a: 'Not in Takkada while the count is open: the items on their count read Being counted on the item page, in stock reports and in the billing picker. If they also have Tally on a computer, Takkada cannot hide it there, so pick a counter who does not.',
-      },
-      {
-        q: 'What if an item on the shelf is not on the list?',
-        a: 'The counter writes it in the note box at the bottom of the count, and you see it when you review. Takkada does not create the item; add it in Tally and it comes onto the next count.',
-      },
-      {
-        q: 'How many items can one count have?',
-        a: 'Up to 500 in all. Tick several small groups together, or pick a subgroup of a big one, and note that the same item cannot sit on two open counts in the same godown. Zero-stock items are included, so the list gives nothing away.',
-      },
-      {
-        q: 'Can I cancel a count after assigning it?',
-        a: 'Yes, at any time before you approve. Nothing is posted, and the counter can see the stock of those items again straight away. To count that group later, assign a fresh count to the same person or someone else.',
-      },
-      {
-        q: 'How much does the stock count cost?',
-        a: 'Stock count is part of the Physical Stock Count add-on, which is priced by your partner and switched on for each company separately. Ask your partner for the price, or message us on WhatsApp and we will switch it on for your company.',
-      },
-    ],
-    relatedPosts: [POST.format, POST.checklist, POST.hinglish],
-  },
 ];

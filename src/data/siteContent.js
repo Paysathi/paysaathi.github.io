@@ -115,11 +115,11 @@ export const homeFeatures = {
       points: [
         'Automated WhatsApp reminders on the days you choose, bill-date wise or due-date wise.',
         'Each reminder can carry the pending bills or the ledger as a PDF, with a pay link.',
-        'Goes out from your own WhatsApp number, a paid add-on.',
+        'Automatic reminders go from your own WhatsApp number, a paid add-on. Sending by hand is free.',
         'A party that has paid drops out of the next reminder.',
         'A party gets at most one automatic reminder a day.',
       ],
-      href: '/send-payment-reminders-automatically',
+      href: '/payment-reminder-tally',
     },
     {
       icon: 'salesman',
@@ -146,9 +146,7 @@ export const homeFeatures = {
         'Item-wise returns recorded at the door.',
         'Cash or UPI collected on delivery, posted only after office approval.',
       ],
-      // No feature page of its own yet: the hub's "load" section is where
-      // dispatch and delivery sit.
-      href: '/features#load',
+      href: '/proof-of-delivery-app-tally',
     },
     {
       icon: 'selling',
@@ -158,6 +156,7 @@ export const homeFeatures = {
       points: [
         'A customer order link and personal party links: retailers order from your catalogue at your rates, with nothing installed.',
         'Trade schemes, buy X get Y or slab discounts, applied on every bill that qualifies.',
+        'WhatsApp broadcasts to shops that agreed, with the Own WhatsApp number add-on.',
         'Ladder discount: up to 3 discounts on one line, like 10 + 5 + 2.',
         'FMCG billing or auto parts billing, each an add-on on either plan.',
       ],
@@ -215,7 +214,7 @@ export const homeFaqItems = [
   {
     question: 'Will my current invoice format and numbering stay the same?',
     answer:
-      'Yes. Takkada reads and writes to your Tally. The invoice format you have been using, the numbering series, and the GST configuration all stay exactly as they are today.',
+      'In Tally, yes. Your formats, numbering and GST settings stay as they are. A bill made in Takkada prints in Takkada’s own design, with your logo and the columns you choose, and it goes into your Tally with its number.',
   },
   {
     question: 'What happens when my laptop is off and my salesman needs to raise an invoice?',
@@ -230,14 +229,14 @@ export const homeFaqItems = [
   {
     question: 'Can I try it before I pay?',
     answer:
-      'Yes. Every plan comes with a 7-day free trial, no card required. If you are being onboarded by one of our partners, they will walk you through the setup.',
+      'Yes. You get a 7-day free trial, and no card is needed. It includes 10 document imports, such as supplier bills or bank statements. You can also book a demo first.',
   },
   {
     question: 'Is there a plan for a business with only one user?',
     // Per-device pricing was withdrawn 2026-08-12 (it was drift, not an
     // offer) \u2014 this answer must not quote a device price.
     answer:
-      'Yes. Every plan includes one user, and you can add more. Your partner quotes extra users per year.',
+      'Yes. Growth and Pro both come with 1 user. You can add more, and each added user is charged yearly. The price is in the pricing table on this page.',
   },
 ];
 
@@ -647,7 +646,7 @@ export const pricing = {
       rows: [
         { label: 'Live receivables and payables from Tally', from: 0 },
         { label: 'Share ledgers and invoices by hand, free (WhatsApp and email)', from: 0 },
-        { label: '20+ business reports, plus MIS reports (Reports+)', from: 0 },
+        { label: '20+ business reports (MIS reports are an add-on)', from: 0 },
         { label: 'Vouchers, challans, sales orders from phone', from: 0 },
         { label: 'E-Invoice and E-Way Bill from the phone (300/yr free in Growth, 600/yr free in Pro)', from: 0 },
         { label: 'Import supplier bills from PDF (50/yr free in Growth, 300/yr free in Pro)', from: 0 },
@@ -772,7 +771,7 @@ export const faqItems = [
   },
   {
     question: 'Is there a free trial?',
-    answer: 'Yes. Every plan comes with a 7-day free trial, no card required. You can also book a demo and see it on your own data.',
+    answer: 'Yes. You get a 7-day free trial, and no card is needed. It includes 10 document imports, such as supplier bills or bank statements. You can also book a demo first.',
   },
 ];
 
@@ -800,17 +799,16 @@ export const footerColumns = [
       // download, is the collision this label exists to avoid.
       { label: 'Download for Windows', href: TALLY_CONNECTOR_URL, download: true },
       { label: 'Payment Collection', href: '#digital-collection' },
-      { label: 'Smart Reminders', page: 'send-payment-reminders-automatically' },
+      { label: 'Smart Reminders', page: 'payment-reminder-tally' },
       { label: 'E-Invoicing', page: 'e-invoice-from-phone' },
       // The salesman page is where role-based visibility is actually described
       // ("each salesman sees only his own parties"), so the label says that
       // rather than keeping an acronym over a page about the team.
       { label: 'Role-based access', page: 'salesman-app-tally' },
-      // These three were in the sitemap with no page linking to them (Search
+      // These two were in the sitemap with no page linking to them (Search
       // Console audit, 2026-10-23). The footer is their crawlable parent;
       // scripts/checkInternalLinks.mjs fails the build if any page loses its
       // last inbound link again.
-      { label: 'Tally on mobile', page: 'mobile-tally' },
       { label: 'WhatsApp invoicing', page: 'whatsapp-invoice-tally' },
       { label: 'Tally mobile app comparison', page: 'tally-mobile-app-comparison' },
       // Sitewide link to the Staff and Payroll hub page (2026-11-10), so the
@@ -938,7 +936,7 @@ export const demoEntryLive = true;
 // facility in abeyance, so nobody has it, us included.
 export const comparisonSection = {
   overline: 'WHY TAKKADA',
-  heading: "What you get that others don't",
+  heading: 'Takkada, Biz Analyst and Livekeeping compared',
   rows: [
     {
       feature: 'Mobile Tally view',
@@ -971,21 +969,21 @@ export const comparisonSection = {
       Livekeeping: true,
     },
     {
-      feature: 'Cancel an e-invoice or e-way bill from the phone',
+      feature: 'Cancel an e-invoice from the phone',
       Takkada: true,
       'Biz Analyst': false,
-      Livekeeping: false,
+      Livekeeping: true,
     },
     {
       feature: 'Credit and debit notes from mobile',
       Takkada: true,
       'Biz Analyst': false,
-      Livekeeping: false,
+      Livekeeping: true,
     },
     {
-      feature: 'Invoice-linked payment collection',
+      feature: 'Online payment from customers (UPI, cards)',
       Takkada: true,
-      'Biz Analyst': false,
+      'Biz Analyst': true,
       Livekeeping: false,
     },
     {
@@ -1001,16 +999,16 @@ export const comparisonSection = {
       Livekeeping: false,
     },
     {
-      feature: 'Auto invoice dispatch from Tally',
+      feature: 'New invoices sent to customers by themselves',
       Takkada: true,
-      'Biz Analyst': false,
+      'Biz Analyst': true,
       Livekeeping: false,
     },
     {
-      feature: 'PDF/OCR scan of purchase invoices into Tally',
+      feature: 'Supplier bill from a PDF or photo into Tally',
       Takkada: true,
       'Biz Analyst': false,
-      Livekeeping: false,
+      Livekeeping: true,
     },
     {
       feature: 'Warehouse-level access control per team member',
@@ -1020,7 +1018,7 @@ export const comparisonSection = {
     },
   ],
   disclaimer:
-    'Compiled on 8 August 2026 from each product’s public listings, release notes and pricing pages. Biz Analyst added e-invoice and e-way bill generation recently and their own site does not list it yet, so check their current pages before you rely on any row here.',
+    'Checked on 27 December 2026 from each product’s website, manual, store pages and release notes. A cross under another app means its pages do not mention it. Biz Analyst’s own pages do not show e-invoice or e-way bill, and that tick comes from an article by a Tally services firm. Some Takkada rows need Pro or a paid add-on. Apps change, so check their current pages too.',
 };
 
 export const contactInfo = {

@@ -59,6 +59,7 @@ export const FEATURE_GROUPS = [
       'voucher-approval-before-tally',
       'order-booking-app-tally',
       'salesman-location-tracking-app',
+      'team-permissions-tally',
     ],
   },
   {
@@ -67,6 +68,7 @@ export const FEATURE_GROUPS = [
     title: 'Making the bill',
     intro: 'Invoices, e-invoice, e-way bill and entries that fill themselves in.',
     slugs: [
+      'sales-bill-from-phone',
       'e-invoice-from-phone',
       'e-way-bill-from-phone',
       'credit-note-from-phone',
@@ -78,6 +80,7 @@ export const FEATURE_GROUPS = [
       'handwritten-order-to-tally',
       'bank-statement-import-tally',
       'desktop-billing-tally',
+      'thermal-printing-tally',
       'custom-voucher-type-tally',
     ],
   },
@@ -87,12 +90,14 @@ export const FEATURE_GROUPS = [
     title: 'Loading and stock',
     intro: 'Godowns, challans and what is actually on the shelf.',
     slugs: [
+      'dispatch-app-tally',
       'godown-wise-stock-on-mobile',
+      'batch-expiry-tally',
+      'purchase-order-grn-tally',
       'delivery-challan-from-mobile',
       'barcode-in-tally-prime',
       'stock-control-tally',
       'physical-stock-verification-tally',
-      'stock-count-app',
       'proof-of-delivery-app-tally',
       'manufacturing-in-tally-prime',
       // 2026-11-10: serial number tracking, the Custom Fields add-on (hub + IMEI and chassis spokes).
@@ -106,14 +111,21 @@ export const FEATURE_GROUPS = [
     stop: 'send',
     title: 'Sending it to the customer',
     intro: 'The invoice and the statement reach WhatsApp without anyone pressing send.',
-    slugs: ['custom-invoice-template-tally', 'share-ledger-statement-whatsapp', 'email-invoice-from-tally'],
+    slugs: [
+      'own-whatsapp-number-tally',
+      'whatsapp-broadcast-tally',
+      'custom-invoice-template-tally',
+      'share-ledger-statement-whatsapp',
+      'email-invoice-from-tally',
+    ],
   },
   {
     id: 'remind',
     stop: 'remind',
     title: 'Reminding and collecting',
     intro: 'Reminders on your schedule, with a pay link in every one.',
-    slugs: ['payment-reminder-tally', 'send-payment-reminders-automatically'],
+    // Automatic reminders were a page of their own until 2026-12-27.
+    slugs: ['payment-reminder-tally'],
   },
   {
     id: 'recover',
@@ -126,6 +138,7 @@ export const FEATURE_GROUPS = [
     slugs: [
       'outstanding-receivables-on-mobile',
       'debtor-ageing-report-on-phone',
+      'credit-control-tally',
       'payment-collection-tally',
       'ai-collection-calls',
     ],
@@ -137,6 +150,7 @@ export const FEATURE_GROUPS = [
     intro: 'Receipts matched, reports on your phone, nothing typed twice.',
     slugs: [
       'tally-on-mobile',
+      'how-takkada-works-with-tally',
       'tally-on-mobile-without-remote-access',
       'tally-reports-on-mobile',
       // 2026-11-10: the new reports' spokes, right after their hub.
@@ -144,7 +158,11 @@ export const FEATURE_GROUPS = [
       'sales-comparison-report-tally',
       'invoice-wise-profit-tally',
       'sales-insights-tally',
+      'mis-insights-tally',
+      'gst-workbench-tally',
+      'receipts-and-cheques-tally',
       'multi-company-tally-reports',
+      'ask-takkada',
       'ai-agent-for-tally-prime',
       'optional-voucher-tally-prime',
     ],
@@ -158,6 +176,7 @@ export const FEATURE_GROUPS = [
       'fmcg-module-tally',
       'autoparts-billing-tally',
       'ladder-discount-tally',
+      'price-list-tally',
     ],
   },
   {
@@ -239,37 +258,66 @@ export function retiredAnchorsFor(groupId) {
  * @type {Record<string, string>}
  */
 export const FEATURE_BLURBS = {
+  'whatsapp-broadcast-tally':
+    'One message from your own number to many shops that agreed. See how many read it and ordered.',
+  'thermal-printing-tally':
+    'Bills, receipts and orders on an 80mm or 58mm roll. Bluetooth printing is for Android phones only.',
+  'team-permissions-tally':
+    'A role for each person, a level for each register, and profit and cost hidden from staff.',
+  'sales-bill-from-phone':
+    "Customer's last rate, cash sale, own charges, stock and credit limit checks, saved in Tally.",
+  'receipts-and-cheques-tally':
+    'Post-dated cheques with an alert from the cheque date, and On Account receipts matched to old bills.',
+  'purchase-order-grn-tally':
+    'Request, purchase order, GRN and supplier bill, made on the phone and sent to Tally.',
+  'price-list-tally':
+    'Price level rates changed on the phone, staff kept to them, and a price list PDF for customers.',
+  'own-whatsapp-number-tally':
+    'Reminders, invoices and broadcasts from your WhatsApp Business number, with a choice of who can send.',
+  'mis-insights-tally':
+    'Customers to call, orders to ship, what to buy and targets, from your Tally books.',
+  'how-takkada-works-with-tally':
+    'What is copied from Tally, what is written back, and what you see when Tally refuses an entry.',
+  'gst-workbench-tally':
+    "The month's sales, tax, credit and mistakes in one pack. Prepared for your CA, not filed.",
+  'dispatch-app-tally':
+    'Pending orders ticked onto a van, the loading sheet printed, and every shop billed from one screen.',
+  'credit-control-tally':
+    "Sales bills refused at the customer's credit limit, and each follow-up saved with its promised date.",
+  'batch-expiry-tally':
+    'Nearest expiry first on the bill, a price for each batch, and every bill of a batch.',
+  'ask-takkada':
+    'Type or speak a question in the app, get the answer from your Tally, and save the receipt it fills.',
   'stock-control-tally':
     'What to reorder today, how long each supplier really takes, and one purchase order per supplier.',
   'physical-stock-verification-tally':
     'A blind count by group and godown, every gap reviewed, and the stock journal made for Tally.',
-  'stock-count-app': 'Staff count on the phone from names and units, without the book figure.',
   'proof-of-delivery-app-tally':
-    'A driver login with a live photo at every drop, returns with reasons, and van cash approved into Tally.',
+    "A photo at every shop, returns with reasons, and the driver's cash approved into Tally receipts.",
   'manufacturing-in-tally-prime':
-    'Bills of materials, production runs posted as Manufacturing Journals, and job work out and back.',
+    'Production orders, runs, scrap and job work on the phone, with a journal in Tally for each step.',
   'custom-voucher-type-tally':
     'Proforma, Service Invoice or your own name, created in Tally with a number series of its own.',
   'desktop-billing-tally':
-    'A Tally-style keyboard form in the computer browser: Enter to move, Ctrl+A to save.',
+    "Keyboard billing in the browser, wide registers, many bills printed together and an owner's dashboard.",
   'salesman-location-tracking-app':
     'Where the team is between Start day and End day, with battery and km on one map. iPhone records only while Takkada is open.',
   'email-invoice-from-tally':
-    'Invoices, reminders and statements in the customer\'s inbox as well as on WhatsApp.',
+    'Invoices, receipts, credit notes and reminders by email from your own mailbox, by hand or automatically.',
   'optional-voucher-tally-prime':
     "The optional vouchers keyed in Tally, checked on the phone and posted into the books in one tap.",
   'ai-agent-for-tally-prime':
-    'Ask Claude who owes you, then send the reminder or post the bill, each one only after you say confirm.',
+    'Ask Claude about dues, sales and stock, and confirm before it saves a bill or sends a reminder.',
   'barcode-in-tally-prime':
     'Stickers with the box quantity printed from the purchase bill, scanned into bills by phone or gun.',
   'schemes-tally':
-    'Buy X get Y free and slab schemes set up once, applied in the cart, costed per scheme and party.',
+    'Free goods and discounts added while billing, supplier deals tracked, and the cost of each scheme.',
   'fmcg-module-tally':
-    'MRP, retailer margin, D1 and D2 per item; the rate comes down by itself, with a maximum on each discount.',
+    'Retail margin comes off the MRP by itself, the rate is locked, and each discount has a maximum.',
   'autoparts-billing-tally':
     'Selling price from the last purchase cost plus a markup per brand, on two price levels.',
   'ladder-discount-tally':
-    'Three discount steps on the line, one aggregate in Tally, every step printed on the PDF.',
+    'Type up to 3 discounts on a line, print each one, and send the total percent to Tally.',
   'ai-collection-calls':
     'AI calls customers about overdue bills and saves the amount and date they promise.',
   'voucher-approval-before-tally':
@@ -277,17 +325,15 @@ export const FEATURE_BLURBS = {
   'payment-collection-tally':
     'A UPI link on every invoice and inside every reminder, at 0% MDR on what lands.',
   'payment-reminder-tally':
-    'WhatsApp reminders built from live Tally outstanding, so the follow-up stops slipping.',
-  'send-payment-reminders-automatically':
-    'Schedules that fire before and after the due date, with a cap on how often anyone is asked.',
+    'Remind many customers at once, or set the days and time and approve the list before it goes.',
   'share-ledger-statement-whatsapp':
-    'Any party, any date range, as a PDF on WhatsApp with a payment link on the last page.',
+    'Any party, any date range, as a PDF on WhatsApp, by hand or whenever the ledger changes.',
   'outstanding-receivables-on-mobile':
     'Party-wise outstanding read live from Tally, with the overdue bills named one by one.',
   'debtor-ageing-report-on-phone':
     'Who is 30, 60 and 90 days late, bill by bill, before you start dialling anyone.',
   'tally-on-mobile':
-    'What a distributor can actually do with Tally from a phone, and what it costs to get there.',
+    'Make bills and other entries, find any party and read reports from your phone.',
   'tally-on-mobile-without-remote-access':
     'Reading the books without TeamViewer, AnyDesk, or the office machine being awake.',
   'tally-reports-on-mobile':
@@ -301,31 +347,31 @@ export const FEATURE_BLURBS = {
   'sales-insights-tally':
     'Slipping items, vanished customers, below-cost sales and dead stock, one card each.',
   'multi-company-tally-reports':
-    'Two firms or three inside one app, each keeping its own books and its own numbers.',
+    'One dashboard and 18 combined reports for all your Tally companies, with the Company Group add-on.',
   'salesman-app-tally':
-    'Beats, geo-tagged visit proof, orders and UPI collection from the shop counter.',
+    "Today's shops on the salesman's phone, visits and orders on yours, and commission for each salesman.",
   'sales-order-on-mobile':
-    'Orders booked against live stock and written into Tally, with the pending quantity visible.',
+    'Orders made on the phone and sent to Tally, with advance, editing and billing from the same order.',
   'handwritten-order-to-tally':
     'A photograph of the order book page turned into draft voucher lines you approve.',
   'order-booking-app-tally':
-    'A link your retailer opens with nothing installed, ordering from your catalogue at your rates.',
+    'A link where customers see your items and rates and send an order. You make the bill from it.',
   'e-invoice-from-phone':
     'IRN and signed QR raised without a portal login, written back onto the same Tally voucher.',
   'e-way-bill-from-phone':
-    'Raised off the invoice at the loading point, before the driver has finished waiting.',
+    'From a sales bill, job work challan or godown transfer, with a vehicle number or the transporter ID.',
   'custom-invoice-template-tally':
-    'The bill that reaches your retailer, carrying your logo, your terms and your UPI details.',
+    'Switch columns on or off, print a UPI QR for the bill amount, or send your present bill for the same design.',
   'credit-note-from-phone':
     'Credit notes against the original invoice, and debit notes, raised while the retailer is standing there.',
   'delivery-challan-from-mobile':
     'Challans raised at the loading point, carrying the godown the goods actually left from.',
   'godown-wise-stock-on-mobile':
-    'Item balances godown by godown, and transfers between them written into Tally.',
+    'Items, value and batches in each godown, transfers sent to Tally, and staff limited to their own godown.',
   'import-purchase-from-pdf':
-    'Supplier bills read off a PDF or a phone photo, line items, rates and GST included.',
+    'Read a supplier bill from PDF, photo or Excel, match the items and save the purchase voucher.',
   'bank-statement-import-tally':
-    'Each credit in the statement matched to a party and turned into a Tally entry.',
+    'Upload a PDF or Excel statement, remove what is already in Tally, and post the rest.',
   'biz-analyst-alternative':
     'Takkada and Biz Analyst compared feature by feature, for distributors on Tally.',
   'livekeeping-alternative':

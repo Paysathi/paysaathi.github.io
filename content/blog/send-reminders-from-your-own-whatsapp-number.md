@@ -131,4 +131,4 @@ A: You submit the number you want to use from inside the app. Registering it on 
 
 A: They will, and the reply is often the useful part, because it is where a dispute or a part payment gets flagged. Settle before you move a number who in your office reads and answers what comes back. A business line nobody watches turns a good reminder into a message the retailer answered and nobody read.
 
-Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).
+Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada). The page on [connecting your own WhatsApp number](/own-whatsapp-number-tally/) shows what goes out and who can send.

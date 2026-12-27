@@ -58,6 +58,8 @@ A: The usual causes are printing with fit to page instead of actual size, bars t
 
 A: Direct thermal labels can fade in heat and sunlight over months. Thermal transfer labels, printed with a ribbon, last much longer.
 
+Bills and receipts can go on [an 80mm or 58mm roll printer](/thermal-printing-tally/) too.
+
 ## Talk to us
 
 WhatsApp us at [https://wa.me/917019152071](https://wa.me/917019152071) and we will print a test sheet on the printer you already have.

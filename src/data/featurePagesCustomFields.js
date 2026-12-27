@@ -29,13 +29,13 @@
 
 const PLAN_POINTER = {
   plan: 'Growth',
-  note: 'Custom Fields is an add-on, priced by your partner. Ask them for the add-on price, or message us and we will switch it on for your company.',
+  note: 'Custom Fields is an add-on. We share its price on the demo call. The price below is for the Growth plan alone.',
 };
 
 const SHARED = {
   author: 'founder',
   datePublished: '2026-11-10',
-  updated: '2026-11-10',
+  updated: '2026-12-27',
   planPointer: PLAN_POINTER,
   priority: 0.8,
 };
@@ -74,14 +74,15 @@ export const CUSTOM_FIELDS_PAGES = [
     slug: 'serial-number-tracking-tally',
     searchPhrase: 'Serial number tracking for Tally',
     overline: 'SERIAL NUMBER TRACKING',
-    headline: 'Every unit you sell keeps its own serial number and details, from the purchase bill to the sale bill.',
+    headline: 'Track every unit by its serial number in Tally.',
     subheadline:
-      'Tally can hold each unit as a batch named by its serial number, but the engine number, colour or battery number have to live in a register, and the clerk has to remember which numbers are already sold. The Custom Fields add-on keeps those details with every unit, offers only units still in stock, and prints them under the item on the bill.',
+      'Enter a number for each unit when you buy it. When you sell, pick from units still in stock, and the details print on the bill.',
     answerPoints: [
-      'One Tally batch per unit, named by its Unit no',
-      'Your own fields per stock group: chassis no, IMEI, colour, anything',
-      'Bills pick from units still in stock; no unit sold twice in Takkada',
-      'Details print under the item on the sale bill',
+      'Add your own fields, such as chassis no or IMEI',
+      'Pick from units still in stock',
+      'Stop one unit being sold twice in Takkada',
+      'Print the details under the item',
+      'Number the stock you already have',
     ],
     answer:
       "Serial number tracking for Tally means knowing every unit you buy and sell by its own number. With Takkada's Custom Fields add-on, each unit is a Tally batch named by its Unit no, with details like chassis no, IMEI or colour kept beside it. Bills offer only units still in stock, and the details print on the sale bill.",
@@ -140,7 +141,7 @@ export const CUSTOM_FIELDS_PAGES = [
         icon: 'ListChecks',
         title: 'One row per unit on the purchase',
         body:
-          'Buy 5 and you get 5 rows, one per unit, on the purchase invoice, goods receipt, stock journal inward or sales return. Paste a column of numbers to fill them at once. A number typed twice is flagged before you save, and a unit already in stock cannot be bought again.',
+          'Buy 5 and you get 5 rows, one per unit, on the purchase invoice, goods receipt, stock journal inward or sales return. Paste a column of numbers to fill them at once. A number typed twice is flagged before you save, and a unit already in stock cannot be bought again. For stock you already have, open the item, tap Add units in stock, and enter a number for each piece.',
         screen: 'custom-fields-unit-rows',
       },
       {
@@ -161,12 +162,12 @@ export const CUSTOM_FIELDS_PAGES = [
         icon: 'BarChart3',
         title: 'Count units by any detail',
         body:
-          'How many Red sold this month, how many 48V batteries are in stock: Units by detail counts units sold or in stock by any field, between the dates you pick. A battery that went out inside a sold scooter counts as sold too.',
+          'Units by detail counts units sold between two dates, or in stock now, by any field, such as colour or model. For units in stock, it also splits each value by item and godown. A battery that went out inside a sold scooter counts as sold too.',
         screen: 'custom-fields-units-by-detail',
       },
       {
         icon: 'Route',
-        title: 'One number, its whole history',
+        title: 'Find any number and its bills',
         body:
           'Type a chassis no, battery no, IMEI or any detail and Unit history shows the unit, the vehicle it went into or the parts inside it, and every step with date, bill number and party. Units bought or made straight in Tally show up marked Details missing after Takkada syncs with Tally, so you can fill them in.',
         screen: 'custom-fields-unit-history',
@@ -238,6 +239,10 @@ export const CUSTOM_FIELDS_PAGES = [
         a: "Yes. The fields you mark Print on the bill print under the item on the sales invoice, sales order, delivery challan, credit note and debit note, and you can still edit those lines before you save. The sale goes to Tally through Takkada with each Unit no as the batch and the details in the item's description lines.",
       },
       {
+        q: 'How do I give numbers to stock I already have?',
+        a: 'Open the item and tap Add units in stock. Pick the godown, enter how many units, and type or paste a number for each. Takkada makes a stock journal that moves them from stock with no number into numbered units, so your total stock stays the same. You cannot number more pieces than that godown has without a number.',
+      },
+      {
         q: 'What about units I bought straight in Tally?',
         a: 'Units bought or made in Tally show up in Takkada marked Details missing after Takkada syncs with Tally, so you can fill in their details before you sell them. Turn on "Maintain in batches" in Tally first, so each unit comes through as its own batch.',
       },
@@ -251,7 +256,7 @@ export const CUSTOM_FIELDS_PAGES = [
       },
       {
         q: 'How much does the Custom Fields add-on cost?',
-        a: 'It is an add-on on top of a Takkada plan, priced by your partner, and it is switched on for each company separately. Ask your partner for the price, or message us on WhatsApp and we will switch it on for your company.',
+        a: 'It is an add-on to Growth or Pro, and we share its price on the demo call. It is switched on for each company separately. If you also want to link parts to a finished unit in a production run, you need the Manufacturing add-on as well.',
       },
     ],
     relatedPosts: [POST.pillar, POST.tdl, POST.printOnInvoice],
@@ -262,14 +267,14 @@ export const CUSTOM_FIELDS_PAGES = [
     slug: 'imei-tracking-tally',
     searchPhrase: 'IMEI tracking for Tally',
     overline: 'IMEI TRACKING',
-    headline: 'Every phone in stock by its IMEI, and every bill picks from the phones you still have.',
+    headline: 'Buy and sell every phone by its IMEI in Tally.',
     subheadline:
-      'In Tally a phone can be a batch named by its IMEI, but typing twenty IMEIs into a purchase voucher is slow, and the colour and storage sit somewhere else. With the Custom Fields add-on, the IMEIs are pasted in on the purchase, each phone keeps its details, and the sale bill offers only phones still in that godown.',
+      'Upload the supplier’s bill or paste the IMEIs when you buy. When you sell, pick from the phones still in that godown.',
     answerPoints: [
-      'The IMEI is the Unit no, the batch name in Tally',
-      'Paste a column of IMEIs on the purchase bill',
+      'Upload the supplier’s bill or paste the IMEIs',
       'Pick from phones still in that godown',
-      'No IMEI sold twice in Takkada',
+      'Stop one IMEI being sold twice in Takkada',
+      'Find the bill any phone went out on',
     ],
     answer:
       "IMEI tracking for Tally means each phone is one Tally batch named by its IMEI, so you know exactly which handsets came in and went out. With Takkada's Custom Fields add-on you paste the IMEIs on the purchase bill, pick from phones still in stock when you sell, and no IMEI is sold twice in Takkada.",
@@ -319,9 +324,9 @@ export const CUSTOM_FIELDS_PAGES = [
     walkthrough: [
       {
         icon: 'ListChecks',
-        title: 'Paste the IMEIs on the purchase',
+        title: 'Enter the IMEIs on the purchase',
         body:
-          'Set the IMEI as the Unit no for your phones\' stock group, with colour or storage beside it, and turn on "Maintain in batches" for those items in Tally. Buy 20 and you get 20 rows; paste the column of IMEIs from the supplier\'s list. An IMEI typed twice is flagged as Entered twice, and a phone already in stock cannot be bought again.',
+          'Set the IMEI as the Unit no for your phones\' stock group, with colour or storage beside it, and turn on "Maintain in batches" for those items in Tally. If the supplier\'s bill prints the IMEIs, upload its PDF or photo and each phone gets a row with its IMEI filled in for you to check. You can also paste a column of IMEIs. An IMEI typed twice is flagged as Entered twice, and a phone already in stock cannot be bought again.',
         screen: 'custom-fields-unit-rows',
       },
       {
@@ -342,7 +347,7 @@ export const CUSTOM_FIELDS_PAGES = [
         icon: 'BarChart3',
         title: 'Phones counted by colour or model',
         body:
-          'Units by detail counts phones sold or in stock by any field you set up, between any dates. Unit history finds one IMEI: the purchase it came in on, the bill it went out on, and the party.',
+          'Units by detail counts phones sold between two dates, or in stock now, by any field you set up. Unit history finds one IMEI, with the purchase it came in on, the bill it went out on and the party.',
         screen: 'custom-fields-units-by-detail',
       },
     ],
@@ -353,7 +358,7 @@ export const CUSTOM_FIELDS_PAGES = [
       rows: [
         {
           feature: 'Entering 20 phones',
-          takkada: 'Paste the column of IMEIs, one row per phone.',
+          takkada: 'Read off the supplier’s bill, or pasted in, one row per phone.',
           others: 'Each IMEI typed into the purchase voucher and the register.',
         },
         {
@@ -391,6 +396,10 @@ export const CUSTOM_FIELDS_PAGES = [
         a: "Tally Prime has no IMEI field of its own, so the usual way is to switch on batch-wise details, set the phone's stock item to Maintain in batches, and type each IMEI as a batch of quantity 1 on the purchase. With the Custom Fields add-on you paste the IMEIs on the purchase in Takkada instead, and each one goes to Tally as that phone's batch.",
       },
       {
+        q: 'Can Takkada read the IMEIs from the supplier’s bill?',
+        a: 'Yes, when the bill prints one IMEI for each phone. Import the PDF or a photo of the bill, and each phone’s row is filled for you to check before you save. If the bill has 20 phones but only 18 IMEIs can be read, the rows stay empty and you type or paste them.',
+      },
+      {
         q: 'Do I have to print the IMEI on a GST invoice?',
         a: 'Rule 46 of the CGST Rules, which lists what a tax invoice must carry, does not name the IMEI, so printing it is your choice; confirm with your CA for your own case. Printed IMEIs help when a customer brings a phone back. In Takkada, the IMEI and any field marked Print on the bill print under the item.',
       },
@@ -400,7 +409,7 @@ export const CUSTOM_FIELDS_PAGES = [
       },
       {
         q: 'Can I see how many phones of each colour are in stock?',
-        a: 'Yes. Units by detail counts phones sold or in stock by any field you set up, such as colour, storage or model, between the dates you pick. Filter by dates to see a month at a time.',
+        a: 'Yes. In Units by detail, tap In stock and pick a field, such as colour, storage or model. You see the count for each value, by item and godown. To count phones sold in a month, tap Sold and pick the dates.',
       },
       {
         q: 'What happens when a customer returns a phone?',
@@ -408,7 +417,7 @@ export const CUSTOM_FIELDS_PAGES = [
       },
       {
         q: 'How much does IMEI tracking cost?',
-        a: 'IMEI tracking is part of the Custom Fields add-on, priced by your partner and switched on for each company separately. Ask your partner for the price, or message us on WhatsApp and we will switch it on for your company.',
+        a: 'IMEI tracking is part of the Custom Fields add-on to Growth or Pro. We share its price on the demo call. Reading IMEIs from a supplier\'s bill uses bill import, and each plan comes with a number of bill imports a year.',
       },
     ],
     relatedPosts: [POST.pillar, POST.hinglish, POST.byColour],
@@ -419,14 +428,14 @@ export const CUSTOM_FIELDS_PAGES = [
     slug: 'chassis-number-tracking-tally',
     searchPhrase: 'Chassis number tracking for Tally',
     overline: 'CHASSIS AND ENGINE NUMBERS',
-    headline: 'Each vehicle billed by its chassis number, with its motor number, colour and battery numbers printed under it.',
+    headline: 'Bill each vehicle by its chassis number in Tally.',
     subheadline:
-      'A two-wheeler or e-rickshaw bill carries the chassis number and the engine or motor number, and the clerk usually copies them from a register into the bill. With the Custom Fields add-on, each vehicle keeps its own numbers from the day it is bought or built, and picking it on the bill prints them.',
+      'Enter chassis, motor and battery numbers once for each vehicle. Pick the vehicle on the bill, and its numbers print under the item.',
     answerPoints: [
-      'Chassis no as the Unit no, the batch name in Tally',
-      'Motor no, colour and battery no kept with each vehicle',
-      'Picked from vehicles in stock and printed on the bill',
-      'No chassis sold twice in Takkada',
+      'Enter chassis, motor and battery numbers once',
+      'Pick from vehicles still in stock',
+      'Print the numbers under the item',
+      'Stop one chassis being sold twice in Takkada',
     ],
     answer:
       "Chassis number tracking for Tally means each vehicle is one Tally batch named by its chassis number, with its engine or motor number, colour and battery numbers kept beside it. With Takkada's Custom Fields add-on you pick the vehicle from those in stock, its details print on the sale bill, and no chassis is sold twice in Takkada.",
@@ -485,7 +494,7 @@ export const CUSTOM_FIELDS_PAGES = [
         icon: 'PackageCheck',
         title: 'Pick the vehicle from stock',
         body:
-          'The sales order, challan or invoice lists only the vehicles still in stock in that godown; tap "Color: Red" to narrow it. A vehicle picked on a sales order is held for that customer. No chassis is sold twice in Takkada: the bill is refused, naming the bill that holds it, and a sale typed straight into Tally is matched after Takkada syncs.',
+          'The sales order, challan or invoice lists only the vehicles still in stock in that godown; tap "Color: Red" to narrow it. If you assembled the vehicle in a production run, the list also shows its battery no, charger no and other parts inside. A vehicle picked on a sales order is held for that customer. No chassis is sold twice in Takkada: the bill is refused, naming the bill that holds it, and a sale typed straight into Tally is matched after Takkada syncs.',
         screen: 'custom-fields-unit-picker',
       },
       {
@@ -497,7 +506,7 @@ export const CUSTOM_FIELDS_PAGES = [
       },
       {
         icon: 'Activity',
-        title: 'Batteries inside, found later',
+        title: 'Link the batteries inside each vehicle',
         body:
           'With the Manufacturing add-on, a production run gives each finished vehicle its chassis no and details, and you pick the parts that go into it, any number, like two batteries and a charger; a part used in one vehicle cannot go into another. This covers in-house production, not job work. Unit history then finds any battery or chassis no with every bill.',
         screen: 'custom-fields-unit-history',
@@ -563,6 +572,10 @@ export const CUSTOM_FIELDS_PAGES = [
         a: "Yes, with the Manufacturing add-on. In a production run each finished scooter gets its chassis no, and you pick any number of parts for it, such as two batteries and a charger; when the scooter is sold, the parts' numbers print with it.",
       },
       {
+        q: 'Can I see the battery and charger before I pick a vehicle?',
+        a: 'Yes, for vehicles you assemble with the Manufacturing add-on. The list on the bill shows each vehicle with its own details and the numbers of the battery, charger and other parts inside it. You can check them against the vehicle before you tick it.',
+      },
+      {
         q: 'Can I hold a vehicle for a customer who has booked it?',
         a: 'Yes. Pick the vehicle on the sales order and it is held for that customer, so no other order or bill is offered it. You can also save the order without a vehicle and pick one at the challan or invoice.',
       },
@@ -572,7 +585,7 @@ export const CUSTOM_FIELDS_PAGES = [
       },
       {
         q: 'How much does chassis number tracking cost?',
-        a: 'It is part of the Custom Fields add-on, priced by your partner and switched on for each company separately. Production runs also need the Manufacturing add-on. Ask your partner for the price, or message us on WhatsApp and we will switch it on for your company.',
+        a: 'It is part of the Custom Fields add-on to Growth or Pro. Production runs also need the Manufacturing add-on. We share the price of both on the demo call, and each is switched on for one company at a time.',
       },
     ],
     relatedPosts: [POST.evAssembler, POST.printOnInvoice, POST.pillar],

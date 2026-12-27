@@ -61,6 +61,12 @@ export const routeMetadata = [
   },
   {
     path: '/ai-assistant',
+    llms: {
+      section: 'Features',
+      title: 'Ask Claude about your Tally books',
+      summary:
+        'Takkada works with Claude. Who can connect it, what you can ask about dues, sales, stock and accounts, which entries and messages it prepares, and that each one waits for a confirm. For the setup steps, contact Takkada.',
+    },
     sourceFile: 'src/routes/AiAssistant.jsx',
     changefreq: 'monthly',
     priority: 0.5,
@@ -78,24 +84,12 @@ export const routeMetadata = [
     priority: 0.3,
   },
   {
-    path: '/mobile-tally',
-    llms: {
-      section: 'Features',
-      title: 'Tally on mobile',
-      summary:
-        "See Tally reports, outstanding and ledgers from a phone, send WhatsApp reminders and share statements. Works with TallyPrime and Tally ERP 9.",
-    },
-    sourceFile: 'src/routes/MobileTally.jsx',
-    changefreq: 'monthly',
-    priority: 0.8,
-  },
-  {
     path: '/whatsapp-invoice-tally',
     llms: {
       section: 'Features',
       title: 'WhatsApp invoicing from Tally',
       summary:
-        "Salesmen raise invoices at the retailer's shop from their phone. Syncs to Tally in real time and the retailer gets the PDF on WhatsApp.",
+        "New Tally bills go to the customer on WhatsApp with the PDF, from the business's own number (Pro plan with the Own WhatsApp number add-on). Choose which sales accounts go, and hold bills until the e-invoice or e-way bill is made. Receipts and credit notes can go automatically as separate add-ons. Only entries dated today or yesterday are sent.",
     },
     sourceFile: 'src/routes/WhatsAppInvoice.jsx',
     changefreq: 'monthly',

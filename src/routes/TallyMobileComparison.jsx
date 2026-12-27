@@ -30,12 +30,12 @@ const relatedPosts = [
   {
     to: '/biz-analyst-alternative/',
     label: 'Biz Analyst alternative',
-    line: 'Both apps now create vouchers and GST documents. The split is collection, cancellation and how each one bills you.',
+    line: 'Vouchers, reminders, e-invoice and price, row by row.',
   },
   {
     to: '/livekeeping-alternative/',
     label: 'Livekeeping alternative',
-    line: 'What changes when payment collection lives inside the same app as your Tally data.',
+    line: 'Vouchers, e-invoice, supplier bills and UPI collection, row by row.',
   },
   {
     to: '/blog/credflow-alternative-tally-native/',
@@ -67,17 +67,17 @@ const decisionGuide = [
   {
     title: 'Your team raises invoices outside the office',
     body:
-      'All three create vouchers from mobile now, and all three generate an e-invoice and an e-way bill. Takkada makes over 15 voucher types, including credit and debit notes, and sets access per salesman down to the warehouse his stock movements may touch.',
+      'All three create vouchers from mobile, and all three generate an e-invoice and an e-way bill. Takkada makes over 15 voucher types and Livekeeping lists 14, both with credit and debit notes. Biz Analyst’s manual does not list credit or debit notes. In Takkada you can also limit a person to chosen parties and godowns.',
   },
   {
-    title: 'Something goes wrong after the document is raised',
+    title: 'You have to cancel or change a GST document',
     body:
-      'The order is cancelled, the truck does not leave, the IRN has to go back. Takkada cancels the e-invoice or the e-way bill from the phone with the portal reason codes and writes the status against the same voucher. Neither of the other two offers cancellation today.',
+      'Takkada and Livekeeping both cancel an e-invoice from the phone within 24 hours. If you use Takkada, change the vehicle on an e-way bill or extend it on the e-way bill portal. Biz Analyst’s pages do not mention cancelling.',
   },
   {
-    title: 'Collections are the actual problem',
+    title: 'You want customers to pay online',
     body:
-      'This is where the columns separate hardest. Takkada puts a UPI payment link on every invoice, charges zero MDR on UPI collections with no transaction cap and no monthly fee, and posts the receipt entry into Tally by itself when the payment lands. The other two stop before collection.',
+      'With the UPI payment collection add-on, Takkada puts a UPI link on every bill at zero MDR and posts the receipt into Tally when the money comes. Biz Analyst’s store page lists payment by UPI, cards and wallets, but does not mention the receipt in Tally. Livekeeping’s pages do not mention online payment.',
   },
 ];
 
@@ -86,7 +86,7 @@ const decisionGuide = [
 // answers a question ("which Tally mobile app") that gets asked of an assistant
 // far more often than it gets typed into a search box.
 const ANSWER =
-  'Takkada, Biz Analyst and Livekeeping all show Tally on a phone, create vouchers and generate an e-invoice or e-way bill. They separate after that. Only Takkada cancels a GST document from the phone, collects on UPI at zero MDR, and posts the receipt back into Tally on its own.';
+  'Takkada, Biz Analyst and Livekeeping all show Tally on a phone, create vouchers and make e-invoices and e-way bills. Takkada and Livekeeping also cancel an e-invoice from the phone. Takkada also loads vans from pending orders, collects on UPI at zero MDR, and posts the receipt into Tally.';
 
 function TallyMobileComparison() {
   return (
@@ -117,12 +117,11 @@ function TallyMobileComparison() {
             />
             <span className="section-label hero-overline">2027 Comparison</span>
             <h1 className="hero-title icp-hero-title">
-              Choosing a Tally mobile app: the feature-by-feature picture.
+              Compare 3 Tally mobile apps, feature by feature.
             </h1>
             <p className="hero-subtitle icp-hero-subtitle">
-              Three apps put your Tally on your phone. They stop at very different
-              points after that. The matrix below shows exactly where, so you can
-              match the app to what your business actually needs.
+              Takkada, Biz Analyst and Livekeeping all show your Tally on a phone. The table
+              shows what each one can do after that. We checked their pages on 27 December 2026.
             </p>
             <p className="feature-answer">{ANSWER}</p>
             <div className="hero-ctas">
@@ -180,13 +179,12 @@ function TallyMobileComparison() {
         <div className="container">
           <div className="final-cta-content">
             <h2>
-              See the difference
+              See Takkada
               <br />
-              on your own books.
+              on your own Tally.
             </h2>
             <p>
-              A <span className="tabular-nums">15-minute</span> walkthrough with your Tally version and your receivables,
-              so the comparison stops being theoretical.
+              A <span className="tabular-nums">15-minute</span> demo with your own parties and bills.
             </p>
             <div className="final-cta-actions">
               <WhatsAppCTA context="comparison" variant="dark" />

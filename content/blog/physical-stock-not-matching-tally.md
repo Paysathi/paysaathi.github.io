@@ -82,7 +82,7 @@ A good count makes most of these causes easy to see. Fix a cut-off, count one gr
 
 ## Where Takkada fits
 
-Takkada's Physical Stock Count add-on handles the seventh cause for you. The book stock is frozen the moment the counter submits, and any item sold, bought or moved in that godown after that is marked Moved after count on your review screen, so a sale made during counting is not mistaken for a shortage. The counter works from a [stock count app](/stock-count-app/) on their phone that shows item names and units, never the book stock. You send any doubtful item back for a recount and approve the rest. The [physical stock verification for Tally](/physical-stock-verification-tally/) page shows the whole flow. Counting tells you whether the books are right; for [what to reorder](/stock-control-tally/), Takkada has a separate add-on.
+Takkada's Physical Stock Count add-on handles the seventh cause for you. The book stock is frozen the moment the counter submits, and any item sold, bought or moved in that godown after that is marked Moved after count on your review screen, so a sale made during counting is not mistaken for a shortage. The counter works from a [stock count app](/physical-stock-verification-tally/) on their phone that shows item names and units, never the book stock. You send any doubtful item back for a recount and approve the rest. The [physical stock verification for Tally](/physical-stock-verification-tally/) page shows the whole flow. Counting tells you whether the books are right; for [what to reorder](/stock-control-tally/), Takkada has a separate add-on.
 
 ## Frequently Asked Questions
 

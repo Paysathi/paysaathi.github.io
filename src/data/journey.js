@@ -183,7 +183,7 @@ export const STOPS = [
     stamp: { text: 'REMINDED', tone: 'ink' },
     status: 'REMINDED ON DAY 28',
     features: [
-      { label: 'Automatic reminders', slug: 'send-payment-reminders-automatically' },
+      { label: 'Payment reminders', slug: 'payment-reminder-tally' },
       { label: 'Reminder schedule', slug: 'scheduled-payment-reminders-tally' },
       { label: 'UPI collection, zero MDR', slug: 'nil-mdr-upi-collection-on-tally-invoices' },
     ],

@@ -52,6 +52,14 @@ describe('public/_redirects', () => {
     }
   );
 
+  // The same rule for a retired page: it may not still be a route.
+  it.each(RULES.filter((r) => !r.from.startsWith('/blog/')).map((r) => [r.line, r]))(
+    '%s: the page it replaces is no longer a route',
+    (_line, rule) => {
+      expect(KNOWN_ROUTES).not.toContain(strip(rule.from));
+    }
+  );
+
   it.each(RULES.map((r) => [r.line, r]))('%s: points at a route that exists', (_line, rule) => {
     expect(KNOWN_ROUTES).toContain(strip(rule.to));
   });

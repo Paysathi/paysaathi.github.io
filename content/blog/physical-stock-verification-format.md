@@ -91,7 +91,7 @@ If the gaps are many and the causes unclear, work through [physical stock not ma
 
 ## Or skip the paper
 
-The sheet works, and it still needs typing into Excel and checking line by line. A [stock count app](/stock-count-app/) does the same job on the counter's phone. In Takkada's Physical Stock Count add-on, the counter sees item names and units with an empty box for each, and never sees the book stock. You see book stock, counted, difference and rate side by side and send any doubtful item back for a fresh count. The [physical stock verification for Tally](/physical-stock-verification-tally/) page shows how the count ends in the stock journal for Tally.
+The sheet works, and it still needs typing into Excel and checking line by line. A [stock count app](/physical-stock-verification-tally/) does the same job on the counter's phone. In Takkada's Physical Stock Count add-on, the counter sees item names and units with an empty box for each, and never sees the book stock. You see book stock, counted, difference and rate side by side and send any doubtful item back for a fresh count. The [physical stock verification for Tally](/physical-stock-verification-tally/) page shows how the count ends in the stock journal for Tally.
 
 ## Frequently Asked Questions
 

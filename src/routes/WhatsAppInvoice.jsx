@@ -1,46 +1,57 @@
-import { FileText, MessageCircle, RefreshCw, Smartphone } from 'lucide-react';
+import { Clock, FileText, ListChecks, ShieldCheck, Users, Wallet } from 'lucide-react';
 import ICPTemplate from '../components/ICPTemplate';
 import { appLinks, formatInr, pricing } from '../data/siteContent';
 
 // Derived, never typed: a hand-typed copy drifts from the rate card (drift episode #2).
-const growth = pricing.plans.find((p) => p.plan === 'Growth');
+const pro = pricing.plans.find((p) => p.plan === 'Pro');
+const ownNumber = pricing.addons.find((a) => a.label === 'Own WhatsApp number');
 
 const data = {
-  overline: 'FIELD SALES INVOICING',
-  headline: 'Your salesman raises the invoice at the retailer\'s counter. It\'s in Tally before he drives away.',
+  overline: 'WHATSAPP INVOICES',
+  headline: 'Send Tally invoices on WhatsApp automatically.',
   subheadline:
-    "No calling the office. No paper order books. No accountant spending the first two hours of every morning on data entry. The invoice is raised at the counter, synced to Tally, and on the retailer's WhatsApp before the truck leaves.",
+    'Each new bill goes to your customer on WhatsApp with its PDF, from your own number. Receipts and credit notes can go by themselves too.',
+  answer:
+    'WhatsApp invoices from Tally go out by themselves on the Pro plan with the Own WhatsApp number add-on. When a bill is made in Takkada or comes in from Tally, the customer gets its PDF. Receipts and credit notes are 2 more add-ons. On any plan, you can share a PDF yourself from your own WhatsApp, free.',
   waContext: 'icp-whatsapp-invoice',
   ctaPrimary: {
     text: 'Book a 15-min demo',
     href: appLinks.bookDemo,
   },
-  ctaSecondary: { text: 'See pricing', href: '/#pricing' },
-  capabilitiesHeading: 'From the field to Tally, without touching a laptop',
+  ctaSecondary: { text: 'See how to make the bill on your phone', href: '/sales-bill-from-phone/' },
+  capabilitiesHeading: 'What goes out and what is held back',
   capabilities: [
     {
-      icon: Smartphone,
-      title: "Raise any invoice from the phone, at the retailer's counter",
-      body: 'Full tax invoices, delivery challans, and sales orders from mobile. All voucher types, all from the field.',
-    },
-    {
-      icon: RefreshCw,
-      title: 'Syncs to Tally the moment it is saved',
-      body: 'The accountant sees the entry in Tally without doing anything. No re-entry, no import, no end-of-day batch upload.',
-    },
-    {
       icon: FileText,
-      title: 'E-invoice and e-way bill without calling the office',
-      body: 'Generate IRN and e-way bill from the phone. The truck does not wait for someone in the office to log into Tally.',
+      title: 'Send each new bill',
+      body: "In Settings, WhatsApp, switch on Auto-send invoice via WhatsApp. A new bill then goes to the customer's mobile number with its PDF, whether you made it in Takkada or in Tally.",
     },
     {
-      icon: MessageCircle,
-      title: "Invoice reaches the retailer on WhatsApp immediately",
-      body: 'PDF and payment link on the retailer\'s WhatsApp before the salesman closes his phone. No forwarding later.',
+      icon: Wallet,
+      title: 'Send receipts and credit notes',
+      body: 'Each has its own switch. A new receipt or credit note from Tally goes to the customer with its PDF. These are 2 separate add-ons, and we share the price on the demo call.',
+    },
+    {
+      icon: ListChecks,
+      title: 'Choose which sales to send',
+      body: 'Open Sales accounts to send and tick the accounts you want. Bills from other sales accounts are not sent automatically, and you can still send them yourself.',
+    },
+    {
+      icon: ShieldCheck,
+      title: 'Wait for the e-invoice',
+      body: 'Switch on Only after e-invoice or e-way bill, and a bill goes only after that document is made. Bills without one are not sent automatically.',
+    },
+    {
+      icon: Clock,
+      title: 'Hold back old entries',
+      body: 'Only bills, receipts and credit notes dated today or yesterday go automatically. If you enter an older bill late, the customer does not get it. Each bill goes in one message.',
+    },
+    {
+      icon: Users,
+      title: 'Decide who can send',
+      body: 'Under What your business sends, switch each kind of paper on or off for everyone. New staff can send is for people you invite from now on. For present staff, change it under Team.',
     },
   ],
-  scenario:
-    "Your salesman is in Jorhat at a general store. He closes a ₹22,000 order at 6:45 PM. Your office shut at 6:30. He opens Takkada, raises the tax invoice from his phone, generates the e-way bill. The retailer's WhatsApp pings — invoice attached, payment link included. The entry sits in Tally. Your accountant sees it the next morning, reviews it, moves on. No re-entry. No backlog from yesterday's field work.",
   testimonial: {
     quote:
       "My salesman used to write the order on paper and the accountant would enter it the next day. Now it goes straight to Tally from the field. We close the day clean.",
@@ -48,34 +59,56 @@ const data = {
   },
   faqs: [
     {
-      q: 'Does the accountant need to do anything after the salesman raises an invoice from the field?',
-      a: 'Nothing. The voucher syncs to Tally directly. The accountant reviews it like any entry already in the system — no import, no re-entry.',
+      q: 'Which bills are not sent automatically?',
+      a: 'A bill dated before yesterday, a bill from a sales account you did not tick, and a bill for a customer with no mobile number. Bills with no e-invoice or e-way bill also wait, if you have switched that on. A bill that you import from a photo or save without internet is not sent either.',
     },
     {
-      q: 'What voucher types can the salesman raise from the phone?',
-      a: 'Tax invoices, delivery challans, and sales orders. E-invoice IRN and e-way bill generation are also available from the phone on every plan, starting with Growth.',
+      q: 'Do I need my own WhatsApp number?',
+      a: 'Yes, for automatic sending. It goes from your own WhatsApp number, which is an add-on. Meta charges for the messages, and you pay Meta directly. Sharing a PDF yourself from the WhatsApp on your phone needs no add-on and is free.',
     },
     {
-      q: 'Does this need the office Tally laptop to be open?',
-      a: 'No. The salesman raises the invoice even when the office is closed. It syncs to Tally the next time the office system comes online.',
+      q: 'Do bills made in Tally go too?',
+      a: 'Yes. When a bill made in Tally comes into Takkada, it goes to the customer the same way. Your Tally computer and the Takkada connector must be on for that. A bill made in the Takkada app goes when you save it.',
     },
     {
-      q: "Can the salesman see the retailer's outstanding before raising the invoice?",
-      a: 'Yes. Current outstanding, overdue amounts, and last payment date are all visible on the salesman\'s phone before he places the order.',
+      q: 'Can I send one bill myself?',
+      a: 'Yes. Open the bill, tap Share, choose Share PDF and pick WhatsApp. If you work on a computer with the Desktop Entry add-on, you can tick many bills in the register and press Send on WhatsApp. That button needs your own WhatsApp number.',
     },
     {
-      q: 'What plan do I need for field sales invoicing?',
-      a: `Mobile invoicing, e-invoice and e-way bill are included starting on the Growth plan (${formatInr(growth.annualPrice)}/year). Auto invoice dispatch comes with Pro and also needs the Own WhatsApp number add-on.`,
+      q: 'Does the message have a payment link?',
+      a: 'It does when you have the UPI payment collection add-on. You can switch the link off for any customer, and that customer gets the PDF without it. If you do not have the add-on, bills go with the PDF alone.',
+    },
+    {
+      q: 'Can I stop one kind of paper completely?',
+      a: 'Yes. Switch it off under What your business sends. Then nobody in the business, you included, can send that kind on WhatsApp. Anything made while it is off is not sent later, even if you switch it on again.',
+    },
+    {
+      q: 'Which plan do I need?',
+      a: `You need Pro (${formatInr(pro.annualPrice)} a year + GST) and the Own WhatsApp number add-on (${formatInr(ownNumber.annualPrice)} a year + GST) for automatic invoices. Automatic receipts and credit notes are separate add-ons, and we share their price on the demo call. Growth does not send invoices automatically.`,
+    },
+  ],
+  relatedPosts: [
+    {
+      slug: 'auto-invoice-dispatch-tally',
+      title: 'Auto Invoice Dispatch: Every Tally Invoice on WhatsApp, Automatically',
+    },
+    {
+      slug: 'tally-whatsapp-invoice-dispatch',
+      title: 'Auto-Dispatching Invoices on WhatsApp from Tally: What It Is and What It Changes',
+    },
+    {
+      slug: 'whatsapp-invoice-format-tally',
+      title: 'WhatsApp Invoice Format for Tally: How Distributors Send Invoices That Actually Get Paid',
     },
   ],
   breadcrumb: [
     { name: 'Home', url: 'https://takkada.com/' },
-    { name: 'Field Sales Invoicing', url: 'https://takkada.com/whatsapp-invoice-tally/' },
+    { name: 'WhatsApp invoices', url: 'https://takkada.com/whatsapp-invoice-tally/' },
   ],
   seo: {
-    title: 'Field Sales Invoicing | Tally Sync from the Market',
+    title: 'WhatsApp Invoices From Tally, Sent by Themselves | Takkada',
     description:
-      'Salesmen raise invoices at retailer shops from their phone. Syncs to Tally in real time. Retailer gets the PDF on WhatsApp. No re-entry in office.',
+      'WhatsApp invoices from Tally go to customers with the PDF, from your own number. Choose which sales to send. Receipts and credit notes too.',
     canonical: 'https://takkada.com/whatsapp-invoice-tally/',
   },
 };

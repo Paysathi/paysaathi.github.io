@@ -64,6 +64,8 @@ A: No. Tally moves stock when the bill is made, and a bill made from the van use
 
 A: Only if they hold the Sales Invoice right. Without it they can build vans and key back, and the office makes the invoices.
 
+The page on [loading vans and billing them together](/dispatch-app-tally/) shows each screen.
+
 ## See it on your own orders
 
 WhatsApp us at [https://wa.me/917019152071](https://wa.me/917019152071) and we will build a van from your own pending orders with you.

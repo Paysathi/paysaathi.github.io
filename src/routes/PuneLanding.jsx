@@ -65,13 +65,13 @@ const KEY_CAPABILITIES = [
     title: 'Automated Payment Reminders',
     description:
       'Send scheduled reminders by bill date or due date with pending bills, ledger PDFs, and a direct UPI pay link attached.',
-    href: '/send-payment-reminders-automatically',
+    href: '/payment-reminder-tally',
   },
   {
     icon: PhoneCall,
     title: 'AI Voice Calling',
     description:
-      'Automated AI follow-up calls speak with overdue buyers in natural Indian languages and log every payment promise automatically.',
+      'AI calls customers about overdue bills in the language you set. The amount and date they promise is saved.',
     href: '/ai-collection-calls',
   },
   {
@@ -99,15 +99,15 @@ const KEY_CAPABILITIES = [
     icon: WhatsAppIcon,
     title: 'Own-Number WhatsApp Messaging',
     description:
-      'Dispatch invoices, ledger statements, and payment reminders directly from your own verified business WhatsApp number.',
-    href: '/share-ledger-statement-whatsapp',
+      'With a paid add-on, invoices, statements and payment reminders go from your own WhatsApp Business number.',
+    href: '/own-whatsapp-number-tally',
   },
   {
     icon: Truck,
     title: 'Dispatch & Delivery Module',
     description:
-      'Build route loading sheets, capture geo-tagged Proof of Delivery photos at the retailer door, log returns, and approve driver collections.',
-    href: '/proof-of-delivery-app-tally',
+      'Load a van from pending orders and print the loading sheet. The driver takes a photo at each shop, notes returns and records the money, and the office approves it.',
+    href: '/dispatch-app-tally',
   },
 ];
 
@@ -187,7 +187,7 @@ const PUNE_INDUSTRIES = [
   {
     icon: PackageCheck,
     title: 'FMCG, Pharma & Auto Parts',
-    body: 'Handle batch and expiry billing, vehicle part cross-referencing, salesman beat planning, retailer order links, and van loading sheets from phone.',
+    body: 'Bill by batch and expiry, find a part by its part number, plan salesman beats, take orders from a link and print van loading sheets.',
   },
   {
     icon: Landmark,
@@ -216,7 +216,7 @@ const PUNE_FAQS = [
   },
   {
     q: 'What if our business has custom ERP requirements?',
-    a: 'Tell us what your workflow needs. Beyond standard billing, inventory, reports, AI calling, and dispatch, we design custom modules, approval flows, and industry-specific billing setups around your diverse business processes.',
+    a: 'Tell us what your workflow needs. Beyond standard billing, inventory, reports, AI calling and dispatch, you can choose which kinds of voucher need approval and who approves each kind. For anything the app does not have, we tell you on the call if we can build it.',
   },
   {
     q: 'Do we have to replace our existing Tally setup to use Takkada?',

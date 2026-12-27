@@ -38,11 +38,13 @@ describe('the named competitor grid', () => {
   // The row that actually separates the columns. Absent from fourteen months
   // of Livekeeping release notes and from the whole Biz Analyst doc set,
   // re-verified 2026-08-08. Code-verified on our side (cancel-gst-compliance).
-  it('keeps the lifecycle row as the differentiator, on cancellation only', () => {
-    const cancel = row('Cancel an e-invoice or e-way bill from the phone');
+  it('shows who cancels an e-invoice, checked 27 December 2026', () => {
+    const cancel = row('Cancel an e-invoice from the phone');
     expect(cancel).toBeDefined();
     expect(cancel.Takkada).toBe(true);
-    for (const col of COMPETITORS) expect(cancel[col]).toBe(false);
+    // livekeeping.com/features/e-invoices: cancel within 24 hours.
+    expect(cancel.Livekeeping).toBe(true);
+    expect(cancel['Biz Analyst']).toBe(false);
   });
 
   // GSTN Advisory No. 668 of 29 July 2026 put e-way bill closure in abeyance,
@@ -58,7 +60,7 @@ describe('the named competitor grid', () => {
   // A grid of competitor claims is only defensible with a date on it. The old
   // disclaimer still said April 26, 2026 after the facts had moved twice.
   it('dates itself and carries the Biz Analyst caveat', () => {
-    expect(comparisonSection.disclaimer).toMatch(/8 August 2026/);
+    expect(comparisonSection.disclaimer).toMatch(/27 December 2026/);
     expect(comparisonSection.disclaimer).toMatch(/Biz Analyst/);
   });
 });

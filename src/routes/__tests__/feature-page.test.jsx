@@ -391,7 +391,7 @@ describe('exported sheet section', () => {
 
 describe('in-detail section', () => {
   it.each(FEATURE_PAGES.filter((p) => p.detail).map((p) => [p.slug, p]))(
-    '%s: renders one card per topic and links the full guide',
+    '%s: renders one card per topic and links the full guide when it has one',
     (_slug, page) => {
       const { container } = renderPage(page);
       const section = container.querySelector('#detail');
@@ -408,7 +408,8 @@ describe('in-detail section', () => {
         });
       });
       const link = section.querySelector('.feature-detail-more a');
-      expect(link.getAttribute('href')).toBe(`/guide/${page.detail.guide.slug}/`);
+      if (page.detail.guide) expect(link.getAttribute('href')).toBe(`/guide/${page.detail.guide.slug}/`);
+      else expect(link).toBeNull();
     }
   );
   it('a page without detail data renders no detail section', () => {

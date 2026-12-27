@@ -47,7 +47,7 @@ const guide = (
         Before you borrow, look at how much is outstanding with your parties and how old it is.
         Takkada shows your <Link to="/tally-reports-on-mobile">Tally outstanding and 20+ reports on
         your phone</Link>, so you know what is due before the EMI date, and{' '}
-        <Link to="/send-payment-reminders-automatically">automatic WhatsApp reminders</Link> go out
+        <Link to="/payment-reminder-tally">automatic WhatsApp reminders</Link> go out
         to parties who are late.
       </p>
     </section>

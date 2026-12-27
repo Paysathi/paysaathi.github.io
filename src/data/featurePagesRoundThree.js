@@ -18,7 +18,7 @@
 // lists every capture it is owed in `pendingScreens`. feature-pages.test.js
 // pins both, and goes red the day a pending slug is registered in screens.js,
 // so the swap cannot be forgotten. A step that will stay without a screen says
-// so with `copyOnly: true`; that set is closed (empty since 2026-11-06) in the
+// so with `copyOnly: true`; that set is closed (filled on 2026-12-27) in the
 // same test file.
 // Where each slug plugs in: docs/seo/feature-pages-round-three/SCREENS-TODO.md.
 //
@@ -35,14 +35,15 @@ export const ROUND_THREE = [
     slug: 'stock-control-tally',
     searchPhrase: 'Stock control for Tally',
     overline: 'STOCK CONTROL',
-    headline: "This week's purchase list, worked out before anyone walks to the godown.",
+    headline: 'See what to reorder and make the purchase orders.',
     subheadline:
-      "The weekly order usually starts with the stock summary in Tally, a call to the godown and somebody's memory of which supplier takes twelve days, then each purchase order is keyed in line by line. Stock Control reads the same Tally books and hands you the list and the orders.",
+      'Stock Control lists the items that will run out before new stock can arrive. Tick them, and Takkada fills one purchase order for each supplier.',
     answerPoints: [
-      'The items that will run out before a fresh order lands, without a godown call',
-      'Quantities from your own best month, minus stock and what is already ordered',
-      'Supplier delivery times measured from your own orders and receipts',
-      'One purchase order per supplier, filled in and saved to Tally',
+      'See items that will run out before new stock arrives',
+      'Get a quantity based on your best month',
+      'Check how many days each supplier really takes',
+      'Set alerts for low stock and late orders',
+      'Make one purchase order for each supplier',
     ],
     // 59 words.
     answer:
@@ -62,7 +63,7 @@ export const ROUND_THREE = [
         'Stock Control add-on for distributors on Tally: Reorder Now lists items that will run out before a fresh order arrives, with stock, quantity on order, supplier lead time and a suggested quantity (top-up to the best month of the last twelve, lifted by a company growth dial); a basket turns ticked items into one purchase order per supplier; Suppliers measures usual, 9-in-10 and worst delivery time and fill from the company\'s own purchase orders and receipts; Season Plan covers the items making up the top 80% of sales, baselined on the same window last year and corrected for stock-outs, with an order-by date; Lost Sales counts order lines lost to stock-outs. Any tab exports to Excel.',
     },
     footerLabel: 'Stock control',
-    hero: { screen: 'stock-control-reorder' },
+    hero: { screen: 'stock-control-reorder-list' },
     author: 'founder',
     datePublished: '2026-11-05',
     updated: '2026-11-10',
@@ -92,34 +93,34 @@ export const ROUND_THREE = [
         "Reading last year's sales register by hand before the season",
       ],
     },
-    walkthroughHeading: "From this morning's stock to the supplier's order",
+    walkthroughHeading: 'From the reorder list to the purchase order',
     walkthrough: [
       {
         icon: 'Activity',
-        title: 'The list nobody has to make',
+        title: 'See what to order this week',
         body:
-          'The top band reads Order this week, Lead time, On order and Lost sales. Below it is every item that will run out before a fresh order can arrive, most overdue first, with its stock, what is already on the way, the supplier lead time and a quantity to order. Nobody counts a shelf to build it.',
+          'Reorder Now lists every item that will run out before new stock can arrive, the most overdue first. Each row shows the stock, the quantity on the way, the supplier\'s lead time and a quantity to order. If an order is late, the row shows by how many days. Tap it to see which supplier to chase.',
         screen: 'stock-control-reorder-list',
       },
       {
         icon: 'PackageCheck',
-        title: 'Tick, check, create the order',
+        title: 'Tick items and make the orders',
         body:
-          'Tick items, or let one tap pick everything that is due. The basket groups them by supplier with the quantities open to change, and Create PO opens that supplier\'s purchase order filled in at the last purchase rate. Save it and it goes to Tally like any order, so nobody keys it again at the Tally computer.',
+          'Tick items, or tap once to pick everything that is due. The basket groups them by supplier, and you can change each quantity. Create PO opens that supplier\'s purchase order, filled in at the last purchase rate. Save it and it goes to Tally.',
         screen: 'stock-control-basket',
       },
       {
         icon: 'Truck',
-        title: 'Suppliers, judged on what they did',
+        title: 'Check how each supplier delivers',
         body:
-          'For every supplier: the days an order usually takes, the days 9 in 10 orders arrive within, the worst case, how much of what you ordered actually came, and the orders past their promised date. Year by year it shows who is getting faster or slower, measured from your own receipts.',
+          'For each supplier you see the usual delivery days, the days 9 in 10 orders arrive within, and the worst case. You also see how much of what you ordered came, and which orders are past their promised date. It is measured from your own orders and receipts.',
         screen: 'stock-control-supplier-performance',
       },
       {
         icon: 'CalendarClock',
-        title: 'A season plan with an order-by date',
+        title: 'Plan stock for the season',
         body:
-          'Pick a window, say November to February. The plan takes the items making up the top 80% of your sales, reads the same months last year, corrects for the days they were out of stock, and gives each one an order-by date. Dates already gone are flagged first.',
+          'Pick a window, such as November to February. The plan takes the items that make up the top 80% of your sales and reads the same months last year. It corrects for the days they were out of stock, and gives each item an order-by date.',
         screen: 'stock-control-season-plan',
       },
     ],
@@ -131,7 +132,7 @@ export const ROUND_THREE = [
         {
           feature: 'Which items to reorder',
           takkada: 'Listed each morning, most overdue first: the items that will run out before a fresh order arrives.',
-          others: 'Read off the stock summary, then checked with a call to the godown.',
+          others: 'The Reorder Status report, for items where you set a reorder level.',
         },
         {
           feature: 'How much to order',
@@ -147,7 +148,7 @@ export const ROUND_THREE = [
         {
           feature: 'Season stock',
           takkada: "Last year's same months, corrected for the days items were out of stock, with an order-by date per item.",
-          others: "Read off last year's sales register by hand, if there is time before the rush.",
+          others: "Worked out by hand from last year's sales register.",
         },
         {
           feature: 'The purchase order',
@@ -160,7 +161,7 @@ export const ROUND_THREE = [
     },
     planPointer: {
       plan: 'Growth',
-      note: 'Stock Control is an add-on, priced by your partner. Ask them for the add-on price.',
+      note: 'Stock Control is an add-on. We share its price on the demo call. The price below is for the Growth plan alone.',
     },
     faqs: [
       {
@@ -173,11 +174,19 @@ export const ROUND_THREE = [
       },
       {
         q: 'Where does the supplier lead time come from?',
-        a: 'From your own purchase orders and the goods receipts against them. For each supplier it shows the days an order usually takes, the days 9 in 10 orders arrive within, and the worst case. The more purchase orders you book, in Tally or in Takkada, the sharper those numbers get.',
+        a: 'It comes from your own purchase orders and the goods receipts against them. For each supplier you see the usual days, the days 9 in 10 orders arrive within, and the worst case. If you have never made a purchase order, Takkada takes the supplier from your purchase bills and assumes 10 days for delivery until it has real ones to measure.',
       },
       {
         q: 'How is the reorder point worked out?',
         a: "From the item's average daily sales, adjusted for the season, carried over the supplier's usual delivery time plus a month for your order cycle and a buffer for the slow deliveries. An item whose stock and stock on the way fall below it shows up in Reorder Now.",
+      },
+      {
+        q: 'Can I get an alert when stock is low?',
+        a: 'Yes. Tap Alerts in Stock Control and switch on Class A, B or C items. Class A is the items that make the top 80% of your sales value. For each class, choose how low stock can go and after how many days a late supplier order is reported. Alerts go to full-access members. An admin sets this up.',
+      },
+      {
+        q: 'Is there a reorder report without this add-on?',
+        a: 'Yes. In Reports, open Reorder & slow stock. Reorder Soon lists items with stock left for less than the days you choose, up to 365. You can show one stock group and download the list in Excel. It does not suggest a quantity or make purchase orders. Stock Control does both.',
       },
       {
         q: 'What does the growth dial do?',
@@ -228,157 +237,174 @@ export const ROUND_THREE = [
     slug: 'proof-of-delivery-app-tally',
     searchPhrase: 'Proof of delivery app for Tally',
     overline: 'PROOF OF DELIVERY',
-    headline: 'When the van is back at seven, every drop is already on record: the photo, the returns and the cash.',
+    headline: "Record deliveries, returns and payments on the driver's phone.",
     subheadline:
-      "Most evenings run on signed bill copies, a bag of cash counted against a list, and one receipt per shop keyed into Tally. Proof of Delivery puts the photo, the returns and the cash on record at each drop, and the office approves the money into a Tally receipt.",
+      'The driver takes a photo at each shop and enters returns and money. You approve the money together, and the receipts go to Tally.',
     answerPoints: [
-      'A live camera photo with time and place at every drop, in place of the signed copy',
-      'Returns and missed drops recorded at the shop, with a reason',
-      'Cash, UPI and cheque recorded by the driver against each bill',
-      'One approval at the office makes the Tally receipt',
+      'Take a live photo at every shop',
+      "Collect today's bill and older unpaid bills",
+      'Split one payment across cash, UPI and cheque',
+      "Approve all the driver's money in one go",
+      'Send returned goods again or make a credit note',
     ],
-    // 59 words.
     answer:
-      "A proof of delivery app for Tally replaces the signed slip and the evening cash count with a record made at the shop. With Takkada's Proof of Delivery, the driver marks each drop with a live camera photo carrying time and place, notes returns, and records cash, UPI or cheque. The office approves the money into a Tally receipt.",
+      'Takkada has a proof of delivery app for Tally users who send goods on their own vans. The driver marks each shop delivered with a live photo, enters returned quantity with a reason, and records cash, UPI or cheque. You approve the money and Takkada makes the receipts in Tally. It is an add-on to the Pro plan.',
     waContext: 'feature-proof-of-delivery-app-tally',
     waMessage:
-      'Hi, my van comes back with cash and returns and nobody knows what reached which shop. Can you show me Takkada Proof of Delivery with a driver login?',
+      "Hi, I use Tally and send goods on my own vans. Please show me the driver login, the delivery photo and how the driver's cash is approved, and tell me the price.",
     seo: {
       title: 'Proof of Delivery App for Tally: Photo, Returns, Cash',
       description:
-        'Proof of delivery app for Tally: a photo with time and place at each shop, returns with reasons, and van cash approved into Tally receipts nobody retypes.',
+        "Proof of delivery app for Tally: a live photo at each shop, returns with reasons, older bills collected, and the driver's money approved into Tally receipts.",
     },
     llms: {
       section: 'Features',
       title: 'Proof of delivery app for Tally',
       summary:
-        'Proof of Delivery add-on on top of Dispatch Load: a Driver role that sees only its own delivery trips; shops in route order with call and navigate; Mark delivered needs a live camera photo that records time and location; returned quantities and missed drops carry a reason; cash, UPI and cheque recorded per drop, saved offline; the office approves driver cash into a Tally receipt against the chosen account. Returns are recorded but not posted to Tally.',
+        "Proof of Delivery is an add-on on top of Dispatch in the Pro plan. A driver login shows only the driver's own trips, with shops in order and Call and Navigate. Mark delivered needs a live camera photo with time and location. The driver enters returned quantity with a reason, ticks today's and older unpaid bills, and can split a payment across cash, UPI and cheque. Payments are approved together in the office and become Tally receipts. Each return can be sent again on another van, turned into a credit note, or marked as needing no action.",
     },
     footerLabel: 'Proof of delivery',
     hero: { screen: 'pod-driver-drops' },
     author: 'founder',
     datePublished: '2026-11-05',
-    updated: '2026-11-06',
+    updated: '2026-12-27',
     useCases: {
-      heading: "Made for businesses that deliver on their own vans",
+      heading: 'Where Proof of Delivery is used',
       cases: [
         {
-          who: "A distributor with vans on shop-to-shop drops",
-          today: "Signed bill copies come back in a bundle, some missing, and a dispute means hunting for one.",
-          with: "Every drop carries a live camera photo with the time and place, shown on the invoice.",
+          who: 'A distributor who delivers on his own vans',
+          today: 'The driver brings back signed bill copies.',
+          with: 'The delivery photo, time and location show on the invoice.',
         },
         {
-          who: "A van that collects payment on delivery",
-          today: "The cash is counted against a list at night, then one receipt per shop is keyed into Tally.",
-          with: "The driver records cash, UPI or cheque against each bill, and one approval at the office makes the Tally receipt.",
+          who: 'A van that collects payment at the shop',
+          today: 'The office counts the cash and types a receipt for each shop.',
+          with: 'The driver enters each payment, and the office approves them together.',
         },
         {
-          who: "An owner who wants drivers kept out of the books",
-          today: "The driver carries printed bills and calls the office for anything else.",
-          with: "The driver sees his own trips and the unpaid bills of those shops, with no registers or reports.",
+          who: 'A business where shops return goods',
+          today:
+            'The driver tells the office what came back, and the office makes the credit note.',
+          with: 'Each return shows as a card, with Send again and Credit note buttons.',
         },
       ],
       stops: [
-        "Chasing signed bill copies",
-        "Counting the van's cash against a list",
-        "Keying one receipt per shop into Tally",
-        "Hearing about returns and missed shops only in the evening",
+        'Filing signed bill copies',
+        "Typing one receipt per shop for the van's cash",
+        'Asking the driver what came back and why',
       ],
     },
-    walkthroughHeading: 'From the loaded van to the receipt in Tally',
+    walkthroughHeading: 'How Proof of Delivery works',
     walkthrough: [
       {
         icon: 'Route',
-        title: 'His trips, in driving order',
+        title: 'The driver opens the trip',
         body:
-          'The driver logs in to My trips. A trip appears once the van is billed, with its shops in route order and Call and Navigate on each. Shops already pinned can be sorted nearest first from where he is standing.',
+          'The driver logs in and sees My trips. A trip shows after you pick the driver on the van and bill the van. Each shop has its items and bill, with Call and Navigate. Shops with a saved location come nearest first.',
         screen: 'pod-driver-drops',
       },
       {
         icon: 'Camera',
-        title: 'Delivered, with the photo to prove it',
+        title: 'Take the delivery photo',
         body:
-          'Mark delivered needs a photo from the live camera, never the gallery, and it records the time and the place. Returned quantities take a reason such as damaged, wrong item or not ordered, and a shop he could not deliver to gets one too.',
+          "Tap Take photo at the shop. Only the live camera works, and the time and location are saved. Enter returned quantity with a reason, such as Damaged or Wrong item, then tap Mark delivered. If the shop is closed, tap Couldn't deliver.",
         screen: 'pod-photo-proof',
       },
       {
         icon: 'Wallet',
-        title: 'Cash, UPI or cheque on the van',
+        title: "Collect today's and older bills",
         body:
-          'He records what the shop paid, against one bill or all of them oldest first. UPI and cheque need a photo of the screen or the cheque. The drop saves on the phone without signal and uploads when the van is back in range.',
+          "Under Which bills are they paying, the driver ticks today's bill and any old bills. If the shop pays part cash and part UPI, tap Add another mode. UPI and cheque need a photo. Extra money goes to the other old bills first, then stays as advance.",
         screen: 'pod-cash-on-van',
       },
       {
         icon: 'CheckCheck',
-        title: 'The office approves it into Tally',
+        title: "Approve the driver's money",
         body:
-          'Money to approve lists each collection by driver, with the UPI screen or cheque photo beside it. Approve asks which account the money went into and makes the receipt in Tally against the bill, naming the driver and the trip, so nobody keys it. Reject asks for a reason. The invoice carries the photo, the time and the map pin.',
+          "Money to approve lists each payment with the driver's trip. Tick the ones you agree with, tap Approve, and pick the account for cash, UPI and cheque. Takkada makes the receipts and sends them to Tally. Money that looks already entered is kept apart, so you can check it first.",
         screen: 'pod-office-approval',
+      },
+      {
+        icon: 'PackageCheck',
+        title: 'Decide on each return',
+        body:
+          'Returns shows one card for each shop. Tap Send again to put the goods on another van with the same bill, or Credit note to open one filled with what came back. You can also tap Cancel bill or No action needed.',
+        screen: 'credit-note',
       },
     ],
     comparison: {
-      heading: 'The evening after the van comes back, in Tally alone and with Takkada',
-      takkadaLabel: 'Tally with Takkada',
+      heading: 'Van deliveries with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
       othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Proof the goods reached the shop',
-          takkada: 'A live camera photo with the time and the place, shown on the invoice.',
-          others: 'A signed or stamped copy of the bill, if it comes back with the driver.',
+          feature: 'Proof of delivery',
+          takkada: 'Photo with time and location, shown on the invoice',
+          others: 'Signed copy of the bill',
         },
         {
-          feature: 'Cash collected on the van',
-          takkada: 'Recorded per drop by the driver. One approval at the office makes the Tally receipt against the bill.',
-          others: 'Counted against a list, then one receipt per shop keyed into Tally.',
+          feature: 'Older dues at the shop',
+          takkada: 'The driver sees unpaid bills and ticks what is paid',
+          others: 'Your staff prints the dues for the driver',
         },
         {
-          feature: 'Returns',
-          takkada: 'Quantity and reason per item, recorded at the shop and listed in the Returns report. The office still makes the credit note.',
-          others: 'Told to the office in the evening, then the credit note is keyed in Tally.',
+          feature: 'Money collected on the van',
+          takkada: 'Approved together, with one receipt for each payment',
+          others: 'Your staff types a receipt for each shop',
         },
         {
-          feature: 'A shop that was not delivered',
-          takkada: "Couldn't deliver, with the reason: shop closed, customer refused, no money, or the shop was not found.",
-          others: "Explained by the driver at the end of the day.",
+          feature: 'Returned goods',
+          takkada: 'Quantity and reason entered at the shop',
+          others: 'The driver tells the office',
         },
         {
-          feature: "The driver's access",
-          takkada: 'His own trips, and the unpaid bills of the shops on them. No registers or reports.',
-          others: "A printed copy of the day's bills.",
+          feature: 'Credit note for a return',
+          takkada: 'Opens filled with the returned items',
+          others: 'Your staff types it',
         },
       ],
-      disclaimer:
-        'Returns are recorded for the office and listed in a Returns report; they do not post a credit note or stock entry to Tally. Deliveries are recorded in the phone app, and nothing reaches Tally until the office approves it.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Pro',
       note:
-        'Proof of Delivery is an add-on on top of Dispatch Load, which comes with Pro. Ask your partner for the add-on price.',
+        'Proof of Delivery is an add-on to the Pro plan, and we share its price on the demo call. Each driver login is one extra user. The price below is for the Pro plan alone.',
     },
     faqs: [
       {
-        q: 'Does the driver see my parties and reports?',
-        a: 'Only what he needs to deliver and collect. The Driver role sees his own trips and, at each shop on them, its unpaid bills. Registers and reports stay closed to him. A driver login uses a user seat like any other team member.',
+        q: 'What can the driver see in the app?',
+        a:
+          "Only the driver's own trips. For each shop on the trip, the driver sees the items, the bill, older unpaid bills and other dues, so they can be collected. Registers, reports and other customers are not shown. If a driver delivers for two of your companies, one login can switch between them.",
       },
       {
-        q: 'Can the driver use a photo from the gallery?',
-        a: "No. Mark delivered opens the live camera, and the photo records the time and the location it was taken at. The first photo at a shop also pins that shop's location, so later trips can sort the drops nearest first.",
+        q: 'Does a return make a credit note in Tally by itself?',
+        a:
+          'No. The return waits in Returns until someone in the office decides. If you tap Credit note, it opens already filled, and you check it and save. To cancel a bill that has a live e-invoice, you cancel the e-invoice first.',
       },
       {
-        q: 'How does the cash on the van reach Tally?',
-        a: 'The office opens Money to approve, picks the account the money went into and approves. That makes a normal receipt in Tally, with a narration naming the driver and the trip. Until it is approved the cash is not in Tally, and a rejection has to carry a reason.',
-      },
-      {
-        q: 'Do returns create a credit note in Tally?',
-        a: 'No. Returned quantities and their reasons are recorded and listed in the Returns report, so the office knows what came back, but nothing is posted to Tally for them. The credit note or stock entry is made as its own step.',
+        q: "When does the driver's cash reach Tally?",
+        a:
+          'Only after you approve it. Each approved payment becomes a receipt against the bills the driver ticked, dated today unless you change it. If you reject a payment, you have to give a reason, and no receipt is made.',
       },
       {
         q: 'Does it work without network?',
-        a: 'Yes. A drop, its photo and the payment are saved on the phone and uploaded when the signal returns. Recording deliveries is a phone-app job; the browser shows the delivery proof on the invoice but does not record drops.',
+        a:
+          "Yes. The photo, the returns and the payment are saved on the driver's phone and go up when there is signal. Deliveries can be recorded only in the phone app, not in a browser.",
       },
       {
-        q: 'Who can approve the driver cash?',
-        a: 'Members with full access, and anyone you give the Returns and driver cash switch. When receipts need voucher approval, that person must be an approver too. Each approval names the account the money went into, and each rejection carries a reason, so the trail still reads cleanly at month end.',
+        q: 'Who can approve the money and handle returns?',
+        a:
+          "Someone with full access can, and so can a Manager who can make receipts. For anyone else, switch on Returns and driver cash in their permissions. It is off at the start, and it doesn't open the rest of your books to them.",
+      },
+      {
+        q: 'Can I see where the van is?',
+        a:
+          "Yes. The driver's phone shares its location while the van is out and stops after the last shop. Before the first trip, the driver is asked to agree to it. You see the van on a map on the van's page. An iPhone shares location only while Takkada is open.",
+      },
+      {
+        q: 'Do I need Dispatch to use this?',
+        a:
+          "Yes. The driver's trip comes from the van you load in Dispatch, which is part of the Pro plan. A van without a driver login also works, but then no photo, return or payment is recorded at the shop.",
       },
     ],
     relatedPosts: [
@@ -395,178 +421,229 @@ export const ROUND_THREE = [
         title: 'Paper Picking List vs Dispatch Load: What Actually Left the Godown',
       },
     ],
+    relatedPages: [
+      {
+        slug: 'dispatch-app-tally',
+        label: 'Dispatch',
+      },
+      {
+        slug: 'delivery-challan-from-mobile',
+        label: 'Delivery challans',
+      },
+      {
+        slug: 'credit-note-from-phone',
+        label: 'Credit and debit notes',
+      },
+    ],
     priority: 0.7,
   },
   {
     slug: 'manufacturing-in-tally-prime',
     searchPhrase: 'Manufacturing in Tally Prime',
     overline: 'MANUFACTURING',
-    headline: 'Record production on the floor, and Tally gets the journals without anyone keying them.',
+    headline: 'Record production on your phone and send it to Tally.',
     subheadline:
-      "Today the output goes on a slip, the godown gets a call before each batch, and the accountant keys every Manufacturing Journal, Material Out and Material In at the Tally computer. Takkada works from the BOMs already in your Tally, checks stock before a run and posts those vouchers from the phone.",
+      'Takkada uses the BOMs already in your Tally. Enter how many pieces you made, and each step done in house goes to Tally as a Manufacturing Journal.',
     answerPoints: [
-      'Components checked against the godown before a run, with shortages marked',
-      'One run posts a Manufacturing Journal for each in-house level, in order',
-      'A production order received into stock with its item, BOM and quantity filled in',
-      'Job-work challans that start from the order, going out and coming back',
+      'See which materials are short before saving',
+      'Type what went in, finished and scrap',
+      'Approve production orders and set the date',
+      'Export the production report to Excel',
+      'See material lying with each job worker',
     ],
-    // 57 words.
     answer:
-      "Manufacturing in Tally Prime runs on Manufacturing Journals that someone keys at the Tally computer. With Takkada's Manufacturing add-on the floor records the run on a phone: it reads your Tally BOMs, flags short components, and posts one Manufacturing Journal per in-house step to Tally. Job work goes out and back on challans filled from the order.",
+      'Manufacturing in Tally Prime is entered as a Manufacturing Journal. With Takkada’s Manufacturing add-on, you record it on your phone. Pick the item and its BOM, and enter how many you made. Each in-house step goes to Tally as its own Manufacturing Journal. Material for job work goes out and comes back on challans made from the job work order.',
     waContext: 'feature-manufacturing-in-tally-prime',
     waMessage:
-      'Hi, our production is keyed into Tally days after it happens. Can you show me how Takkada records BOMs, production runs and job work into Tally?',
+      'Hi, we make our own goods and use BOMs in Tally. Please show me production orders, runs and job work in Takkada, and tell me the price.',
     seo: {
-      title: 'Manufacturing in Tally Prime: BOM, Production, Job Work',
+      title: 'Manufacturing in Tally Prime from Phone | Takkada',
       description:
-        'Manufacturing in Tally Prime from the floor: stock checked before a run, Manufacturing Journals posted per level, and job-work challans filled from the order.',
+        'Record manufacturing in Tally Prime from your phone. Production orders, runs with a stock check, scrap, job work challans and a production report in Excel.',
     },
     llms: {
       section: 'Features',
       title: 'Manufacturing in Tally Prime',
       summary:
-        'Manufacturing add-on for Tally Prime businesses: multi-level bills of materials per item with components, by-products, co-products, scrap percentage and godowns, written back to the item in Tally; an Explosion view of raw materials for any quantity; production runs that flag short components and post one Manufacturing Journal per in-house step; production orders with due dates and reported rejects; job work out with charges per unit, a Section 143 challan, Material Out and Material In. Needs a Manufacturing Journal voucher type in Tally. Job work for a principal is not sent to Tally.',
+        'Manufacturing add-on for Tally Prime. BOMs come from Tally and edits go back to the item. A production run shows stock on hand and short materials, and posts one Manufacturing Journal for each in-house step. Production orders with approval, production date, due date, good and rejected pieces, and a printed order. Production report by status, date, shift and person, in Excel or a totals PDF. Job work orders with material out, material in, a Section 143 challan and the balance lying with each job worker. Needs a Manufacturing Journal voucher type in Tally. Job work done for a principal is not sent to Tally.',
     },
     footerLabel: 'Manufacturing',
     hero: { screen: 'manufacturing-production-run' },
     author: 'founder',
     datePublished: '2026-11-05',
-    updated: '2026-11-10',
+    updated: '2026-12-27',
     useCases: {
-      heading: "Made for businesses that make what they sell",
+      heading: 'Who uses it',
       cases: [
         {
-          who: "A small factory making to order",
-          today: "Output goes on a slip, and the accountant keys each Manufacturing Journal at the Tally computer.",
-          with: "Whoever runs the line records the run on the phone the day it is made, and the journals reach Tally.",
+          who: 'A factory that makes goods to order',
+          today: 'The floor writes output on a slip, and it is entered in Tally later.',
+          with:
+            'The floor taps Report work on the production order and enters good and rejected pieces.',
         },
         {
-          who: "A product made in stages",
-          today: "One Manufacturing Journal per level, keyed by hand in the right order.",
-          with: "One run posts a Manufacturing Journal for each in-house level, in order.",
+          who: 'A product made in more than one step',
+          today: 'Each step is a separate Manufacturing Journal in Tally.',
+          with:
+            'You save one run, and each in-house step goes to Tally as its own journal, in order.',
         },
         {
-          who: "A business that sends work to job workers",
-          today: "Job Work Out Order, Material Out and Material In are each keyed with their items.",
-          with: "Material Out and Material In start filled from the job-work order, and the challan prints under Section 143.",
+          who: 'A business that sends work to job workers',
+          today: 'Material Out and Material In are entered at the Tally computer.',
+          with:
+            'Both are filled from the job work order, and the party page shows what is still with the job worker.',
         },
       ],
       stops: [
-        "Keying Manufacturing Journals from slips",
-        "Calling the godown before every batch",
-        "Keying job-work challans item by item",
-        "Keeping a whiteboard of what to make next",
+        'Entering Manufacturing Journals from slips',
+        'Adding up material lying with each job worker',
+        'Keeping production orders on a separate sheet',
       ],
     },
-    walkthroughHeading: 'From the BOM in your Tally to the journal in your Tally',
+    walkthroughHeading: 'How production and job work are recorded',
     walkthrough: [
       {
         icon: 'ListChecks',
-        title: 'The BOM your Tally already has',
+        title: 'Approve the production order',
         body:
-          'BOMs already set on your items in Tally come into the app, and a BOM edited in the app is written back to the item in Tally, so the office and the floor read one recipe. An item can carry several BOMs over as many levels as you make it in, and a line is a component, by-product or co-product with its own godown.',
-        screen: 'manufacturing-bom',
+          'Tap New order, choose the item, the quantity and a due date. When you approve it, you pick the production date. The floor then taps Report work and enters good and rejected pieces. Print gives the order with its materials and total.',
+        screen: 'production-order-detail',
       },
       {
         icon: 'PackageCheck',
-        title: 'Stock checked before the batch starts',
+        title: 'Check materials and save the run',
         body:
-          'Pick what you are making and how many. Each component shows what is on hand and says Short when the godown cannot cover it, before anything is saved, so nobody calls the godown to ask. A run received from a production order opens with its item, BOM and the quantity still to receive already filled.',
+          'Tap New run, pick the item and BOM, and enter How many to make. Each material shows On hand, or Short if stock is less. If all materials are in one unit, such as kg or litre, you can also type Went in, Finished and Scrap. Takkada shows what is left for the next run.',
         screen: 'manufacturing-run-short-check',
       },
       {
         icon: 'FileCheck2',
-        title: 'Every level becomes its own Manufacturing Journal',
+        title: 'See each step reach Tally',
         body:
-          'In Tally alone, a product made in three levels usually means three Manufacturing Journals, keyed in order. Save the run and each in-house level becomes one, components out and the finished item in. Here level 1 of run 2 is SJ-38, reading Sync: pending until your Tally computer takes it in; the run then marks the step In Tally with its number.',
-        screen: 'manufacturing-production-run',
+          'Every in-house step goes as its own Manufacturing Journal, in order. The run shows In Tally with the voucher number for each step. If you set Time to make on the BOM, the step also shows how much time is left.',
+        copyOnly: true,
+      },
+      {
+        icon: 'BarChart3',
+        title: 'Open the production report',
+        body:
+          'Orders are listed as Not started, Going on and Done, with planned and made quantity. Filter by dates, day or night shift, and who raised the order. Export to Excel adds item totals and the raw material needed. Totals as PDF is for sharing.',
+        screen: 'production-report',
       },
       {
         icon: 'Truck',
-        title: 'Job work out and back, nothing typed twice',
+        title: 'Send and receive job work',
         body:
-          "Send material starts from the order's components, and Record receipt starts from what is still due, with the components used worked out in proportion. The challan prints under Section 143 of the CGST Act. The Job Work Out Order, Material Out and Material In then reach Tally in that order.",
+          'On the job work order, tap Send material. When goods come back, tap Record receipt and enter what was received, used, scrapped and returned. Job work stock on the party page shows the balance with that job worker. The challan prints under Section 143 of the CGST Act.',
         screen: 'manufacturing-job-work',
       },
     ],
     comparison: {
-      heading: 'A week of production, in Tally alone and with Takkada',
-      takkadaLabel: 'Tally with Takkada',
+      heading: 'Manufacturing with Tally alone and with Takkada',
+      takkadaLabel: 'With Takkada',
       othersLabel: 'Tally alone',
       rows: [
         {
           feature: 'Recording what was made',
-          takkada: 'On the phone, by whoever runs the line, the day it is made.',
-          others: 'Written on a slip, then keyed at the Tally computer as a Manufacturing Journal.',
+          takkada: 'On the phone, by the person on the floor',
+          others: 'Manufacturing Journal entered at the Tally computer',
         },
         {
-          feature: 'A product made in levels',
-          takkada: 'One run. A Manufacturing Journal per level goes to Tally in order, stopping at the first failure.',
-          others: 'One Manufacturing Journal per level, keyed by hand in the right order.',
+          feature: 'A product made in steps',
+          takkada: 'One run, and a journal for each in-house step',
+          others: 'One journal entered for each step',
         },
         {
-          feature: 'Enough components for the batch',
-          takkada: 'Each component shows On hand, and Short when the godown cannot cover it, before the run is saved.',
-          others: 'Checked with a call to the godown before the batch starts.',
+          feature: 'Checking materials',
+          takkada: 'On hand and Short shown before you save',
+          others: 'Checked in the stock reports or with the godown',
         },
         {
-          feature: 'Planning the work',
-          takkada: 'Production orders with due dates, requests from the team and rejects reported. Receiving one opens the run already filled.',
-          others: 'A whiteboard or a sheet kept beside Tally.',
+          feature: 'Production orders',
+          takkada: 'Approval, due date, good and rejected pieces',
+          others: 'Kept on paper or in Excel',
         },
         {
-          feature: 'Job work out and back',
-          takkada: 'Material Out and Material In start filled from the job-work order, and the challan prints under Section 143.',
-          others: 'Job Work Out Order, Material Out and Material In, each keyed with its items.',
-        },
-        {
-          feature: 'The bill of materials',
-          takkada: 'The same BOM, read from your Tally. An edit made in the app goes back to the item.',
-          others: 'Set on the stock item at the Tally computer.',
+          feature: 'Job work',
+          takkada: 'Challans filled from the job work order',
+          others: 'Material Out and Material In, entered at the Tally computer',
         },
       ],
       disclaimer:
-        'Takkada posts into the Manufacturing Journal voucher type your Tally already has and does not create one. Job work you do for a principal stays in the app and is not sent to Tally, and a journal or challan already in Tally is not changed from the app.',
+        'Tally alone means TallyPrime without Takkada or any other add-on. Takkada uses the Manufacturing Journal voucher type your Tally already has. Job work you do for a principal stays in Takkada and is not sent to Tally.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Manufacturing is an add-on, priced by your partner. Its phone screens come with it; the wide computer layout is the separate Desktop Entry add-on.',
+        'Manufacturing is an add-on. We share its price on the demo call. The price below is for the Growth plan alone.',
     },
     faqs: [
       {
-        q: 'How do I record manufacturing in Tally Prime from a phone?',
-        a: 'With the Manufacturing add-on on, open Production from the home screen and start a new run: pick the item, its BOM and how many to make. When you save, each in-house step goes to Tally as a Manufacturing Journal, the same voucher your accountant would have keyed at the office.',
+        q: 'What do I need in Tally before I start?',
+        a:
+          'You need a Manufacturing Journal voucher type in Tally. Takkada uses the one you have and does not make a new one. BOMs set on your items in Tally come into the app. If you edit a BOM in the app, the change goes back to that item in Tally.',
       },
       {
-        q: 'Do I need a Manufacturing Journal voucher type in Tally?',
-        a: 'Yes. Takkada posts into the Manufacturing Journal voucher type your Tally already has and does not create one. If your company has never used it, your accountant or partner sets it up once in Tally before the first run.',
+        q: 'Can I save a run when a material is short?',
+        a:
+          'Yes. The app tells you how many items are short and still lets you save. Tally may refuse the journal if your company does not allow negative stock. The step then shows Failed. Correct the stock and tap Retry step on the run.',
       },
       {
-        q: 'Can a bill of materials carry scrap and by-products?',
-        a: 'Yes. A BOM line can be a component, a by-product or a co-product, each with its own godown, and a component can carry a scrap percentage and name the item the scrap goes into. An item can have several BOMs, one of them the default.',
+        q: 'How is scrap recorded?',
+        a:
+          'In the BOM, set Scrap % on a material and choose the item it goes to in Scrap goes to. When you save a run, type the actual Scrap. Takkada shows it next to the BOM percentage, in red if it is higher. These boxes show only when all materials of the BOM are in one weight, volume or length unit.',
       },
       {
-        q: 'Can I see the raw material needed before I start?',
-        a: 'Yes. The Explosion view lists every raw material for any quantity you type, with an estimated cost at current item rates. Tally works out the real cost when the run is posted, so read the estimate as a planning number.',
+        q: 'Can each finished piece have its own number?',
+        a:
+          'Yes, with the Custom Fields add-on as well. In the run, Units made has one row for each piece, so you can enter a chassis or serial number and pick the numbered parts that went inside it. The item must have Maintain in batches on in Tally.',
       },
       {
-        q: 'Does job work reach Tally?',
-        a: 'Job work out does: the job-work order, the Material Out when material leaves and the Material In when it comes back go to Tally in that order. Job work you do for a principal is recorded in the app but is not sent to Tally.',
+        q: 'Can staff ask for production without approving it?',
+        a:
+          'Yes. Turn on Production requests for that member. They tap Request production and see their own requests. An approver opens the request and taps Approve, or Send back with a note on what to change. A changed quantity or due date goes for approval again.',
       },
       {
-        q: 'What does my accountant still do in Tally?',
-        a: 'Set up the Manufacturing Journal voucher type once, keep the Tally computer and its connector running so the journals land, and cancel a journal in Tally if a run was wrong. The journals, job-work vouchers and BOM edits arrive from the app without anyone keying them.',
+        q: 'Can I send material without a job work order?',
+        a:
+          'Yes. Tap + and choose Material Out or Material In. Pick the party, the items and the rate, and turn on Charge GST if you charge it. This works on Growth without the Manufacturing add-on. You can share the challan as a PDF and make its e-way bill. On a job work challan, the e-way bill button shows from Rs 50,000.',
       },
       {
-        q: 'Can I change a run after it is in Tally?',
-        a: 'No. Once a run, a job-work order or a challan is in Tally, the app will not change it. If a run was wrong, cancel its journal in Tally and record the run again in the app, so both sides tell the same story.',
+        q: 'What if I saved a wrong run?',
+        a:
+          'Tap Cancel run in Takkada. Then open each of its journals in Tally and cancel it there if it is still live, because cancelling it in Tally from the app is not proven yet. The app shows the same message before you confirm.',
       },
     ],
     relatedPosts: [
       {
         slug: 'ev-assembler-battery-chassis-numbers-tally',
         title: 'EV Assemblers on Tally: Battery, Motor and Chassis Numbers Through Production',
+      },
+      {
+        slug: 'what-is-godown-in-tally',
+        title: 'What is a Godown in Tally?',
+      },
+      {
+        slug: 'reorder-point-formula-for-distributors',
+        title: 'The Reorder Point Formula for Distributors (With a Worked Example)',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'chassis-number-tracking-tally',
+        label: 'Chassis number tracking',
+      },
+      {
+        slug: 'serial-number-tracking-tally',
+        label: 'Serial number tracking',
+      },
+      {
+        slug: 'godown-wise-stock-on-mobile',
+        label: 'Godown wise stock',
+      },
+      {
+        slug: 'stock-control-tally',
+        label: 'Stock control',
       },
     ],
     priority: 0.7,
@@ -575,14 +652,16 @@ export const ROUND_THREE = [
     slug: 'custom-voucher-type-tally',
     searchPhrase: 'Custom voucher type in Tally',
     overline: 'VOUCHER NAMES',
-    headline: 'Proforma, service bills and bookings, each on its own number series in Tally, set up from your phone.',
+    headline:
+      'Make your own voucher types in Tally from your phone.',
     subheadline:
-      'Today a new kind of bill means a session at the Tally computer: the voucher type, its parent, its numbering, its prefix, and a check that no number collides with one used this year. Voucher names does it from Settings on the phone, and asks your staff which type to use when they start a bill.',
+      'Type a name such as Proforma or Service Invoice, add a number prefix and tap Create in Tally. Staff pick the type when they start a bill.',
     answerPoints: [
-      'A new voucher type made in Tally without a visit to the Tally computer',
-      'A prefix checked against the numbers your Tally already used this year',
-      'Rename once, and Tally follows with the series running on',
-      'Staff pick the type when they start the bill',
+      'Create a voucher type without going to the Tally computer',
+      'Add a prefix checked against this year’s numbers',
+      'Rename it once, in Takkada and in Tally',
+      'Keep Tally from changing your app bill numbers',
+      'Set a bill type for each GST number',
     ],
     // 58 words.
     answer:
@@ -605,33 +684,33 @@ export const ROUND_THREE = [
     hero: { screen: 'voucher-names-list' },
     author: 'founder',
     datePublished: '2026-11-05',
-    updated: '2026-11-06',
+    updated: '2026-12-27',
     useCases: {
       heading: "Made for businesses with more than one kind of bill",
       cases: [
         {
-          who: "A business that sends proforma invoices",
-          today: "Proformas are typed outside Tally, or share a series with the real bills.",
-          with: "Proforma Invoice gets its own name and number series in Tally, made from the phone.",
+          who: 'A business that sends proforma invoices',
+          today: 'Proformas share a number series with the real bills.',
+          with: 'Proforma Invoice gets its own name and number series in Tally.',
         },
         {
-          who: "A business that bills goods and services",
-          today: "A new series for service bills waits for a session at the Tally computer.",
-          with: "Service Invoice gets its own prefix, checked against the numbers your Tally already used this year.",
+          who: 'A business that bills goods and services',
+          today: 'Goods bills and service bills run in one series.',
+          with: 'Service Invoice gets its own prefix, checked against the numbers used this year.',
         },
         {
-          who: "An owner who is rarely at the Tally computer",
-          today: "Every new kind of bill waits until the owner or the accountant sits at that computer.",
-          with: "The admin creates it from Settings on the phone, and staff are asked which type to use when they start a bill.",
+          who: 'An owner who is away from the Tally computer',
+          today: 'A new bill type is made at a computer with Tally.',
+          with: 'The admin makes it in Settings on the phone, and staff pick it when they start a bill.',
         },
       ],
       stops: [
-        "Waiting for a session at the Tally computer to add a bill type",
-        "Checking by hand that a new prefix has not been used this year",
-        "Telling each staff member which series to use for which bill",
+        'Going to the Tally computer to add a bill type',
+        'Checking by hand if a prefix is already used this year',
+        'Telling each person which series to use for which bill',
       ],
     },
-    walkthroughHeading: 'From a new name to a numbered bill in Tally',
+    walkthroughHeading: 'How to make a voucher type from your phone',
     walkthrough: [
       {
         icon: 'FileCheck2',
@@ -642,14 +721,14 @@ export const ROUND_THREE = [
       },
       {
         icon: 'ShieldCheck',
-        title: 'Created in Tally, under the right parent',
+        title: 'Tap Create in Tally',
         body:
-          'At the Tally computer this means Create, Voucher Type, then a parent, a numbering method and Prevent duplicates. Create in Tally does it for you under the base type for that document, even if you renamed the base, with manual numbering and duplicates prevented. The type stays switched on, so staff keying in Tally can use it too.',
+          'Takkada makes the type in Tally under the base type for that document, with manual numbering and duplicates prevented. This works even if you have renamed the base type. The type stays active, so staff who type in Tally can use it too.',
         screen: 'voucher-names-create-in-tally',
       },
       {
         icon: 'ListChecks',
-        title: 'Its own series, with no clashes',
+        title: 'Keep the number series separate',
         body:
           'A prefix has to be unique and cannot clash with numbers your Tally vouchers already use this year. Rename a type and the numbers keep running: VB-1, VB-2, then VB-3 under the new name.',
         screen: 'voucher-names-series',
@@ -694,7 +773,7 @@ export const ROUND_THREE = [
     planPointer: {
       plan: 'Growth',
       note:
-        'Voucher names is an add-on, priced by your partner. Once it is enabled, the company admin switches it on in Settings.',
+        'Voucher names is an add-on. We share the price on the demo call. Once it is enabled, the company admin switches it on in Settings.',
     },
     faqs: [
       {
@@ -707,7 +786,7 @@ export const ROUND_THREE = [
       },
       {
         q: 'Can I use a voucher type I already made in Tally?',
-        a: 'Yes. Use a type already in your Tally brings it into the app, and Tally keeps its own numbering for it. Names created from the app get a prefix and a running number of their own instead, so the two never fight over a series.',
+        a: 'Yes. Use a type already in your Tally brings it into the app, and Tally keeps its own numbering for it. Names created from the app get their own prefix and running number, so the numbers do not clash.',
       },
       {
         q: 'What happens when I rename one or stop using it?',
@@ -715,7 +794,15 @@ export const ROUND_THREE = [
       },
       {
         q: 'Can I choose the starting number or a suffix?',
-        a: 'No. Numbering is your prefix followed by a running number from 1, with no suffix. The prefix is checked so it cannot clash with the numbers your existing Tally vouchers already use this year, which keeps duplicate bill numbers out of the books.',
+        a: 'Not for custom voucher names. Numbering is your prefix followed by a running number from 1, with no suffix. The prefix is checked so it cannot clash with the numbers your existing Tally vouchers already use this year, which keeps duplicate bill numbers out of the books.',
+      },
+      {
+        q: 'Can I stop Tally from changing the numbers on my app bills?',
+        a: 'Yes. In Settings, Invoices, open Tally voucher types. Takkada makes its own voucher type in your Tally, and new bills made in the app go into it with their own numbers. You can put text before and after the number, such as TKQ/ and /26-27. This needs no add-on. The type stays in Tally even if you switch it off later.',
+      },
+      {
+        q: 'Can each of my GST numbers have its own bill type?',
+        a: 'Yes. In Settings, Invoices, open Where invoices post in Tally. For each GST registration, pick the tax ledgers and the voucher type for sales, purchase, credit note, debit note and sales order. Takkada suggests them from your Tally bills. Leave Same as company where nothing is different.',
       },
     ],
     relatedPosts: [
@@ -730,153 +817,197 @@ export const ROUND_THREE = [
     slug: 'desktop-billing-tally',
     searchPhrase: 'Desktop billing for Tally',
     overline: 'DESKTOP ENTRY',
-    headline: 'Your billing staff type at Tally speed from any office computer with a browser.',
+    headline: 'Make Tally bills in a browser with the keyboard.',
     subheadline:
-      "Today billing waits for a seat at the computer that runs Tally, and an order a salesman took on his phone gets typed in again. Desktop Entry puts a Tally-style form in the browser, F8, Enter and Ctrl+A included, and each bill reaches your Tally through the same save the phone app uses.",
+      "Open app.takkada.com on any office computer and type bills with F8, Enter and Ctrl+A. You also get wide registers, an owner's dashboard and printing of many bills together.",
     answerPoints: [
-      "Tally's keys in the browser: F8, F9, Enter, Ctrl+A and Alt+C",
-      'A second billing desk without a second seat at the Tally computer',
-      'Alt+O pulls what is still pending on an order or challan into the bill',
-      'Every save reaches Tally the same way a phone entry does',
+      'Type bills with F8, F9, Enter and Ctrl+A',
+      'Pull a pending order into the bill with Alt+O',
+      'Tick E-invoice, E-way bill or Print before saving',
+      'Print up to 100 bills in one go',
+      'See sales, dues and bills to pay on one dashboard',
     ],
-    // 57 words.
     answer:
-      "Desktop billing for Tally is what Takkada's Desktop Entry add-on does: a keyboard-first entry form in the computer browser at app.takkada.com, so billing no longer waits for a seat at the Tally computer. Type the party, Enter through item, quantity and rate, press Ctrl+A to save. Each entry posts to Tally the same way phone entries do.",
+      "Desktop billing for Tally is Takkada's Desktop Entry add-on, a keyboard billing form in the computer browser. Your staff can bill from any office computer while Tally runs on its own. Each bill goes into Tally the same way as a bill from the phone app. You need Chrome or Safari, a wide window and a mouse.",
     waContext: 'feature-desktop-billing-tally',
     waMessage:
-      'Hi, my billing staff type fast in Tally and find the phone slow. Can you show me Takkada Desktop Entry with the keyboard on a computer?',
+      'Hi, I use Tally and want my staff to bill from a computer with the keyboard. Please show me Desktop Entry and tell me the price.',
     seo: {
-      title: 'Desktop Billing for Tally: Keyboard Entry in the Browser',
+      title: 'Desktop Billing for Tally With the Keyboard | Takkada',
       description:
-        'Desktop billing for Tally in the browser: a keyboard-first form for invoices, orders, receipts and journals. Enter to move, Ctrl+A to save, posted to Tally.',
+        'Desktop billing for Tally in the browser. Type with F8, Enter and Ctrl+A, pull pending orders, print many bills and open the owner dashboard.',
     },
     llms: {
       section: 'Features',
       title: 'Desktop billing for Tally (Desktop Entry)',
       summary:
-        'Desktop Entry add-on: a computer layout in the web browser at app.takkada.com with a top menu bar or a side bar, wide registers and one keyboard-first entry form for quotations, sales orders, delivery challans, sales invoices, credit notes, receipts, purchase orders, goods receipts, purchase invoices, debit notes, payments, stock journals, expenses, contra and journals. Enter moves on, Ctrl+A saves, F8/F9 pick sales or purchase vouchers, Alt+O pulls pending order or challan lines. Every save runs the same path to Tally as the phone app. Shown only for companies with the add-on, on a wide window with a mouse; never switched on by screen size.',
+        'Desktop Entry add-on: a computer layout in the browser at app.takkada.com. One keyboard form for quotations, sales orders, challans, sales invoices, credit notes, receipts, purchase requests, purchase orders, goods receipts, purchase invoices, debit notes, payments, stock journals, expenses, contra and journals. F8 and F9 pick sales or purchase vouchers, Enter moves on, Ctrl+A saves, Alt+O pulls pending order lines. E-invoice, E-way bill and Print can be ticked before saving. Wide registers with up to 100 bills printed together, and an admin dashboard with goals, overview, sales and dues, and bills to pay. Needs a wide window and a mouse.',
     },
     footerLabel: 'Desktop billing',
     hero: { screen: 'desktop-entry-invoice' },
     author: 'founder',
     datePublished: '2026-11-05',
-    updated: '2026-11-06',
+    updated: '2026-12-27',
     useCases: {
-      heading: "Made for offices with more billing than one Tally computer can take",
+      heading: 'Who uses it',
       cases: [
         {
-          who: "A billing desk that queues for the Tally computer",
-          today: "Bills wait while the one computer running Tally is in use.",
-          with: "A second person bills from any office computer with a browser, and every bill reaches your Tally.",
+          who: 'Offices with more bills than one Tally computer can take',
+          today: 'Staff wait for the computer that runs Tally.',
+          with: 'A second person bills from another computer at the same time.',
         },
         {
-          who: "Salesmen who book orders on the phone",
-          today: "The office types each order again into the bill.",
-          with: "Alt+O pulls the quantity still open on the order straight into the bill.",
+          who: 'Billing staff who take orders from salesmen',
+          today: "They type the salesman's order again into the bill.",
+          with: 'Alt+O brings the pending items of the order into the bill.',
         },
         {
-          who: "Billing staff trained on Tally's keys",
-          today: "Their speed stays tied to the Tally computer.",
-          with: "F8, F9, Enter, Ctrl+A and Alt+C work the same in the browser, so there is nothing new to learn.",
+          who: 'Owners who work at a desk',
+          today: 'You open separate reports in Tally.',
+          with: 'One dashboard shows sales, collections, dues and supplier bills.',
         },
       ],
       stops: [
-        "Waiting for a turn at the Tally computer",
-        "Retyping salesman orders into bills",
-        "Training staff on a new billing screen",
+        'Waiting for the Tally computer',
+        "Typing a salesman's order again",
+        'Opening and printing bills one by one',
       ],
     },
-    walkthroughHeading: 'One bill, typed the Tally way',
+    walkthroughHeading: 'How to bill on a computer',
     walkthrough: [
       {
         icon: 'LayoutGrid',
-        title: 'Type it the way Tally taught you',
+        title: 'Type the bill with Tally keys',
         body:
-          'F8 lists the sales vouchers and F9 the purchase ones, Option 8 and Option 9 on a MacBook. Enter moves to the next field, Shift+Tab goes back, Esc backs out. F2 changes the date, and Alt+C makes a new party or item without leaving the bill.',
+          'Press F8 for sales vouchers and F9 for purchase vouchers. Enter moves to the next box, F2 changes the date and Alt+C makes a new party or item. On a MacBook, use Option 8 and Option 9 for F8 and F9.',
         screen: 'desktop-entry-invoice',
       },
       {
         icon: 'Link2',
-        title: 'Pull the order into the bill',
+        title: 'Pull in the pending order',
         body:
-          "Alt+O brings in what is still pending on a sales order, challan, quotation, purchase order or goods receipt, so an order a salesman booked on his phone is never typed again. Only the open quantity is offered and it is checked again at save, so nothing is billed twice. Alt+2 copies the party's last invoice.",
+          "Alt+O lists the customer's open orders and challans. Pick one, and only the quantity still open comes into the bill. Takkada checks it again when you save. Alt+2 copies the customer's last invoice.",
         screen: 'desktop-entry-pull-order',
       },
       {
         icon: 'CheckCheck',
-        title: 'Save, then the next step',
+        title: 'Save, print and make the e-invoice',
         body:
-          'Ctrl+A saves. The form clears for the next bill and a strip shows the number just saved, with keys to view, print, send or cancel it, and a button for the next document, such as the receipt.',
+          'Tick E-invoice, E-way bill or Print beside the total and press Ctrl+A. Your ticks stay for the next bill. The form clears, and a strip shows the bill number just saved, with keys to view, print or send it.',
         screen: 'desktop-entry-saved-strip',
       },
       {
-        icon: 'ShieldCheck',
-        title: 'Into Tally like any other entry',
+        icon: 'ListChecks',
+        title: 'Tick many bills in the register',
         body:
-          'A desktop save runs the same save the phone runs, so numbering, approvals and the write into Tally behave the same. A half-typed bill survives a closed or crashed browser tab for seven days.',
-        screen: 'desktop-entry-restored-draft',
+          'Registers show bills in a wide table with columns you can choose. Tick up to 100 and press Print for one PDF. Or press Send on WhatsApp, and each bill goes to its own customer. Sending needs the Own WhatsApp number add-on.',
+        screen: 'desktop-entry-register',
+      },
+      {
+        icon: 'BarChart3',
+        title: "Open the owner's dashboard",
+        body:
+          'Business admins get 4 tabs. Goals has sales, gross margin and cash cycle. Overview has collections and top customers. Sales & dues opens by brand or customer. Bills to pay puts the next 4 pay days beside your bank balance.',
+        copyOnly: true,
       },
     ],
     comparison: {
-      heading: 'A day at the billing desk, in Tally alone and with Takkada',
-      takkadaLabel: 'Tally with Takkada',
+      heading: 'Billing on a computer with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
       othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Where billing happens',
-          takkada: 'Any computer with Chrome or Safari, a wide window and a mouse, at app.takkada.com.',
-          others: 'At a computer running Tally, or over a remote session into it.',
+          feature: 'Where your staff bills',
+          takkada: 'Any computer with Chrome or Safari',
+          others: 'A computer with Tally',
         },
         {
-          feature: 'A second person billing',
-          takkada: 'Bills at the same time from another computer, while Tally keeps running on its own.',
-          others: 'Waits for the Tally computer, or works over a remote session into it.',
+          feature: 'Order booked on the phone',
+          takkada: 'Alt+O brings it into the bill',
+          others: 'Typed again from the message or slip',
         },
         {
-          feature: 'An order booked on the phone',
-          takkada: 'Pulled into the bill with Alt+O, only the quantity still open, checked again at save.',
-          others: 'Typed in again from the salesman\'s message or slip.',
+          feature: 'Sales, dues and supplier payments',
+          takkada: 'One dashboard with 4 tabs in the browser',
+          others: "Tally's own dashboard and reports",
         },
         {
-          feature: 'Learning the screen',
-          takkada: 'Nothing new: F8, F9, Enter, Esc, Ctrl+A and Alt+C work as they do in Tally.',
-          others: 'Learned once, and usable only at the computer running Tally.',
+          feature: "Sending the day's bills",
+          takkada: 'Tick them and press Send on WhatsApp',
+          others: "Emailed, or sent through Tally's own WhatsApp service",
         },
       ],
       disclaimer:
-        'Desktop Entry runs in the browser and writes to the Tally on your office computer through its connector, so that computer stays on. Web login, which comes with Pro, shows the phone screens in a browser; Desktop Entry brings the computer layout and opens the browser by itself.',
+        'Tally alone means TallyPrime without Takkada or any other add-on. Desktop Entry writes into the Tally on your office computer through the Takkada connector.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Desktop Entry is an add-on, priced by your partner. A company without it keeps the phone-style screens on every screen size.',
+        'Desktop Entry is an add-on to Growth or Pro. We share its price on the demo call. The price below is for the Growth plan alone.',
     },
     faqs: [
       {
-        q: 'Do I need to install anything on the computer?',
-        a: 'No. Desktop Entry runs in the browser at app.takkada.com, in Chrome or Safari, on the computers your billing staff already use. Tally keeps running on the office machine with the connector, and that is where each saved entry is written.',
+        q: 'Do I have to install anything on the computer?',
+        a:
+          'No. Desktop Entry opens in Chrome or Safari at app.takkada.com. Tally and the Takkada connector stay on your office computer, and each saved entry is written there. On a wide window with a mouse, the computer layout shows by itself.',
       },
       {
-        q: 'Is Desktop Entry the same as Web view?',
-        a: 'No. Web view lets you log in from a computer browser and shows the ordinary app screens. Desktop Entry is the computer layout itself: the menu bar across the top, the wide registers and the keyboard entry form. You can change to a side bar in App preferences. A company with Desktop Entry does not need Web view switched on as well.',
+        q: 'How is it different from the web login in Pro?',
+        a:
+          'The web login in Pro shows the phone screens in a computer browser. Desktop Entry adds the keyboard form, wide registers and the dashboard for a computer. A company with Desktop Entry does not need the web login as well.',
       },
       {
-        q: 'Which keys does it use?',
-        a: 'Enter moves to the next field and accepts, Shift+Tab goes back, Esc backs out and Ctrl+A saves, Control+A on a Mac. F8 and F9 switch between the sales and purchase vouchers, F2 changes the date, Ctrl+I inserts a line and Alt+C creates a party or item.',
+        q: 'Which entries can I make on the computer?',
+        a:
+          'You can make quotations, orders, challans, sales bills, credit notes and receipts. On the purchase side, there are purchase requests, purchase orders, goods receipts, purchase bills, debit notes and payments. Stock journals, expenses, contra and journals are there too. Production runs and job work need the Manufacturing add-on.',
       },
       {
-        q: 'Which entries can I make from the computer?',
-        a: 'Quotations, sales orders, delivery challans, sales invoices, credit notes and receipts on the sales side; purchase orders, goods receipts, purchase invoices, debit notes and payments on the purchase side; and stock journals, expenses, contra and journal entries.',
+        q: 'What happens if the internet drops or the browser closes?',
+        a:
+          'If the internet drops when you save, a new sales bill is kept on that computer and goes when it is back. A half-typed bill also comes back if the browser closes, when you open the form again within 7 days.',
+      },
+      {
+        q: 'Can I use a barcode scanner?',
+        a:
+          'Yes, with the Barcode labels add-on. Scan from anywhere on the form, and the item goes into the bill. One scan of a box label adds the full box quantity. We share the price on the demo call.',
+      },
+      {
+        q: 'Can I bill a walk-in customer?',
+        a:
+          "Yes. Choose Cash sale in the party box and type the buyer's name, address and phone. With POS bills switched on, you can split the payment between cash and bank on the same bill.",
       },
       {
         q: 'Does the phone app change?',
-        a: 'No. The phone app keeps its own screens. The computer layout shows only on a wide window with a mouse or trackpad, and only for a company with the add-on, so a phone or a narrow window never switches into it.',
+        a:
+          'No. Your phone app stays as it is. The computer layout shows only in a wide browser window with a mouse, and only when your company has Desktop Entry. In App preferences, you can choose a menu on top or at the side.',
       },
     ],
     relatedPosts: [
       {
         slug: 'tally-autopilot-vs-manual-entry',
         title: 'Tally on Autopilot vs Typing Every Voucher: The Time Math',
+      },
+      {
+        slug: 'auto-invoice-dispatch-tally',
+        title: 'Auto Invoice Dispatch: Every Tally Invoice on WhatsApp, Automatically',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'sales-bill-from-phone',
+        label: 'Sales bill from phone',
+      },
+      {
+        slug: 'sales-order-on-mobile',
+        label: 'Sales orders',
+      },
+      {
+        slug: 'e-invoice-from-phone',
+        label: 'E-invoice from phone',
+      },
+      {
+        slug: 'barcode-in-tally-prime',
+        label: 'Barcode labels',
       },
     ],
     priority: 0.7,
@@ -885,44 +1016,45 @@ export const ROUND_THREE = [
     slug: 'salesman-location-tracking-app',
     searchPhrase: 'Salesman location tracking app',
     overline: 'LIVE TRACKING',
-    headline: 'Where your salesmen went today, on one map, before the evening call.',
+    headline: 'See where your salesmen are and how far they went.',
     subheadline:
-      "Tally holds the orders and receipts your salesmen bring back; where they went and how far is whatever they say on the evening call. Live Tracking records location only between Start day and End day on the salesman's phone, and lays his route beside his orders and receipts.",
+      "Live Tracking records location only between Start day and End day on the salesman's phone. You see the route, kilometres, visits, orders and receipts for each day on one page.",
     answerPoints: [
-      'Location and battery recorded only during the working day',
-      'A Team Map of who is on duty and who stopped reporting',
-      'Kilometres travelled and the route for each day',
-      'Works on Android and iPhone; iPhone only while Takkada is open',
+      'See who is on duty and who stopped reporting',
+      "Check each day's route and kilometres",
+      'Track Android phones in the background',
+      'Track iPhones only while Takkada is open',
+      'Open the map on a phone or a computer',
     ],
     // 52 words.
     answer:
-      "Takkada's Live Tracking works as a salesman location tracking app for distributors on Tally. On the salesman's Android phone, or an iPhone with Takkada open, Start day begins recording location and battery every few minutes and End day stops it. The Team Map shows who is on duty, where they were last seen, battery and kilometres covered today.",
+      "Takkada's Live Tracking works as a salesman location tracking app for distributors on Tally. On the salesman's Android phone, or an iPhone with Takkada open, Start day begins recording location and battery every few minutes and End day stops it. The Field team map shows who is on duty, where they were last seen, battery and kilometres covered today.",
     waContext: 'feature-salesman-location-tracking-app',
     waMessage:
-      'Hi, I want to see where my salesmen are during the day and how many km they covered. Can you show me Takkada Live Tracking on Android?',
+      'Hi, I want to see where my salesmen are during the day and how many km they covered. Can you show me Live Tracking in Takkada?',
     seo: {
       title: 'Salesman Location Tracking App for Tally Distributors',
       description:
-        'Salesman location tracking during the working day only: Start day to End day, a Team Map with last seen, battery and km. Nothing after hours.',
+        'Salesman location tracking during the working day only: Start day to End day, a team map with last seen, battery and km. Nothing after hours.',
     },
     llms: {
       section: 'Features',
       title: 'Salesman location tracking app (Live Tracking)',
       summary:
-        "Live Tracking add-on: a Start day / End day duty window on the salesman's phone records location and battery, with an automatic stop time. Android records every 2, 5, 10 or 15 minutes (or every 200 m) and shows a notification the whole time. iPhone records only while Takkada is open. The Team Map shows who is on duty, last seen, battery, km today and who stopped reporting; a day view shows the route, gaps, check-in pins, orders and receipts. Offline points queue for 48 hours. The map also opens in a computer browser with Web view. Locations kept 90 days.",
+        "Live Tracking, part of the Pro plan: a Start day / End day duty window on the salesman's phone records location and battery, with an automatic stop time. Android records every 2, 5, 10 or 15 minutes (or every 200 m) and shows a notification the whole time. iPhone records only while Takkada is open. The Field team map shows who is on duty, last seen, battery, km today and who stopped reporting; a day view shows the route, gaps, check-in pins, orders and receipts. Offline points queue for 48 hours. The map also opens in a computer browser with Web view. Locations kept 90 days.",
     },
     footerLabel: 'Live tracking',
     hero: { screen: 'live-tracking-map' },
     author: 'founder',
     datePublished: '2026-11-05',
-    updated: '2026-11-06',
+    updated: '2026-12-27',
     useCases: {
       heading: "Made for businesses with salesmen in the field",
       cases: [
         {
           who: "A distributor with a team on beats",
-          today: "Where they went is whatever they say on the evening call.",
-          with: "The Team Map shows who is on duty, where each was last seen and his battery, refreshed every minute.",
+          today: "You phone each salesman to ask where they went.",
+          with: "The Field team map shows who is on duty, where each was last seen and his battery, refreshed every minute.",
         },
         {
           who: "A business that pays travel by the kilometre",
@@ -945,23 +1077,23 @@ export const ROUND_THREE = [
     walkthrough: [
       {
         icon: 'MapPin',
-        title: 'He starts the day, tracking starts',
+        title: 'The salesman taps Start day',
         body:
-          'The home screen carries a Start your day card. The first time, he sees what is recorded and agrees to it. From Start day to End day the phone reports where it is. On Android, a notification stays on the whole time.',
+          'The home screen shows Start your day. The first time, the salesman reads what is recorded and agrees to it. The phone then shares its location until End day. On Android, a notification stays on the whole time.',
         screen: 'live-tracking-start-day',
       },
       {
         icon: 'LayoutGrid',
-        title: 'The Team Map, refreshed every minute',
+        title: 'Open the Field team map',
         body:
-          'Pins for everyone on duty, and a line per person with when they were last seen, the battery left and the kilometres covered today. Anyone silent for twenty minutes reads Stopped reporting, and Day ended or Never started today covers the rest.',
+          'Everyone on duty has a pin on the map. Under it, each person has a line with the last seen time and place, battery left, kilometres and visits today. If a phone sends no location for 20 minutes, it shows Stopped reporting. The map refreshes every minute.',
         screen: 'live-tracking-map',
       },
       {
         icon: 'Route',
-        title: 'His day, drawn out',
+        title: "Open one salesman's day",
         body:
-          'Tap a name for the day: the route on the map, the gaps where the phone went quiet, the check-in pins, and the orders and receipts he made, including the ones keyed in Tally. End day tells the salesman how many kilometres he covered.',
+          'Tap a name to see the route on the map, gaps with no location, check-in pins, and the orders and receipts, including those entered in Tally. The salesman sees the kilometres covered at End day.',
         screen: 'live-tracking-day',
       },
       {
@@ -979,7 +1111,7 @@ export const ROUND_THREE = [
       rows: [
         {
           feature: 'Where he is now',
-          takkada: 'A pin on the Team Map, refreshed every minute, with the battery left on his phone.',
+          takkada: 'A pin on the Field team map, refreshed every minute, with the battery left on his phone.',
           others: 'Asked on a phone call, or a WhatsApp location if he sends one.',
         },
         {
@@ -1004,12 +1136,12 @@ export const ROUND_THREE = [
         },
       ],
       disclaimer:
-        'Tally keeps the books and was never meant to record where a salesman went. Live Tracking records in the background on Android, and on iPhone only while Takkada is open. It includes visit check-in and check-out, writes nothing to Tally, and keeps locations for 90 days.',
+        'Live Tracking records in the background on Android, and on iPhone only while Takkada is open. It includes visit check-in and check-out, writes nothing to Tally, and keeps locations for 90 days.',
     },
     planPointer: {
       plan: 'Pro',
       note:
-        'Live Tracking is included in the Pro plan. iPhone records only while Takkada is open. The Team Map also opens in a computer browser with Web login.',
+        'Live Tracking is included in the Pro plan. iPhone records only while Takkada is open. The Field team map also opens in a computer browser with Web login.',
     },
     faqs: [
       {
@@ -1017,15 +1149,19 @@ export const ROUND_THREE = [
         a: 'No. Recording runs only between Start day and End day. On Android, a notification stays on the phone the whole time. If he forgets to end the day, it stops by itself at the time the admin sets, eight in the evening unless changed. Owners and admins are not tracked.',
       },
       {
-        q: 'Does it work on iPhone?',
-        a: 'Yes, but an iPhone records only while Takkada is open on the screen. Android phones keep recording in the background. The iPhone app has Start day, End day and the Team Map. The map also opens in a computer browser when Web view is on for the company.',
+        q: 'Does it work on Android, iPhone and the computer?',
+        a: 'Yes, with a difference. An Android phone records in the background from Start day to End day. On an iPhone, the buttons are the same but it records only while Takkada is open on the screen. A computer browser shows the map and each day, but does not record. You can open the map on all three.',
+      },
+      {
+        q: 'Does it track my delivery drivers too?',
+        a: 'Yes, if you have the Proof of Delivery add-on. A driver does not tap Start day. Location is shared while the van is out for delivery and stops after the last shop, and the driver has to agree to it first. On an iPhone, it is shared only while Takkada is open.',
       },
       {
         q: 'What happens when there is no network?',
         a: 'The phone keeps the location points and sends them when the signal returns, holding up to 48 hours of them. If the app is closed and opened again during the day, tracking picks up again on its own.',
       },
       {
-        q: 'Who can see the Team Map?',
+        q: 'Who can see the Field team map?',
         a: 'Members with full access, and anyone you give the View team location permission. Everyone else on the team works without it. Locations are kept for 90 days and then removed, so the record covers about one quarter.',
       },
       {
@@ -1049,147 +1185,157 @@ export const ROUND_THREE = [
     slug: 'email-invoice-from-tally',
     searchPhrase: 'Email invoices from Tally',
     overline: 'EMAIL INVOICES',
-    headline: 'Email invoices and reminders to customers from your own mailbox.',
+    headline: 'Email Tally invoices from your own mailbox.',
     subheadline:
-      "The purchase desk of a chain reads email before WhatsApp, and today each invoice, reminder and statement it wants is e-mailed by hand from the Tally computer. With the Email add-on, you connect your mailbox once and email invoices, reminders and statements from the app, with automatic sending for invoices and reminders.",
+      'Connect your mailbox once, then email a bill, receipt or credit note with its PDF attached. Switch on automatic sending, and new ones go to the customer by themselves.',
     answerPoints: [
-      'Invoices emailed with the PDF attached',
-      'Payment reminders and statements emailed with a Pay now link',
-      "The address read from the party's Tally ledger",
-      'Replies come back to your business email',
+      'Connect Gmail or Zoho once',
+      'Tap Email on a bill, receipt or credit note',
+      'Switch on automatic email for each kind of paper',
+      'Email customers who have no mobile number in Tally',
+      'Get copies and replies in your business email',
     ],
-    // 49 words.
     answer:
-      "Email invoices from Tally with Takkada's Email add-on, from your own mailbox. Tap Email on an invoice, receipt or reminder, or switch on automatic sending. Email has its own switches, separate from WhatsApp, and they start switched off. The PDF is attached, and the address comes from the party's Tally ledger.",
+      "To email invoices from Tally, add Takkada's Email dispatch add-on and connect your own mailbox. Each invoice goes with its PDF to the email address on the customer's Tally ledger. You can email one yourself or let new invoices go automatically. Outlook and Microsoft 365 mailboxes cannot be connected yet.",
     waContext: 'feature-email-invoice-from-tally',
     waMessage:
-      'Hi, some of my customers want invoices and reminders on email, not only WhatsApp. Can you show me how Takkada emails them from my Tally?',
+      'Hi, I use Tally and want to email invoices from my own mailbox. Please show me how it works.',
     seo: {
-      title: 'Email Invoices From Tally: PDF, Reminders, Statements',
+      title: 'Email Invoices From Tally, Your Own Mailbox | Takkada',
       description:
-        'Email invoices from Tally to customers who live in their inbox: the invoice PDF, payment reminders and statements, sent from your own mailbox.',
+        'Email invoices from Tally with the PDF attached, from your own Gmail or Zoho mailbox. Receipts, credit notes, reminders and statements too.',
     },
     llms: {
       section: 'Features',
       title: 'Email invoices from Tally',
       summary:
-        "Email add-on, sent from the company's own mailbox (Gmail, Zoho or another, connected once in Settings, Email; Outlook and Microsoft 365 not yet). Once a kind is switched on, an Email button sits next to invoices, orders, quotations, receipts, credit notes, reminders and statements. Invoices, receipts, credit notes and reminders can also go automatically, each with its own switch, separate from WhatsApp and off until the owner turns it on. PDF attached, with a Pay now link. The address comes from the party's Tally ledger or is added in the app and written back to Tally. Copies and replies go to the business email.",
+        "Email dispatch add-on for Growth or Pro. Emails go from the company's own mailbox, Gmail, Zoho or another, connected once in Settings, Email. Outlook and Microsoft 365 cannot be connected yet. Email an invoice, order, quotation, receipt, credit note, reminder or statement by hand with its PDF. Invoices, receipts, credit notes and payment reminders can also go automatically, each with its own switch, off until the owner turns it on and separate from WhatsApp. The address comes from the customer's Tally ledger. Copies and replies go to the business email.",
     },
     footerLabel: 'Email invoices',
     hero: { screen: 'email-invoices' },
     author: 'founder',
     datePublished: '2026-11-05',
-    updated: '2026-11-06',
+    updated: '2026-12-27',
     useCases: {
-      heading: "Made for businesses whose customers read email",
+      heading: 'Who uses it',
       cases: [
         {
-          who: "A distributor supplying chains and modern trade",
-          today: "Their purchase desk wants invoices by email, sent by hand from the Tally computer.",
-          with: "The invoice PDF goes by email on its own once you switch it on, with nobody at the office.",
+          who: 'Suppliers to shops and chains that work on email',
+          today: 'Your staff emails each invoice from the Tally computer.',
+          with: 'New invoices go by email with the PDF attached.',
         },
         {
-          who: "Customers who miss WhatsApp messages",
-          today: "Reminders go unread and someone follows up by phone.",
-          with: "Reminders and statements also reach their inbox with a Pay now link, and still go if the WhatsApp message fails.",
+          who: 'Businesses whose customers have no mobile number in Tally',
+          today: 'Those customers get no WhatsApp message.',
+          with: 'They still get invoices and reminders by email.',
         },
         {
-          who: "An owner who wants a record of what went out",
-          today: "Sent mail sits in one mailbox on the Tally computer.",
-          with: "Your business email gets a copy of each one, and replies come back to it.",
+          who: 'Owners who want a record of what was sent',
+          today: 'You ask the person who sent it.',
+          with: 'Your business email gets a copy, and the app marks each email Sent or Failed.',
         },
       ],
       stops: [
-        "Emailing invoices one by one from the Tally computer",
-        "Sending reminders and statements by hand",
-        "Typing a customer's email address into each mail",
+        'Emailing each invoice from the Tally computer',
+        "Typing the customer's email address each time",
+        'Attaching the PDF by hand',
       ],
     },
-    walkthroughHeading: 'From your mailbox to the customer’s inbox',
+    walkthroughHeading: 'How to email an invoice',
     walkthrough: [
       {
-        icon: 'Send',
-        title: 'The invoice reaches the inbox',
+        icon: 'Link2',
+        title: 'Connect your mailbox once',
         body:
-          'Tap Email on an invoice, or switch on Email invoices automatically, and it goes with the PDF attached. It is sent from your own mailbox, and a copy goes to your business email.',
+          'Open Settings, Email. For Gmail or Google Workspace, tap Connect with Google. With Zoho and others, enter your email and an app password. Takkada sends you a test email. Nothing goes to customers until a mailbox is connected.',
+        screen: 'email-invoices',
+      },
+      {
+        icon: 'BookOpen',
+        title: "Check the customer's email",
+        body:
+          "Takkada uses the email on the customer's ledger in Tally. If there is none, add it on the customer's page in the app. It is saved in Tally too. Settings, Email shows how many of your customers have one.",
+        screen: 'email-party-card',
+      },
+      {
+        icon: 'Send',
+        title: 'Email one paper yourself',
+        body:
+          "After you save a bill, tap Email invoice. For an old one, open the customer's page and tap the email button beside the bill, receipt or credit note. If the customer has no email, the app asks for it, saves it and sends.",
         screen: 'email-inbox-invoice',
       },
       {
         icon: 'CalendarClock',
-        title: 'Reminders and statements, with Pay now',
+        title: 'Switch on automatic email',
         body:
-          'Due and overdue reminders and ledger statements carry the same words as the WhatsApp message, plus a Pay now link. If the WhatsApp message fails or the number has blocked you, the email still goes.',
-        screen: 'email-inbox-reminder',
-      },
-      {
-        icon: 'BookOpen',
-        title: 'The address comes from Tally',
-        body:
-          "Takkada reads the email on the party ledger in Tally. If one is missing, add it on the party's Email card in the app; it is written back into Tally, so the next sync keeps it.",
-        screen: 'email-party-card',
-      },
-      {
-        icon: 'ListChecks',
-        title: 'See what went out',
-        body:
-          'Settings, Email shows the name it is sent as, where copies and replies go, how many of your customers have an email address, and the emails sent most recently.',
-        screen: 'email-invoices',
+          'Under Automatic sending, switch on invoices, receipts, credit notes or payment reminders. All 4 are off at the start, and they are separate from your WhatsApp switches. Reminders go on your reminder schedule.',
+        screen: 'email-auto-switches',
       },
     ],
     comparison: {
-      heading: 'Email to customers, in Tally alone and with Takkada',
-      takkadaLabel: 'Tally with Takkada',
+      heading: 'Emailing customers with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
       othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Sending the invoice',
-          takkada: 'With the Email button, or automatically once you switch it on. PDF attached.',
-          others: 'E-mailed from the voucher by somebody at the Tally computer, once mail is set up there.',
+          feature: 'Sending an invoice',
+          takkada: 'Tap Email, or let it go automatically',
+          others: 'Emailed from a computer with Tally',
         },
         {
-          feature: 'Reminders and statements',
-          takkada: 'Each scheduled reminder and statement, emailed with a Pay now link.',
-          others: 'Sent by hand from the office.',
+          feature: 'Receipts and credit notes',
+          takkada: 'Go automatically when they come in Tally',
+          others: 'Emailed from that computer',
         },
         {
-          feature: 'Who has to be at the office',
-          takkada: 'Nobody, once automatic emails are switched on.',
-          others: 'Somebody at the Tally computer, for every email.',
+          feature: 'Payment reminders',
+          takkada: 'Emailed on your reminder schedule',
+          others: 'Reminder letters emailed from that computer',
         },
         {
-          feature: 'A customer who misses WhatsApp',
-          takkada: 'The email still goes, even if the WhatsApp message fails or the number has blocked you.',
-          others: 'Followed up by phone once somebody notices.',
+          feature: 'When the Tally computer is off',
+          takkada: 'You can still email a bill already in Takkada',
+          others: 'You wait until it is on',
         },
       ],
       disclaimer:
-        'Tally Prime can e-mail a voucher once mail is set up on the Tally machine. Takkada sends from your own mailbox, which you connect once in Settings, Email. Nothing is set up in Tally.',
+        'Tally alone means TallyPrime without Takkada or any other add-on. TallyPrime can email a voucher once mail is set up on that computer.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Manual email sharing of invoices and ledgers is free on every plan. Automated email dispatch is an add-on on either plan.',
+        'Email dispatch is an add-on to Growth or Pro. Sharing a PDF yourself from the email app on your phone is free.',
     },
     faqs: [
       {
-        q: 'Can Takkada email invoices automatically?',
-        a: "Yes, with the Email add-on. Switch on Email invoices automatically in Settings, Email. It works without the automatic WhatsApp send. Each invoice is emailed with the PDF attached, to the address on the party's Tally ledger. One send makes at most one email, so a retry never doubles it.",
+        q: 'Which mailboxes can I connect?',
+        a:
+          'You can connect Gmail, Google Workspace, Zoho and other mailboxes that give an app password. Outlook and Microsoft 365 mailboxes cannot be connected yet. Emails to customers stop if you disconnect the mailbox, and start again when you reconnect.',
       },
       {
-        q: 'Which email address does it use?',
-        a: "The email on the party ledger in Tally, the first valid one if there are several. You can also add one on the party's Email card in the app; it is written back into Tally and survives the next sync. A party without an email simply gets WhatsApp.",
+        q: 'Whose address does the customer see?',
+        a:
+          'The customer sees your own email address, the one you connected. Copies and replies go to the business email in your seller details. Settings, Email shows both addresses and the emails sent most recently, each marked Sent or Failed.',
       },
       {
-        q: 'Who is the email from, and where do replies go?',
-        a: "It is sent from your own mailbox. You connect Gmail, Zoho or another mailbox once in Settings, Email, and nothing is sent until then. Outlook and Microsoft 365 mailboxes cannot be connected yet. Copies and replies go to the business email in your seller details.",
+        q: 'Will emails go out without asking me?',
+        a:
+          'Automatic email is off until you switch it on, one kind at a time. Only a business admin can change the switches. With Only after e-invoice or e-way bill switched on, an automatic invoice waits until that document is made.',
       },
       {
-        q: 'Can I email one invoice by hand?',
-        a: 'Yes, with the Email add-on. Switch on each kind in Settings, Email, and an Email button shows next to your invoices, orders, quotations, receipts, credit notes, reminders and statements. Connect your mailbox there once. If a customer has no email address, the button lets you add one.',
+        q: 'What can I email by hand?',
+        a:
+          'Invoices, orders, quotations, receipts, credit notes, payment reminders and statements. Under What your business sends, switch each kind on or off. When a kind is off, nobody in the business can email it by hand, but automatic emails still go.',
       },
       {
-        q: 'Does the customer need a WhatsApp number to get the email?',
-        a: 'No. A customer with only an email address still gets the invoice and the reminder by email. If he has both, WhatsApp and email go separately, so the email still goes when the WhatsApp message fails or is blocked.',
+        q: 'Does the customer need WhatsApp to get the email?',
+        a:
+          'No. A customer with only an email address still gets the invoice and the payment reminder. If the customer has both, WhatsApp and email go separately, so the email goes even when the WhatsApp message fails.',
+      },
+      {
+        q: 'What if a customer has more than one email in Tally?',
+        a:
+          "Takkada uses the first valid address on the customer's ledger. To use a different one, change it on the customer's page in the app. The new address is saved in Tally, so the next sync keeps it.",
       },
     ],
     relatedPosts: [
@@ -1202,20 +1348,38 @@ export const ROUND_THREE = [
         title: 'Auto-Dispatching Invoices on WhatsApp from Tally: What It Is and What It Changes',
       },
     ],
+    relatedPages: [
+      {
+        slug: 'whatsapp-invoice-tally',
+        label: 'WhatsApp invoices',
+      },
+      {
+        slug: 'custom-invoice-template-tally',
+        label: 'Invoice template',
+      },
+      {
+        slug: 'payment-reminder-tally',
+        label: 'Payment reminders',
+      },
+      {
+        slug: 'share-ledger-statement-whatsapp',
+        label: 'Ledger on WhatsApp',
+      },
+    ],
     priority: 0.7,
   },
   {
     slug: 'optional-voucher-tally-prime',
     searchPhrase: 'Optional voucher in Tally Prime',
     overline: 'TALLY DRAFTS',
-    headline: 'The vouchers your accountant parked for your word, checked and posted from your phone.',
+    headline: 'Check and post optional vouchers from your phone.',
     subheadline:
-      'Today the accountant marks a voucher optional in Tally, reads it out to you on the phone, waits for your word, then opens it again and makes it regular. Tally Drafts lists those vouchers on your phone, and one tap turns the same voucher regular in Tally.',
+      'Tally Drafts lists the optional vouchers in your Tally with party, amount and ledger lines. Approve one and the same voucher becomes regular in Tally.',
     answerPoints: [
       'See every optional voucher keyed in Tally, by type',
       'Check the party, amount and ledger lines on the phone',
       'Post it into the books in Tally with one tap',
-      'Drafts never count in outstanding, ledgers or reminders',
+      'Keep drafts out of outstanding, ledgers and reminders',
     ],
     // 53 words.
     answer:
@@ -1232,13 +1396,13 @@ export const ROUND_THREE = [
       section: 'Features',
       title: 'Optional voucher in Tally Prime (Tally Drafts)',
       summary:
-        'Tally Drafts add-on: lists the optional (draft) vouchers keyed in Tally on the phone and computer, in Drafts, In progress, Posted and Rejected tabs filtered by voucher type, with party, amount, date, ledger lines and narration. Approve posts the same voucher as regular in Tally with no second copy; Reject is app-only and leaves Tally untouched. Follows team permissions and approvals. Drafts are kept out of outstanding, ledgers, reports and reminders. Item lines are not shown; post-dated drafts are not posted.',
+        'Tally Drafts, in the Pro plan: lists the optional (draft) vouchers keyed in Tally on the phone and computer, in Drafts, In progress, Posted and Rejected tabs filtered by voucher type, with party, amount, date, ledger lines and narration. Approve posts the same voucher as regular in Tally with no second copy; Reject is app-only and leaves Tally untouched. Follows team permissions and approvals. Drafts are kept out of outstanding, ledgers, reports and reminders. Item lines are not shown; post-dated drafts are not posted.',
     },
     footerLabel: 'Tally drafts',
     hero: { screen: 'tally-drafts' },
     author: 'founder',
     datePublished: '2026-11-05',
-    updated: '2026-11-06',
+    updated: '2026-12-27',
     useCases: {
       heading: "Made for owners who sign off on vouchers",
       cases: [
@@ -1270,7 +1434,7 @@ export const ROUND_THREE = [
         icon: 'ListChecks',
         title: 'Every draft, in one list',
         body:
-          'Tally Drafts opens on four tabs: Drafts, In progress, Posted and Rejected. Chips narrow it to sales, purchases, receipts, payments, notes, journals, contra, stock, challans, goods receipts or purchase orders, for this financial year unless you ask for older.',
+          'Tally Drafts opens on four tabs: Drafts, In progress, Posted and Rejected. Pick a type, such as sales, quotations, purchases or receipts, or search by party name, voucher number, amount or ledger. You see this financial year first. Tap Show older for the rest.',
         screen: 'tally-drafts',
       },
       {
@@ -1327,7 +1491,7 @@ export const ROUND_THREE = [
         },
       ],
       disclaimer:
-        'Optional vouchers are a Tally Prime feature. Takkada reads them and posts them; it never creates or edits a draft, and item lines are not shown.',
+        'Optional vouchers are a Tally Prime feature. Takkada reads them and posts them. It does not edit a draft, and item lines are not shown.',
     },
     planPointer: {
       plan: 'Pro',
@@ -1350,6 +1514,10 @@ export const ROUND_THREE = [
       {
         q: 'Who on my team can post drafts?',
         a: 'It follows the permissions you already set. A member sees drafts only for the voucher types they are allowed to view, and posting needs permission to create that type, plus an approver if approvals are switched on for it.',
+      },
+      {
+        q: 'Do quotations show in Tally Drafts?',
+        a: 'Yes. Quotations saved as optional vouchers in Tally show under Quotations. Tap one to open the quotation in Takkada, then tap Post order. It becomes a regular sales order in Tally.',
       },
       {
         q: 'Are there drafts it cannot post?',

@@ -28,13 +28,13 @@ const CA_SENTENCE =
 
 const PLAN_POINTER = {
   plan: 'Growth',
-  note: 'Staff and Payroll is an add-on, priced by your partner. Ask them for the add-on price, or message us and we will switch it on for your company.',
+  note: 'Staff and Payroll is an add-on. We share the price on the demo call. The price below is for the Growth plan alone.',
 };
 
 const SHARED = {
   author: 'founder',
   datePublished: '2026-11-10',
-  updated: '2026-11-10',
+  updated: '2026-12-27',
   planPointer: PLAN_POINTER,
   priority: 0.8,
 };
@@ -85,14 +85,16 @@ export const HRMS_PAGES = [
     slug: 'staff-attendance-salary-app',
     searchPhrase: 'Staff attendance and salary app',
     overline: 'STAFF AND PAYROLL',
-    headline: 'Attendance in the morning, every salary worked out by month end, and the entry ready for Tally.',
+    headline:
+      'Mark staff attendance and work out salary on your phone.',
     subheadline:
-      'Most shops and godowns still keep attendance in a register, work salary out in Excel and have the accountant type it into Tally. The Staff and Payroll add-on runs that month inside the same Takkada app you already use for your Tally books.',
+      'Tap Mark all present, then change the few who are absent. At month end Takkada works out every salary and makes one salary entry for your Tally.',
     answerPoints: [
-      "Today's attendance for the whole team in one tap",
-      'Every salary worked out from attendance, overtime, fines and advances',
-      'Payslips in English and Hindi, with the working on each line',
-      'One balanced salary entry made for Tally each month',
+      'Mark attendance for the whole team in one tap',
+      'Set day and night shifts and a weekly roster',
+      'See the working on every salary line',
+      'Make a yearly bonus sheet from the year’s salary',
+      'See the gratuity each person has earned',
     ],
     answer:
       "A staff attendance and salary app keeps attendance, leave and pay for your team in one place. Takkada's Staff and Payroll add-on marks the day's attendance in one tap, works out every salary from attendance, overtime, fines and advances, shows the working on each payslip in English or Hindi, and makes the month's salary entry for Tally.",
@@ -150,9 +152,9 @@ export const HRMS_PAGES = [
       },
       {
         icon: 'Clock',
-        title: 'In and out times, overtime worked out',
+        title: 'Set shifts and see overtime',
         body:
-          'Add in and out times where they matter and the overtime is worked out from them, at your overtime rate, with a higher rate for work on the weekly off if you set one.',
+          'In Staff settings, open Shifts and add Day and Night with their times and break. Then open Roster and pick a shift and off days for each person. Overtime is worked out from in and out times, at your rate.',
         screen: 'hrms-attendance-in-out',
       },
       {
@@ -253,6 +255,14 @@ export const HRMS_PAGES = [
         a: "It takes the month's attendance, overtime, late and early fines, bonus, advances and deductions, and works out every line with the working shown on the payslip. You choose whether a month counts as the calendar month, 30 days or 26 days, see salary so far at any point, and confirm it on the last day to lock the month.",
       },
       {
+        q: 'Does it work for a night shift?',
+        a: 'Yes. Add a shift that ends the next day, such as 10 pm to 6 am, and set the break in minutes. In Roster, a person can have the same shift every week or change every 2, 3 or 4 weeks. Off days are set in the same place.',
+      },
+      {
+        q: 'Does it work out yearly bonus and gratuity?',
+        a: 'Yes. Open Yearly bonus, enter the percent, and the sheet shows each person’s bonus from their salary in the app. You can change any amount. For a year before you used Takkada, you type each bonus. Gratuity shows what each person has earned and what is payable if they leave today. Ask your CA to check the limits.',
+      },
+      {
         q: "Can staff see each other's salary?",
         a: 'No. Each staff member sees only their own attendance, leave, payslips and ledger in the Takkada app, and nobody can open another person\'s salary. The owner and the people you allow see the whole team.',
       },
@@ -270,7 +280,7 @@ export const HRMS_PAGES = [
       },
       {
         q: 'How much does the Staff and Payroll add-on cost?',
-        a: 'It is an add-on on top of a Takkada plan, priced by your partner, and it is switched on for each company separately. Ask your partner for the add-on price, or message us on WhatsApp and we will switch it on for your books.',
+        a: 'It is an add-on to Growth or Pro, and we share the price on the demo call. It is switched on for each company separately. Message us on WhatsApp with your staff count and we will show it to you on a demo.',
       },
     ],
     relatedPosts: [POST.pillar, POST.perDay, POST.salaryEntry],
@@ -281,14 +291,15 @@ export const HRMS_PAGES = [
     slug: 'payroll-software-tally',
     searchPhrase: 'Payroll software for Tally',
     overline: 'PAYROLL FOR TALLY',
-    headline: "The month's salary worked out on the phone, and one balanced entry made for your Tally.",
+    headline:
+      'Work out salary on the phone and send Tally one entry.',
     subheadline:
-      'Running payroll in Tally alone means pay heads, attendance entries and a payroll voucher on the office computer, or an Excel sheet and a journal typed in by hand. The Staff and Payroll add-on works the salary out from the attendance your staff and managers mark, and makes the entry for the Tally you already keep.',
+      'Takkada works out each salary from attendance, overtime, fines and advances. You check the debit and credit lines, confirm the month, and one entry goes to Tally.',
     answerPoints: [
-      'Salary worked out from attendance, overtime, fines and advances',
-      'Your own Tally ledgers for salary, PF, ESI, PT and advances, or new ones made for you',
-      'One balanced salary entry each month, plus entries for advances, loans and bill paybacks',
-      'A Waiting for Tally mark until each entry reaches Tally',
+      'Work out salary from attendance, overtime, fines and advances',
+      'Pick your own ledgers for salary, PF, ESI and PT',
+      'Check the salary entry before it goes to Tally',
+      'Confirm the yearly bonus and make its own entry',
     ],
     answer:
       "Payroll software for Tally works out staff salaries and gives your Tally the accounting entry. Takkada's Staff and Payroll add-on calculates each salary from attendance, overtime, fines and advances, lets you pick your own Tally ledgers, and makes one balanced salary entry each month, sent through Takkada's Tally connector, with entries for advances, loans and staff bills too.",
@@ -304,7 +315,7 @@ export const HRMS_PAGES = [
       section: 'Features',
       title: 'Payroll software for Tally',
       summary:
-        "Payroll on the phone for businesses on Tally: salary worked out from attendance, overtime, fines and advances; pick your own Tally ledgers for salary, PF, ESI, PT and advances or let the app create them; one balanced salary entry each month plus entries for advances, loans and staff bill paybacks, sent through Takkada's Tally connector, with a Waiting for Tally mark until each entry arrives.",
+        "Payroll on the phone for businesses on Tally: salary worked out from attendance, overtime, fines and advances; pick your own Tally ledgers for salary, PF, ESI, PT and advances or let the app create them; one balanced salary entry each month plus entries for the yearly bonus, advances, loans and staff bill paybacks, sent through Takkada's Tally connector, with a Waiting for Tally mark until each entry arrives.",
     },
     footerLabel: 'Payroll for Tally',
     hero: { screen: 'hrms-salary-run-tally-entry' },
@@ -359,9 +370,9 @@ export const HRMS_PAGES = [
       },
       {
         icon: 'Wallet',
-        title: 'Advances and loans in the same books',
+        title: 'Advances, loans and bonus in Tally',
         body:
-          'Advances and loans get their own entries, and the salary run takes back what is due, with the EMI, interest and balance left for every loan.',
+          'An advance, a loan and the yearly bonus each make their own entry for Tally. The salary run takes back the advance or EMI that is due, and shows the balance left on each loan.',
         screen: 'hrms-loan-emi',
       },
     ],
@@ -421,6 +432,10 @@ export const HRMS_PAGES = [
         a: 'Yes. Giving an advance or loan, and paying back a staff bill, each make their own entry for Tally, and the salary run takes back the advance or EMI that is due that month.',
       },
       {
+        q: 'Does the yearly bonus get its own Tally entry?',
+        a: 'Yes. Enter the bonus percent, check each person’s amount and tap Confirm bonus. The app shows the date and every debit and credit line before you confirm, and then the sheet is locked. Pay the bonus now from cash or bank, or add it to a month’s salary. It is separate from the monthly salary entry.',
+      },
+      {
         q: 'Can my accountant check the entry before it goes?',
         a: 'Yes. The Tally entry is shown on the salary month with every debit and credit line and a balanced mark, so your accountant can read it before you confirm. Statutory lines are worked out from the rates in the app, for your CA to check.',
       },
@@ -433,14 +448,15 @@ export const HRMS_PAGES = [
     slug: 'salary-slip-in-hindi',
     searchPhrase: 'Salary slip in Hindi',
     overline: 'HINDI PAYSLIPS',
-    headline: "Every payslip in Hindi or English, from the same month's figures, with the working on each line.",
+    headline:
+      'Give each person a salary slip in Hindi or English.',
     subheadline:
-      'Staff who read Hindi more easily than English still get slips in English, or none at all. With the Staff and Payroll add-on each payslip opens in either language and downloads as a PDF.',
+      'Pick the slip language once on the staff member’s page. Every confirmed payslip then opens in that language, and downloads as a PDF.',
     answerPoints: [
-      'One tap switches a payslip between English and Hindi',
-      'Each line shows its working, such as days absent or overtime hours',
+      'Pick Hindi or English once for each person',
+      'Switch any slip to the other language',
+      'See the working on each line',
       'Download any slip as a PDF',
-      'Staff see their own slips in the Takkada app',
     ],
     answer:
       "A salary slip in Hindi lets staff read their own pay in the language they use every day. Takkada's Staff and Payroll add-on makes every payslip in English and Hindi from the same month's figures, shows the working on each line, and downloads it as a PDF. Staff also see their slips in the Takkada app.",
@@ -495,9 +511,9 @@ export const HRMS_PAGES = [
       },
       {
         icon: 'Share2',
-        title: 'Switch to Hindi',
+        title: 'Pick Hindi once for each person',
         body:
-          'The same slip in Hindi, with वेतन, ओवरटाइम, पीएफ, व्यवसाय कर and एडवांस वसूली lines. A few words, such as state names, stay in English.',
+          'Edit the staff member and pick हिन्दी under Salary slip language. Their confirmed slips then open with वेतन, ओवरटाइम, पीएफ, व्यवसाय कर and एडवांस वसूली lines. A few words, such as state names, stay in English.',
         screen: 'hrms-payslip-hindi',
       },
       {
@@ -552,6 +568,10 @@ export const HRMS_PAGES = [
         a: "Yes. Once the month's salary is worked out in the Staff and Payroll add-on, every payslip can be switched to Hindi and downloaded as a PDF, so nothing is typed twice.",
       },
       {
+        q: 'Do I have to pick the language every month?',
+        a: 'No. You pick it once on the staff member’s page, under Salary slip language, and every confirmed slip opens in it. A draft stays in English until you confirm the month. New staff start with English. You can still switch a single slip to the other language before you share it.',
+      },
+      {
         q: 'Is the Hindi slip fully in Hindi?',
         a: 'Almost. The labels and lines are in Hindi, while a few words, such as the state name, still appear in English. The figures are the same as on the English slip.',
       },
@@ -572,14 +592,16 @@ export const HRMS_PAGES = [
     slug: 'daily-wage-salary-app',
     searchPhrase: 'Daily wage salary app',
     overline: 'DAILY, PIECE AND HOURLY PAY',
-    headline: 'Pay by the day, the hour or the piece, worked out from the days and pieces your team actually puts in.',
+    headline:
+      'Work out daily, hourly and piece-rate pay on your phone.',
     subheadline:
-      'Daily and piece-rate pay is usually counted from slips and a notebook, then added up at the end of the week or month. The Staff and Payroll add-on keeps the days and pieces as they happen and works the pay out from your rates.',
+      'Enter the days worked and the pieces made. Takkada works out each person’s pay from your rates and takes back any advance.',
     answerPoints: [
-      'Monthly, daily, hourly or piece-rate pay per person',
-      'Daily-wage staff paid for days worked and paid leave',
-      'Pieces entered each day at your rate per piece',
-      'Advances taken back and slips in English or Hindi',
+      'Set monthly, daily, hourly or piece-rate pay per person',
+      'Enter pieces each day at your rate',
+      'Tie pieces to a production order',
+      'Set a new piece rate from a date',
+      'Download slips in English or Hindi',
     ],
     answer:
       "A daily wage salary app works out pay from the days, hours or pieces each worker actually puts in. Takkada's Staff and Payroll add-on pays daily-wage staff for days worked and paid leave, works out piece-rate pay from the pieces entered each day, adds overtime, takes back advances, and makes each payslip in English or Hindi.",
@@ -635,8 +657,9 @@ export const HRMS_PAGES = [
       },
       {
         icon: 'PackageCheck',
-        title: 'Pieces entered each day',
-        body: 'Enter the pieces made each day by work type, and pay is worked out from your rate per piece.',
+        title: 'Enter the pieces made each day',
+        body:
+          'Open Pieces, pick the work type, and type the pieces beside each name. Pay is worked out from your rate per piece. With the Manufacturing add-on, you can also pick the production order the pieces were for.',
         screen: 'hrms-piece-rate-staff',
       },
       {
@@ -700,6 +723,14 @@ export const HRMS_PAGES = [
       {
         q: 'How do I pay piece-rate workers?',
         a: 'Set a rate per piece for each work type and enter the pieces each person makes every day. Pay for the month is worked out from those entries and shown on the slip.',
+      },
+      {
+        q: 'Can I enter pieces against a production order?',
+        a: 'Yes, if you also have the Manufacturing add-on. On the Pieces page, pick the order under For production order (optional), then enter the pieces. One day’s work can be split over several orders. Leave it at None for other work. The pay is the same either way.',
+      },
+      {
+        q: 'What happens when the piece rate changes in the middle of a month?',
+        a: 'Open the work type, enter the new rate and set New rate starts on. Pieces made before that date stay at the old rate, and pieces from that date use the new one. The month’s pay adds up both.',
       },
       {
         q: 'Can one business have monthly and daily staff together?',

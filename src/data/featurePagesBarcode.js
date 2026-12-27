@@ -34,10 +34,10 @@ export const BARCODE = [
     subheadline:
       'Create barcode labels for your stock items to make product identification and billing easier. Use barcode scanning to find items quickly and reduce manual entry.',
     answerPoints: [
-      'Generate barcode labels for stock items',
+      'Print 1 sticker for every piece in stock',
       'Include product details on labels',
       'Scan barcodes to identify items quickly',
-      'Make stock handling and billing easier',
+      'Print labels from a purchase bill or GRN',
     ],
     // 52 words.
     answer:
@@ -60,14 +60,14 @@ export const BARCODE = [
     hero: { screen: 'barcode-scan-bill' },
     author: 'founder',
     datePublished: '2026-10-25',
-    updated: '2026-10-25',
+    updated: '2026-12-27',
     walkthroughHeading: 'From the purchase bill to the box to the bill',
     walkthrough: [
       {
         icon: 'QrCode',
         title: 'Print from the purchase bill',
         body:
-          'Open the purchase that just arrived and tap Print labels. Each line asks how many pieces go on one sticker and works out the count: 33 cartons at 6 a sticker is 6 stickers, with the last one saying 3. Print from one item, or tick several in the item list.',
+          'Open the purchase that just arrived and tap Print labels. Each line asks how many pieces go on one sticker and works out the count: 33 cartons at 6 a sticker is 6 stickers, with the last one saying 3. You can also print from a GRN, delivery challan or sales bill. To label old stock, open an item or tick several in the item list, and tap 1 sticker for every piece in stock.',
         screen: 'barcode-purchase-print',
       },
       {
@@ -86,7 +86,7 @@ export const BARCODE = [
       },
       {
         icon: 'Link2',
-        title: "The maker's barcode works too",
+        title: "Scan the maker's barcode",
         body:
           'A box that already carries a company EAN does not need a second sticker. Scan it once, tap Link to an item, pick the item and the quantity in that pack, and every later scan of that barcode adds it. Only a business admin can link a code.',
         screen: 'barcode-link-maker-code',
@@ -95,8 +95,8 @@ export const BARCODE = [
         icon: 'PackageCheck',
         title: 'Receive against the order by scanning',
         body:
-          "Make the GRN from the purchase order and scan the boxes as they come off the truck. Each scan fills the received quantity, and the app tells you which ordered lines nobody scanned, so a short supply is caught at the gate, not at the supplier's next bill.",
-        screen: 'barcode-grn-po',
+          "Make the GRN from the purchase order and scan the boxes as they come off the truck. Each scan fills the received quantity. The app then tells you which ordered lines nobody scanned.",
+        copyOnly: true,
       },
     ],
     sheet: {
@@ -104,7 +104,7 @@ export const BARCODE = [
       overline: 'THE STICKER',
       heading: 'What prints on the sticker',
       body:
-        'The item name, the quantity in that box, and a barcode that carries both. MRP, batch and dates when you switch them on, and the Tally part number above the bars when the item has one. A4 sheets of 10, 12, 24, 40 or 65 stickers, a thermal roll, or a custom size, from any printer your computer or phone can print to.',
+        'The item name, the quantity in that box, and a barcode that carries both. MRP, batch and dates when you switch them on, and the Tally part number above the bars when the item has one. A4 sheets of 10, 12, 24, 40 or 65 stickers (24 comes in 64 x 34 mm and 70 x 37 mm), a thermal roll, or a custom size, from any printer your computer or phone can print to.',
     },
     comparison: {
       heading: 'Barcodes on top of Tally, against barcodes inside it',
@@ -137,7 +137,7 @@ export const BARCODE = [
     planPointer: {
       plan: 'Growth',
       note:
-        'Barcode labels is an add-on on every plan, starting here. Ask your partner for the add-on price.',
+        'Barcode labels is an add-on on Growth or Pro. We share its price on the demo call. The price below is for the Growth plan alone.',
     },
     faqs: [
       {
@@ -146,7 +146,11 @@ export const BARCODE = [
       },
       {
         q: 'How do I print barcode labels for Tally Prime items?',
-        a: 'Open a purchase bill, an item, or tick several items in the item list, and tap Print labels. Set the pieces per sticker, pick the sheet size and the sticker to start from, so a half-used sheet is not wasted, and print. The phone app opens the print dialog, and on the computer it goes to your printer.',
+        a: 'Open a purchase bill, GRN, challan, sales bill or item, or tick several items in the item list, and tap Print labels. Set the pieces per sticker, pick the sheet size and the sticker to start from, so a half-used sheet is not wasted, and print. The phone app opens the print dialog, and on the computer it goes to your printer.',
+      },
+      {
+        q: 'How do I label the stock I already have?',
+        a: 'Open the item, or tick several items in the item list, and tap Print labels. Then tap 1 sticker for every piece in stock. Takkada sets the count from your stock, and batch-wise items get their own row for each batch. MRP fills in where the batch or item has one, and you can change it before printing.',
       },
       {
         q: 'How do I use a barcode scanner with Tally Prime?',

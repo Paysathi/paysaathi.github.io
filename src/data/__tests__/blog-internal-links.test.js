@@ -83,9 +83,8 @@ const LINK_FLOORS = {
   'tally-reports-on-mobile': 26, // raised 2026-11-10 by the new reports posts
   'outstanding-receivables-on-mobile': 4,
   'payment-collection-tally': 4,
-  'payment-reminder-tally': 4,
+  'payment-reminder-tally': 21, // raised 2026-12-27, took over the automatic reminders page's links
   'sales-order-on-mobile': 4,
-  'send-payment-reminders-automatically': 4,
   'share-ledger-statement-whatsapp': 4,
   'biz-analyst-alternative': 3,
   'handwritten-order-to-tally': 3,
@@ -107,7 +106,6 @@ const LINK_FLOORS = {
   'salary-slip-in-hindi': 2,
   // Physical Stock Count pages, 2026-11-10.
   'physical-stock-verification-tally': 13, // +1 from stock-register-in-tally-prime, 2026-11-10
-  'stock-count-app': 4,
   // Custom Fields pages, 2026-11-10, and the existing pages their posts link.
   'serial-number-tracking-tally': 10,
   'imei-tracking-tally': 4,

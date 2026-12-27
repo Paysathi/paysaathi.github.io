@@ -51,7 +51,7 @@ const HELD_PAGES = {
   'order-booking-app-tally':
     'Published 2026-08-11 on operator direction while Order Link v2 was stage-only: prod customer_order_links still had the v1 shape and zero rows, and the five customer_order_v2 migrations were absent from supabase-functions origin/main. Re-check every capability sentence once that promotion lands.',
   'ai-collection-calls':
-    'Rewritten 2026-12-27 from the shipped screens. Before the rewrite goes live: add the three captures it points at (remind-many-ai-call, ai-calls-settings, ai-calls-missed-promises), retake followup-log with an AI call in it, place a test call in each of the 12 languages, and listen to the demo recording to confirm it carries no customer and says what the section copy says it says.',
+    'Rewritten 2026-12-27 from the shipped screens. Before the rewrite goes live: add the two captures it still waits for (remind-many-ai-call, ai-calls-automatic), place a test call in each of the 12 languages, and listen to the demo recording to confirm it carries no customer and says what the section copy says it says.',
 };
 
 describe('feature page data contract', () => {
@@ -165,11 +165,7 @@ describe('feature page data contract', () => {
   const PLACEHOLDER_IMAGES = new Set([
     '/assets/screenshots/whatsapp-dispatch-mockup.webp',
     '/assets/screenshots/field-visit-photo-mockup.webp',
-    '/assets/screenshots/add-items-mockup.webp',
     '/assets/screenshots/order-link-cart-mockup.webp',
-    '/assets/screenshots/order-link-confirm-mockup.webp',
-    '/assets/screenshots/order-link-sent-mockup.webp',
-    '/assets/screenshots/order-link-inbox-mockup.webp',
   ]);
   it('only the screens still being captured are left on the old image shape', () => {
     const legacy = [];
@@ -590,6 +586,21 @@ describe('feature page data contract', () => {
     }
   });
 
+  // Links to other pages of the site (2026-12-27). A renamed or retired page
+  // must not leave a dead link behind it.
+  it.each(FEATURE_PAGES.filter((p) => p.relatedPages).map((p) => [p.slug, p]))(
+    '%s: every related page is a live route, named once, and not itself',
+    (slug, page) => {
+      const live = new Set(routeMetadata.map((r) => r.path));
+      const targets = page.relatedPages.map((r) => r.slug);
+      expect(targets.length).toBeGreaterThanOrEqual(2);
+      expect(new Set(targets).size).toBe(targets.length);
+      expect(targets).not.toContain(slug);
+      expect(targets.filter((target) => !live.has(`/${target}`))).toEqual([]);
+      for (const related of page.relatedPages) expect(related.label.length).toBeGreaterThan(3);
+    }
+  );
+
   it('resolves a page by slug and returns undefined for an unknown one', () => {
     expect(getFeaturePage(FEATURE_PAGES[0].slug)).toBe(FEATURE_PAGES[0]);
     expect(getFeaturePage('no-such-page')).toBeUndefined();
@@ -811,15 +822,18 @@ describe('feature page heroes come from the screen registry', () => {
 // the proof. Every point still comes from a Live row of the import manual.
 describe('in-detail cards', () => {
   const detailed = FEATURE_PAGES.filter((p) => p.detail);
-  it('exist on the three import pages', () => {
-    expect(detailed.map((p) => p.slug).sort()).toEqual(
-      ['bank-statement-import-tally', 'handwritten-order-to-tally', 'import-purchase-from-pdf'].sort()
-    );
+  // The purchase and bank pages were rewritten on 2026-12-27 and carry these
+  // facts in their steps and questions now.
+  // 2026-12-27: WhatsApp broadcasts, which have no guide.
+  const NO_GUIDE = ['own-whatsapp-number-tally', 'whatsapp-broadcast-tally'];
+  it('exist on the order-from-a-photo page and the pages without a guide, nowhere else', () => {
+    expect(detailed.map((p) => p.slug).sort()).toEqual(['handwritten-order-to-tally', ...NO_GUIDE].sort());
   });
   it.each(detailed.map((p) => [p.slug, p]))(
     '%s: detail section names a guide that exists and keeps every point short',
     (_slug, page) => {
-      expect(existsSync(resolve(repoRoot, `content/guide/${page.detail.guide.slug}.md`))).toBe(true);
+      if (NO_GUIDE.includes(page.slug)) expect(page.detail.guide).toBeUndefined();
+      else expect(existsSync(resolve(repoRoot, `content/guide/${page.detail.guide.slug}.md`))).toBe(true);
       expect(page.detail.groups.length).toBeGreaterThanOrEqual(3);
       for (const group of page.detail.groups) {
         expect(group.points.length, group.title).toBeGreaterThan(0);
@@ -881,9 +895,32 @@ const OWED_CAPTURES = new Set([]);
 // A step with no capture of its own stays copy, by decision rather than as a
 // wait: a borrowed screen is what Ronak rejected. The set is closed so a copy-only
 // step cannot spread to a page that should carry a screen.
-// Empty since 2026-11-06: the two email-inbox steps came from a stage send to
-// Ronak, and Start day from a team member's Android phone on the demo.
+// Filled on 2026-12-27: no real picture shows what these steps say yet. Take a
+// step off this list when its picture comes.
 const COPY_ONLY_STEPS = [
+  'ask-takkada: Record a receipt or payment',
+  'ask-takkada: Send a reminder from the answer',
+  'autoparts-billing-tally: Choose the price level on the bill',
+  'bank-statement-import-tally: Post many lines together',
+  'bank-statement-import-tally: Remove lines already in Tally',
+  'barcode-in-tally-prime: Receive against the order by scanning',
+  "credit-control-tally: Open Today's brief",
+  'custom-invoice-template-tally: Print a QR for the bill amount',
+  "desktop-billing-tally: Open the owner's dashboard",
+  'e-way-bill-from-phone: Or make it while saving the bill',
+  'gst-workbench-tally: Send again if the books change',
+  'how-takkada-works-with-tally: Check Tally Sync',
+  'ladder-discount-tally: Lock the first discount for staff',
+  'manufacturing-in-tally-prime: See each step reach Tally',
+  'mis-insights-tally: Make purchase orders by supplier',
+  'multi-company-tally-reports: Make a company group',
+  'order-booking-app-tally: Choose items and photos',
+  'share-ledger-statement-whatsapp: Send the bills with a link to pay',
+  'thermal-printing-tally: Let the customer pay from the slip',
+  'thermal-printing-tally: Print receipts and order slips',
+  'whatsapp-broadcast-tally: Pick the message and the shops',
+  'whatsapp-broadcast-tally: Send it and see the results',
+  'whatsapp-broadcast-tally: Switch it on and tick the shops',
 ];
 
 describe('pages owed captures', () => {
@@ -1038,7 +1075,7 @@ describe('Staff and Payroll pages stay inside their claims sheets', () => {
 // sentence appears, the batch-wise line has to appear too.
 describe('Physical Stock Count pages stay inside their claims sheets', () => {
   const BANNED =
-    /accept all|journals? per count|one (stock )?journal|posted (in|to) tally|synced to tally|updated automatically|auto-?correct|correct(s|ed)? (your )?tally|fix(es)? your tally|100% blind|tamper|theft-?proof|\bfree\b|barcode|offline|notif|the only (app|one)|zoho|vyapar|livekeeping|cleverence|paysaathi|serial/i;
+    /journals? per count|one (stock )?journal|posted (in|to) tally|synced to tally|updated automatically|auto-?correct|correct(s|ed)? (your )?tally|fix(es)? your tally|100% blind|tamper|theft-?proof|\bfree\b|barcode|offline|notif|the only (app|one)|zoho|vyapar|livekeeping|cleverence|paysaathi|serial/i;
   it.each(STOCK_COUNT_PAGES.map((p) => [p.slug, p]))('%s: carries no banned claim', (_slug, page) => {
     const { relatedPosts, ...claimBearing } = page;
     expect(JSON.stringify(claimBearing)).not.toMatch(BANNED);

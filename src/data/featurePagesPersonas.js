@@ -16,7 +16,7 @@
 // rather than the collection economics, and link down to those posts. If Search
 // Console ever shows a page and its post trading places on the same query,
 // merge them rather than letting both rank thinly. That watch item is the same
-// one Phase 4 opened for /send-payment-reminders-automatically.
+// one Phase 4 opened for /payment-reminder-tally.
 //
 // They are not customer case studies. Real customers exist in all three trades
 // and none of them has given permission to be named, so no company name, no
@@ -33,18 +33,19 @@ export const PERSONAS = [
     slug: 'tally-app-for-fmcg-distributors',
     searchPhrase: 'Tally app for FMCG distributors',
     overline: 'FMCG DISTRIBUTION',
-    headline: 'Manage your FMCG distribution business with ease.',
+    headline:
+      'Take FMCG orders, bill from MRP and check stock.',
     subheadline:
-      'Handle orders, billing, stock and collections from one place. Simplify daily operations and keep your business data connected with Tally.',
+      'Salesmen take orders at the shop and see live stock. Two add-ons take the retail margin off the MRP and put company offers on the bill.',
     answerPoints: [
-      'Manage retailer orders and customer details',
-      'Check stock and product availability',
-      'Create invoices and apply product schemes',
-      'Track outstanding payments and collections',
+      'Book orders against live stock at the shop',
+      'Bill from the MRP, less the retailer’s margin',
+      'Add free goods and slab discounts by scheme',
+      'Set a maximum for each salesman’s discount',
+      'Check which shops are overdue',
     ],
-    // 55 words.
     answer:
-      'A Tally app for FMCG distributors has to survive volume. Takkada books the order at the counter against live stock, raises the invoice, and takes payment on UPI at zero MDR, so a two-hundred-shop beat does not become a data-entry job. Sales by item show which lines are moving and what each one earns.',
+      'A Tally app for FMCG distributors lets salesmen take orders at the shop and bill from the phone. In Takkada, the salesman sees live stock while taking the order, and the bill goes into your Tally. Add-ons take the retail margin off the MRP, put company offers on the bill and collect by UPI at zero MDR.',
     waContext: 'feature-tally-app-for-fmcg-distributors',
     waMessage:
       'Hi, we are an FMCG distributor and our beat covers a couple of hundred kirana shops. Can you show me how Takkada handles orders and collections at that volume?',
@@ -63,14 +64,14 @@ export const PERSONAS = [
     hero: { screen: 'sales-by-item' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-11-10',
-    walkthroughHeading: 'A beat day, from the first shutter to the night close',
+    updated: '2026-12-27',
+    walkthroughHeading: 'From the shop visit to the bill',
     walkthrough: [
       {
         icon: 'MapPin',
-        title: 'He checks in at the shop, and you know he was there',
+        title: 'Check in at the shop with a photo',
         body:
-          'One tap marks the visit with the time and the place, and the photo carries the coordinates on it. On a beat of forty counters, the difference between a route plan and a route that happened stops being a matter of trust.',
+          'The salesman taps Check In and the camera opens. The photo is saved with the time and place, and a gallery picture cannot be used. You can then see which shops were visited and which were missed.',
         image: '/assets/screenshots/field-visit-photo-mockup.webp',
         alt: 'A geo-tagged, time-stamped photo of a retailer shopfront taken during a beat visit',
         width: 600,
@@ -78,91 +79,91 @@ export const PERSONAS = [
       },
       {
         icon: 'PackageCheck',
-        title: 'The order is booked against stock that actually exists',
+        title: 'Take the order with live stock in view',
         body:
-          'He sees live quantities as he takes the order, so the case of biscuits he promises is a case you can send. Pending quantities carry forward on their own, which is where a fast-moving line usually goes wrong.',
+          'The salesman sees the stock of each item while taking the order. If you send less than the order, the rest stays in pending orders for the next van.',
         screen: 'pending-orders',
       },
       {
         icon: 'Wallet',
-        title: 'Small payments stop costing you a percentage',
+        title: 'Bill from the MRP',
         body:
-          'The invoice goes out on WhatsApp with a UPI link on it and the retailer pays from the counter. Zero MDR on UPI collections, no transaction cap, no monthly fee. On low-ticket, high-frequency trade that is the whole economics of the thing.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'An invoice sent to a retailer on WhatsApp carrying a UPI payment link',
-        width: 600,
-        height: 1243,
+          'With the FMCG module, set the MRP and retail margin once for each item. Add the item to a bill and the margin comes off by itself. The rate is then locked. Staff can give only 2 more discounts, up to the maximum you set.',
+        screen: 'fmcg-margin-sheet',
       },
       {
         icon: 'CheckCheck',
-        title: 'Nobody keys in a hundred receipts at night',
+        title: 'Company offers go on by themselves',
         body:
-          'Each payment posts into Tally against the bill it belongs to, including the ones that cover three invoices at once and the ones that arrive with no reference. The evening spent matching a bank statement to a ledger goes away.',
-        screen: 'settlements',
-
+          'With the Schemes add-on, set up an offer such as buy 10, get 1 free, or a discount by quantity. When a bill or order qualifies, the free item or the discount is added while billing.',
+        screen: 'scheme-free-noodles',
       },
       {
         icon: 'Target',
-        title: 'Targets and beat coverage read themselves',
+        title: 'Check each salesman against the target',
         body:
-          'Per-salesman targets, achievement and collections sit in one screen, so the Monday review is a scroll instead of four phone calls. Access is set per person, so each man sees his own outlets and nothing else.',
+          'Set a monthly sales target and a collection target for each salesman. Team Sales ranks them by amount, on orders or on invoices. You can limit each one to his own parties.',
         screen: 'salesman-summary',
       },
     ],
     comparison: {
-      heading: 'What FMCG volume needs that a general Tally viewer misses',
+      heading: 'Takkada and other Tally mobile apps for FMCG',
       othersLabel: 'Other Tally mobile apps',
       rows: [
         {
           feature: 'Order booked against live stock at the counter',
           takkada: 'Yes, with pending quantities carried forward',
-          others: 'Order entry is common. Live stock at the point of order is not.',
+          others: 'Some apps show godown stock while billing too',
         },
         {
-          feature: 'Cost of collecting a small-ticket payment',
-          takkada: 'Zero MDR on UPI, no cap, no monthly fee',
-          others: 'Usually a gateway percentage, or no collection at all',
+          feature: 'Charge on a small UPI payment',
+          takkada: 'Zero MDR, no monthly fee, with a yearly paid add-on',
+          others: 'Ask what each payment costs',
         },
         {
           feature: 'Receipt reconciled into Tally without typing',
-          takkada: 'Yes, including partial and unreferenced payments',
-          others: 'Rarely offered',
+          takkada: 'Yes, for UPI payments, with the same add-on',
+          others: 'Not mentioned on the pages we read',
         },
         {
           feature: 'Proof that a beat visit happened',
           takkada: 'Geo-tagged, time-stamped photo per visit',
-          others: 'Check-in and check-out, without photo proof',
+          others: 'Check-in and check-out. A photo is not mentioned',
         },
         {
           feature: 'Access limited to a salesman’s own outlets',
-          takkada: 'Yes, down to the warehouse his stock movements touch',
-          others: 'Usually all-or-nothing per device',
+          takkada: 'Yes. Limit parties, stock groups and godowns',
+          others: 'Some apps limit parties by ledger group',
         },
       ],
       disclaimer:
-        'Compared against the general category of Tally mobile apps on 8 August 2026. Individual products differ, so check the one you are weighing us against.',
+        'Other apps: from the public pages of 2 Tally mobile apps, read on 27 December 2026. Apps differ and change, so check the one you are comparing.',
     },
     planPointer: {
       plan: 'Pro',
       note:
-        'Team Sales, field visit check-in and Dispatch Load sit together on Pro. UPI payment collection is an add-on available on either plan.',
+        'Team Sales, visit check-in and Dispatch are on Pro. The FMCG module, Schemes and UPI payment collection are add-ons on either plan.',
     },
     faqs: [
       {
-        q: 'We run a beat of two hundred outlets. Will this hold up?',
-        a: 'Volume is the case this was built for. Orders, invoices and receipts are created on the phone and written into your Tally as vouchers, so the load sits on the sync rather than on a person typing at night. The part that usually breaks at that scale is collection, because a hundred small payments a day means a hundred manual receipt entries, and that is exactly the step the reconciliation removes.',
+        q: 'We cover 200 outlets. Will this work for us?',
+        a: 'Orders, bills and receipts made on the phone go into your Tally as vouchers, so nobody types them again. With the UPI payment collection add-on, the receipt for each UPI payment is made too. Tell us your outlets and daily bills on the demo call, and we will show you the same work in the app.',
       },
       {
         q: 'Does the salesman need a signal in the market?',
-        a: 'Yes. The app needs a connection to read live stock and to write the order back, so a genuinely dead zone is a real limitation and we would rather say so than find out on your beat. In normal 2G and 3G coverage it works, and the payment link the retailer taps opens on his own phone and his own network, which is usually the better of the two.',
+        a: 'For orders and receipts, yes. A new sales bill can be saved without internet. It stays on that phone and goes by itself when the internet is back, and it gets its bill number then. A bill made from a sales order is not kept this way. Stock figures are the last saved ones until the phone connects.',
       },
       {
-        q: 'How does zero MDR work when the ticket sizes are small?',
-        a: 'Zero MDR on UPI collections, no transaction cap, no monthly fee. On FMCG the percentage matters less than the per-receipt fee, because a flat few rupees taken from a three-thousand-rupee payment is a much bigger bite than the same fee on a large invoice. Nothing is taken from any individual receipt here. The payment collection capability is a paid add-on on the annual plan.',
+        q: 'Is zero MDR true for small payments too?',
+        a: 'Yes. There is zero MDR on UPI collections, no transaction cap and no monthly fee, so nothing is taken from a small receipt or a large one. UPI payment collection is a paid add-on with a yearly price, on Growth or Pro.',
+      },
+      {
+        q: 'Are the FMCG module and Schemes part of the plan?',
+        a: 'No. Each is an add-on to Growth or Pro, and we share the price on the demo call. The FMCG module takes the retail margin off the MRP and limits discounts. Schemes adds free goods and quantity discounts. The FMCG module cannot be used together with Ladder discount.',
       },
       {
         q: 'Can I stop a salesman from seeing my margins?',
-        a: 'Yes. Access is set per person and can be limited to his own parties, his own targets and his own collections, and stock permissions can be scoped down to a specific warehouse. Purchase rates, other territories and the company-level reports stay out of his app. This is set from the admin side, so it does not depend on the salesman leaving anything alone.',
+        a: 'Yes. You set access for each person. Limit him to his own parties, and to chosen stock groups or godowns. Switch off See profit and cost, and he does not see what items cost or the profit on a sale.',
       },
       {
         q: 'Can my godown staff count stock without seeing the book figure?',
@@ -194,107 +195,108 @@ export const PERSONAS = [
     slug: 'tally-app-for-pharma-distributors',
     searchPhrase: 'Tally app for pharma distributors',
     overline: 'PHARMA DISTRIBUTION',
-    headline: 'Simplify pharma distribution, billing and stock management.',
+    headline:
+      'Bill medicines by batch and expiry from your phone.',
     subheadline:
-      'Manage medicine orders, inventory and billing with a workflow built for pharmaceutical distributors. Keep track of products, batches and expiry details while managing daily transactions',
+      'The batch that expires first is at the top of the list. Make the e-invoice on the same bill, and it goes into your Tally.',
     answerPoints: [
-      'Manage medicine stock and product details',
-      'Track batch numbers and expiry dates',
-      'Create and manage customer orders and invoices',
-      'Monitor outstanding payments and collections',
+      'Pick the batch that expires first',
+      'See batches that expire within 60 days',
+      'Type a batch number to see its bills',
+      'Make the e-invoice on the same bill',
+      'Check which chemists are overdue',
     ],
-    // 54 words.
     answer:
-      'A Tally app for pharma distributors has to protect the margin. Takkada raises the GST invoice with its IRN from the phone, sends it to the chemist on WhatsApp with a zero-MDR UPI link, and posts the receipt into Tally itself. Reminders run on your credit terms, and an order a team member raises can wait for your approval.',
+      'A Tally app for pharma distributors lets you bill by batch and expiry from your phone. Takkada shows the batch that expires first at the top, with its stock and MRP. You make the e-invoice on the same bill and send it to the chemist on WhatsApp. The bill goes into your Tally.',
     waContext: 'feature-tally-app-for-pharma-distributors',
     waMessage:
       'Hi, we distribute pharma and our chemist receivables run 60 to 75 days. Can you show me how Takkada handles reminders, collection and the GST side from the phone?',
     seo: {
       title: 'Tally App for Pharma Distributors | Takkada',
       description:
-        'Tally app for pharma distributors: e-invoice with IRN from the phone, reminders on chemist credit terms, zero-MDR UPI collection, receipts posted into Tally.',
+        'Tally app for pharma distributors: bill by batch with the nearest expiry first, make the e-invoice from the phone, and send reminders on WhatsApp.',
     },
     llms: {
       section: 'Key pages',
       title: 'Tally app for pharma distributors',
       summary:
-        'Takkada for pharma distributors on Tally, where margins are thin and chemist credit runs 60 to 90 days: e-invoice with IRN and e-way bill raised and cancelled from the phone, pre-due and post-due WhatsApp reminder schedules, one a day at most per party, ledger statements shared on demand, UPI collection at zero MDR, and receipts reconciled into Tally automatically.',
+        'Takkada for pharma distributors on Tally: batches picked on the bill with the nearest expiry first, stock and MRP for each batch, a question before an expired batch is sold, and every bill of a batch in one list. E-invoice and e-way bill made and cancelled from the phone. Automatic WhatsApp reminders before and after the due date, from your own number (paid add-on). UPI collection at zero MDR with receipts into Tally (paid add-on).',
     },
     footerLabel: 'Pharma distributors',
     hero: { screen: 'maker-checker' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-11-10',
-    walkthroughHeading: 'From the invoice to the money, on a sixty-day cycle',
+    updated: '2026-12-27',
+    walkthroughHeading: 'From the batch to the payment',
     walkthrough: [
       {
-        icon: 'FileCheck2',
-        title: 'The GST document is done before the box leaves',
+        icon: 'PackageCheck',
+        title: 'Pick the batch that expires first',
         body:
-          'Raise the invoice with its IRN and QR from the phone, and the e-way bill against the same voucher. If the order is called off an hour later, cancel the e-invoice or the e-way bill from the same screen with the reason code the portal asks for.',
+          'On the bill, open the Batch box and tap Pick. Each batch shows its stock, MRP, Mfg and expiry, with the nearest expiry at the top. Tap Fill oldest first and Takkada picks the batches for you, skipping expired ones.',
+        screen: 'batch-pick-sheet',
+      },
+      {
+        icon: 'FileCheck2',
+        title: 'Make the e-invoice on the same bill',
+        body:
+          'Switch on Generate E-Invoice before you save the bill, and the IRN and QR print on it. You can make the e-way bill from the saved bill too. If you made a mistake, tap Cancel GST doc within 24 hours and make a new bill.',
         screen: 'invoice-summary-send',
       },
       {
         icon: 'CalendarClock',
-        title: 'The chasing runs on a schedule, not on your memory',
+        title: 'Send reminders before and after the due date',
         body:
-          'Reminders go out before the due date and after it, on the schedule you set, and you can switch them off for any party. Switch on Attach a statement and the ledger goes with the message, so the reply is about paying rather than about which bill you mean.',
+          'Set the days once, and customers get a reminder on WhatsApp. You can switch reminders off for any chemist. Switch on Attach a statement and the ledger goes with the message. This needs the Own WhatsApp number add-on.',
         screen: 'reminder-schedule',
       },
       {
-        icon: 'Wallet',
-        title: 'The payment does not cost you a slice of the margin',
-        body:
-          'Zero MDR on UPI collections, no transaction cap, no monthly fee. On a business running at a few points of margin, a percentage taken from every receipt is a share of the profit rather than a cost of doing business.',
-        screen: 'settlements',
-      },
-      {
         icon: 'BarChart3',
-        title: 'You can see the ageing before it becomes a problem',
+        title: 'Check how old each chemist’s dues are',
         body:
-          'Debtor ageing on your own slabs, party by party, on the phone. On a sixty to ninety day cycle the bill that quietly crossed a hundred days is the one that turns into a fight, and it is visible here long before that.',
+          'In Reports, open Collections to see each chemist’s dues by age. Tap Ageing periods to change the days, or to count from the bill date in place of the due date.',
         screen: 'receivables-report',
       },
       {
         icon: 'BookOpen',
-        title: 'The purchase side comes in from the bill itself',
+        title: 'Read the supplier’s bill from a PDF or photo',
         body:
-          'Photograph the supplier invoice or drop the PDF in and the purchase voucher is built with its item lines ready to check. Bank statements import and match the same way, which is the hour at the end of the day nobody wants.',
+          'Upload the PDF or take a photo of the supplier’s bill. Takkada fills the purchase bill with its item lines, and you check them before you save.',
         screen: 'import-detect',
       },
     ],
     comparison: {
-      heading: 'What a long-credit, thin-margin trade needs',
+      heading: 'Takkada and other Tally mobile apps for pharma',
       othersLabel: 'Other Tally mobile apps',
       rows: [
         {
-          feature: 'Cost of receiving a payment',
-          takkada: 'Zero MDR on UPI, no cap, no monthly fee',
-          others: 'Usually a gateway percentage, or no collection at all',
+          feature: 'Charge on a UPI payment',
+          takkada: 'Zero MDR, no monthly fee, with a yearly paid add-on',
+          others: 'Ask what each payment costs',
         },
         {
           feature: 'Reminder control per party',
           takkada: 'Pre-due and post-due schedules, one a day at most',
-          others: 'Reminders exist. Schedules and caps usually do not.',
+          others: 'Some apps schedule reminders too',
         },
         {
           feature: 'Cancel an e-invoice or e-way bill from the phone',
-          takkada: 'Yes, with the portal reason codes',
-          others: 'Generation is common. Cancellation is not offered.',
+          takkada: 'Yes, with the reason the GST portal needs',
+          others: 'Some apps cancel e-invoices too',
         },
         {
           feature: 'Debtor ageing on your own slabs',
           takkada: 'Yes, on the phone, party by party',
-          others: 'Fixed slabs, or desktop only',
+          others: 'Check if you can change the day ranges',
         },
         {
           feature: 'Receipt reconciled into Tally without typing',
-          takkada: 'Yes, including partial and unreferenced payments',
-          others: 'Rarely offered',
+          takkada: 'Yes, for UPI payments, with the same add-on',
+          others: 'Not mentioned on the pages we read',
         },
       ],
       disclaimer:
-        'Compared against the general category of Tally mobile apps on 8 August 2026. Individual products differ, so check the one you are weighing us against.',
+        'Other apps: from the public pages of 2 Tally mobile apps, read on 27 December 2026. Apps differ and change, so check the one you are comparing.',
     },
     planPointer: {
       plan: 'Growth',
@@ -304,19 +306,19 @@ export const PERSONAS = [
     faqs: [
       {
         q: 'Our chemists take 60 to 75 days. Does an app change that?',
-        a: 'It changes the part you control. The reminder going out three days before the due date, every time, without anyone remembering to send it, is what moves a payment from the sixth week to the fourth. The ledger, if you attach it to the message, removes the usual round of "which bill is this". None of that forces a slow payer to pay, and we would not claim otherwise, but the days lost to nobody having asked yet do come back.',
+        a: 'It helps you ask on time. Set the days before and after the due date, and reminders go on WhatsApp by themselves from your own number, which is a paid add-on. You can attach the statement, so the chemist sees which bills are due. We do not promise that a chemist will pay sooner.',
       },
       {
-        q: 'Can I cancel an e-invoice from the phone if the order is called off?',
-        a: 'Yes. Cancelling the IRN and cancelling the e-way bill both work from the invoice screen, with the reason codes the portal requires and a check that the document is still inside the window the portal allows. The cancelled status is written back against the same voucher in Tally, so your books and the portal do not drift apart. This is the piece the rest of the category does not currently offer.',
+        q: 'Can I cancel an e-invoice from the phone?',
+        a: 'Yes, within the 24 hours the government allows. Open the bill, tap Cancel GST doc and pick a reason. For an e-invoice the choices are Duplicate and Data entry mistake. The bill is then marked cancelled too, in Takkada and in Tally, so make a new one if the sale is still on. An e-way bill can also be cancelled because the order was cancelled.',
       },
       {
-        q: 'How much does the zero-MDR collection actually save on our numbers?',
-        a: 'It depends on how much of your turnover moves through the collection. A percentage-based charge on a business running at four or five points of margin takes a visible share of the profit rather than a rounding error off the top line. Bring your annual collected value to the demo and we will work the arithmetic on your own figures instead of quoting a saving we cannot verify.',
+        q: 'How much will zero MDR save us?',
+        a: 'It depends on how much you collect online and what you pay for it now. UPI collection here has zero MDR, and the add-on has a yearly price. Bring both figures to the demo call and we will work out the difference with you.',
       },
       {
-        q: 'Does this handle batch and expiry the way pharma needs?',
-        a: 'Batch-wise entry works where your Tally already tracks it, because the vouchers written back are ordinary Tally vouchers against your existing stock items and batches. What the app does not do is manage expiry or near-expiry returns as a workflow of its own. If that is the deciding requirement, say so on the call and we will tell you plainly where the line is.',
+        q: 'Does it handle batch and expiry?',
+        a: 'Yes, for items you keep in batches in Tally. You pick batches on bills, orders, challans, returns and purchase bills. An expired batch is tagged Expired, and the app asks before you sell it. Batch history lists every bill of a batch, which helps in a recall. There is no separate screen for sending near-expiry stock back to the company.',
       },
       {
         q: 'Can I run a physical stock count for medicines kept by batch?',
@@ -342,6 +344,11 @@ export const PERSONAS = [
         title: "Ledger Reconciliation in Tally: Match Your Books to the Party's",
       },
     ],
+    seeAlso: {
+      lead: 'For batch prices and batch history, see',
+      to: '/batch-expiry-tally/',
+      label: 'Batch and expiry in Tally',
+    },
     priority: 0.8,
   },
 
@@ -353,14 +360,14 @@ export const PERSONAS = [
     subheadline:
       'Handle orders, stock and billing for seeds, fertilisers and crop protection products. Keep daily distribution activities organised and connected with Tally.',
     answerPoints: [
-      'Manage seeds, fertilisers and pesticide products',
-      'Track stock and product availability',
-      'Create retailer orders and sales invoices',
-      'Track customer balances and pending payments',
+      'Bill in bags at a rate per quintal',
+      'Check stock in each godown',
+      'Take dealer orders and make sales bills',
+      'Type the season’s credit note on the phone',
+      'Set your own day ranges for ageing',
     ],
-    // 54 words.
     answer:
-      'A Tally app for agri-input distributors has to follow the crop cycle. Takkada shows debtor ageing on slabs you set, so a season-long receivable reads correctly instead of looking overdue from week five. Orders, invoices and credit notes go in from the phone, and UPI collection posts into Tally at zero MDR.',
+      'A Tally app for agri-input distributors lets you bill seeds and fertiliser from the phone and check dues for the season. In Takkada you bill in bags at a rate per quintal, and set your own day ranges for debtor ageing. Orders, bills and credit notes go into your Tally. UPI collection at zero MDR is an add-on.',
     waContext: 'feature-tally-app-for-agri-input-distributors',
     waMessage:
       'Hi, we distribute seed and fertiliser and our krishi kendra receivables run across a crop cycle. Can you show me how Takkada handles ageing, schemes and collections?',
@@ -379,21 +386,21 @@ export const PERSONAS = [
     hero: { screen: 'sales-analytics' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-08-08',
-    walkthroughHeading: 'One season, from the pre-sowing dispatch to the settlement',
+    updated: '2026-12-27',
+    walkthroughHeading: 'From the first bill to the last payment of the season',
     walkthrough: [
       {
-        icon: 'Truck',
-        title: 'The stock goes out before the season, from wherever it is lying',
+        icon: 'PackageCheck',
+        title: 'Bill in bags at a rate per quintal',
         body:
-          'Challans and invoices raised from the phone, against the godown the material is actually in. Branch and warehouse stock read separately, so the depot near the mandi is not confused with the main store when a dealer asks what you can send.',
-        screen: 'van-loading',
+          'In Settings, Invoices, switch on Rate per another unit. On the bill, enter 10 Bag, choose Quintal beside the rate and type it. Takkada works out the amount and the bill still shows bags, the same way Tally does.',
+        screen: 'bill-bags-rate-per-quintal',
       },
       {
         icon: 'Clock',
-        title: 'The ageing report speaks in seasons',
+        title: 'Set the ageing days to your crop cycle',
         body:
-          'Set the slabs to the cycle you actually sell on instead of thirty, sixty and ninety days. A receivable that always had to wait for the harvest stops reading as overdue, and the one that has genuinely slipped past the crop stands out.',
+          'In Reports, open Collections and tap Ageing periods. Change the days from 30, 60 and 90 to the ones that fit your season. The Excel and PDF use the same days.',
         screen: 'receivables-report',
       },
       {
@@ -406,73 +413,77 @@ export const PERSONAS = [
       },
       {
         icon: 'MessageCircle',
-        title: 'Reminders that arrive when the money exists',
+        title: 'Switch reminders off for one dealer',
         body:
-          'Switch reminders off for a dealer waiting on the mandi, so he is not chased every week from the day of dispatch. When the season turns, switch them on. The reminder carries the payment link, and the ledger if you switch on Attach a statement.',
+          'If a dealer pays after the harvest, switch reminders off for that dealer and switch them on when the payment is due. Automatic reminders go from your own WhatsApp number, which is a paid add-on. Switch on Attach a statement to send the ledger too.',
         screen: 'reminder-schedule',
       },
       {
         icon: 'Wallet',
-        title: 'The payment lands and books itself',
+        title: 'Get the receipt entered in Tally',
         body:
-          'Zero MDR on UPI collections, no transaction cap, no monthly fee. The receipt posts into Tally against the right bills on its own, including a single large settlement clearing a season of invoices at once.',
+          'With the UPI payment collection add-on, the dealer pays on a link at zero MDR. The receipt goes into Tally against the bills it covers, even when one payment covers many bills.',
         screen: 'settlements',
       },
     ],
     comparison: {
-      heading: 'What a crop-cycle receivable needs that a calendar report misses',
+      heading: 'Takkada and other Tally mobile apps for agri-inputs',
       othersLabel: 'Other Tally mobile apps',
       rows: [
         {
           feature: 'Debtor ageing slabs',
           takkada: 'Set to your own cycle, carried into the exports',
-          others: 'Usually fixed at 30, 60 and 90 days',
+          others: 'Check if you can change the day ranges',
         },
         {
           feature: 'Credit notes from mobile',
           takkada: 'Yes, written back against the dealer in Tally',
-          others: 'Credit notes are commonly missing from mobile entry',
+          others: 'Some apps offer it',
         },
         {
           feature: 'Godown-wise stock and dispatch',
           takkada: 'Yes, per warehouse, with access scoped per person',
-          others: 'Company-level stock, rarely per godown',
+          others: 'Some apps show godown stock too',
         },
         {
           feature: 'Holding reminders for one party',
           takkada: 'Switch reminders on or off for each dealer',
-          others: 'One schedule for everybody, or manual sends',
+          others: 'Some apps let you choose the customers',
         },
         {
-          feature: 'Cost of receiving a season settlement',
-          takkada: 'Zero MDR on UPI, no cap, no monthly fee',
-          others: 'Usually a gateway percentage, or no collection at all',
+          feature: 'Charge on a UPI payment',
+          takkada: 'Zero MDR, no monthly fee, with a yearly paid add-on',
+          others: 'Ask what each payment costs',
         },
       ],
       disclaimer:
-        'Compared against the general category of Tally mobile apps on 8 August 2026. Individual products differ, so check the one you are weighing us against.',
+        'Other apps: from the public pages of 2 Tally mobile apps, read on 27 December 2026. Apps differ and change, so check the one you are comparing.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Voucher creation, challans and credit notes from mobile start here. UPI payment collection is an add-on available on either plan.',
+        'Bills, challans and credit notes from the phone are on Growth and Pro. UPI payment collection is an add-on on either plan.',
     },
     faqs: [
       {
         q: 'Our dealers pay after the harvest. Can the ageing report reflect that?',
-        a: 'Yes. The slabs are yours to set rather than fixed at thirty, sixty and ninety days, and the boundaries you choose carry through to the exported report as well as the screen. That matters because on a crop cycle a standard ageing report marks almost your entire book as overdue, which makes it useless for spotting the dealer who has actually slipped.',
+        a: 'Yes. You choose the day ranges, and both the screen and the exported report use them. A dealer who pays after the harvest then shows in the range you expect, and you can see who has gone past it.',
       },
       {
         q: 'Can we raise the season scheme settlement from the app?',
         a: 'You can raise the credit note from the app, and it is written back into Tally against the dealer like any other voucher. You work out the scheme amount yourself and type it in. You and the dealer then work from the same figure.',
       },
       {
-        q: 'We stock at several depots. Does it handle godown-wise?',
-        a: 'Yes. Stock reads per godown rather than only at company level, dispatch happens against the godown the material is really in, and a team member can be limited to the warehouses he is allowed to move stock from. Note that the warehouse restriction applies to stock movements such as journals and challans, and does not restrict which invoices he can see.',
+        q: 'Can I bill in bags when the rate is per quintal?',
+        a: 'Yes, on Growth and Pro. Switch on Rate per another unit in Settings, Invoices. The item needs both units in Tally, with how many bags make a quintal. On the bill you keep the quantity in bags and choose Quintal beside the rate. Only the owner or a full access member can switch this on.',
       },
       {
-        q: 'The season is three months of the year. Is the app worth it for the rest?',
-        a: 'The collection and reminder side earns its keep in the settlement window, which is short and intense. The rest of the year the value is in the ordinary work: purchase bills coming in from a photo, bank statements matching themselves, stock across depots being visible without a call to the godown. Whether that adds up for your business is a fair question to put to us on the demo with your own numbers.',
+        q: 'We stock at several depots. Does it handle godown-wise?',
+        a: 'Yes. You see stock for each godown and pick the godown on the bill or challan. You can also limit a team member to chosen godowns. That limit covers godown stock reports, stock journals and delivery challans. It does not cover which bills they can see.',
+      },
+      {
+        q: 'Our season is 3 months. What do we use it for after that?',
+        a: 'Outside the season you can still make purchase bills from a photo, match bank statements and check stock in each godown from the phone. If that work is small in your business, tell us on the demo call. We will say plainly if one season is enough to pay for it.',
       },
     ],
     relatedPosts: [

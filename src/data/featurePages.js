@@ -52,6 +52,7 @@
  * @property {{plan: string, note: string}} planPointer
  * @property {Array<{q: string, a: string}>} faqs
  * @property {Array<{slug: string, title: string}>} relatedPosts
+ * @property {Array<{slug: string, label: string}>} [relatedPages]  other pages of this site, linked after the FAQ
  * @property {number} priority                 sitemap priority
  */
 
@@ -77,6 +78,7 @@ import { HRMS_PAGES } from './featurePagesHrms.js';
 import { STOCK_COUNT_PAGES } from './featurePagesStockCount.js';
 import { CUSTOM_FIELDS_PAGES } from './featurePagesCustomFields.js';
 import { REPORTS_PAGES } from './featurePagesReports.js';
+import { DECEMBER_PAGES } from './featurePagesDecember.js';
 
 /** @type {FeaturePage[]} */
 const FIRST_BATCH = [
@@ -84,202 +86,163 @@ const FIRST_BATCH = [
     slug: 'salesman-app-tally',
     searchPhrase: 'Salesman app for Tally',
     overline: 'TEAM SALES',
-    headline: 'Manage your sales team and orders directly from their phones.',
-    // Frames the distributor's day, not the product. The capability list is the
-    // answer block's job, and saying it twice made the hero read as filler.
+    headline: 'Give each salesman a route and check the visits.',
     subheadline:
-      'Give your salesmen an easy way to manage customer visits, check product details and place orders while on the go. Keep sales activity connected with your Tally data.',
+      "Your salesman sees today's shops, what each one owes and a Take order button. You see the day's visits, orders and receipts for each salesman on one page.",
     answerPoints: [
-      'Access customer and product details on the go',
-      'Create and submit sales orders from the app',
-      'Check product rates and availability',
-      'Keep sales activities connected with Tally',
+      'Make beats and pick a salesman for each day',
+      'Check in at each shop with a camera photo',
+      'See shops visited, shops missed and overdue amounts',
+      'Set monthly targets for sales and for collection',
+      'Work out commission on orders or on invoices',
     ],
-    // Front-loaded answer, 55 words. This is the passage an AI-search engine
-    // lifts, so it is entity-first by design and answers the query in the
-    // opening sentence. The hero copy above it stays distributor-first
-    // (CLAUDE.md §11).
-    // 58 words. Beats and the dispatch load sheet joined the module on
-    // 2026-08-11 (live on prod, both repos), so the answer carries them.
     answer:
-      'Takkada is a salesman app for Tally. Your field team works fixed beats, checks in with geo-tagged photos, books orders against live stock, raises invoices, and collects by UPI, all from a phone. The godown loads the orders onto a van in Dispatch, and everything lands in your Tally as vouchers, with targets and commission worked out per salesman.',
+      "Takkada is a salesman app for Tally. Your salesman opens today's route, checks in at each shop with a camera photo, takes orders and records payments. The orders and receipts go to your Tally. You open one page to see each salesman's day, and Team Sales shows targets and commission. It comes with the Pro plan.",
     waContext: 'feature-salesman-app-tally',
     waMessage:
-      'Hi, I have salesmen in the market and want their visits, orders and collections coming into my Tally. Can you show me how Takkada does it?',
+      'Hi, I use Tally and have salesmen in the market. Please show me the route, the visit photos and the commission report in Takkada.',
     seo: {
-      title: 'Salesman App for Tally: Order Booking on Mobile | Takkada',
+      title: 'Salesman App for Tally: Route, Orders, Visits | Takkada',
       description:
-        'Field sales app with Tally integration: salesmen book sales orders, make bills and collect by UPI from the shop. Beats, visit photos and commission.',
+        "Salesman app for Tally: today's shops with dues on the phone, visit photos, orders and receipts into Tally, monthly targets, and commission per salesman.",
     },
     llms: {
       section: 'Features',
       title: 'Salesman app for Tally',
       summary:
-        'Field-sales module for distributors on Tally: dealers grouped into beats, each run on the weekdays you tick, by a different salesman on different days if you like, one-tap check-in, geo-tagged photo proof of every visit, orders against live stock, a loading sheet per van from Dispatch, invoicing and UPI collection from the shop, plus targets, commission and role-based access per salesman.',
+        "Field sales module for distributors on Tally. Shops are grouped into beats, with a salesman for each weekday. The salesman's phone lists today's shops with outstanding, overdue, last visit and last order, and Call, Navigate and Take order buttons. Check-in needs a live camera photo with time and location. The owner opens one page per salesman per day. Team Sales ranks salesmen on orders or invoices, with sales and collection targets and commission before GST. Included in Pro.",
     },
     footerLabel: 'Salesman app',
-    // The hero mockup is this page's LCP element, so it renders eagerly at high
-    // fetch priority and its bytes are pinned in scripts/checkImageBudgets.mjs.
-    // A real Guwahati storefront with the coordinates and timestamp on it does
-    // more for trust than any diagram of the feature (CLAUDE.md craft rule 4).
     hero: { screen: 'field-visits' },
     author: 'founder',
     datePublished: '2026-08-08',
-    // 2026-11-10: beats became day-wise (Team Sales, claims B1, B2, B5):
-    // weekdays per beat and a salesman per day. Holiday-aware routes, date
-    // overrides and route optimisation are not claimed.
     updated: '2026-12-27',
-    // No `walkthrough` on this page, on purpose (2026-08-12). It used to carry
-    // an 8-card grid AND the tour below, which narrated the same day twice and
-    // read as two competing stories. The grid's bottom-cropped phones also sat
-    // at eight different heights because each card cropped after a
-    // variable-length paragraph. The tour is now the page's only story and it
-    // runs the whole day in order. FeaturePage renders the grid section only
-    // when `walkthrough` is non-empty, so the other 26 pages are untouched.
-    //
-    // Scroll-driven tour: one salesman's day, morning to night, six stations.
-    // The reader's scroll advances the stations (no timer), and every
-    // screenshot is an already-shipped sanitised mockup.
     tour: {
       overline: 'One day on a beat',
-      heading: 'One day on a beat, from the first shop to the last rupee.',
+      heading: 'How the salesman app works',
       intro:
-        'Follow one salesman through his day. Every screen here is what he sees in the market, and every entry lands in your Tally while he is still standing at the shop.',
+        'These are the screens your salesman uses during the day, and the ones you open to check the work.',
       stations: [
         {
-          title: 'Nine in the morning, he opens his beat',
+          title: 'Make a beat and assign it',
           body:
-            'Your dealers sit in beats, the fixed routes your market already runs on, with a salesman on each day it runs. He opens the app and today’s shops are already listed for him.',
+            'Group your shops into beats, tick the days each beat runs and pick a salesman for each day. You can also add a Tally group, and shops that join the group later join the beat too. Week view shows who runs which beat.',
           screen: 'beats',
         },
         {
-          title: 'He checks in, and the visit proves itself',
+          title: "Open today's route",
           body:
-            'One tap marks the visit with the time and the place, and it carries a geo-tagged, time-stamped photo. The shop front, the shelf, the stock lying in the corner. Nothing to argue about at month end.',
+            "Field Visits lists today's shops with the outstanding and overdue amount, last visit and last order. Your salesman can tap Call, Navigate or Take order beside a shop. Navigate shows once the shop's location is saved.",
+          screen: 'salesman-route-today',
+        },
+        {
+          title: 'Check in at the shop',
+          body:
+            "Tap Check In and the camera opens. The photo is saved with the time and location. A gallery picture can't be used. If there is no signal, the visit stays on the phone and goes up later.",
           screen: 'field-visits',
         },
         {
-          title: 'The order is booked against live stock',
+          title: 'Take the order or the payment',
           body:
-            'Live stock sits next to every item, so nobody promises what the godown does not have. It lands in your Tally as a sales order the moment he saves it, with the pending quantity tracked until it ships.',
-          screen: 'godown-stock',
+            'Take order opens a sales order for that shop. Orders and receipts go to your Tally. In Settings, you can switch on Orders only after check-in, and Salesman receipts need approval if an Admin or Manager should check them first.',
+          screen: 'add-items',
         },
         {
-          title: 'The godown loads the van from one sheet',
+          title: "See the salesman's day",
           body:
-            'In Dispatch, the godown picks the beat, ticks its orders and adds them to a van. That van’s loading sheet prints from there. With the Proof of Delivery add-on, the driver marks each shop delivered on his phone.',
-          screen: 'van-loading',
+            "Open a salesman's day to see each shop visited, how long the visit took, and the orders and receipts from those shops. Missed shops are listed with their overdue amount. A check-out more than 50 metres from the check-in shows in red.",
+          screen: 'live-tracking-day',
         },
         {
-          title: 'The invoice reaches the retailer on WhatsApp',
+          title: 'Check targets and commission',
           body:
-            'The invoice posts with items, GST and your Tally number series. The PDF and a Pay now link reach the retailer before your salesman leaves the shop, and the UPI receipt matches itself against that bill.',
-          screenshot: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-          screenshotAlt: 'WhatsApp chat with a Takkada invoice PDF and a Pay now link',
-        },
-        {
-          title: 'By night you already know how the day went',
-          body:
-            'Visits, orders and collections per salesman as they land, with monthly targets and commission worked out on orders or on bills, before GST. The evening call asking everyone what they did stops being necessary.',
+            'In Team Sales, choose Orders or Invoices and see salesmen ranked by amount. Set a monthly sales target, a monthly collection target and a commission percent for each one. Commission is counted before GST and after discount.',
           screen: 'salesman-summary',
         },
       ],
-      // RBAC is not a station: it has no hour in the day, and dropping it into
-      // the timeline is exactly the "everything at random" feel this refactor
-      // removes. It keeps its FAQ answer and its comparison row.
       footnote:
-        'View and create rights are set per register, per person. You can restrict which ledgers and which stock groups a salesman sees, so the field team works without your whole book being open to them.',
+        'You set view and create rights per register, for each person. A salesman can also be limited to certain customers, ledger groups and stock groups.',
     },
-    // The exported Team Sales sheet (Ronak, 2026-09-20 15:10): the one page
-    // an owner actually forwards. Registry slug, same file the homepage's
-    // Tally stop enlarges; capture #8 of plan 2026-09-20-001 replaces it once
-    // the demo receipts carry names.
     sheet: {
       screen: 'sheet-salesman',
       overline: 'THE SHEET',
-      heading: 'Salesman-wise sales, invoices and collections, exported',
-      body: 'Team Sales exports one sheet for any period: each member with the invoices raised, the sales they add up to, the receipts logged, the amount collected and the commission earned. Send it to the accountant or open it in Excel, and the month-end argument starts from one number.',
+      heading: 'Team Sales report in Excel or PDF',
+      body:
+        'Pick a period and tap Export. The report has separate parts for summary, sales, receipts and items sold by each salesman. You get it as an Excel file or as an A4 PDF.',
     },
     comparison: {
-      heading: 'What changes once the order leaves the shop',
-      othersLabel: 'Other Tally mobile apps',
+      heading: 'Running salesmen with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Voucher types your team can raise from the phone',
-          takkada: 'Over 15, including credit and debit notes, contra and stock journal',
-          others: 'A narrower set, typically built around sales and orders',
+          feature: "Today's shops",
+          takkada: "On the salesman's phone, with dues and last order",
+          others: 'Your staff keeps the route list',
         },
         {
-          feature: 'Collecting the money on the same visit',
-          takkada: 'UPI link on every invoice at 0% MDR, no transaction cap, no monthly fee',
-          others: 'Reminders, without a zero-MDR collection option',
+          feature: 'Checking a visit',
+          takkada: 'Camera photo with time and location',
+          others: 'Your salesman tells you',
         },
         {
-          // "close" was here and it was wrong. The e-way bill closure facility
-          // is not in force: GSTN Advisory No. 668 of 29 July 2026 put it in
-          // abeyance until further notice, so no app can offer it, ours
-          // included. Our own content/blog/e-way-bill-closure-rule-2026.md has
-          // said so since 2026-08-04. Cancellation is real and code-verified
-          // (cancel-gst-compliance Edge Function, gated by
-          // einvoice_ewaybill_mobile), so that is what we claim.
-          feature: 'E-invoice and e-way bill from the phone',
-          takkada: 'Generate and cancel, both written back into Tally',
-          others: 'Generate only',
+          feature: 'Taking the order',
+          takkada: 'Made at the shop and sent to Tally',
+          others: 'Written down, then typed at the office',
         },
         {
-          feature: 'Entering a purchase bill or a handwritten order from a photo',
-          takkada: 'Photograph it and check the lines before it posts',
-          others: 'Not offered',
+          feature: 'Shops missed',
+          takkada: 'Listed by name with the overdue amount',
+          others: 'Your staff checks by phone',
         },
         {
-          feature: 'How the licence is counted',
-          takkada: 'Per business',
-          others: 'Often per device, so every extra phone costs again',
+          feature: 'Commission',
+          takkada: 'Counted on orders or invoices, before GST',
+          others: 'Your staff works it out in Excel',
         },
       ],
-      disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Pro',
-      note: 'Role-based access comes with every plan. Team Sales and field visit check-in are part of the Pro plan.',
+      note:
+        'Beats, Team Sales and visit check-in come with the Pro plan. Each extra salesman login is charged per year.',
     },
     faqs: [
       {
-        q: 'What does a salesman app for Tally actually do?',
-        a: 'It gives your field team the parts of Tally they need in the market and writes their work back into your books. A salesman checks in at a shop, sees the party ledger and live stock, books an order or raises an invoice, takes a UPI payment, and captures a geo-tagged photo of the visit. Each of those becomes a voucher in your Tally, so nobody re-enters the day in the evening.',
-      },
-      {
-        q: 'Is Takkada a sales order app with Tally integration?',
-        a: 'Yes. Your salesman books the order at the shop with live stock in front of him, and it becomes a sales order in your Tally against that party. The pending quantity is tracked until it ships.',
-      },
-      {
-        q: 'Can a salesman make a bill from the shop?',
-        a: 'Yes. He raises the invoice on his phone and it posts to your Tally in your number series. He can share the PDF with the retailer on WhatsApp, with a payment link if you take the Payment Collection add-on.',
-      },
-      {
-        q: 'Does the salesman need Tally installed on his phone?',
-        a: 'No. Tally stays on your machine in the office and stays the system of record. A connector on that machine syncs with the Takkada app, so your salesman carries only the app on an ordinary Android or iPhone. He never opens Tally, and he never gets a Tally licence of his own.',
-      },
-      {
         q: 'Can I stop a salesman from seeing my whole ledger?',
-        a: 'Yes. View and create rights are set per register and per person, and you can restrict which ledgers and which stock groups a user sees. A salesman can be given his own parties and the registers he needs to work, while purchase costs, other salesmen’s parties and the rest of the book stay out of his view.',
-      },
-      {
-        q: 'Can I set up beats or routes for my salesmen?',
-        a: 'Yes. You group your dealers into beats, the fixed routes your market already runs on, tick the weekdays each beat runs and pick who runs it each day, so the same beat can go to a different salesman on Tuesday. A beat with no days ticked runs every day. In Dispatch, the godown picks the beat, ticks its orders, adds them to a van and prints that van’s loading sheet. With the Proof of Delivery add-on, the driver marks each shop delivered on his phone.',
-      },
-      {
-        q: 'What happens to the order the salesman books at the shop?',
-        a: 'It becomes a sales order in your Tally against the right party and the right items, with the pending quantity tracked until it ships. When you convert it to an invoice, the retailer gets the PDF and a payment link on WhatsApp, and the receipt reconciles itself against that invoice once they pay.',
+        a:
+          'Yes. For each person, you choose which registers they can view or create in. You can also limit them to certain customers, ledger groups and stock groups. In Team Sales, a salesman can be set to see only their own sales.',
       },
       {
         q: 'Does it work when the shop has no network?',
-        a: 'Visit check-in and check-out are saved on the phone without signal and upload when signal returns. A new sales invoice made with no internet is kept on the phone and sent by itself later. Orders and receipts need a connection. On ordinary 4G they go through normally. In a dead-signal pocket the salesman has to move to where there is signal before an order or receipt goes through.',
+        a:
+          'Check-in and check-out are saved on the phone and go up when the signal is back. A new sales invoice is also kept and sent later. Orders and receipts need internet, so your salesman has to save those where there is signal.',
       },
       {
-        q: 'How does commission get calculated?',
-        a: 'Each salesman carries a monthly target, and progress updates as orders or invoices come in against his name. Commission is worked out per salesman on orders or on bills, whichever you choose, on the value before GST and after discount. Money collected has its own target and earns no commission.',
+        q: 'How is commission worked out?',
+        a:
+          'You set a percent for each salesman, on orders or on invoices. It is counted on the value before GST and after discount. Money collected has its own target but earns no commission. To set a different percent for each item, you need the FMCG module, which is an add-on.',
+      },
+      {
+        q: 'Do bills made in Tally count for the salesman?',
+        a:
+          "Yes. Open Customers beside the salesman's name in Team Sales and add their customers, or a whole Tally group. Bills, receipts and returns made in Tally for those customers then count for that salesman. If an entry is on the wrong name, someone with full access can move it to another salesman.",
+      },
+      {
+        q: "Are returns taken off a salesman's sales?",
+        a:
+          'Yes. When Team Sales is set to Invoices, returns come off the sales. Rank and target progress use the figure after returns. You can tap Returns beside a salesman to see each one.',
+      },
+      {
+        q: 'Can I see where my salesmen are during the day?',
+        a:
+          "Yes, on the Pro plan. Android phones share location from Start day to End day, even when Takkada isn't open on the screen. An iPhone shares it only while Takkada is open. You see the map on the Field team screen, on a phone or a computer.",
+      },
+      {
+        q: 'Does each salesman need a Tally licence?',
+        a:
+          'No. Tally stays on your office computer, and your salesman uses only the Takkada app on Android or iPhone. Each plan comes with 1 user, and every salesman you add is an extra user, charged per year.',
       },
     ],
     relatedPosts: [
@@ -304,8 +267,26 @@ const FIRST_BATCH = [
         title: 'Salesman Order Taking Without Re-Entry: Punch It Once, Into Tally',
       },
       {
-        slug: 'beat-plan-kya-hota-hai',
-        title: 'Beat Plan Kya Hota Hai: Distributor Ke Liye Din-Wise Route Plan',
+        slug: 'salesman-targets-and-commission-from-tally',
+        title: 'Salesman Targets and Commission Computed from Tally Sales',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'salesman-location-tracking-app',
+        label: 'Live tracking',
+      },
+      {
+        slug: 'sales-order-on-mobile',
+        label: 'Sales orders',
+      },
+      {
+        slug: 'dispatch-app-tally',
+        label: 'Dispatch',
+      },
+      {
+        slug: 'order-booking-app-tally',
+        label: 'Customer order link',
       },
     ],
     priority: 0.9,
@@ -321,7 +302,7 @@ const FIRST_BATCH = [
     answerPoints: [
       'Share payment requests with customers',
       'Make it easier for customers to pay outstanding dues',
-      'Track received and pending payments',
+      'Show a UPI QR for an unpaid bill',
       'Keep payment records updated in Tally',
     ],
     // 46 words. Carries the locked pricing sentence verbatim.
@@ -345,21 +326,21 @@ const FIRST_BATCH = [
     hero: { screen: 'settlements' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-08-08',
-    walkthroughHeading: 'One bill, paid and reconciled',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How payment collection works',
     walkthrough: [
       {
         icon: 'Link2',
-        title: 'The pay link rides on the invoice',
+        title: 'Send a UPI link with the invoice',
         body:
-          'Every invoice you raise carries its own UPI link for the exact amount. Nothing to generate on the side, nothing to paste into a chat.',
-        screen: 'invoice-summary-send',
+          'With the UPI payment collection add-on, each invoice has its own UPI link. You do not make the link separately.',
+        screen: 'email-inbox-invoice',
       },
       {
         icon: 'Send',
-        title: 'It reaches him where he already reads',
+        title: 'The customer pays from WhatsApp',
         body:
-          'The invoice PDF and the link go out on WhatsApp. He pays from the same message, on the UPI app already on his phone, without an account on anything of ours.',
+          'The customer gets the invoice PDF and the link on WhatsApp, and pays with any UPI app. There is no app to install and no account to make.',
         image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
         alt: 'Invoice PDF and payment link delivered to a retailer on WhatsApp',
         width: 600,
@@ -367,17 +348,24 @@ const FIRST_BATCH = [
       },
       {
         icon: 'Wallet',
-        title: 'The money goes to your bank, not a wallet',
+        title: 'The money comes to your bank account',
         body:
-          'Collections settle into your own current account. You are not withdrawing from a balance held somewhere else, and there is no cut taken out of the rupees on the way.',
+          'Payments are settled to your own current account. Takkada does not hold the money. UPI collections are at 0% MDR.',
         screen: 'settlements',
       },
       {
         icon: 'BookOpen',
-        title: 'The receipt finds its own invoice',
+        title: 'The receipt is entered in Tally',
         body:
-          'The entry posts into Tally against the bill it settles. When one payment covers three invoices it splits across all three, so the party ledger is right without anyone matching it in the evening.',
+          'Takkada makes the receipt against the bill that was paid. If one payment covers 3 bills, it is divided across the 3.',
         screen: 'party-detail',
+      },
+      {
+        icon: 'QrCode',
+        title: 'Show a QR for an unpaid bill',
+        body:
+          'Add your UPI ID to a bank account and switch on UPI QR on unpaid invoices. Tap the QR icon on the bill, and the customer scans your phone. The money goes to your bank. Takkada cannot see this payment, so tap Record receipt when it comes.',
+        screen: 'collect-via-upi',
       },
     ],
     comparison: {
@@ -436,6 +424,14 @@ const FIRST_BATCH = [
         a: 'Straight into your own current account, the one your business already runs on. Takkada does not hold your collections in a balance that you then withdraw from, so there is no float sitting with anyone else and nothing extra to reconcile between a wallet and your bank.',
       },
       {
+        q: 'Can I collect by UPI without the payment add-on?',
+        a: 'Yes. Add your own UPI ID to a bank account in Takkada and show the QR for an unpaid bill. The customer pays your bank directly. You then record the receipt yourself. With the add-on, the customer gets a link and the receipt is entered for you.',
+      },
+      {
+        q: 'What does the customer see on the payment page?',
+        a: 'The page shows the bills, any returns or advances taken off, and the amount to pay. With the MIS Insights add-on, it also shows your logo, address and GSTIN. We share the price of MIS Insights on the demo call.',
+      },
+      {
         q: 'What if a retailer pays by cash or a direct bank transfer instead?',
         a: 'That still works the way it always has. You record the receipt in the app or in Tally and it behaves like any other entry. The collection link is there for the retailers who would rather pay from their phone, and it does not force everyone onto one method.',
       },
@@ -465,129 +461,143 @@ const FIRST_BATCH = [
     slug: 'payment-reminder-tally',
     searchPhrase: 'Payment reminder from Tally',
     overline: 'SMART REMINDERS',
-    headline: 'Remind customers about pending payments directly from your phone.',
+    headline: 'Send payment reminders by hand or automatically.',
     subheadline:
-      'Keep track of outstanding payments and send reminders to customers without making repeated calls. Help customers remember their dues and follow up on payments more easily.',
+      'Tick overdue customers and send reminders now, or set the days and time and Takkada sends them. Once a payment is entered in Tally, reminders for that bill stop.',
     answerPoints: [
-      'View pending and overdue customer payments',
-      'Send payment reminders directly from your phone',
-      'Share outstanding balance details with customers',
-      'Follow up on pending payments more easily',
+      'Tick many customers and remind them together',
+      'Set a gap of 1 to 90 days',
+      'Pick a time between 10:30 am and 8 pm',
+      "Approve the day's list before it goes",
+      'Remind for only the bills you tick',
     ],
-    // 46 words.
     answer:
-      'A payment reminder from Tally goes out on your own WhatsApp number, on a schedule you set. Pre-due nudges before the date, firmer ones after it, with the ledger or pending bills PDF if you switch it on. Per-party caps stop the same retailer being messaged twice in one day.',
+      'A payment reminder from Tally tells the customer the amount due, on WhatsApp or email. You can send it yourself, or Takkada can send it on the days and time you set. A customer gets at most 1 automatic reminder a day. Automatic WhatsApp reminders need the Own WhatsApp number add-on. Sending by hand is free.',
     waContext: 'feature-payment-reminder-tally',
     waMessage:
-      'Hi, I want automatic WhatsApp payment reminders going out against my Tally outstanding. Can you show me how the schedules work?',
+      'Hi, I use Tally and want to send payment reminders to my overdue customers, by hand and automatically. Please show me how it works.',
     seo: {
       title: 'Payment Reminder From Tally on WhatsApp | Takkada',
       description:
-        'Automatic payment reminders from Tally on WhatsApp. Pre-due and post-due schedules, never two in a day to one party, and a pay link inside.',
+        "Send a payment reminder from Tally by hand, or set the days and time and let it go automatically. Approve the day's list first. Paid bills are left out.",
     },
     llms: {
       section: 'Features',
       title: 'Payment reminders from Tally',
       summary:
-        'Automated WhatsApp payment reminders from your own WhatsApp number (a paid add-on), driven by live Tally outstanding: schedules that fire before and after the due date, at most one automatic reminder per party a day, the ledger or pending bills PDF attached if you switch it on, and a 0% MDR pay link inside the reminder itself.',
+        'Payment reminders by hand or on a schedule, from the outstanding in Tally. By hand: tick many customers, a Tally group or an age group, or only some bills of one customer. Automatic: a gap of 1 to 90 days, a send time from 10:30 am to 8 pm, no Sundays if switched on, a smallest amount, and approval of the list before it goes. At most 1 automatic reminder a day per customer. Automatic WhatsApp reminders need the Own WhatsApp number add-on.',
     },
     footerLabel: 'Payment reminders',
     hero: { screen: 'reminders' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-08-08',
-    walkthroughHeading: 'Set it once, then stop chasing',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How payment reminders work',
     walkthrough: [
       {
-        icon: 'CalendarClock',
-        title: 'You set the cadence, not the messages',
+        icon: 'Send',
+        title: 'Remind many customers at once',
         body:
-          'Decide how many days before the due date the first nudge goes, and how often one follows after. The app picks the wording for where that bill stands, so nobody is drafting anything.',
+          'In Collect, open Remind many. Tick customers or a whole Tally group, or pick an age such as 60-90 days. Check the total overdue and the PDF that will be attached, then tap WhatsApp.',
+        screen: 'remind-many',
+      },
+      {
+        icon: 'CalendarClock',
+        title: 'Set the days and time',
+        body:
+          'In Collect settings, switch on Smart Reminders. Choose every day, every 2, 3 or 7 days, or your own gap up to 90 days. Then pick the send time. In Who gets chased, switch reminders on for the customers you want.',
         screen: 'reminder-schedule',
       },
       {
-        icon: 'MessageCircle',
-        title: 'It arrives on WhatsApp with a pay link',
-        body:
-          'The message gives the amount due. Switch on Attach a statement and his ledger or pending bills PDF goes with it, so the reply is not "kaunsa bill". A payment link sits in it too, which turns the reminder into the place he pays.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'A WhatsApp reminder with the amount due and a payment link',
-        width: 600,
-        height: 1243,
-      },
-      {
-        icon: 'ShieldCheck',
-        title: 'One automatic reminder a day at most',
-        body:
-          'A limit per party per day, and parties you can hold back entirely. Your biggest retailer does not get four messages because four of his bills came due together.',
-        screen: 'reminders',
-      },
-      {
         icon: 'CheckCheck',
-        title: 'It stops on its own when he pays',
+        title: 'Approve the list first',
         body:
-          'The reminder run reads live outstanding from your books, so a bill that got settled drops out of the next cycle. Nobody is chasing money that already came in.',
-        screen: 'settlements',
+          "Switch on Ask me before sending. Each day's list then waits for you until the send time. Untick anyone you want to leave out and tap Approve & send. A reminder you do not approve is not sent.",
+        screen: 'reminder-when-settings',
+      },
+      {
+        icon: 'ListChecks',
+        title: 'Remind for some bills only',
+        body:
+          "Open the customer's bills and tick the ones you want. Tap Send on WhatsApp to send from your business number, or Send from my WhatsApp to use your phone. The reminder is for those bills only.",
+        screen: 'receivables-report',
+      },
+      {
+        icon: 'BookOpen',
+        title: 'See what was sent',
+        body:
+          'History in Collect lists reminders sent by WhatsApp, by email and by hand, day by day. A failed reminder shows the reason, such as a wrong number, and a button to fix it.',
+        screen: 'reminders',
       },
     ],
     comparison: {
-      heading: 'What separates a reminder that collects',
-      othersLabel: 'Other Tally mobile apps',
+      heading: 'Payment reminders with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'When reminders go out',
-          takkada: 'Before the due date and after it, on a schedule you set',
-          others: 'Usually only once a bill is already overdue',
+          feature: 'Sending to many customers',
+          takkada: 'Tick them on the phone and send once',
+          others: 'Your staff sends from the computer',
         },
         {
-          feature: 'What is in the message',
-          takkada: 'The amount due, a pay link, and a ledger or pending bills PDF if you switch it on',
-          others: 'A text line with the amount',
+          feature: 'Sending on fixed days',
+          takkada: 'Takkada sends at the time you set',
+          others: 'Your staff remembers and sends',
         },
         {
-          feature: 'Protection against over-messaging',
-          takkada: 'A cap per party per day, and parties you can hold back',
-          others: 'One message per open bill',
+          feature: 'Checking the list first',
+          takkada: 'Untick customers, then Approve & send',
+          others: 'Your staff picks whom to send to',
         },
         {
-          feature: 'Paying from the reminder itself',
-          takkada: 'Yes, at 0% MDR on UPI collections',
-          others: 'No link, or a link with a cut taken from it',
-        },
-        {
-          feature: 'Stopping once the bill is paid',
-          takkada: 'Reads live outstanding, so a settled bill drops out',
-          others: 'Depends on someone updating the list',
+          feature: 'Leaving out small amounts',
+          takkada: "Enter an amount in Don't remind below",
+          others: 'Your staff leaves them out',
         },
       ],
-      disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Sharing ledgers, invoices and reminders by hand is free on every plan. Automatic WhatsApp reminders and invoices need the Own WhatsApp number add-on on either plan.',
+        'Sending by hand from your own WhatsApp is free on Growth and Pro. Automatic WhatsApp reminders, and WhatsApp from Remind many, need the Own WhatsApp number add-on.',
     },
     faqs: [
       {
-        q: 'Do reminders go from my own WhatsApp number?',
-        a: 'Yes. Automatic reminders go only from your own WhatsApp Business number, a paid add-on, so ask your partner for it. Without it, you can still share a ledger, invoice or reminder by hand from your phone, free.',
+        q: 'Can Takkada send payment reminders automatically?',
+        a:
+          'Yes. Switch on Smart Reminders, set the days and time, and choose the customers. They get a reminder before the due date, on the due date, and again until the bill is paid. You need the Own WhatsApp number add-on.',
       },
       {
-        q: 'How do I stop a good customer from being pestered?',
-        a: 'Two ways. A party gets at most one automatic reminder a day, however many bills came due together, and you can hold specific parties back from the automatic run entirely. For those you keep the manual send, which is two taps when you decide the moment is right.',
+        q: 'Can I send reminders without the add-on?',
+        a:
+          'Yes, by hand. Tap Send from my WhatsApp, and your WhatsApp opens with the message typed. You tap send. This works for one customer at a time, and it is free on Growth and Pro.',
       },
       {
-        q: 'What does the retailer actually receive?',
-        a: 'A WhatsApp message with the amount due and the due date, and a payment link he can pay from immediately. Switch on Attach a statement and his ledger or pending bills PDF goes with it. Having the ledger in the same message removes the usual round of him asking which bill you mean and you digging out a statement.',
+        q: 'How often will one customer get a reminder?',
+        a:
+          'Not more than 1 automatic reminder a day, even if many bills are due. The gap you set is the same for all customers. To leave a customer out, switch off their reminders in Who gets chased.',
       },
       {
-        q: 'Will it keep chasing someone who has already paid?',
-        a: 'No. Each run reads current outstanding from your books rather than a list somebody maintained by hand, so an invoice that has been settled is simply not in the next cycle. This is the failure that makes distributors switch reminders off, and it is the reason the schedule is driven off live balances.',
+        q: 'What does the customer receive?',
+        a:
+          'A message with the amount due and the due date. You can attach a PDF of the full ledger or of unpaid bills only. With the UPI payment collection add-on, the message also has a link to pay.',
       },
       {
-        q: 'Can I send a reminder myself instead of waiting for the schedule?',
-        a: 'Yes. Open the party, tap send, and the same message goes out with the amount and due date. To attach his ledger or pending bills PDF, use Remind many. Distributors normally run the automatic schedule for the whole book and use the manual send for the handful of parties where they want to pick the timing themselves.',
+        q: 'Will a customer who has paid still get a reminder?',
+        a:
+          'Not after the receipt is in Tally and Takkada has synced. If the money has come but nobody has entered the receipt, the customer can still get a reminder. Ask me before sending helps you catch such customers.',
+      },
+      {
+        q: 'Can I leave out small amounts?',
+        a:
+          "Yes. Enter an amount in Don't remind below, and customers who owe less get no automatic reminder. You can also stop reminders on Sundays, or before the due date. Reminders you send yourself still go.",
+      },
+      {
+        q: 'Can reminders go by email?',
+        a:
+          'Yes, with the Email dispatch add-on. They can go automatically, or you can tap Email in Remind many. The PDF is attached. An email address must be saved for the customer.',
       },
     ],
     relatedPosts: [
@@ -600,12 +610,31 @@ const FIRST_BATCH = [
         title: 'How to Send a Payment Reminder From Tally on WhatsApp',
       },
       {
-        slug: 'scheduled-payment-reminders-tally',
-        title: 'Scheduled Payment Reminders That Send Themselves',
+        slug: 'send-reminders-from-your-own-whatsapp-number',
+        title:
+          'Payment Reminder From Your Own WhatsApp Number: Why the Sender Decides If It Gets Read',
       },
       {
         slug: 'whatsapp-payment-reminder-for-distributors',
         title: 'WhatsApp Payment Reminder for Distributors: A Cadence That Actually Collects',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'own-whatsapp-number-tally',
+        label: 'Own WhatsApp number',
+      },
+      {
+        slug: 'outstanding-receivables-on-mobile',
+        label: 'Outstanding receivables',
+      },
+      {
+        slug: 'ai-collection-calls',
+        label: 'AI collection calls',
+      },
+      {
+        slug: 'payment-collection-tally',
+        label: 'Payment collection',
       },
     ],
     priority: 0.9,
@@ -620,14 +649,13 @@ const FIRST_BATCH = [
       'Create and generate GST-compliant e-invoices directly from your phone. Get the IRN and signed QR added instantly.',
     answerPoints: [
       'Generate one e-invoice, or a whole van’s together on Pro',
-      'Generate IRNs instantly',
+      'Add a different delivery or dispatch address',
       'Download and share invoice PDFs',
-      'Cancel and re-issue e-invoices within 24 hours',
+      'Cancel a wrong e-invoice within 24 hours',
       'Download GSTR-1 JSON for your CA from GST Workbench',
     ],
-    // 50 words.
     answer:
-      'You can generate GST e-invoices from your phone, and the IRN with its signed QR comes back onto the same Tally voucher. No portal login, no desktop, no second entry. Cancel it from the app inside the government window when a buyer changes his mind, and Tally stays in step.',
+      'You can generate GST e-invoices from your phone, and the IRN and signed QR are saved on the same Tally voucher. You enter your e-invoice portal login once. If a bill is a duplicate or has a mistake, cancel its e-invoice from the app within 24 hours. Growth includes 300 free e-invoices and e-way bills a year, and Pro 600.',
     waContext: 'feature-e-invoice-from-phone',
     waMessage:
       'Hi, I want to generate e-invoices with IRN from my phone and have them written back into Tally. Can you show me how that works?',
@@ -649,35 +677,35 @@ const FIRST_BATCH = [
     hero: { screen: 'invoice-summary-send' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-10-31',
-    walkthroughHeading: 'From the item lines to a signed IRN',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How to make an e-invoice on your phone',
     walkthrough: [
       {
         icon: 'ListChecks',
-        title: 'Raise the invoice where you are standing',
+        title: 'Make the sales bill',
         body:
-          'Party, items, quantity, rate and GST, in your own numbering series. It is a Tally voucher from the moment you save it, not a note you copy over later.',
+          'Pick the customer and add the items with quantity, rate and GST. The bill takes the next number in your own series. If the bill is already made, open it and tap E-Invoice.',
         screen: 'godown-stock',
       },
       {
         icon: 'QrCode',
-        title: 'The IRN and QR come back onto that voucher',
+        title: 'Switch on Generate E-Invoice',
         body:
-          'One tap sends it for registration and the IRN with its signed QR lands against the same invoice. No portal login, and no separate document to reconcile against the one in your books.',
+          'On Invoice Summary, switch it on under Send bill and tap Create Invoice. The first time, enter your e-invoice portal username and password and tick Remember. The IRN and signed QR are saved on the bill and print on its PDF.',
         screen: 'invoice-summary-send',
       },
       {
-        icon: 'FileCheck2',
-        title: 'Your Tally shows one invoice, not two',
+        icon: 'Truck',
+        title: 'Generate e-invoices for a whole van',
         body:
-          'The registration details write back against the existing voucher. Your numbering, your formats and your ledgers stay exactly as they were, which is the part that usually breaks when e-invoicing is bolted on.',
-        screen: 'party-detail',
+          'On Pro, make the bills for a loaded van in Dispatch. If your e-invoice portal login is saved in Takkada, one button on the same screen then generates their e-invoices. Bills still waiting for Tally are left out. If the GST portal refuses one, you see that bill number and the reason.',
+        screen: 'review-invoices',
       },
       {
         icon: 'Send',
-        title: 'The buyer gets it before the truck moves',
+        title: 'Send the bill to the customer',
         body:
-          'The finished invoice goes out on WhatsApp with the QR on it, and a payment link alongside if you collect that way. He has the document while your salesman is still at the counter.',
+          'Tap Share and send the PDF from your own WhatsApp, free. To send bills automatically, you need Pro and the Own WhatsApp number add-on. Switch on Only after e-invoice or e-way bill, and each bill waits until its e-invoice is made.',
         image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
         alt: 'Registered invoice PDF delivered to a buyer on WhatsApp',
         width: 600,
@@ -685,37 +713,37 @@ const FIRST_BATCH = [
       },
     ],
     comparison: {
-      heading: 'What happens after the IRN is generated',
-      othersLabel: 'Other Tally mobile apps',
+      heading: 'E-invoices with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Generating the IRN from a phone',
-          takkada: 'Yes, without a portal login',
-          others: 'Sometimes, and usually only generation',
+          feature: 'Where you make it',
+          takkada: 'On your phone, from a new or saved bill',
+          others: 'At a computer with Tally',
         },
         {
-          feature: 'Cancelling an e-invoice from the phone',
-          takkada: 'Yes, inside the government window',
-          others: 'Back to the portal on a desktop',
+          feature: 'Bills loaded on one van',
+          takkada: 'One button in Dispatch, on Pro',
+          others: 'Many bills together, at that computer',
         },
         {
-          feature: 'How it lands in Tally',
-          takkada: 'Written back onto the same voucher',
-          others: 'Often a second document to match up',
+          feature: 'Cancelling within 24 hours',
+          takkada: 'From the bill, on your phone',
+          others: 'From that computer or the portal',
         },
         {
-          feature: 'Your invoice numbering series',
-          takkada: 'Kept as it is',
-          others: 'Sometimes replaced by the app’s own series',
+          feature: 'If the GST portal refuses a bill',
+          takkada: 'You see the reason on your phone',
+          others: 'You see the reason on that computer',
         },
         {
-          feature: 'Sending the registered invoice on',
-          takkada: 'WhatsApp dispatch with a pay link on the same message',
-          others: 'Download and forward it yourself',
+          feature: 'Sending the bill',
+          takkada: 'Share the PDF from your phone',
+          others: 'Printed, emailed or sent on WhatsApp from Tally',
         },
       ],
-      disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Growth',
@@ -725,23 +753,31 @@ const FIRST_BATCH = [
     faqs: [
       {
         q: 'Do I need the government portal login on my phone?',
-        a: 'No. You register your credentials once during setup and after that the app talks to the invoice registration system for you. Your team raises the invoice and taps once, and nobody has to open the portal or remember a password that expires. The credentials stay with the business, not with whoever is holding the phone.',
+        a: 'You enter the e-invoice portal username and password once and tick Remember. Takkada uses them for the next bills, so your staff do not open the portal. If you don\'t have these details, tap View e-Invoicing Guide on the form to see how to get them.',
       },
       {
-        q: 'Does the IRN come back into Tally or do I re-enter it?',
-        a: 'It writes back against the same voucher automatically. This matters more than it sounds, because the common failure with bolted-on e-invoicing is ending up with the registered document in one place and the accounting entry in another, and then someone reconciling the two at month end. Here there is only ever one invoice.',
+        q: 'Does the IRN come back into Tally, and does my bill number change?',
+        a: 'The IRN is saved on the same voucher in Tally, so you do not enter it again. The e-invoice uses the number already on the bill. Your series and prefix stay the same, and no second voucher is made.',
       },
       {
         q: 'Can I cancel an e-invoice from the app?',
-        a: 'Yes, within the window the government allows after generation, which is currently 24 hours for cancellation. You do it from the app rather than going back to a desktop and the portal, and the cancellation is reflected against the same voucher in Tally so your books and your filings do not drift apart.',
+        a: 'Yes, within 24 hours. Open the bill, tap Cancel GST doc and choose Duplicate or Data entry mistake. These are the only 2 reasons for an e-invoice. The bill is then marked cancelled too, in Takkada and in Tally, so make a new bill if the sale is still on.',
       },
       {
-        q: 'Will it keep my own invoice numbering?',
-        a: 'Yes. Your series, your prefixes and your formats stay exactly as they are in Tally, and the registration attaches to that invoice. Distributors who have been on the same numbering for years do not have to explain a new format to their buyers or their auditor.',
+        q: 'Why does the bill say Waiting for Tally to record this invoice?',
+        a: 'Some businesses have this check on. The E-Invoice button then works only after the bill has reached Tally. Keep the Tally computer and the Takkada connector on, and open the bill again once it is in Tally.',
+      },
+      {
+        q: 'Can I make e-invoices for many bills at once?',
+        a: 'Yes, for the bills of one van. Make the bills from the van in Dispatch, then tap the Generate button on the same screen. The button shows only when your e-invoice portal login is saved in Takkada. From the invoice list, you make e-invoices one bill at a time. Dispatch comes with the Pro plan.',
+      },
+      {
+        q: 'Can I send the goods to a different address from the bill?',
+        a: 'Yes. On Invoice Summary, open the menu and tick Deliver to a different address. Enter the name, address, state and PIN code. For goods sent from a branch or warehouse, tick Dispatch from a different address. Switch that on first in Settings, Invoices, under Dispatch From on invoices.',
       },
       {
         q: 'What if my turnover has not crossed the e-invoicing threshold yet?',
-        a: 'Then you simply do not use it, and everything else in the app works the same way. Distributors usually turn it on in the year they expect to cross the limit, so the workflow is already familiar to the team before it becomes mandatory rather than being learned in a hurry.',
+        a: 'Leave Generate E-Invoice switched off. Bills, PDFs and e-way bills work without it. When your turnover crosses the limit, switch it on when you make a bill and enter your e-invoice portal details once.',
       },
     ],
     relatedPosts: [
@@ -771,132 +807,136 @@ const FIRST_BATCH = [
     slug: 'e-way-bill-from-phone',
     searchPhrase: 'E-way bills from your phone',
     overline: 'E-WAY BILLS',
-    headline: 'Generate e-way bills easily from your phone.',
+    headline: 'Make e-way bills from your phone, even without a vehicle number.',
     subheadline:
-      'You can create e-way bills easily from your mobile with no extra portal login.',
+      "Open a sales bill above 50,000 rupees and tap E-Way Bill. If you don't know the vehicle yet, give the transporter's ID, and the transporter adds the vehicle later.",
     answerPoints: [
-      'Generate e-way bills from sales invoices and godown transfers',
-      'Get party, item and distance details pre-filled',
-      'Generate and download e-way bill PDFs',
-      'Share bills on WhatsApp and cancel them from the app within the permitted time limit',
+      "Give the transporter's ID when the vehicle isn't known",
+      'Send goods for job work with an e-way bill',
+      'Make an e-way bill for stock between your godowns',
+      'Leave the distance blank for the portal to fill',
+      'Cancel it from the app within 24 hours',
     ],
-    // 45 words.
     answer:
-      'E-way bills from your phone come off the invoice you just raised, with no portal login and no desktop. Vehicle and distance details are prefilled, the number writes back into Tally against the same voucher, and you can cancel from the app inside the government window.',
+      "E-way bills from your phone are made on the e-way bill portal through Takkada. Each one starts from a sales bill, a job work challan or a godown transfer, so the items and value are already filled. You add the vehicle number or the transporter's ID. Growth includes 300 free e-invoices and e-way bills a year, and Pro includes 600.",
     waContext: 'feature-e-way-bill-from-phone',
     waMessage:
-      'Hi, I want to generate e-way bills from my phone against my Tally invoices instead of doing it on the portal. Can you show me?',
+      'Hi, I use Tally and want to make e-way bills from my phone. Please show me how it works.',
     seo: {
-      title: 'E-Way Bills From Your Phone, No Portal Login | Takkada',
+      title: 'E-Way Bills From Your Phone for Tally Bills | Takkada',
       description:
-        'Generate an e-way bill from the phone off the invoice you just raised. Distance prefilled, the number written back into Tally, cancellation from the app.',
+        'Make e-way bills from your phone from a Tally sales bill, job work challan or godown transfer. Works without a vehicle number, on the transporter ID.',
     },
     llms: {
       section: 'Features',
       title: 'E-way bills from your phone',
       summary:
-        'E-way bill generation for Tally users from a mobile phone: raised off the invoice with the distance prefilled, no e-way bill portal login, the number written back onto the same Tally voucher, and cancellation from the app inside the government window.',
+        "E-way bills made in the Takkada app from a sales bill above 50,000 rupees, a Material Out or Material In challan for job work, or a transfer between your own godowns (For Own Use). Give the vehicle number, or the transporter's ID and let the transporter add the vehicle on the portal. Distance can be left blank. Cancel from the app within 24 hours. Changing the vehicle and extending validity are done on the portal. Growth has 300 free e-invoices and e-way bills a year, Pro 600.",
     },
     footerLabel: 'E-way bill from phone',
-    hero: { screen: 'van-loading' },
+    hero: { screen: 'eway-bill-form' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-10-31',
-    walkthroughHeading: 'Gate pass to government document',
+    updated: '2026-12-27',
+    walkthroughHeading: 'How to make an e-way bill on your phone',
     walkthrough: [
       {
-        icon: 'Truck',
-        title: 'It starts from the invoice you already made',
-        body:
-          'The sales invoice is the source, or the transfer when goods move between your own godowns. Party, items and value are already there, so nobody is retyping a consignment into a second screen while a driver waits.',
-        screen: 'dispatch-beats',
-      },
-      {
-        icon: 'MapPin',
-        title: 'Distance comes prefilled',
-        body:
-          'The distance between the two pin codes is worked out for you and the vehicle number fills in if it is on the invoice. If not, raise the bill on the transporter’s ID.',
-        image: '/assets/screenshots/add-items-mockup.webp',
-        alt: 'Consignment item lines with quantity and value that the e-way bill is raised against',
-        width: 600,
-        height: 1242,
-      },
-      {
         icon: 'FileCheck2',
-        title: 'The number writes back into Tally',
+        title: 'Start from the sales bill',
         body:
-          'The e-way bill number lands against the same voucher, alongside the IRN if the invoice was registered too. One document trail, not a folder of PDFs somebody matches later.',
-        screen: 'invoice-summary-send',
+          'Open a sales bill above 50,000 rupees and tap E-Way Bill. The pincodes come from your business and the customer. If the customer has no address, type the delivery address on the form. It goes on this e-way bill only.',
+        screen: 'eway-bill-form',
       },
       {
-        icon: 'Send',
-        title: 'The paperwork travels with the goods',
+        icon: 'Truck',
+        title: "Give the vehicle or the transporter's ID",
         body:
-          'Send it to the driver and the buyer on WhatsApp from the same screen. If it has to be cancelled, that happens from the app inside the window the government allows.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'Dispatch documents sent on WhatsApp from the app',
-        width: 600,
-        height: 1243,
+          "Choose Vehicle number known, or Via transporter. With Via transporter, the bill is made without a vehicle (Part A). The transporter adds the vehicle on the portal before the goods move. Takkada remembers each transporter's ID for the next bill.",
+        screen: 'eway-bill-via-transporter',
+      },
+      {
+        icon: 'CheckCheck',
+        title: 'Or make it while saving the bill',
+        body:
+          'On a new goods bill above 50,000 rupees, switch on Generate E-Way Bill under Send bill. If you switch on Generate E-Invoice, the e-way bill is made along with it.',
+        copyOnly: true,
+      },
+      {
+        icon: 'PackageCheck',
+        title: 'Send job work and move godown stock',
+        body:
+          'Open a job work challan (Material Out or Material In) of 50,000 rupees or more and tap Generate E-Way Bill. The button is also on a stock journal that moves goods between 2 of your godowns. That one is filed as For Own Use, and Takkada saves both addresses.',
+        screen: 'manufacturing-job-work',
       },
     ],
     comparison: {
-      heading: 'What you can do without opening the portal',
-      othersLabel: 'Other Tally mobile apps',
+      heading: 'Making an e-way bill with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Generating the e-way bill from a phone',
-          takkada: 'Yes, off the sales invoice or a godown transfer',
-          others: 'Sometimes, and usually generation only',
+          feature: 'Where you make it',
+          takkada: 'On your phone, from the saved bill',
+          others: 'At a computer with Tally',
         },
         {
-          feature: 'Cancelling one from the phone',
-          takkada: 'Yes, inside the government window',
-          others: 'Back to the portal on a desktop',
+          feature: 'Cancelling within 24 hours',
+          takkada: 'From the bill, on your phone',
+          others: 'From that computer or the portal',
         },
         {
-          feature: 'Distance between the pin codes',
-          takkada: 'Worked out for you',
-          others: 'Looked up and typed in',
+          feature: 'Goods moving between your godowns',
+          takkada: 'From the stock journal, on your phone',
+          others: 'At a computer with Tally',
         },
         {
-          feature: 'Where the number ends up',
-          takkada: 'On the same Tally voucher as the invoice',
-          others: 'A separate record to match',
-        },
-        {
-          feature: 'Raising it together with the e-invoice',
-          takkada: 'Both off the same invoice, in one go',
-          others: 'Two separate journeys',
+          feature: 'Printing it for the driver',
+          takkada: 'Comes as a page with the sales bill PDF',
+          others: 'Printed at that computer',
         },
       ],
-      disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'E-way bills from the phone start on the Growth plan (300/year free in Growth, 600/year free in Pro), together with e-invoicing.',
+        'E-way bills are in Growth and Pro. Growth has 300 free e-invoices and e-way bills a year, and Pro has 600.',
     },
     faqs: [
       {
+        q: 'Can I make an e-way bill without a vehicle number?',
+        a:
+          "Yes. Choose Via transporter and enter the transporter's GST number or e-way bill enrolment number. The bill is made as Part A. Before the goods move, the transporter must add the vehicle on the e-way bill portal. This choice is on sales bills. A stock journal or job work challan needs the vehicle number for road.",
+      },
+      {
+        q: 'What happens if the vehicle changes after the bill is made?',
+        a:
+          'Change it on the e-way bill portal. Takkada cannot change the vehicle on a bill already made. If you are not sure of the vehicle, make the bill with Via transporter, and the transporter adds the vehicle number on the portal.',
+      },
+      {
+        q: 'Do I have to log in to the portal every time?',
+        a:
+          "No. Enter your e-way bill portal username and password once and tick Remember. Takkada uses them for the next bills. If you don't have these details, tap View e-WayBill Guide on the form to see how to get them.",
+      },
+      {
+        q: 'Do I have to know the distance?',
+        a:
+          'No. Leave the box blank, and the portal works out the distance from the 2 pincodes. If the portal does not have it, Takkada uses your earlier bills on that route or the road distance. The form asks you only when both are missing.',
+      },
+      {
+        q: 'Can I make one from a delivery challan?',
+        a:
+          'An ordinary delivery challan cannot make an e-way bill in Takkada. Use a sales bill above 50,000 rupees, or a job work challan (Material Out or Material In) of 50,000 rupees or more. A stock journal that moves goods between 2 of your godowns also works.',
+      },
+      {
+        q: 'Where do I see the number and how long it is valid?',
+        a:
+          'Open the sales bill. It shows the e-way bill number, Valid Until, the vehicle and the transporter, and marks it Valid, Expired or Cancelled. The number is also saved on the same voucher in Tally. Takkada cannot extend an e-way bill, so do that on the portal.',
+      },
+      {
         q: 'Can I close an e-way bill from the app?',
-        a: 'No, and today no software can, because the facility is not in force. GSTN Advisory No. 668 dated 29 July 2026 put the proposed e-way bill closure facility in abeyance until further notice, so the 1 August 2026 date that many tax sites still carry did not happen. Generation, cancellation and extension work as they always have.',
-      },
-      {
-        q: 'Do I need the e-way bill portal login on the phone?',
-        a: 'No. Credentials are registered once during setup and the app talks to the system for you after that. Your dispatch team taps to generate rather than logging in, which is what lets the document be raised at the gate instead of by whoever is sitting at the office computer.',
-      },
-      {
-        q: 'What happens if the vehicle changes after the bill is generated?',
-        a: 'Change it on the e-way bill portal. The app cannot change the vehicle on a bill already made. If you do not know the vehicle yet, raise the bill on the transporter’s ID, and the transporter adds the vehicle number on the portal before the goods move.',
-      },
-      {
-        q: 'Does the e-way bill number reach Tally, or do I note it down?',
-        a: 'It writes back against the same voucher automatically, next to the IRN when the invoice was registered as well. Distributors who used to keep a separate register of e-way bill numbers to survive an audit stop maintaining it, because the number is already sitting on the invoice it belongs to.',
-      },
-      {
-        q: 'Can I raise the e-invoice and the e-way bill together?',
-        a: 'Yes, both come off the same invoice in one pass, which is the sequence the government system expects when an IRN is involved. The details that carry across from the e-invoice do not have to be entered twice, and both numbers land against the same voucher in Tally.',
+        a:
+          'No. The closure facility is not in force. It was due on 1 August 2026, but GSTN Advisory No. 668, dated 29 July 2026, put it in abeyance, which means on hold, until further notice. Making and cancelling e-way bills works as before.',
       },
     ],
     relatedPosts: [
@@ -917,6 +957,24 @@ const FIRST_BATCH = [
         title: 'E Way Bill 180 Days Rule: The Two Deadlines That Stop a Late Dispatch',
       },
     ],
+    relatedPages: [
+      {
+        slug: 'e-invoice-from-phone',
+        label: 'E-invoice from phone',
+      },
+      {
+        slug: 'delivery-challan-from-mobile',
+        label: 'Delivery challans',
+      },
+      {
+        slug: 'sales-bill-from-phone',
+        label: 'Sales bill from phone',
+      },
+      {
+        slug: 'godown-wise-stock-on-mobile',
+        label: 'Godown wise stock',
+      },
+    ],
     priority: 0.9,
   },
 
@@ -930,16 +988,17 @@ const FIRST_BATCH = [
     overline: 'REPORTS',
     headline: 'Your Tally reports on the phone, grouped by the question you are asking.',
     subheadline:
-      'Since September the Reports tab has grown from registers into answers: what each item sold and to whom, which items are slipping, which customers stopped buying, what went out below cost, which stock groups are falling and what each invoice made. All of it from your Tally, as of the last sync, on the phone and the web app.',
+      'Read sales, stock, dues and profit from your Tally on the phone. Open a total to see the bills behind it, and send the report in Excel or PDF.',
     answerPoints: [
-      'Sales, Customers & orders, Purchase, Stock, Money and Accounts, with a Find box',
-      'Item sales grouped by customer, stock group or month in one tap',
-      'Question cards: slipping items, vanished customers, selling below cost',
-      'Cost and margin on each invoice line, for the people you allow',
+      'Find a report by name and pin it with a star',
+      'Group item sales by customer, stock group or month',
+      'See slipping items, vanished customers and sales below cost',
+      'Check cost and margin on each invoice line',
+      'Print up to 100 register entries as one PDF',
     ],
     // 55 words.
     answer:
-      'Tally reports on mobile means the reports you open in Tally, read on your phone from the books Takkada syncs. The Reports tab groups them by question: Sales, Customers & orders, Purchase, Stock, Money and Accounts. New since September: Sales by Item, Insights, Sales Comparison, Customers waiting, the stock ledger and margin on each invoice.',
+      'Tally reports on mobile means the reports you open in Tally, read on your phone from the books Takkada syncs. The Reports tab groups them by question: Sales, Customers & orders, Purchase, Stock, Money and Accounts. There are 18 reports on every plan, and 33 when you count add-ons.',
     waContext: 'feature-tally-reports-on-mobile',
     waMessage:
       'Hi, I want to read my Tally reports on my phone instead of waiting to get to the office. Can you show me which reports are covered?',
@@ -951,11 +1010,11 @@ const FIRST_BATCH = [
     llms: {
       section: 'Features',
       title: 'Tally reports on mobile',
-      // "Over twenty": the Reports tab shows 17 tiles to everyone (2026-11-10,
-      // reports_hub_screen.dart on app main 73ac89bbd); the registers, the
-      // Insights lists, godown stock and the stock ledger take it past twenty.
+      // 18 and 33 are tiles on the Reports tab (2026-12-27,
+      // reports_hub_screen.dart in app 2.1.380): 18 on every plan, 33 with the
+      // MIS Insights, Schemes, Stock Control and Custom Fields add-ons.
       summary:
-        "Over twenty reports from a business's Tally books on the phone and web app, grouped by the question asked: Sales, Customers & orders, Purchase, Stock, Money and Accounts, with a Find box on the phone. Added September to November 2026 and on for every company: Sales by Item and Purchases by Item with one-tap grouping, the Insights cards (slipping items, vanished customers, selling below cost, what's carrying me, cost creep, over-buying, supplier rate gap, dead stock), Sales Comparison by stock group, cost and margin on each sales invoice, Customers waiting, the stock ledger (PDF laid out like Tally's stock item register, or Excel), godown stock by item, group or category, Excel and PDF export of every register, and Monthly P&L & Balance Sheet with each month's closing stock. Also receivables and payables by age, trial balance, P&L, balance sheet and daybook. Each report can be shared as PDF or Excel. Sales by Item takes customer returns (credit notes) off and shows them in a Returns column; cost on the invoice is the item's cost for that financial year as the company's Tally values it.",
+        "18 reports on every plan, and 33 counting add-ons, from a business's Tally books on the phone and web app, grouped by the question asked: Sales, Customers & orders, Purchase, Stock, Money and Accounts, with a Find box on the phone. Added September to November 2026 and on for every company: Sales by Item and Purchases by Item with one-tap grouping, the Insights cards (slipping items, vanished customers, selling below cost, what's carrying me, cost creep, over-buying, supplier rate gap, dead stock), Sales Comparison by stock group, cost and margin on each sales invoice, Customers waiting, the stock ledger (PDF laid out like Tally's stock item register, or Excel), godown stock by item, group or category, Excel and PDF export of the registers, and Monthly P&L & Balance Sheet with each month's closing stock. Also receivables and payables by age, trial balance, P&L, balance sheet and daybook. Each report can be shared as PDF or Excel. Sales by Item takes customer returns (credit notes) off and shows them in a Returns column; cost on the invoice is the item's cost for that financial year as the company's Tally values it.",
     },
     footerLabel: 'Reports on mobile',
     // reports-screen.webp is the more literal hero but its purchase, payments
@@ -965,7 +1024,7 @@ const FIRST_BATCH = [
     hero: { screen: 'reports-hub-doors' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-11-10',
+    updated: '2026-12-27',
     useCases: {
       heading: 'Made for owners who read the business from the phone',
       cases: [
@@ -998,7 +1057,7 @@ const FIRST_BATCH = [
         icon: 'LayoutGrid',
         title: 'Reports grouped by the question',
         body:
-          'Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. On the phone, type in Find to jump straight to a report.',
+          'Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. Type in Find to jump to a report. Tap the star to keep one on top. With no star, your last 5 opened reports show there.',
         screen: 'reports-hub-doors',
       },
       {
@@ -1038,9 +1097,9 @@ const FIRST_BATCH = [
       },
       {
         icon: 'Share2',
-        title: 'Any report, out',
+        title: 'Send or print a register',
         body:
-          "Every register to Excel or PDF, onto WhatsApp or email from the phone's share sheet.",
+          'See the Excel sheet or PDF on screen, then share it on WhatsApp or email. In a register, tick up to 100 entries and print them or share them as one PDF.',
         screen: 'report-export',
       },
     ],
@@ -1083,7 +1142,7 @@ const FIRST_BATCH = [
       rows: [
         {
           feature: 'How many reports',
-          takkada: 'Over twenty, including trial balance and profit',
+          takkada: '18 on every plan, 33 counting add-ons',
           others: 'A shorter list built around outstanding',
         },
         {
@@ -1118,11 +1177,15 @@ const FIRST_BATCH = [
     faqs: [
       {
         q: 'Which Tally reports can I actually read on my phone?',
-        a: "The Reports tab has six doors. Sales holds Sales by Item, Sales Analytics and Sales Comparison; Customers & orders holds Customer Analytics, Cross-sell Gaps and Customers waiting; Purchase holds Purchases by Item and Purchase Analytics; Stock holds Godown stock and Reorder & slow stock; Money holds Collections, Bills Receivable and Bills Payable; Accounts holds Trial Balance, Profit & Loss, Balance Sheet, Monthly P&L & Balance Sheet and the Daybook. Each item's stock ledger opens from the Stock button on the home screen.",
+        a: "The Reports tab has six doors. Sales holds Sales by Item, Sales Analytics and Sales Comparison; Customers & orders holds Customer Analytics, Cross-sell Gaps and Customers waiting; Purchase holds Purchases by Item and Purchase Analytics; Stock holds Godown stock and Reorder & slow stock; Money holds Collections, Bills Receivable and Bills Payable; Accounts holds Trial Balance, Profit & Loss, Balance Sheet, Monthly P&L & Balance Sheet and the Daybook.",
       },
       {
-        q: 'Which reports are new in the Takkada app?',
-        a: "Sales by Item and Purchases by Item with one-tap grouping, the Insights cards, Sales Comparison, Customers waiting, the stock ledger, cost and margin on each invoice, godown stock by group or category, and Monthly P&L & Balance Sheet with each month's closing stock. They were added between September and November 2026 and are on for every company.",
+        q: 'How many reports are there?',
+        a: 'There are 18 on every plan, listed in the answer above. Add-ons take it to 33. MIS Insights adds 11 of them. The other 4 come with the Schemes, Stock Control and Custom Fields add-ons. A report you do not have is not shown in the list.',
+      },
+      {
+        q: 'Can I see all my registers in one place?',
+        a: 'Yes. On the phone, up to 18 registers sit on one page, from Sales Invoice and Receipts to Journal, Contra and Expenses. Swipe from one to the next, and the dates you pick stay for all of them. All except Goods Receipts and Purchase Requests can go out in Excel or PDF.',
       },
       {
         q: 'Do the reports work when the office computer is switched off?',
@@ -1186,185 +1249,148 @@ const FIRST_BATCH = [
     slug: 'import-purchase-from-pdf',
     searchPhrase: 'Import purchase bills from PDF',
     overline: 'AI ENTRY',
-    headline: 'Import purchase bills from PDF into Tally without typing every line.',
+    headline: 'Import purchase bills from PDF, photo or Excel.',
     subheadline:
-      'Supplier bills often arrive as PDFs or photos, and entering each item manually takes time. Simply upload or photograph the bill. Takkada reads the details, matches items with your stock list and prepares a purchase voucher for you to review.',
+      "Upload the supplier's bill and Takkada reads the items, quantities, rates and GST. Check the lines, then save it as a purchase voucher in Tally.",
     answerPoints: [
-      'Upload supplier bills as PDFs or photos',
-      'Automatically extract item names, quantities, rates and GST',
-      'Match bill items with your existing stock items',
-      'Review the draft and post it as a purchase voucher in Tally',
+      'Upload a PDF, photo, Excel or CSV bill',
+      'Match each line to your own stock item',
+      'Check GST, freight and godown before saving',
+      "Turn a supplier's credit note into a debit note",
+      'Import your own sales bills and purchase orders',
     ],
-    // 49 words.
     answer:
-      'To import purchase bills from PDF into Tally, photograph the supplier bill or upload the file and the lines are read for you. Item, quantity, rate and GST come off the bill as printed, and each line is matched to your own stock items. You check the draft on screen, and it posts as a purchase voucher.',
+      'To import purchase bills from PDF into Tally, upload the bill in Takkada or take a photo of it. Takkada reads the supplier, items, quantities, rates and GST. You match the lines to your stock items, check the total and tap Save Purchase Voucher. Excel and CSV bills work too. Nothing is saved until you check it.',
     waContext: 'feature-import-purchase-from-pdf',
     waMessage:
-      'Hi, I want to stop typing supplier purchase bills into Tally by hand. Can you show me how the PDF and photo import works?',
+      'Hi, I want to stop typing supplier bills into Tally by hand. Can you show me how the PDF, photo and Excel import works?',
     seo: {
       title: 'Import Purchase Bills From PDF Into Tally | Takkada',
       description:
-        'Import a purchase from PDF or a photo into Tally. Items, quantity, rate and GST are matched to your masters, then posted as a voucher after you review it.',
+        'Import purchase bills from PDF, photo, Excel or CSV into Tally. Match items, check GST and freight, and save the voucher. Credit notes and sales bills too.',
     },
     llms: {
       section: 'Features',
       title: 'Import purchase bills from PDF',
       summary:
-        'Purchase bill entry for Tally from a PDF or a phone photo: line items, quantities, rates, GST and the supplier are read and matched against existing masters, unit-of-measure differences reconciled, and the entry posted as a purchase voucher only after a human reviews the draft.',
+        "Purchase bill entry for Tally from a PDF, photo, Excel or CSV file up to 5 MB. Supplier, items, quantities, rates, GST, freight, batch and IMEI numbers are read, and each line is matched to your own stock items from this supplier's past bills. The app warns when the total does not match or the bill is already saved. A supplier's credit note opens as a filled debit note. Reverse charge bills are booked that way. Sales bills and purchase orders can be imported from a PDF or photo. Nothing is saved until a person checks it. One document at a time in the app.",
     },
     footerLabel: 'Import purchase from PDF',
     hero: { screen: 'document-import' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-10-31',
-    walkthroughHeading: 'A supplier bill, without the typing',
-    detail: {
-      overline: 'IN DETAIL',
-      heading: 'What the import actually does',
-      intro: 'What the app does today, read from the working build. The bold words are the point; the guide has the rest.',
-      groups: [
-        {
-          title: 'What you can send in',
-          points: [
-            { lead: 'PDF, photo or Excel', text: 'A supplier bill as a PDF, photo or Excel file up to 5 MB. A big photo is shrunk on the phone first.' },
-            { lead: 'Straight from WhatsApp', text: 'Share the file into the app from WhatsApp, Files or Gallery, or scan it with the camera.' },
-            { lead: 'One Imports history', text: 'Every attempt of every kind sits in one list, so a bill started on the road is finished at the desk.' },
-          ],
-        },
-        {
-          title: 'It knows what the document is',
-          points: [
-            { lead: 'Named before it is saved', text: 'A short AI step says purchase invoice, sales invoice, order or bank statement, and asks when it is unsure.' },
-            { lead: 'Your GSTIN is the proof', text: 'A bill issued under your own GSTIN is a sale. A supplier bill is never mistaken for one.' },
-            { lead: 'Permissions checked twice', text: 'Rights are checked again on the detected kind, so nobody imports a purchase by sending it in as an order.' },
-          ],
-        },
-        {
-          title: 'What it reads off the bill',
-          points: [
-            { lead: 'The whole header', text: 'Supplier, GSTIN, invoice number and date, due date, place of supply, taxable total, CGST, SGST, IGST and grand total.' },
-            { lead: 'Every line', text: 'Description, HSN, quantity, unit, rate, GST rate and amount. MRP only when it is printed, never worked out.' },
-            { lead: 'Totals rows skipped', text: 'Discount, round-off and sub-total rows are left out. Several invoices in one PDF are flagged, not merged.' },
-            { lead: 'Scans still work', text: 'A PDF the AI cannot read falls back to a text reader, and the review screen says so.' },
-          ],
-        },
-        {
-          title: "It checks the bill's own maths",
-          points: [
-            { lead: 'Three ways, one answer', text: 'Totalled from printed amounts, from the rate before tax and from the rate after tax. The one landing on the printed grand total wins.' },
-            { lead: 'Printed IGST wins', text: 'A CGST and SGST split between two states is treated as a misread and the GSTINs decide.' },
-            { lead: 'Never a quiet difference', text: 'If nothing matches the printed total, a banner says so on review instead of posting the gap.' },
-          ],
-        },
-        {
-          title: 'Matched to your Tally, then checked by you',
-          points: [
-            { lead: 'Supplier from your ledgers', text: 'Suggested from what you have, or created in one tap. The same bill number twice is flagged as a duplicate.' },
-            { lead: 'Items remembered', text: "Map a supplier's wording to your stock item once and the next bill matches on its own." },
-            { lead: 'Continue says why', text: 'Map 3 more items to continue, or a quantity the bill never stated. Nothing is quietly set to 1.' },
-            { lead: 'Posts only on your yes', text: 'Edit HSN, quantity, unit, rate or GST on any line, then approve. Only then is it a purchase voucher.' },
-          ],
-        },
-        {
-          title: 'Kept safe',
-          points: [
-            { lead: 'Reopen any attempt', text: 'The original file is kept for 14 days and a stuck job is retried into the same slot, so one bill never becomes two entries.' },
-            { lead: 'Never read twice', text: 'The same file for the same company is not read again, and results never cross companies.' },
-            { lead: '15 an hour', text: 'Up to 15 documents per company per hour, then a short wait.' },
-            { lead: 'Per member, per register', text: 'The company needs Document Import switched on, and a member needs create rights on the register the document becomes.' },
-          ],
-        },
-      ],
-      guide: { slug: 'import-documents', label: 'Read the step-by-step guide to importing a document' },
-    },
+    updated: '2026-12-27',
+    walkthroughHeading: 'How to import a supplier bill',
     walkthrough: [
       {
         icon: 'Camera',
-        title: 'Send it the bill however it arrived',
+        title: 'Upload the bill',
         body:
-          'A PDF from the supplier, or a photo of the paper copy taken at the godown. Both go in the same way, which matters because half of them still come as paper.',
+          'Tap + and scan the bill with the camera, or choose a photo or a PDF, up to 5 MB. For an Excel or CSV bill, open your purchase bills and tap Import from PDF, photo or Excel.',
         screen: 'import-picker',
       },
       {
-        icon: 'ListChecks',
-        title: 'The lines are matched to your own masters',
+        icon: 'FileCheck2',
+        title: 'Confirm what it is',
         body:
-          'Items are matched to the stock items you already have, the supplier to the ledger you already use, and unit differences between his case and your piece are reconciled rather than creating a duplicate master.',
+          "Takkada shows what it read, such as a purchase invoice, with the supplier's name, invoice number and number of items. Tap Yes, continue. If it is wrong, tap No, it's something else and pick the right type.",
+        screen: 'import-detect',
+      },
+      {
+        icon: 'ListChecks',
+        title: 'Match the items',
+        body:
+          "Takkada looks at what you bought from this supplier before and fills the item. If it is only a guess, the line says Check. Approve the guesses together, or pick another item. Your choice is remembered for this supplier's next bill.",
         screen: 'import-item-match',
       },
       {
         icon: 'ShieldCheck',
-        title: 'Nothing posts until a person says so',
+        title: 'Check the bill and save it',
         body:
-          'The draft is shown line by line with what it read and what it matched. You correct anything that looks wrong and approve it, so a misread rate never reaches your books quietly.',
+          'Check the rates, GST, freight and godown. Takkada warns you if the total does not match the bill, or if you have already saved this bill. Then tap Save Purchase Voucher and it goes to Tally.',
         screen: 'purchase-review',
       },
       {
-        icon: 'BarChart3',
-        title: 'The purchase side stays current',
+        icon: 'BookOpen',
+        title: 'Finish half-done imports later',
         body:
-          'Because the bills go in as they arrive rather than in a weekend batch, your payables and your purchase register are worth reading on a Tuesday afternoon.',
-        screen: 'total-fy',
+          'The Imports list shows every bill, order, note and bank statement you have uploaded. Open one you left in between and continue from there.',
+        screen: 'document-import',
       },
     ],
     comparison: {
-      heading: 'How the bill gets into the books',
-      othersLabel: 'Other Tally mobile apps',
+      heading: 'A supplier bill typed by hand and imported',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Typing by hand',
       rows: [
         {
-          feature: 'Entering a purchase bill from a PDF or a photo',
-          takkada: 'Read, matched and posted after review',
-          others: 'Not offered, so it is typed',
+          feature: 'Items, quantities and rates',
+          takkada: 'Read from the PDF, photo or Excel',
+          others: 'Typed line by line',
         },
         {
-          feature: 'Matching to your existing item and party masters',
-          takkada: 'Matched to what you already have',
-          others: 'Not applicable',
+          feature: "Supplier's item name differs from yours",
+          takkada: 'Matched once, remembered for the next bill',
+          others: 'Found in your item list each time',
         },
         {
-          feature: 'When his unit differs from yours',
-          takkada: 'Case against piece reconciled on the line',
-          others: 'Corrected by hand afterwards',
+          feature: 'Bill already entered',
+          takkada: 'Shows the voucher number before you save',
+          others: 'Your staff has to check',
         },
         {
-          feature: 'Review before anything posts',
-          takkada: 'Line by line, approved by a person',
-          others: 'Not applicable',
+          feature: 'Total does not match the bill',
+          takkada: 'Shows both totals before you save',
+          others: 'Found when you compare them yourself',
         },
         {
-          feature: 'A handwritten order slip',
-          takkada: 'Photographed and turned into a sales order the same way',
-          others: 'Typed in',
+          feature: 'Supplier sends a credit note',
+          takkada: 'Opens a debit note with the details filled',
+          others: 'Debit note typed separately',
         },
       ],
       disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
+        'Typing by hand means entering the bill in TallyPrime line by line, without an import.',
     },
     planPointer: {
       plan: 'Growth',
-      note:
-        'Import from PDF starts on the Growth plan (50 free bill imports a year in Growth, 300 free in Pro), along with unlimited bank statement import.',
+      note: 'Growth has 50 free supplier bill imports a year, and Pro has 300.',
     },
     faqs: [
       {
-        q: 'What happens if it reads a rate or a quantity wrong?',
-        a: 'You catch it before it matters, because nothing posts on its own. The draft is shown line by line with what was read off the bill and what it was matched to, and you approve or correct each line. The entry only becomes a purchase voucher in Tally after a person has said yes to it.',
+        q: 'Can I import an Excel bill?',
+        a:
+          'Yes, for supplier bills. You can upload an .xls, .xlsx or .csv file up to 5 MB, and the numbers are read straight from the cells. Customer orders, sales bills and purchase orders need a PDF or a photo.',
       },
       {
-        q: 'Will it create duplicate stock items for things I already have?',
-        a: 'It matches against the masters already in your books rather than creating new ones, including when the supplier writes an item slightly differently from the way you have named it. Where his unit of measure differs from yours, a case against a piece for instance, that is reconciled on the line instead of becoming a second master.',
+        q: 'What if a quantity or rate is read wrong?',
+        a:
+          'Open the line and tap Edit item details. You can correct the quantity, unit, rate, GST and HSN there. If a line has no quantity or rate, Takkada asks you to enter it before you can continue. Nothing goes to Tally until you save the voucher.',
       },
       {
-        q: 'Does it work on a photo, or does it have to be a proper PDF?',
-        a: 'Both work. A PDF emailed by the supplier and a phone photo of the paper copy go in the same way, which matters because a large share of supplier bills in this trade still arrive as paper handed over with the goods. A reasonably flat, readable photo is enough.',
+        q: 'What happens when a supplier sends a credit note?',
+        a:
+          'Takkada sees that it is a credit note and opens a debit note with the details filled. Enter the old bill number to set it against that bill, or leave it empty to save it on account. A debit note from a customer opens as your credit note.',
       },
       {
-        q: 'Can the same thing be done with a handwritten order?',
-        a: 'Yes. A retailer’s order written on a slip can be photographed and turned into a sales order against the right party and items, which saves the salesman punching it again in the evening. It goes through the same review step, so nothing reaches the books unchecked.',
+        q: 'Can I import my own sales bills?',
+        a:
+          'Yes, from a PDF or photo. This helps if you made bills in other software and want them in Tally. The bill keeps its own number and date, and your customer does not get a message. You can import a purchase order you placed with a supplier too.',
       },
       {
-        q: 'Where does the finished entry end up?',
-        a: 'As a purchase voucher in your Tally against the supplier ledger you already use, exactly as though it had been typed there. Your payables, your purchase register and your stock all move with it, and there is no separate place where imported bills live.',
+        q: 'How are reverse charge bills handled?',
+        a:
+          'If the bill says tax is on reverse charge, it is booked that way. For a supplier with no GST number, you see a Reverse charge (RCM) switch and can turn it on yourself. The GST you have to pay is shown, and it is not added to the bill. Set your RCM ledgers once in Ledger Settings.',
+      },
+      {
+        q: 'Does it read batch, expiry and IMEI numbers?',
+        a:
+          'Yes. For items you keep batch wise in Tally, the batch printed on the bill is filled in, with making and expiry dates if the item uses them. IMEI numbers on a handset bill are read and go to Tally under the item.',
+      },
+      {
+        q: 'Can I upload many bills together?',
+        a:
+          'In the app you import one document at a time, up to 15 in an hour. If you use Claude, connect it to Takkada and attach several supplier bills in one chat. Each one becomes its own voucher after you confirm.',
       },
     ],
     relatedPosts: [
@@ -1373,152 +1399,177 @@ const FIRST_BATCH = [
         title: 'Turn Supplier PDFs into Tally Purchase Entries Automatically',
       },
       {
-        slug: 'purchase-report-tally-mobile',
-        title: 'Purchase Report from Tally on Your Phone',
+        slug: 'how-to-photograph-supplier-bill-review-entry',
+        title: 'How to Photograph a Supplier Bill and Review the Entry Before It Reaches Tally',
       },
       {
-        slug: 'how-to-reconcile-bank-statement-tally-mobile',
-        title: 'How to Reconcile a Bank Statement With Tally on Mobile',
+        slug: 'typing-purchase-bills-vs-importing',
+        title: 'Typing Purchase Bills by Hand vs Importing Them',
       },
       {
-        slug: 'accounts-payable-in-tally-for-distributors',
-        title: 'Accounts Payable in Tally: How Distributors Track What They Owe',
+        slug: 'customer-invoice-import-moving-to-tally',
+        title: 'Customer Invoice Import for Businesses Moving to Tally',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'bank-statement-import-tally',
+        label: 'Bank statement import',
+      },
+      {
+        slug: 'handwritten-order-to-tally',
+        label: 'Order from a photo',
+      },
+      {
+        slug: 'ai-agent-for-tally-prime',
+        label: 'AI agent for Tally',
+      },
+      {
+        slug: 'credit-note-from-phone',
+        label: 'Credit and debit notes',
       },
     ],
     priority: 0.9,
   },
   {
-    // Was src/routes/TallyOnMobile.jsx, which rendered the entire home page
-    // body under this canonical. That made it a near-duplicate of / and is the
-    // likeliest reason a head term with its own exact-match URL pulled no
-    // entries at all. Operator approved rebuilding it as its own page
-    // 2026-08-08. This is the broadest of the feature pages by design: it is
-    // the term someone searches before they know what the category is called,
-    // so it answers "what can a phone actually do with Tally" and hands off to
-    // the narrower pages from there.
     slug: 'tally-on-mobile',
     searchPhrase: 'Tally on mobile',
     overline: 'TALLY ON MOBILE',
-    headline: 'Access your Tally data directly from your phone.',
+    headline: 'Make Tally bills and check dues on your phone.',
     subheadline:
-      "Stay connected to your business data even when you're away from your desk. View important information and manage your business operations through Takkada on your mobile.",
+      'Make 16 kinds of Tally entry, find any bill or party, and read your reports. Your figures open even when the office computer is off.',
     answerPoints: [
-      'Access Tally data from your phone',
-      'View business and accounting information on the go',
-      'Stay updated without opening your desktop',
-      'Manage business activities from anywhere',
+      'Make bills, orders, receipts, expenses and journals',
+      'Find a party, item or bill by name or number',
+      'Check what a party owes and send the statement',
+      'Read trial balance, stock and profit reports',
+      "Get the day's sales and money every evening",
     ],
-    // 48 words.
     answer:
-      'Takkada puts Tally on mobile for distributors: your live books on a phone, plus the work you would otherwise wait to do at the desk. Read outstanding and reports, raise an invoice, send it on WhatsApp, collect by UPI, and every entry lands back in your own Tally.',
+      'Tally on mobile with Takkada means you make entries and read reports on your phone, and the books stay in Tally. Your Tally stays on your computer. Takkada keeps a synced copy, so your phone works even when the computer is off. Entries you make go to Tally the next time it is open.',
     waContext: 'feature-tally-on-mobile',
     waMessage:
-      'Hi, I want to use my Tally from my phone instead of being tied to the office machine. Can you show me what Takkada covers?',
+      'Hi, I want to make bills and check dues on my phone with my Tally. Please show me what Takkada can do.',
     seo: {
-      title: 'Tally on Mobile for Distributors | Takkada',
+      title: 'Tally on Mobile: Bills, Dues and Reports | Takkada',
       description:
-        'Run Tally on mobile: read outstanding and reports, raise invoices, send them on WhatsApp and collect by UPI. Every entry writes back into your own Tally.',
+        'Tally on mobile with Takkada. Make bills, orders, receipts and expenses, find any party or bill, and read reports when the office computer is off.',
     },
     llms: {
       section: 'Features',
       title: 'Tally on mobile',
       summary:
-        'What a distributor can actually do with Tally from a phone: read live outstanding and over twenty reports, raise invoices and other vouchers in the existing numbering series, dispatch them on WhatsApp, collect by UPI at 0% MDR, and have every entry write back into the same Tally company.',
+        "What a business can do with its Tally from a phone: make 16 kinds of Tally entry in the existing number series, from sales invoices to expenses, contra and journals; search parties, items, ledgers and 11 kinds of entry; check a party's dues and send the statement; read 18 reports on every plan, 33 counting add-ons; and choose phone alerts. Tally stays on the computer and Takkada keeps a synced copy, so the phone works when the computer is off.",
     },
     footerLabel: 'Tally on mobile',
     hero: { screen: 'home' },
     author: 'founder',
     datePublished: '2026-08-08',
-    updated: '2026-08-08',
-    walkthroughHeading: 'What the phone actually covers',
+    updated: '2026-12-27',
+    walkthroughHeading: 'What you can do on the phone',
     walkthrough: [
       {
-        icon: 'LayoutGrid',
-        title: 'Your books open where you are standing',
+        icon: 'ListChecks',
+        title: 'Make an entry from the + button',
         body:
-          'Receivables, payables, sales, purchase and stock on the first screen, read from your own Tally. The last synced position stays readable even when the office machine is off.',
-        screen: 'home',
+          'Tap + and pick Sales Invoice, Purchase Invoice, Receipt, Payment, Sales Order, Expense or Contra. Under More are purchase orders, credit and debit notes, journals, stock journals, delivery challans, goods receipts, and material in and out. Each one goes to Tally as a voucher.',
+        screen: 'create-sheet',
       },
       {
         icon: 'BookOpen',
-        title: 'Any party, any bill, in two taps',
+        title: 'Find a party, item or bill',
         body:
-          'Open a retailer and see what he owes, how old it is, and which invoices make it up. Share his ledger on WhatsApp from the same screen instead of promising to send it later.',
+          'Type in the search box on Home. It looks through parties, items, ledgers and 11 kinds of entry, by name or number. Tap a result to open it.',
+        screen: 'home-search',
+      },
+      {
+        icon: 'Wallet',
+        title: 'Check what a party owes',
+        body:
+          'Open a party to see the balance, bills by age, last sale, last receipt and average payment days. Send the statement on WhatsApp from the same page.',
         screen: 'party-detail',
       },
       {
-        icon: 'ListChecks',
-        title: 'Raise the entry, do not just look at it',
+        icon: 'BarChart3',
+        title: 'Read your reports',
         body:
-          'Invoices, delivery challans, sales orders, receipts, credit and debit notes, in your own numbering series and your own formats. It is a Tally voucher, not a note to copy across later.',
-        screen: 'godown-stock',
-      },
-      {
-        icon: 'CalendarClock',
-        title: 'The chasing runs while you do other things',
-        body:
-          'Reminders go out on WhatsApp on a schedule, with the ledger or pending bills PDF if you switch it on, and the pay link sits in the message. Receipts match themselves back to the bill they settle.',
-        screen: 'reminder-schedule',
+          'Reports has 18 reports on every plan, including Sales by Item, Bills Receivable, Godown stock, Trial Balance and Profit & Loss. Add-ons take it to 33. Tap the star on a report to keep it on top.',
+        screen: 'reports-hub-doors',
       },
     ],
     comparison: {
-      heading: 'How far the phone gets you',
-      othersLabel: 'Other Tally mobile apps',
+      heading: 'Using Tally away from the office',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Reading the books when the Tally machine is off',
-          takkada: 'Yes, the last synced position stays readable',
-          others: 'Often needs the office computer running',
+          feature: 'Making a bill from outside',
+          takkada: 'Tap + on the phone',
+          others: 'Go to the Tally computer or use remote access',
         },
         {
-          feature: 'Raising a voucher, not only viewing one',
-          takkada: 'Over 15 voucher types, including credit and debit notes and stock journal',
-          others: 'A narrower set, typically built around sales',
+          feature: 'Checking dues when the computer is off',
+          takkada: 'The last synced figures open',
+          others: 'The computer with Tally has to be on',
         },
         {
-          feature: 'Getting paid from the same screen',
-          takkada: '0% MDR on UPI collections, no transaction cap, no monthly fee',
-          others: 'Reminders, without a zero-MDR collection option',
+          feature: 'Finding an old bill',
+          takkada: 'One search box for parties, items and bills',
+          others: 'Open the register in Tally',
         },
         {
-          feature: 'Your numbering and invoice format',
-          takkada: 'Kept exactly as they are in Tally',
-          others: "Sometimes replaced by the app's own series",
+          feature: "Knowing the day's sales",
+          takkada: 'An alert on your phone every evening',
+          others: 'Open the Day Book in Tally',
         },
         {
-          feature: 'How the licence is counted',
-          takkada: 'Per business, with up to 4 companies, more on request',
-          others: 'Often per device or per company, so each one costs again',
+          feature: 'Giving staff access',
+          takkada: 'Own login on their phone, with a level for each register',
+          others: 'A Tally user name, with a role',
         },
       ],
-      disclaimer:
-        'Checked on 8 August 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Growth',
       note:
-        'Reading the books and raising vouchers from the phone both start on Growth, and UPI payment collection is an add-on on either plan.',
+        'Making entries and reading reports from the phone both start on Growth. UPI payment collection is an add-on on either plan.',
     },
     faqs: [
       {
         q: 'Is there an official Tally mobile app?',
-        a: 'Tally Solutions does not publish a full mobile app that lets you run your books from a phone. What exists are third-party apps that connect to your existing Tally installation, which is what Takkada is. Your Tally licence, your data and your company stay exactly where they are, and the phone becomes another way into them.',
+        a:
+          'No. Tally Solutions does not have a mobile app. TallyPrime can show reports in a phone browser while it is open on your computer. Takkada is a separate app that connects to the Tally you have. Your Tally licence, company and data stay as they are.',
       },
       {
-        q: 'Does my Tally data leave my machine?',
-        a: 'Your Tally stays on your computer and stays the system of record. Takkada keeps a synced copy, so your phone works even when the computer is off, and it sends your entries back to Tally. You are not migrating to anything, and you can stop using the app without your books being affected.',
+        q: 'Do I need my office computer switched on?',
+        a:
+          'Not for reading. The last synced figures open on your phone with the computer off. Entries you make while it is off wait, and go to Tally when it is next open. New entries made in Tally show on the phone after the next sync.',
       },
       {
-        q: 'Do I need my office computer switched on to use it?',
-        a: 'Not to read. The last synced position stays readable on your phone whether or not the machine is running. Entries you raise while it is off are queued and land in Tally when it next opens, which for most distributors is the following morning at the latest.',
+        q: 'What does Takkada change in my Tally?',
+        a:
+          'Only what you or your staff do in the app: new entries, parties and items, credit limits, price level rates, and entries you edit, cancel or delete. If you switch on online payments, their receipts also go in by themselves. Tally Sync lists each entry as waiting, sent or refused, with the reason.',
       },
       {
-        q: 'How is this different from remote desktop or TeamViewer?',
-        a: 'Remote access gives you the Tally screen on a small display, which means pinching around a keyboard-driven interface and needing the office machine awake and connected. This is a phone app built for a phone, with the registers a distributor actually opens, and it keeps working when that machine is off.',
+        q: 'Can I make a bill with no internet?',
+        a:
+          'Yes, a new sales bill. It stays on the phone and is sent by itself when internet is back and Takkada is open. The bill number is given then. Orders, receipts and other entries need internet.',
       },
       {
-        q: 'Will it change anything in my Tally?',
-        a: 'It writes only what you or your team ask for: new vouchers, new parties and items, credit limits, and an entry you edit, cancel or delete. Your numbering series and your invoice formats stay as they are. Distributors who have run the same Tally setup for a decade do not have to change any of it to start using a phone alongside it.',
+        q: 'Can I enter expenses with a cost centre?',
+        a:
+          'Yes. Tap + and then Expense, pick the expense ledger and the cash or bank account, and choose a cost centre. You can also pick one on bills, orders, receipts, payments, notes and journals. The cost centres come from your Tally.',
+      },
+      {
+        q: 'Which alerts will I get on my phone?',
+        a:
+          "At about 6:37 pm you get the day's sales, money collected and money paid. At about 8:07 am you get the supplier bills that are due. There are also alerts for team orders, customer orders and approvals. Switch each one on or off in Settings, under Notifications.",
+      },
+      {
+        q: 'Which Tally versions does it work with?',
+        a:
+          'Takkada works with TallyPrime and Tally.ERP 9 Release 6 onwards, on a Windows computer. You install a small program on that computer once. The app runs on Android phones and iPhones. Each staff member gets their own login, charged as an extra user.',
       },
     ],
     relatedPosts: [
@@ -1535,8 +1586,26 @@ const FIRST_BATCH = [
         title: 'Is There an Official Tally Mobile App? The Honest Answer',
       },
       {
-        slug: 'tally-mobile-par-kaise-chalaye',
-        title: 'Tally Mobile Par Kaise Chalaye: Step-by-Step Guide',
+        slug: 'how-to-check-party-outstanding-tally-mobile',
+        title: 'How to Check Party Outstanding in Tally on Mobile',
+      },
+    ],
+    relatedPages: [
+      {
+        slug: 'tally-on-mobile-without-remote-access',
+        label: 'Without remote access',
+      },
+      {
+        slug: 'tally-reports-on-mobile',
+        label: 'Reports on mobile',
+      },
+      {
+        slug: 'team-permissions-tally',
+        label: 'Staff permissions',
+      },
+      {
+        slug: 'sales-order-on-mobile',
+        label: 'Sales orders',
       },
     ],
     priority: 0.9,
@@ -1549,7 +1618,7 @@ const FIRST_BATCH = [
  * which batch a page came from.
  * @type {FeaturePage[]}
  */
-export const FEATURE_PAGES = [...FIRST_BATCH, ...SECOND_BATCH, ...ALTERNATIVES, ...PERSONAS, ...SCHEMES_DISCOUNT, ...BARCODE, ...AI_AGENT, ...ROUND_THREE, ...HRMS_PAGES, ...STOCK_COUNT_PAGES, ...CUSTOM_FIELDS_PAGES, ...REPORTS_PAGES];
+export const FEATURE_PAGES = [...FIRST_BATCH, ...SECOND_BATCH, ...ALTERNATIVES, ...PERSONAS, ...SCHEMES_DISCOUNT, ...BARCODE, ...AI_AGENT, ...ROUND_THREE, ...HRMS_PAGES, ...STOCK_COUNT_PAGES, ...CUSTOM_FIELDS_PAGES, ...REPORTS_PAGES, ...DECEMBER_PAGES];
 
 // Which module a page's copy lives in, so the sitemap's <lastmod> tracks the
 // file that actually changes when the page is edited.
@@ -1563,6 +1632,7 @@ const SOURCE_FILES = new Map([
   ...STOCK_COUNT_PAGES.map((page) => [page.slug, 'src/data/featurePagesStockCount.js']),
   ...CUSTOM_FIELDS_PAGES.map((page) => [page.slug, 'src/data/featurePagesCustomFields.js']),
   ...REPORTS_PAGES.map((page) => [page.slug, 'src/data/featurePagesReports.js']),
+  ...DECEMBER_PAGES.map((page) => [page.slug, 'src/data/featurePagesDecember.js']),
 ]);
 
 /** Path with the leading slash, e.g. '/salesman-app-tally'. */
