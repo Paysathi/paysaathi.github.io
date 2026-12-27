@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import Link from './SiteLink.jsx';
 import {
   Activity,
@@ -524,6 +524,25 @@ function FeaturePage({ page }) {
             )}
           </div>
         </section>
+      )}
+
+      {/* ── Related pages of this site (2026-12-27). Kept apart from the blog
+          list above: these are other parts of the app, not reading. ── */}
+      {page.relatedPages?.length > 0 && (
+        <nav className="feature-related-pages" aria-label="Related pages">
+          <div className="container">
+            <p className="feature-see-also">
+              Related pages:{' '}
+              {page.relatedPages.map((related, i) => (
+                <Fragment key={related.slug}>
+                  {i > 0 && ', '}
+                  <Link to={`/${related.slug}`}>{related.label}</Link>
+                </Fragment>
+              ))}
+              .
+            </p>
+          </div>
+        </nav>
       )}
 
       {/* ── CTA band ── */}
