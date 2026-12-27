@@ -435,6 +435,8 @@ export const BUDGETS = [
   ['public/assets/screens/email-button-on-bill-720.webp', 60_000, 'feature-page screen (email-button-on-bill)'],
   ['public/assets/screens/pharma-purchase-import-360.webp', 32_000, 'feature-page screen (pharma-purchase-import)'],
   ['public/assets/screens/pharma-purchase-import-720.webp', 60_000, 'feature-page screen (pharma-purchase-import)'],
+  ['public/assets/screens/member-role-pick-360.webp', 32_000, 'feature-page screen (member-role-pick)'],
+  ['public/assets/screens/member-role-pick-720.webp', 60_000, 'feature-page screen (member-role-pick)'],
   ['public/assets/screens/add-items-360.webp', 32_000, 'feature-page screen (add-items)'],
   ['public/assets/screens/add-items-720.webp', 60_000, 'feature-page screen (add-items)'],
   ['public/assets/screens/invoice-settings-360.webp', 32_000, 'feature-page screen (invoice-settings)'],

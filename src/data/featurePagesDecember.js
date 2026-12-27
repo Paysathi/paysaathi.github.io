@@ -2247,7 +2247,7 @@ export const DECEMBER_PAGES = [
         title: 'Pick a role',
         body:
           "In Settings, open Team, then Manage team, and add the person's name and phone number. Pick Admin, Full access, Sales or View only. Sales can make sales bills, orders, challans and receipts, and cannot open purchases or reports.",
-        screen: 'member-permissions',
+        screen: 'member-role-pick',
       },
       {
         icon: 'Lock',

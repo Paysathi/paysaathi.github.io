@@ -200,9 +200,9 @@
   {
     "slug": "invoice-settings",
     "source": "december-2026/invoice-settings.png",
-    "shows": "Invoice options, from Default GST mode to Fill party's last rate.",
+    "shows": "Invoice options with Only price level rates for staff, Staff can't use past dates, Fixed due date and Salesman receipts need approval switched on",
     "alt": "Invoice settings in Takkada: GST mode, round off, price level and rules for staff bills",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. in the browser only: four switches shown as on Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "collections-outstanding",
@@ -270,9 +270,9 @@
   {
     "slug": "member-permissions",
     "source": "december-2026/member-permissions.png",
-    "shows": "WhatsApp switches for each message, and What can they do with Sales chosen",
+    "shows": "Permissions of Priya Desai: WhatsApp rights with invoices, orders, receipts and credit notes on, payment reminders off (not saved)",
     "alt": "Choose what a salesman can do and send on WhatsApp",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "member-permissions-registers",
@@ -1067,9 +1067,9 @@
   {
     "slug": "credit-limit-check",
     "source": "december-2026/credit-limit-check.png",
-    "shows": "Credit limit check row with its text and switch, among the other invoice settings",
+    "shows": "Invoice settings with Credit limit check switched on",
     "alt": "Credit limit check switch in invoice settings",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. in the browser only: the switch shown as on Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "credit-note-against-invoice",
@@ -1180,9 +1180,9 @@
   {
     "slug": "ledger-on-change",
     "source": "december-2026/ledger-on-change.png",
-    "shows": "Collect settings, Reminders: What goes out card with Attach a statement, Send ledger when it changes and Payment links.",
+    "shows": "Collect settings: Send ledger when it changes on, every week",
     "alt": "Reminder settings with Send ledger when it changes",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. in the browser only: the switch shown as on and the WhatsApp number shown as live Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "match-receipts-to-bills",
@@ -1348,9 +1348,9 @@
   {
     "slug": "reminder-when-settings",
     "source": "december-2026/reminder-when-settings.png",
-    "shows": "Collect settings, Reminders: When card with Send time 5:30 pm, no Sundays, Don't remind below and Ask me before sending.",
+    "shows": "Collect settings: send time 5:30 pm, no reminders on Sunday, Ask me before sending on, See list",
     "alt": "Reminder settings with send time, no Sundays and Ask me before sending",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. in the browser only: the switch shown as on and the WhatsApp number shown as live Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "sales-order-collect-advance",
@@ -2122,6 +2122,13 @@
     "source": "december-2026/pharma-purchase-import.png",
     "shows": "Review Purchase Voucher filled from a PDF: three medicines with HSN, quantity and rate, Save Purchase Voucher",
     "alt": "Purchase bill filled from a supplier PDF, with medicine lines, quantity and rate",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "member-role-pick",
+    "source": "december-2026/member-role-pick.png",
+    "shows": "Permissions of Priya Desai: What can they do, Full access, Sales ticked, View only, Driver, and what Sales allows",
+    "alt": "Pick what a team member can do: Full access, Sales, View only or Driver",
     "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]

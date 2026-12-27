@@ -374,6 +374,7 @@ export const SCREENS = {
   'company-group-combined-reminders': phone('company-group-combined-reminders', 'Company group with Combined payment reminders switched on'),
   'email-button-on-bill': phone('email-button-on-bill', 'Saved sales invoice with Share and Email invoice buttons'),
   'pharma-purchase-import': phone('pharma-purchase-import', 'Purchase bill filled from a supplier PDF, with medicine lines, quantity and rate'),
+  'member-role-pick': phone('member-role-pick', 'Pick what a team member can do: Full access, Sales, View only or Driver'),
 };
 
 export function screen(slug) {

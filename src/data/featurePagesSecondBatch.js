@@ -2538,7 +2538,7 @@ export const SECOND_BATCH = [
         icon: 'CalendarClock',
         title: 'Turn on automatic calls',
         body:
-          'In Collect settings, open AI calls and switch on Call overdue parties automatically. Then open Who gets chased and mark customers High for a call every 3 days, or Low for every 10. Each customer gets 4 calls a month at most. You can change all 3 numbers.',
+          'In Collect settings, open AI calls and switch on Call overdue parties automatically. Then open Who gets chased and mark customers High for a call every 3 days, or Low for every 10. Both get 4 calls a month at most, and you can change all 3 numbers. Customers marked Gone case are called until they pay.',
         screen: 'ai-calls-automatic',
       },
       {

@@ -162,8 +162,8 @@ export const STOPS = [
     sheet: null,
     // The homepage shows the retailer's WhatsApp message here, not a phone.
     // The features hub has no room for that bubble at thumbnail size, so its
-    // Send section shows the invoice summary with the WhatsApp switch on.
-    hubScreen: 'invoice-summary-send',
+    // Send section shows the WhatsApp settings with automatic invoices on.
+    hubScreen: 'whatsapp-auto-send-invoice',
     stamp: { text: 'WHATSAPP ✓✓', tone: 'green' },
     status: 'DELIVERED ON WHATSAPP',
     features: [
@@ -194,7 +194,7 @@ export const STOPS = [
     when: 'Day 30 · 11:00 AM',
     headline: 'No reply to the reminder, so Takkada makes the call.',
     body: "An AI call in the language you set asks for the payment and saves what they said against the party. AI calling is charged on connected minutes. With the Recovery dashboard on, your team's own follow-ups sit in the same log, and the recovery board shows who recovered what.",
-    screens: ['followup-log', 'recovery-team'],
+    screens: ['recovery-team', 'followup-log'],
     sheet: null,
     stamp: { text: 'PAID', tone: 'red', size: 'lg' },
     status: 'PROMISED ON THE CALL · PAID BY UPI',
@@ -210,7 +210,7 @@ export const STOPS = [
     when: 'Day 31 · 9:00 PM',
     headline: 'The receipt is already in Tally. The 9 PM reconciliation is gone.',
     body: "The payment settles against the right invoice and shows in tonight's reports. Export the day's salesman sheet and share it as it is.",
-    screens: ['settlements'],
+    screens: ['receipt-against-bills'],
     sheet: 'sheet-salesman',
     stamp: { text: 'IN TALLY ✓', tone: 'green' },
     status: 'RECEIPT POSTED IN TALLY · NOTHING RE-TYPED',
