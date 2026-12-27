@@ -856,7 +856,7 @@ const FIRST_BATCH = [
         title: 'Or make it while saving the bill',
         body:
           'On a new goods bill above 50,000 rupees, switch on Generate E-Way Bill under Send bill. If you switch on Generate E-Invoice, the e-way bill is made along with it.',
-        copyOnly: true,
+        screen: 'invoice-summary-eway',
       },
       {
         icon: 'PackageCheck',
@@ -1054,8 +1054,8 @@ const FIRST_BATCH = [
         icon: 'LayoutGrid',
         title: 'Reports grouped by the question',
         body:
-          'Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. Type in Find to jump to a report. Tap the star to keep one on top. With no star, your last 5 opened reports show there.',
-        screen: 'reports-hub-doors',
+          'Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. Type in the search box to jump to a report. Tap the star to keep one on top. With no star, your last 5 opened reports show there.',
+        screen: 'reports-hub-pinned',
       },
       {
         icon: 'BarChart3',

@@ -377,7 +377,7 @@ export const DECEMBER_PAGES = [
         'Credit limit check for sales bills made in Takkada: a bill that takes the customer past the limit is refused, with the amount to collect now. The limit can be set in the app and is saved in Tally. Recovery dashboard (add-on): follow-up log, promised amount and date checked against Tally receipts, a brief each morning, and money recovered per team member.',
     },
     footerLabel: 'Credit control',
-    hero: { screen: 'recovery-team' },
+    hero: { screen: 'over-credit-limit' },
     author: 'founder',
     datePublished: '2026-12-27',
     updated: '2026-12-27',
@@ -2441,21 +2441,21 @@ export const DECEMBER_PAGES = [
         title: 'Open the bill and tap Thermal print',
         body:
           'Open a saved sales bill, tap Share, then Thermal print. The line below it shows your paper width and printer. Each item prints with its quantity, rate, discount and GST, followed by the tax, round off and total.',
-        screen: 'invoice-print-sheet',
+        screen: 'thermal-bill-slip',
       },
       {
         icon: 'QrCode',
         title: 'Let the customer pay from the slip',
         body:
           'If your bank account in Takkada has a UPI ID, the slip prints a QR with the bill amount in it. The customer scans it with a UPI app and pays you. An e-invoice bill also prints its IRN and QR.',
-        copyOnly: true,
+        screen: 'thermal-bill-upi-qr',
       },
       {
         icon: 'Wallet',
         title: 'Print receipts and order slips',
         body:
           'A receipt slip shows the amount received, how it was paid and the bills it is against. An order slip leaves out your address, GST numbers and HSN codes, and prints the items larger for the godown.',
-        copyOnly: true,
+        screen: 'thermal-receipt-slip',
       },
     ],
     comparison: {

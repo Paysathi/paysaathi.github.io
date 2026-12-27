@@ -579,7 +579,7 @@ export const SECOND_BATCH = [
         title: 'Save a bill with no internet',
         body:
           'A new sales bill saved with no internet stays on the phone. It is sent by itself when internet is back and Takkada is open, and the bill number is given then. Orders, receipts and other entries still need internet.',
-        screen: 'invoice-summary',
+        screen: 'bill-kept-offline',
       },
       {
         icon: 'ShieldCheck',
@@ -1288,7 +1288,7 @@ export const SECOND_BATCH = [
         title: 'See what is still pending',
         body:
           'An order billed in part shows as Partially Closed. On the Pro plan, Pending Orders lists the pending items under each customer, with the amount to collect. To drop the balance, open the order, tap Close Order and pick a reason.',
-        screen: 'pending-orders',
+        screen: 'sales-order-partly-closed',
       },
     ],
     comparison: {
@@ -1465,24 +1465,21 @@ export const SECOND_BATCH = [
         title: 'Make challans for a whole van',
         body:
           'Load the orders on a van in Dispatch, key back what went and press Make challans. Takkada lists each shop with its challan number, and gives the reason for any shop it had to skip. Later, make the invoices from the same van. This is an add-on to Pro.',
-        screen: 'van-loading',
+        screen: 'van-challans-made',
       },
       {
         icon: 'FileCheck2',
         title: 'Turn the challan into a bill',
         body:
           'Open the challan and tap Create Sales Invoice. The customer, items and quantities come across, so nobody types them again.',
-        screen: 'invoice-summary',
+        screen: 'challan-detail',
       },
       {
         icon: 'Send',
         title: 'Send the customer a copy',
         body:
           'Tap Share on the challan to make the PDF, then send it on WhatsApp from your phone. Sending by hand needs no add-on.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'Dispatch documents sent on WhatsApp from the app',
-        width: 600,
-        height: 1243,
+        screen: 'challan-pdf-preview',
       },
     ],
     // The printed loading sheet is what the page is for (Ronak, 2026-09-20).
@@ -1795,7 +1792,7 @@ export const SECOND_BATCH = [
         title: 'Print a QR for the bill amount',
         body:
           'Save a UPI ID on your bank account and keep Bank details on. Each invoice then prints a small QR beside the bank details. The customer scans it with a UPI app, and the bill amount is already filled.',
-        copyOnly: true,
+        screen: 'invoice-pdf-upi-qr',
       },
       {
         icon: 'FileCheck2',

@@ -108,7 +108,7 @@ export const ALTERNATIVES = [
         title: 'Save a sales bill without internet',
         body:
           'If the internet drops when you save a sales bill, Takkada keeps it on the phone. It goes by itself when the internet is back, and gets its bill number then. Orders and receipts still need internet.',
-        screen: 'invoice-summary',
+        screen: 'bill-kept-offline',
       },
     ],
     comparison: {
@@ -260,7 +260,7 @@ export const ALTERNATIVES = [
         title: 'Save a sales bill without internet',
         body:
           'If the internet drops when you save a sales bill, Takkada keeps it on the phone. It goes by itself when the internet is back, and gets its bill number then.',
-        screen: 'invoice-summary',
+        screen: 'bill-kept-offline',
       },
       {
         icon: 'Send',

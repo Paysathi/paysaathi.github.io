@@ -1815,5 +1815,92 @@
     "shows": "Receipt RCPT/26-27/0127, 55,440, divided across three bills, with its accounting entries Nakoda Kirana Centre Cr and Current Account Dr",
     "alt": "One receipt divided over 3 bills, with the amount on each",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "invoice-summary-eway",
+    "source": "december-2026/invoice-summary-eway.png",
+    "shows": "Invoice Summary, total 68,618.56, Send bill with Generate E-Invoice off and Generate E-Way Bill on, Create Invoice button",
+    "alt": "New sales bill with Generate E-Way Bill switched on under Send bill",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "bill-kept-offline",
+    "source": "december-2026/bill-kept-offline.png",
+    "shows": "No internet, bill kept on this device: it will be sent by itself when the internet is back; the 68,618.56 bill dimmed behind",
+    "alt": "Message that a sales bill saved with no internet is kept and will be sent later",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "reports-hub-pinned",
+    "source": "december-2026/reports-hub-pinned.png",
+    "shows": "Reports page: Pinned with Sales by Item, Collections and Stock health starred, then Business overview, Targets & tasks and Sales",
+    "alt": "Reports with 3 starred reports kept on top under Pinned",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "over-credit-limit",
+    "source": "december-2026/over-credit-limit.png",
+    "shows": "Over credit limit box on Balaji Traders' bill: owes 1,45,083.40, limit 1,50,000, collect 15,270.50 now, Cancel and Change payment",
+    "alt": "Over credit limit box refusing a sales bill, with the amount to collect",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "van-challans-made",
+    "source": "december-2026/van-challans-made.png",
+    "shows": "5 challans made for van GJ 01 ZZ 7788: Jai Bhavani Stores, Laxmi Super Market and Maruti Enterprises with challan numbers, one challan for each order",
+    "alt": "Delivery challans made for one van, with each shop's name and challan number",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "challan-detail",
+    "source": "december-2026/challan-detail.png",
+    "shows": "Delivery challan DC/26-27/0009 for Jai Bhavani Stores: status, against SO/26-27/022, destination, vehicle, three items, Share Delivery Challan and Create Sales Invoice",
+    "alt": "A saved delivery challan with the Create Sales Invoice button",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "sales-order-partly-closed",
+    "source": "december-2026/sales-order-partly-closed.png",
+    "shows": "Close order SO/26-27/021 box with Out of stock as the reason and the other ready reasons; the order behind reads Partially Closed",
+    "alt": "Closing the balance of a part billed sales order with a reason",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "challan-pdf-preview",
+    "source": "december-2026/challan-pdf-preview.png",
+    "shows": "Preview of the delivery challan PDF for Jai Bhavani Stores: Acme Industries on top, number, date, destination, vehicle, three items with quantity, Download PDF",
+    "alt": "Delivery challan PDF on the phone, ready to share with the customer",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over in two places. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "invoice-pdf-upi-qr",
+    "source": "december-2026/invoice-pdf-upi-qr.png",
+    "shows": "Preview of invoice INV/26-27/0039 PDF: four items, GST, total 66,312.56, made-up bank details with a Scan to pay QR beside them",
+    "alt": "Bottom of an invoice PDF with bank details and a UPI QR beside them",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over in two places. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "thermal-bill-slip",
+    "source": "december-2026/thermal-bill-slip.png",
+    "shows": "80 mm thermal slip of INV/26-27/0043 for Krishna General Store: three items with rate, discount and GST, CGST, SGST, round off, total 34,922",
+    "alt": "Thermal bill slip with items, discount, GST, round off and total",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was removed and the name centred again. Cropped at TOTAL. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "thermal-bill-upi-qr",
+    "source": "december-2026/thermal-bill-upi-qr.png",
+    "shows": "Lower part of the same slip: TOTAL 34,922, amount in words, QR, Scan to pay 34,922, Thank you",
+    "alt": "Bottom of a thermal bill slip with the total and a Scan to pay QR",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Cropped to the part from TOTAL down. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "thermal-receipt-slip",
+    "source": "december-2026/thermal-receipt-slip.png",
+    "shows": "80 mm thermal receipt RCPT/26-27/0127 from Nakoda Kirana Centre: 55,440, Mode Current Account, against three bills",
+    "alt": "Thermal receipt slip with the amount, mode and the 3 bills it is against",
+    "sheet": true,
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was removed and the name centred again. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]

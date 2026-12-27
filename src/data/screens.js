@@ -408,6 +408,18 @@ export const SCREENS = {
   'invoice-margin-desktop': sheet('invoice-margin-desktop', 'Cost, margin and margin % on each line of a bill, on a computer', 720, 418),
   'receipt-against-bills': phone('receipt-against-bills', 'One receipt set against three bills, with the amount for each'),
   'receipt-bills-split': phone('receipt-bills-split', 'One receipt divided over 3 bills, with the amount on each'),
+  'invoice-summary-eway': phone('invoice-summary-eway', 'New sales bill with Generate E-Way Bill switched on under Send bill'),
+  'bill-kept-offline': phone('bill-kept-offline', 'Message that a sales bill saved with no internet is kept and will be sent later'),
+  'reports-hub-pinned': phone('reports-hub-pinned', 'Reports with 3 starred reports kept on top under Pinned'),
+  'over-credit-limit': phone('over-credit-limit', 'Over credit limit box refusing a sales bill, with the amount to collect'),
+  'van-challans-made': phone('van-challans-made', "Delivery challans made for one van, with each shop's name and challan number"),
+  'challan-detail': phone('challan-detail', 'A saved delivery challan with the Create Sales Invoice button'),
+  'sales-order-partly-closed': phone('sales-order-partly-closed', 'Closing the balance of a part billed sales order with a reason'),
+  'challan-pdf-preview': phone('challan-pdf-preview', 'Delivery challan PDF on the phone, ready to share with the customer'),
+  'invoice-pdf-upi-qr': phone('invoice-pdf-upi-qr', 'Bottom of an invoice PDF with bank details and a UPI QR beside them'),
+  'thermal-bill-slip': sheet('thermal-bill-slip', 'Thermal bill slip with items, discount, GST, round off and total', 720, 922),
+  'thermal-bill-upi-qr': sheet('thermal-bill-upi-qr', 'Bottom of a thermal bill slip with the total and a Scan to pay QR', 720, 666),
+  'thermal-receipt-slip': sheet('thermal-receipt-slip', 'Thermal receipt slip with the amount, mode and the 3 bills it is against', 720, 921),
 };
 
 export function screen(slug) {
