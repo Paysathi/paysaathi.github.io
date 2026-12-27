@@ -1,0 +1,41 @@
+.glossary {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 128px 20px 80px;
+}
+
+.glossary header p,
+.glossary dd {
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}
+
+.glossary nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 20px;
+}
+
+.glossary a {
+  color: var(--color-primary);
+}
+
+.glossary section {
+  margin-top: 48px;
+  scroll-margin-top: 96px;
+}
+
+.glossary dl > div {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: 96px;
+}
+
+.glossary dt {
+  font-weight: 700;
+}
+
+.glossary dd {
+  margin: 4px 0 0;
+}

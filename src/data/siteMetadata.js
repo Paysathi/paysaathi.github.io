@@ -203,6 +203,30 @@ export const routeMetadata = [
     priority: 0.8,
   },
   {
+    path: '/faq',
+    llms: {
+      section: 'Key pages',
+      title: 'FAQ',
+      summary:
+        'Takkada’s starting price, sales and driver management, add-ons, ChatGPT and Claude connectors and data protection.',
+    },
+    sourceFile: 'src/routes/Faq.jsx',
+    changefreq: 'monthly',
+    priority: 0.7,
+  },
+  {
+    path: '/glossary',
+    llms: {
+      section: 'Key pages',
+      title: 'Glossary',
+      summary:
+        'Plain meanings of distribution, billing, GST and collection terms used by Indian distributors.',
+    },
+    sourceFile: 'src/routes/Glossary.jsx',
+    changefreq: 'monthly',
+    priority: 0.6,
+  },
+  {
     path: '/pune',
     llms: {
       section: 'Key pages',
