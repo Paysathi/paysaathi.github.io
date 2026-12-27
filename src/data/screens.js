@@ -76,7 +76,7 @@ export const SCREENS = {
   'member-permissions-registers': phone('member-permissions-registers', 'Access level set for each register for one team member'),
   'member-permissions-scope': phone('member-permissions-scope', 'Limit a salesman to only some of your customers'),
   'order-link-settings': phone('order-link-settings', 'Order link settings with business name and the prices customers see'),
-  'report-export': phone('report-export', 'Export a collections report to Excel or PDF'),
+  'report-export': phone('report-export', 'Export a report to Excel or PDF'),
   'purchase-analytics': phone('purchase-analytics', "Purchases month by month, with each supplier's share of spend"),
   'purchases-by-item': phone('purchases-by-item', 'Item purchases last month with average price, sales price and margin'),
   // Schemes and discount pages (2026-09-25). Demo company; no numbers, no GSTIN.
@@ -94,7 +94,7 @@ export const SCREENS = {
   'bank-statement-review': phone('bank-statement-review', 'Bank statement read into lines, with the bank ledger picked and Resolve lines'),
   'bank-statement-resolve': phone('bank-statement-resolve', 'Bank statement lines marked Payment, Contra and Receipt, with a suggested party to confirm'),
   'sheet-loading': sheet('sheet-loading', 'Loading sheet for one van: items with tick boxes, group subtotals and drops', 720, 381),
-  'sheet-salesman': sheet('sheet-salesman', "Team Sales sheet: each member's sales, receipts, collected and commission, with totals", 720, 281),
+  'sheet-salesman': sheet('sheet-salesman', "Team Sales sheet: each member's sales, receipts, collected and commission, with totals", 720, 268),
   // Barcode labels page (2026-10-25). Captured on stage demo companies and
   // composited from them, not from demo company 143; see the unproven
   // backlog in content/image-provenance.json for why they ship anyway.
