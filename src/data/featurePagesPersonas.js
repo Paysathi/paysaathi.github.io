@@ -259,7 +259,7 @@ export const PERSONAS = [
         title: 'Read the supplier’s bill from a PDF or photo',
         body:
           'Upload the PDF or take a photo of the supplier’s bill. Takkada fills the purchase bill with its item lines, and you check them before you save.',
-        screen: 'import-detect',
+        screen: 'pharma-purchase-import',
       },
     ],
     comparison: {

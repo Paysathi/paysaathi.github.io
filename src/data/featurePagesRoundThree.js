@@ -1262,7 +1262,7 @@ export const ROUND_THREE = [
         title: 'Email one paper yourself',
         body:
           "After you save a bill, tap Email invoice. For an old one, open the customer's page and tap the email button beside the bill, receipt or credit note. If the customer has no email, the app asks for it, saves it and sends.",
-        screen: 'email-inbox-invoice',
+        screen: 'email-button-on-bill',
       },
       {
         icon: 'CalendarClock',

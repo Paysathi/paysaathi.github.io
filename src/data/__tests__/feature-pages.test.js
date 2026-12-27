@@ -909,7 +909,6 @@ const COPY_ONLY_STEPS = [
   'ask-takkada: Send a reminder from the answer',
   'biz-analyst-alternative: Cancel an e-invoice from the bill',
   'manufacturing-in-tally-prime: See each step reach Tally',
-  'multi-company-tally-reports: Make a company group',
   'salesman-location-tracking-app: The salesman taps Start day',
   'whatsapp-broadcast-tally: Pick the message and the shops',
   'whatsapp-broadcast-tally: Send it and see the results',

@@ -520,7 +520,7 @@ export const HRMS_PAGES = [
         icon: 'Wallet',
         title: 'Daily-wage slips too',
         body:
-          "A daily-wage worker's slip in Hindi shows paid days times the day rate, bonus, ESI and advance recovered.",
+          "A daily-wage worker's slip in Hindi shows paid days times the day rate, overtime, ESI and professional tax.",
         screen: 'hrms-payslip-hindi-daily-wage',
       },
       {

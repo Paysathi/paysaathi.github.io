@@ -1074,7 +1074,7 @@ export const SECOND_BATCH = [
         'Company Group puts two or more Tally companies in one view: total receivable and payable, 18 combined reports (7 more with the MIS Insights add-on), trial balance, profit and loss and balance sheet with a column for each company, the same customer linked by GST or phone number, one WhatsApp reminder for the total due and one combined statement. The group view is for reading. Add-on on every company in the group. An account holds up to 4 companies, more on request.',
     },
     footerLabel: 'Multi-company',
-    hero: { screen: 'home' },
+    hero: { screen: 'company-group-bills-receivable' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
@@ -1085,28 +1085,28 @@ export const SECOND_BATCH = [
         title: 'Make a company group',
         body:
           'In Settings, open Company groups. Type a group name and pick at least 2 companies. You must be the admin of each one. Then tick the staff who can also see the group. They see only the companies they are allowed.',
-        copyOnly: true,
+        screen: 'company-group-setup',
       },
       {
         icon: 'LayoutGrid',
         title: 'Open one dashboard',
         body:
           "Tap the company name at the top of Home and pick the group. You see Total receivable and Total payable for all companies, then each company's own figures and its last sync from Tally.",
-        screen: 'home',
+        screen: 'company-group-dashboard',
       },
       {
         icon: 'BarChart3',
         title: 'Open the combined reports',
         body:
           'Sales by Item, Bills Receivable, Godown stock and Daybook take in every company. Profit & Loss, Balance Sheet and Trial Balance show one column for each company and a total. On the phone, tap a company name or Total.',
-        screen: 'reports-hub-doors',
+        screen: 'company-group-profit-loss',
       },
       {
         icon: 'Send',
         title: 'Send one reminder for the total',
         body:
           'Switch on Combined payment reminders and pick the company to send from. A customer who owes more than one company gets one WhatsApp message for the total. That company needs the Own WhatsApp number add-on, and payment reminders switched on.',
-        screen: 'reminder-schedule',
+        screen: 'company-group-combined-reminders',
       },
     ],
     comparison: {
@@ -2383,28 +2383,28 @@ export const SECOND_BATCH = [
         title: 'Tick what needs approval',
         body:
           'In Settings, open Voucher approval and tick any of the 14 kinds, from sales invoices to GRNs. Then switch on Can approve vouchers for each approver and pick the kinds. One person can approve receipts and another purchase orders.',
-        screen: 'member-permissions',
+        screen: 'voucher-approval-settings',
       },
       {
         icon: 'ListChecks',
         title: 'Staff save the entry',
         body:
           'Save sends the entry to the approver, and nothing goes to Tally yet. The staff member can see that it is waiting.',
-        screen: 'godown-stock',
+        screen: 'approvals-inbox',
       },
       {
         icon: 'ShieldCheck',
         title: 'Check it, then approve or send it back',
         body:
           "You see the party's dues and last payment, and every line with rate and GST. On sales invoices, sales orders, purchase orders, receipts and payments, you can correct the entry before saving. Other kinds are approved as sent, or sent back with a note.",
-        screen: 'maker-checker',
+        screen: 'approval-send-back',
       },
       {
         icon: 'FileCheck2',
         title: 'The approved entry goes to Tally',
         body:
-          'Once approved, the entry is sent to Tally. The request keeps a history of who sent it, who sent it back and who approved it.',
-        screen: 'pending-orders',
+          'Once approved, the entry is sent to Tally. The staff member opens My requests, taps Closed and sees that it was approved, with the party, the amount and the items.',
+        screen: 'approval-approved',
       },
     ],
     comparison: {
