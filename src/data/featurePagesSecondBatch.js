@@ -560,7 +560,7 @@ export const SECOND_BATCH = [
         'An alternative to TeamViewer, AnyDesk and remote desktop for reading Tally from outside the office: a connector syncs the books to a phone app built for a phone, so no desktop session is involved. A new sales bill saved with no internet is kept on the phone and sent later; orders and receipts need internet.',
     },
     footerLabel: 'Without remote access',
-    hero: { screen: 'home' },
+    hero: { screen: 'total-fy' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
@@ -592,7 +592,7 @@ export const SECOND_BATCH = [
         title: 'Give each person their own login',
         body:
           'Set None, View, Create, Create & edit or Full (incl. delete) for each register. You also choose the parties and stock groups each person can see. Every login after the first is an extra user.',
-        screen: 'member-permissions',
+        screen: 'member-permissions-registers',
       },
       {
         icon: 'Send',
@@ -1655,7 +1655,7 @@ export const SECOND_BATCH = [
         title: 'Check what the customer owes',
         body:
           'The customer\'s balance and your receivables reports come down by the note amount. Open the customer in Reports, Collections before you send a reminder.',
-        screen: 'receivables-report',
+        screen: 'collections-outstanding',
       },
       {
         icon: 'Lock',
@@ -2536,7 +2536,7 @@ export const SECOND_BATCH = [
         'AI phone calls to customers with overdue bills in Tally. Tick customers and tap AI call, or turn on automatic calls with your own hours, days and monthly limit. One language per business, chosen from 12. Each call is saved with a result, a note, and any promised amount and date. Add-on on any plan. Connected minutes are charged.',
     },
     footerLabel: 'AI collection calls',
-    hero: { screen: 'followup-log' },
+    hero: { screen: 'collect-customers' },
     author: 'founder',
     datePublished: '2026-09-20',
     updated: '2026-09-20',

@@ -37,7 +37,7 @@ export const DECEMBER_PAGES = [
         "An AI assistant inside the Takkada app. The business admin taps AI in the search bar and types a question in English or Hinglish, or speaks it. It answers on dues, supplier payments, cash and bank, stock by godown, sales, expenses and this year's profit so far. It prepares receipts and payments to save, and opens invoice, order and quotation forms already filled. Reminders, payment links, statements and AI calls go out only after a tap on Send. List answers download in Excel or PDF. Free until 1 April 2027 with a monthly credit limit.",
     },
     footerLabel: 'Ask Takkada',
-    hero: { screen: 'ask-takkada-start' },
+    hero: { screen: 'home' },
     author: 'founder',
     datePublished: '2026-12-27',
     updated: '2026-12-27',
@@ -948,7 +948,7 @@ export const DECEMBER_PAGES = [
         title: 'Read your books on the phone',
         body:
           'Your parties, items, stock and vouchers show in Takkada from the synced copy. The phone works even when the computer is off. New entries made in Tally show after that computer syncs again.',
-        screen: 'home',
+        screen: 'home-search',
       },
       {
         icon: 'Send',
@@ -1109,7 +1109,7 @@ export const DECEMBER_PAGES = [
         '11 report pages made from Tally data: Customers to call (who stopped buying, who never bought an item, sales map by state, district and pincode), Orders to ship & buy (stock split across pending orders, purchase orders by supplier), Stock health, Gross profit, Trend, 360° view, Day view, Targets, Tasks, Price lists and My reports with Excel by email. Add-on to Growth or Pro. Trend, Gross profit, 360° view, Day view and Stock health need Full access.',
     },
     footerLabel: 'MIS Insights',
-    hero: { screen: 'mis-sales-map' },
+    hero: { screen: 'customer-analytics' },
     author: 'founder',
     datePublished: '2026-12-27',
     updated: '2026-12-27',
@@ -1284,7 +1284,7 @@ export const DECEMBER_PAGES = [
         'Add-on on Growth or Pro. Once its WhatsApp Business number is connected, the business keeps using WhatsApp Business on the phone. Automatic payment reminders go from it, and automatic invoices on Pro. Broadcasts of a message, price list, scheme or new stock go from it to shops that agreed. Each kind of message can be switched off, and each staff member can be allowed or stopped per kind. Meta bills the business for messages. Sending by hand from the phone is free on both plans.',
     },
     footerLabel: 'Own WhatsApp number',
-    hero: { screen: 'whatsapp-send-settings' },
+    hero: { screen: 'remind-many' },
     author: 'founder',
     datePublished: '2026-12-27',
     updated: '2026-12-27',
@@ -1716,7 +1716,7 @@ export const DECEMBER_PAGES = [
         title: 'Turn it into a purchase order',
         body:
           'Open the request and tap Make Purchase Order. Pick the supplier, tick the items and set the quantity for this order. What you leave out stays pending, so you can order it from another supplier. The order goes to Tally, and you can share its PDF.',
-        screen: 'purchase-order-detail',
+        screen: 'purchase-request-make-po',
       },
       {
         icon: 'PackageCheck',
@@ -2236,7 +2236,7 @@ export const DECEMBER_PAGES = [
         'What each team member can see and enter in Takkada. Roles: Admin, Full access, Sales, View only and Driver. Each register has None, View, Create, Create & edit or Full (incl. delete). Limits by party, Tally group, stock group and voucher type, and by godown for godown stock reports, stock journals and delivery challans. Switches hide profit and cost, and company totals. Rules for staff bills cover rate, date and due date. On every plan; extra users are charged.',
     },
     footerLabel: 'Staff permissions',
-    hero: { screen: 'member-permissions-registers' },
+    hero: { screen: 'member-permissions-godowns' },
     author: 'founder',
     datePublished: '2026-12-27',
     updated: '2026-12-27',

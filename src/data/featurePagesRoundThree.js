@@ -1212,7 +1212,7 @@ export const ROUND_THREE = [
         "Email dispatch add-on for Growth or Pro. Emails go from the company's own mailbox, Gmail, Zoho or another, connected once in Settings, Email. Outlook and Microsoft 365 cannot be connected yet. Email an invoice, order, quotation, receipt, credit note, reminder or statement by hand with its PDF. Invoices, receipts, credit notes and payment reminders can also go automatically, each with its own switch, off until the owner turns it on and separate from WhatsApp. The address comes from the customer's Tally ledger. Copies and replies go to the business email.",
     },
     footerLabel: 'Email invoices',
-    hero: { screen: 'email-invoices' },
+    hero: { screen: 'email-inbox-invoice' },
     author: 'founder',
     datePublished: '2026-11-05',
     updated: '2026-12-27',

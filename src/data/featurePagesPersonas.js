@@ -82,7 +82,7 @@ export const PERSONAS = [
         title: 'Take the order with live stock in view',
         body:
           'The salesman sees the stock of each item while taking the order. If you send less than the order, the rest stays in pending orders for the next van.',
-        screen: 'pending-orders',
+        screen: 'add-items',
       },
       {
         icon: 'Wallet',
@@ -255,7 +255,7 @@ export const PERSONAS = [
         title: 'Check how old each chemist’s dues are',
         body:
           'In Reports, open Collections to see each chemist’s dues by age. Tap Ageing periods to change the days, or to count from the bill date in place of the due date.',
-        screen: 'receivables-report',
+        screen: 'collections-outstanding',
       },
       {
         icon: 'BookOpen',

@@ -488,7 +488,7 @@ const FIRST_BATCH = [
         'Payment reminders by hand or on a schedule, from the outstanding in Tally. By hand: tick many customers, a Tally group or an age group, or only some bills of one customer. Automatic: a gap of 1 to 90 days, a send time from 10:30 am to 8 pm, no Sundays if switched on, a smallest amount, and approval of the list before it goes. At most 1 automatic reminder a day per customer. Automatic WhatsApp reminders need the Own WhatsApp number add-on.',
     },
     footerLabel: 'Payment reminders',
-    hero: { screen: 'reminders' },
+    hero: { screen: 'collect-customers' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
