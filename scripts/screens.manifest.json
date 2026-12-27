@@ -65,8 +65,8 @@
   {
     "slug": "document-import",
     "source": "december-2026/document-import.png",
-    "shows": "Imports: made-up sales order, bank statements and purchase bills, some to review, some posted",
-    "alt": "Imports list with supplier bills, an order and a bank statement to finish",
+    "shows": "Imports: made-up sales order, bank statements and purchase bills",
+    "alt": "Imports list with a sales order, bank statements and purchase bills read from files",
     "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. old test files and the bill just read were hidden from the list in the browser Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
@@ -107,12 +107,6 @@
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The mark (Demo) after the company name was painted over; cropped to the summary. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
-    "slug": "field-visits",
-    "source": "Field visit tracking.png",
-    "shows": "Field Visits, Feed tab: each dealer visit with who went, how long at the dealer and what came of it",
-    "alt": "Field visits feed listing each dealer call with who went, how long they stayed and the outcome"
-  },
-  {
     "slug": "receivables-report",
     "source": "december-2026/receivables-report.png",
     "shows": "Mahalaxmi Kirana Mart bills page: Bills to send with All, 90+, 60-90 and 30-60, open bills with days past due, Share PDF, Send on WhatsApp, Send from my WhatsApp",
@@ -139,12 +133,6 @@
     "shows": "Review request in Acme Traders: New sales order from Balaji Traders, Waiting, sent by a team member, party dues, two items with rate and GST, total 26,004.30, Approve and save, Send back for changes",
     "alt": "A staff sales order waiting for approval, with the party's dues and items",
     "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "party-selection",
-    "source": "Party Selection.png",
-    "shows": "Select Party while billing: each party with its due amount and last invoice date, sorted by name",
-    "alt": "Selecting a party while billing, each one showing its due amount and last invoice date"
   },
   {
     "slug": "total-fy",
@@ -266,12 +254,6 @@
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
-    "slug": "import-picker",
-    "source": "homepage + button.png",
-    "shows": "Create sheet: voucher tiles and Import a document: Scan with camera, Choose a photo, Choose a PDF",
-    "alt": "The create sheet with Import a document: scan with camera, choose a photo or a PDF"
-  },
-  {
     "slug": "import-detect",
     "source": "december-2026/import-detect.png",
     "shows": "New document: a purchase invoice from Nilkanth Foods Supply, NFS/151, 1,11,300, 3 line items, Yes, continue",
@@ -370,43 +352,6 @@
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
-    "slug": "scheme-slab-applied",
-    "source": "december-2026/scheme-slab-applied.png",
-    "shows": "Add Items with Items in bill open: Groundnut Oil 10 tins, line Scheme: Oil 10 tins or more 1%, -194.20, and sugar with no scheme.",
-    "alt": "Items in a bill with a 1% scheme taken off 10 tins of oil",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "scheme-buy-x-get-x",
-    "source": "scheme-buy-x-get-x.png",
-    "shows": "Scheme editor, Buy X get X free: Tea Powder, buy 12 get 1, repeat on, once a day per party, dates",
-    "alt": "Scheme editor for buy X get X free: Tea Powder 12 plus 1, repeating, once a day per party"
-  },
-  {
-    "slug": "scheme-buy-x-get-y",
-    "source": "scheme-buy-x-get-y.png",
-    "shows": "Scheme editor, Buy X get Y free: 5 biscuit cartons earn 1 noodles case, free item value",
-    "alt": "Scheme editor for buy X get Y free: 5 biscuit cartons earn 1 noodles case"
-  },
-  {
-    "slug": "scheme-qty-slab",
-    "source": "scheme-qty-slab.png",
-    "shows": "Scheme editor, Quantity slab discount: up to 10 gives 1%, up to 25 gives 2.5%, beyond 4%",
-    "alt": "Scheme editor for a quantity slab discount with three slabs"
-  },
-  {
-    "slug": "scheme-invoice-value",
-    "source": "scheme-invoice-value.png",
-    "shows": "Scheme editor, Invoice value discount: bill value slabs with a percentage each",
-    "alt": "Scheme editor for an invoice value discount with bill value slabs"
-  },
-  {
-    "slug": "scheme-parties",
-    "source": "scheme-parties.png",
-    "shows": "Scheme editor: items or a stock group, all parties, a party group or a picked list",
-    "alt": "Scheme editor choosing items or a stock group and which parties the scheme is for"
-  },
-  {
     "slug": "fmcg-margin-sheet",
     "source": "december-2026/fmcg-margin-sheet.png",
     "shows": "Discount sheet for one item with retailer margin, two discounts and the most allowed for each",
@@ -418,13 +363,6 @@
     "source": "december-2026/fmcg-config-group.png",
     "shows": "A group of items, each with its MRP, retailer margin, two discounts and commission set",
     "alt": "A group of items, each with its MRP, retailer margin, two discounts and commission set",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "fmcg-config-item",
-    "source": "december-2026/fmcg-config-item.png",
-    "shows": "One item opened to show its MRP, retail margin, two discounts and salesman commission",
-    "alt": "One item opened to show its MRP, retail margin, two discounts and salesman commission",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
@@ -447,24 +385,6 @@
     "shows": "Purchase price changes: bill SAD/2391 with 6 parts, 2 over 10%, old and new cost, SP1 and SP2 for each",
     "alt": "Old and new cost of each part after a purchase, with changes over 10% marked",
     "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "auto-group-items",
-    "source": "auto-group-items.png",
-    "shows": "Items in a stock group with the markup and supplier source shown per part",
-    "alt": "Items in a stock group inheriting SP1 and SP2 markup from the group"
-  },
-  {
-    "slug": "ladder-cart",
-    "source": "ladder-cart.png",
-    "shows": "Cart line: 10% + 5% + 4%, total 17.92%",
-    "alt": "Cart line showing 10% + 5% + 4% with the total 17.92%"
-  },
-  {
-    "slug": "ladder-sheet-empty",
-    "source": "ladder-sheet-empty.png",
-    "shows": "Item Discount sheet: Discount % and two named step fields, empty",
-    "alt": "Item Discount sheet with the discount and two named step fields empty"
   },
   {
     "slug": "ladder-sheet-filled",
@@ -538,14 +458,6 @@
     "operatorException": "2026-10-25: published at the operator's direction without a demo-company-143 capture record; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
-    "slug": "stock-control-reorder",
-    "source": "stock-control-reorder.png",
-    "shows": "Stock Control, Reorder tab with its top band open: 12 to reorder, 5 overdue, 6 on order; 5 items past their order-by date; Order this week 2, Lead time 7 d, On order 6 with 2 late, Lost sales; Growth 0%; supplier chips; 5 due items, 3 suppliers, Select",
-    "alt": "Stock Control with five items past their order-by date and tiles for order this week, lead time, on order and lost sales",
-    "operatorException": "2026-11-05: captured from demo company 143 (made-up data) for the round-three feature pages and published at Ronak's direction in place of the stand-in screens he rejected. The source here is the raw capture screens-raw/2026-11-05/stock-control-reorder.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 72
-  },
-  {
     "slug": "stock-control-reorder-list",
     "source": "december-2026/stock-control-reorder-list.png",
     "shows": "Three items with stock, base, order-by date, on way and quantity to order; Showing stepper, search, Filters.",
@@ -568,10 +480,10 @@
   },
   {
     "slug": "stock-control-season-plan",
-    "source": "stock-control-season-plan.png",
-    "shows": "Stock Control, Season Plan tab: items grouped by stock group with out-of-stock days, true demand and forecast, each with an Order by date",
-    "alt": "Season plan listing items by stock group with days out of stock, true demand, forecast and an order-by date for each",
-    "operatorException": "2026-11-05: captured from demo company 143 (made-up data) for the round-three feature pages and published at Ronak's direction in place of the stand-in screens he rejected. The source here is the raw capture screens-raw/2026-11-05/stock-control-season-plan.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/stock-control-season-plan.png",
+    "shows": "Season Plan Jul to Oct 2027: out of stock days, demand and forecast, with an order-by date on every item",
+    "alt": "Season plan with days out of stock, demand, forecast and an order-by date per item",
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "pod-driver-drops",
@@ -592,20 +504,6 @@
     "source": "december-2026/pod-cash-on-van.png",
     "shows": "Driver's screen with today's bill and two old bills ticked and paid in cash",
     "alt": "Driver's screen with today's bill and two old bills ticked and paid in cash",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "pod-office-approval",
-    "source": "pod-office-approval.png",
-    "shows": "Cash with drivers: one driver with the amount pending; a cash and a UPI collection, each with its invoice and van, Approve and Reject; the UPI row carries a payment screenshot",
-    "alt": "Cash with drivers: each collection with its invoice, cash or UPI, a payment screenshot for UPI, and Approve or Reject",
-    "operatorException": "2026-11-05: captured from demo company 143 (made-up data) for the round-three feature pages and published at Ronak's direction in place of the stand-in screens he rejected. The source here is the raw capture screens-raw/2026-11-05/pod-office-approval.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "manufacturing-bom",
-    "source": "december-2026/manufacturing-bom.png",
-    "shows": "Bill of materials for 1 carton of Masala Mix: Time to make 4 h 30 min, In house, Salt and Besan as components, Save BOM.",
-    "alt": "Bill of materials with time to make and two components for a carton of masala mix",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
@@ -673,14 +571,6 @@
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: one or more made-up names were replaced with other made-up names; a status line, a test label, a notice or a cut-off row was painted over or moved. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
-    "slug": "email-invoices",
-    "source": "email-invoices.png",
-    "shows": "Settings, Email: sent as Shreeji Distributors (Demo) via Takkada from the noreply address; copies and replies go to the business email; 5 of 34 customers have an email; recent emails: two invoices and a reminder, each Sent with time and address",
-    "alt": "Email settings: sent as the company via Takkada, copies and replies to the business address, 5 of 34 customers with an email, and recent invoices marked sent",
-    "operatorException": "2026-11-05: captured from demo company 143 (made-up data) for the round-three feature pages and published at Ronak's direction in place of the stand-in screens he rejected. The source here is the raw capture screens-raw/2026-11-05/email-invoices.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 72
-  },
-  {
     "slug": "desktop-entry-pull-order",
     "source": "december-2026/desktop-entry-pull-order.png",
     "shows": "New Sales Invoice with the list of 3 open sales orders and 1 challan for one customer, and items still pending on each.",
@@ -695,21 +585,6 @@
     "alt": "Blue strip after saving a bill, with View, Print, Send and Credit Note, above a blank next bill",
     "sheet": true,
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then joined by website-pictures/tools/desktop.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "desktop-entry-restored-draft",
-    "source": "december-2026/desktop-entry-restored-draft.png",
-    "shows": "New Sales Invoice with the line Restored your unsaved invoice from 27-12-2026 08:29, two items and a scheme.",
-    "alt": "A half-typed sales invoice brought back after the page was closed",
-    "sheet": true,
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then joined by website-pictures/tools/desktop.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "live-tracking-start-day",
-    "source": "live-tracking-start-day.png",
-    "shows": "Android home screen of demo company Shreeji Distributors (Demo) for a salesman: payable and receivable totals, Start your day card (Tap Start day when you go out for work. Your location is shared only until you tap End day.) with Start day and Tracking stops?, Today strip, Quick actions, demo banner",
-    "alt": "A salesman's home screen with the Start your day card: tap Start day when you go out for work, your location is shared only until you tap End day",
-    "operatorException": "2026-11-06: taken on a team member's Android phone (Palak) in the Takkada app on demo company 143 (made-up data), with her demo-company role set to salesman for the capture and restored after, and sent in chat by Ronak (\"make her the saleman, she is not able to see start day in the demo account\"). The source here is screens-raw/2026-11-05/live-tracking-start-day-android-raw.png with the phone's status bar and gesture bar cropped off (live-tracking-start-day.png), put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "live-tracking-day",
@@ -738,13 +613,6 @@
     "shows": "Gmail on Ronak's iPhone, email 'Invoice SH/26-27/0187 from Shreeji Traders' from Shreeji Traders via Takkada to Krishna General Store: created an invoice, Amount Rs 8,715.00, Due Date 05/12/2026, Pay now, Thank you, Sent by Shreeji Traders using Takkada, attachment SH-26-27-0187.pdf",
     "alt": "An invoice email in Gmail from Shreeji Traders via Takkada: amount, due date, a Pay now link and the invoice PDF attached",
     "operatorException": "2026-11-06: real emails sent by the stage reminder pipeline from stage company 111 (made-up company and party, renamed 'Shreeji Traders' for the send) to Ronak's own inbox at his request (\"trigger a sample email to ronakmalu@gmail.com\"), screenshotted by Ronak on his iPhone and sent in chat. The source here is screens-raw/2026-11-05/email-inbox-invoice-iphone-raw.png with the phone's status bar cropped off (email-inbox-invoice.png), put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "email-inbox-reminder",
-    "source": "email-inbox-reminder.png",
-    "shows": "Gmail on Ronak's iPhone, email 'Payment overdue: Rs 16,695.00 to Shreeji Traders' from Shreeji Traders via Takkada: Your payment is overdue, Amount, Original Due Date 26/10/2026, Overdue By 11 days, Pay now, Sent by Shreeji Traders using Takkada",
-    "alt": "A payment reminder email in Gmail: amount overdue, the original due date, days overdue and a Pay now link",
-    "operatorException": "2026-11-06: real emails sent by the stage reminder pipeline from stage company 111 (made-up company and party, renamed 'Shreeji Traders' for the send) to Ronak's own inbox at his request (\"trigger a sample email to ronakmalu@gmail.com\"), screenshotted by Ronak on his iPhone and sent in chat. The source here is screens-raw/2026-11-05/email-inbox-reminder-iphone-raw.png with the phone's status bar cropped off (email-inbox-reminder.png), put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no evidence record exists until he records one with scripts/capture-guide-evidence.mjs record; until then each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "tally-drafts",
@@ -882,9 +750,9 @@
   {
     "slug": "hrms-salary-run-tally-entry",
     "source": "december-2026/hrms-salary-run-tally-entry.png",
-    "shows": "Salary November 2026: Tally entry lines, 1,89,451.50 on each side, Balanced, left to pay 1,61,302.50",
+    "shows": "Salary November 2026: Tally entry, 1,89,451.50 on each side, Balanced, Confirm salary",
     "alt": "The month's salary entry for Tally with balanced debit and credit lines",
-    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. in the browser only: the confirmed run shown as before Confirm salary Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-salary-months-desktop",
@@ -1301,13 +1169,6 @@
     "shows": "Print choices over a sales bill: Preview, Print, Print 3 copies, Thermal print 80mm and Download PDF.",
     "alt": "Print choices for a sales bill: preview, print, 3 copies and thermal",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
-  },
-  {
-    "slug": "item-stock-by-godown",
-    "source": "december-2026/item-stock-by-godown.png",
-    "shows": "Item page with its stock in each of three godowns",
-    "alt": "Item page with its stock in each of three godowns",
-    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage, then framed by website-pictures/tools/process.py. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "item-stock-free-to-sell",
@@ -2027,7 +1888,7 @@
   {
     "slug": "salesman-day-visits",
     "source": "december-2026/salesman-day-visits.png",
-    "shows": "Rajesh Patel, 27/12/2026: visit to Krishna General Store, order and receipt, day total, 1 of 4 shops visited, missed shops with overdue",
+    "shows": "Rajesh Patel, 27/12/2026: whole route map, visit to Krishna General Store, order and receipt, day total, a missed shop with overdue",
     "alt": "A salesman's day: shop visited, time spent, orders, receipts and missed shops",
     "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. the shop photo is a made-up drawing Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
@@ -2104,7 +1965,7 @@
   {
     "slug": "hrms-salary-run-total",
     "source": "december-2026/hrms-salary-run-total.png",
-    "shows": "Salary November 2026 before confirming: 8 staff, Tally entry, total to pay 1,61,302.50",
+    "shows": "Salary November 2026 before confirming: 8 staff, Tally entry, total to pay 1,61,302.50, Confirm salary",
     "alt": "November salary worked out for each staff member with the total to pay",
     "operatorException": "2026-12-28: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. in the browser only: the confirmed run shown as before Confirm salary Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },

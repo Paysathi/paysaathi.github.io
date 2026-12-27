@@ -48,314 +48,6 @@
       "reviewedBy": "w4 classification pass (agent), unsupervised",
       "origin": "A vector \"featured on\" badge. SVG line art, no raster capture. Inspected 2026-09-07."
     },
-    "3e9727fc54c1cf3e8bcb8b421e68919b154baea69213d738a9f5050375ea21a6": {
-      "path": "public/assets/screens/field-visits-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "3e9727fc54c1cf3e8bcb8b421e68919b154baea69213d738a9f5050375ea21a6",
-      "companyId": 143,
-      "captureRecord": "latest mockup/Field visit tracking.png (operator mockup set)",
-      "capturedAt": "2026-09-18",
-      "appRevision": "operator mockup set of 2026-09-18; exact app build not recorded",
-      "route": "/team/field-visits",
-      "reviewed": true,
-      "reviewedOn": "2026-09-19",
-      "reviewedBy": "Ronak (operator mockups, latest mockup folder)",
-      "origin": "WebP export at 360w of \"Field visit tracking.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Field Visits, Feed tab: each dealer visit with who went, how long at the dealer and what came of it."
-    },
-    "a94b297324544891d7c8ab33a6cdb191fe31c3ca5262389eb3e78da9b3de03c0": {
-      "path": "public/assets/screens/field-visits-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "a94b297324544891d7c8ab33a6cdb191fe31c3ca5262389eb3e78da9b3de03c0",
-      "companyId": 143,
-      "captureRecord": "latest mockup/Field visit tracking.png (operator mockup set)",
-      "capturedAt": "2026-09-18",
-      "appRevision": "operator mockup set of 2026-09-18; exact app build not recorded",
-      "route": "/team/field-visits",
-      "reviewed": true,
-      "reviewedOn": "2026-09-19",
-      "reviewedBy": "Ronak (operator mockups, latest mockup folder)",
-      "origin": "WebP export at 720w of \"Field visit tracking.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Field Visits, Feed tab: each dealer visit with who went, how long at the dealer and what came of it."
-    },
-    "99368f6f98420c3985ed4ecbe0ce377782d29bb96676093f08d6b9d6467cad33": {
-      "path": "public/assets/screens/party-selection-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "99368f6f98420c3985ed4ecbe0ce377782d29bb96676093f08d6b9d6467cad33",
-      "companyId": 143,
-      "captureRecord": "latest mockup/Party Selection.png (operator mockup set)",
-      "capturedAt": "2026-09-18",
-      "appRevision": "operator mockup set of 2026-09-18; exact app build not recorded",
-      "route": "/invoice/select-party",
-      "reviewed": true,
-      "reviewedOn": "2026-09-19",
-      "reviewedBy": "Ronak (operator mockups, latest mockup folder)",
-      "origin": "WebP export at 360w of \"Party Selection.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Select Party while billing: each party with its due amount and last invoice date, sorted by name."
-    },
-    "f18da719716dadcc2886ff20fcb83ac6d06f66b88f7f0c86eb3bfed7c2bc7c61": {
-      "path": "public/assets/screens/party-selection-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "f18da719716dadcc2886ff20fcb83ac6d06f66b88f7f0c86eb3bfed7c2bc7c61",
-      "companyId": 143,
-      "captureRecord": "latest mockup/Party Selection.png (operator mockup set)",
-      "capturedAt": "2026-09-18",
-      "appRevision": "operator mockup set of 2026-09-18; exact app build not recorded",
-      "route": "/invoice/select-party",
-      "reviewed": true,
-      "reviewedOn": "2026-09-19",
-      "reviewedBy": "Ronak (operator mockups, latest mockup folder)",
-      "origin": "WebP export at 720w of \"Party Selection.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Select Party while billing: each party with its due amount and last invoice date, sorted by name."
-    },
-    "b601781fb230e25bf567efed00a370a03ffa2b1500a1df8a3d825656066b1c9f": {
-      "path": "public/assets/screens/import-picker-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "b601781fb230e25bf567efed00a370a03ffa2b1500a1df8a3d825656066b1c9f",
-      "companyId": 143,
-      "captureRecord": "latest mockup/homepage + button.png (operator mockup set of 2026-09-20)",
-      "capturedAt": "2026-09-20",
-      "appRevision": "operator mockup set of 2026-09-20; exact app build not recorded",
-      "route": "/home/create",
-      "reviewed": true,
-      "reviewedOn": "2026-09-20",
-      "reviewedBy": "Ronak (operator mockups, latest mockup folder); every capture opened and checked for numbers, names beside numbers and GSTINs 2026-09-20",
-      "origin": "WebP export at 360w of \"homepage + button.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Create sheet: voucher tiles and Import a document: Scan with camera, Choose a photo, Choose a PDF."
-    },
-    "dc932633c72f3c1f1284b685f8c2becd3e37268c03f5e24ae4c8bc1a4b0e924d": {
-      "path": "public/assets/screens/import-picker-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "dc932633c72f3c1f1284b685f8c2becd3e37268c03f5e24ae4c8bc1a4b0e924d",
-      "companyId": 143,
-      "captureRecord": "latest mockup/homepage + button.png (operator mockup set of 2026-09-20)",
-      "capturedAt": "2026-09-20",
-      "appRevision": "operator mockup set of 2026-09-20; exact app build not recorded",
-      "route": "/home/create",
-      "reviewed": true,
-      "reviewedOn": "2026-09-20",
-      "reviewedBy": "Ronak (operator mockups, latest mockup folder); every capture opened and checked for numbers, names beside numbers and GSTINs 2026-09-20",
-      "origin": "WebP export at 720w of \"homepage + button.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Create sheet: voucher tiles and Import a document: Scan with camera, Choose a photo, Choose a PDF."
-    },
-    "236b0b7716347284d1fd54def059a918c4b7a418299a384210d8781e9507558b": {
-      "path": "public/assets/screens/scheme-buy-x-get-x-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "236b0b7716347284d1fd54def059a918c4b7a418299a384210d8781e9507558b",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-buy-x-get-x.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"scheme-buy-x-get-x.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Buy X get X free: Tea Powder, buy 12 get 1, repeat on, once a day per party, dates"
-    },
-    "96767e2fb9a9470f4523c9b923df21511079a2e4636cfc69599817b636c5840b": {
-      "path": "public/assets/screens/scheme-buy-x-get-x-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "96767e2fb9a9470f4523c9b923df21511079a2e4636cfc69599817b636c5840b",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-buy-x-get-x.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"scheme-buy-x-get-x.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Buy X get X free: Tea Powder, buy 12 get 1, repeat on, once a day per party, dates"
-    },
-    "deecc1a307e712a3bbff4ee9490a154ae4ee8c2402b1559f75f9f6e66bf660cb": {
-      "path": "public/assets/screens/scheme-buy-x-get-y-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "deecc1a307e712a3bbff4ee9490a154ae4ee8c2402b1559f75f9f6e66bf660cb",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-buy-x-get-y.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"scheme-buy-x-get-y.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Buy X get Y free: 5 biscuit cartons earn 1 noodles case, free item value"
-    },
-    "0497bcac68272422690cf82aa357957e1742e3088450124278fcfdee9c7fd09a": {
-      "path": "public/assets/screens/scheme-buy-x-get-y-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "0497bcac68272422690cf82aa357957e1742e3088450124278fcfdee9c7fd09a",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-buy-x-get-y.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"scheme-buy-x-get-y.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Buy X get Y free: 5 biscuit cartons earn 1 noodles case, free item value"
-    },
-    "36406d0f1dbb9a017e1e78233d0c23d3fa5d55c9ec016d536501e18f61a23137": {
-      "path": "public/assets/screens/scheme-qty-slab-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "36406d0f1dbb9a017e1e78233d0c23d3fa5d55c9ec016d536501e18f61a23137",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-qty-slab.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"scheme-qty-slab.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Quantity slab discount: up to 10 gives 1%, up to 25 gives 2.5%, beyond 4%"
-    },
-    "c10ddc9653e90bcd29fcf39760603b54d883cbbbf555d30922d82312cbab0812": {
-      "path": "public/assets/screens/scheme-qty-slab-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "c10ddc9653e90bcd29fcf39760603b54d883cbbbf555d30922d82312cbab0812",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-qty-slab.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"scheme-qty-slab.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Quantity slab discount: up to 10 gives 1%, up to 25 gives 2.5%, beyond 4%"
-    },
-    "da62eeaee99006ce07435172a0f95a8be1e47dbc490cb16a3f9fb0f86a8f0c98": {
-      "path": "public/assets/screens/scheme-invoice-value-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "da62eeaee99006ce07435172a0f95a8be1e47dbc490cb16a3f9fb0f86a8f0c98",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-invoice-value.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"scheme-invoice-value.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Invoice value discount: bill value slabs with a percentage each"
-    },
-    "3f84f02b6a23b7d529e5527ec699d6beec52df59da3fe8234e67857a8525b57a": {
-      "path": "public/assets/screens/scheme-invoice-value-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "3f84f02b6a23b7d529e5527ec699d6beec52df59da3fe8234e67857a8525b57a",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-invoice-value.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"scheme-invoice-value.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor, Invoice value discount: bill value slabs with a percentage each"
-    },
-    "28d0cd94373548b2c7c1d2bf37074da7ce4c32957683c1be95a2757b7130397c": {
-      "path": "public/assets/screens/scheme-parties-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "28d0cd94373548b2c7c1d2bf37074da7ce4c32957683c1be95a2757b7130397c",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-parties.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"scheme-parties.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor: items or a stock group, all parties, a party group or a picked list"
-    },
-    "cf35b15ea0204cab4d90d7a28f1730f338b5f422d5fba4e2e322f6ad9ffef13e": {
-      "path": "public/assets/screens/scheme-parties-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "cf35b15ea0204cab4d90d7a28f1730f338b5f422d5fba4e2e322f6ad9ffef13e",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/scheme-parties.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/settings/schemes",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"scheme-parties.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Scheme editor: items or a stock group, all parties, a party group or a picked list"
-    },
-    "e284f2f35c8a0c16eecbacaf0e1bac58f49274139ee534f5914bb769bf6c0525": {
-      "path": "public/assets/screens/auto-group-items-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "e284f2f35c8a0c16eecbacaf0e1bac58f49274139ee534f5914bb769bf6c0525",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-group-items.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"auto-group-items.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Items in a stock group with the markup and supplier source shown per part"
-    },
-    "80cb8ac0e5c9b00b323a4c1aea78f60a788c89fd3e9a46f769d3016ab38a1d66": {
-      "path": "public/assets/screens/auto-group-items-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "80cb8ac0e5c9b00b323a4c1aea78f60a788c89fd3e9a46f769d3016ab38a1d66",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/auto-group-items.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/inventory",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"auto-group-items.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Items in a stock group with the markup and supplier source shown per part"
-    },
-    "748d3c3f01f774ebda0f33385e285802f6bcfcc817e66bca8db4c19c165a03ce": {
-      "path": "public/assets/screens/ladder-cart-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "748d3c3f01f774ebda0f33385e285802f6bcfcc817e66bca8db4c19c165a03ce",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-cart.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"ladder-cart.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Cart line: 10% + 5% + 4%, total 17.92%"
-    },
-    "12d3cec18bdb6f7143388837406a3fe23324097aeffb6ec5822d8173a2aef3ee": {
-      "path": "public/assets/screens/ladder-cart-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "12d3cec18bdb6f7143388837406a3fe23324097aeffb6ec5822d8173a2aef3ee",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-cart.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"ladder-cart.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Cart line: 10% + 5% + 4%, total 17.92%"
-    },
-    "768eda26afa231ee899088f22f343a0f50ecb6783c755865b2155bbda1b5b134": {
-      "path": "public/assets/screens/ladder-sheet-empty-360.webp",
-      "kind": "appScreenshot",
-      "sha256": "768eda26afa231ee899088f22f343a0f50ecb6783c755865b2155bbda1b5b134",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-sheet-empty.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 360w of \"ladder-sheet-empty.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Item Discount sheet: Discount % and two named step fields, empty"
-    },
-    "1d1c9ef5a1157b1e24afeb618c156e56d852c4b87fba5128a164ce33ef7c93a7": {
-      "path": "public/assets/screens/ladder-sheet-empty-720.webp",
-      "kind": "appScreenshot",
-      "sha256": "1d1c9ef5a1157b1e24afeb618c156e56d852c4b87fba5128a164ce33ef7c93a7",
-      "companyId": 143,
-      "captureRecord": "handoff/mockups/ladder-sheet-empty.png (schemes and discount handoff set)",
-      "capturedAt": "2026-09-25",
-      "appRevision": "handoff mockup set of 2026-09-25; exact app build not recorded",
-      "route": "/invoices/new",
-      "reviewed": true,
-      "reviewedOn": "2026-09-25",
-      "reviewedBy": "Ronak (schemes and discount handoff, demo company 143, no customer detail)",
-      "origin": "WebP export at 720w of \"ladder-sheet-empty.png\" in mockups/, written by scripts/exportScreens.mjs. Shows: Item Discount sheet: Discount % and two named step fields, empty"
-    },
     "6bc9b9eeb0c20a8cf9802554a956a6b9d37df33a8d6969fb827752a3651f037a": {
       "path": "public/assets/testimonials/Meet_Patel_thumbnail_square.jpg",
       "kind": "photograph",
@@ -805,22 +497,6 @@
       "reason": "Rendered by the app's own label sheet generator from stage demo item ids and names, cropped to three rows. Batches and MRPs are invented. A printed output, not a screen. No real customer name, balance, phone or GSTIN on it. Published at the operator's direction on 2026-10-25 (\"just do it, ignore the rule\"), knowing it has no capture record.",
       "note": "OPERATOR-DIRECTED, NOT CAPTURE EVIDENCE. Recapture from demo company 143 when the barcode screens are next touched."
     },
-    "41ef173654f8702c125ac5d6ee63e35e4c512074e854fff2fd404b4220088d0a": {
-      "path": "public/assets/screens/stock-control-reorder-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/stock-control-reorder.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "da3953f9ebe4af3cd8c1ed7aeeddbf553b484c5914492a56103884f806272b9d": {
-      "path": "public/assets/screens/stock-control-reorder-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/stock-control-reorder.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
     "7c81708cf874161a48bc181bafcf7e6b1fb2978c3ab4d34952b8c2986ba3edec": {
       "path": "public/assets/screens/stock-control-reorder-list-360.webp",
       "kind": "appScreenshot",
@@ -853,22 +529,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "a514d986a46d3161ff224857caa7b7197d20dc216f41a250d41bed990263377e": {
-      "path": "public/assets/screens/stock-control-season-plan-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/stock-control-season-plan.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "e7ce810e45c78301cbc6282cf493c8f365715f4b79a70e355af0abbd97dc7777": {
-      "path": "public/assets/screens/stock-control-season-plan-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/stock-control-season-plan.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
     "80494bdf9b693b99d0c2a00ae985a4b03221c62a90ed5159f5eed4bbad3ba316": {
       "path": "public/assets/screens/pod-driver-drops-360.webp",
       "kind": "appScreenshot",
@@ -879,38 +539,6 @@
     },
     "bd5b6db50919175f1d3afa28489393be0faac44271d6173dc993b7979d16d76a": {
       "path": "public/assets/screens/pod-driver-drops-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "cd02476bb02c2fe1a258a8830fab6fbfc1ac4629388c8d184dc52d2a91564684": {
-      "path": "public/assets/screens/pod-office-approval-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/pod-office-approval.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "49ffbb515b2c2b337b10387263fa1ec00671013d577e61115b52fde6113f0338": {
-      "path": "public/assets/screens/pod-office-approval-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/pod-office-approval.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "0c3b4764cca521b1d580718d1e0825edd7a3de6ddf739a014e1daada228dd9f1": {
-      "path": "public/assets/screens/manufacturing-bom-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "3d333beceb7decac664bccbdf9e3398daaeddae95be94f5ecd4d66d8e4c4344f": {
-      "path": "public/assets/screens/manufacturing-bom-720.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
@@ -1029,22 +657,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Before framing: one or more made-up names were replaced with other made-up names; a status line, a test label, a notice or a cut-off row was painted over or moved. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "cebbf2875f0bfce461d88ee52a47bf6ef314bc1e72f280e74e2138be0e061b62": {
-      "path": "public/assets/screens/email-invoices-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/email-invoices.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "91fad5ed315d60b9ab9f6ce4e18ad20727da04e9b35ce6967dba82ca17806a63": {
-      "path": "public/assets/screens/email-invoices-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from demo company 143 (made-up data), screens-raw/2026-11-05/email-invoices.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged, only scaled into the frame under a stock status bar), then exported by scripts/exportScreens.mjs. Wired into the round-three feature pages at Ronak's direction in place of the stand-in screens he rejected. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
     "484ce8103642ef90ee9f30003dec74194dae1764b2263941c4019f3720706898": {
       "path": "public/assets/screens/desktop-entry-invoice-720.webp",
       "kind": "appScreenshot",
@@ -1087,22 +699,6 @@
     },
     "e2c2783ab6868e505c4b213ae6a86ed0ee1f1a14fc4290c2e74ed0495eaa94f5": {
       "path": "public/assets/screens/desktop-entry-saved-strip-1440.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: two half-window captures joined, no frame, then resized to 1440w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "b4b6ce4b509f8672a24744eff8883f22166588dff176aeccf6f1d1ad02000bb0": {
-      "path": "public/assets/screens/desktop-entry-restored-draft-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: two half-window captures joined, no frame, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "716fb7110caaa867ef95a7fb27912870c5513f91b83d8838b34d87283413310c": {
-      "path": "public/assets/screens/desktop-entry-restored-draft-1440.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
@@ -1171,38 +767,6 @@
       "allowlistedOn": "2026-11-06",
       "knownSensitive": false,
       "reason": "Gmail screenshot by Ronak on his iPhone of a real email the stage reminder pipeline sent from made-up stage company 111 to his own inbox; screens-raw/2026-11-05/email-inbox-invoice-iphone-raw.png, status bar cropped, framed by scripts/phone-frame/frame_capture.py, exported with cwebp at the scripts/exportScreens.mjs settings. Wired into the email-invoice page at Ronak's direction. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "0fc711ca1e608d65b42a4116cba46dd00c834576040499d2d793b807d55b3ce3": {
-      "path": "public/assets/screens/email-inbox-reminder-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-06",
-      "knownSensitive": false,
-      "reason": "Gmail screenshot by Ronak on his iPhone of a real email the stage reminder pipeline sent from made-up stage company 111 to his own inbox; screens-raw/2026-11-05/email-inbox-reminder-iphone-raw.png, status bar cropped, framed by scripts/phone-frame/frame_capture.py, exported with cwebp at the scripts/exportScreens.mjs settings. Wired into the email-invoice page at Ronak's direction. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "8039e71304bb538df30581ba0e794be84ae8c22f8bb81f70ef748399b289a9da": {
-      "path": "public/assets/screens/email-inbox-reminder-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-06",
-      "knownSensitive": false,
-      "reason": "Gmail screenshot by Ronak on his iPhone of a real email the stage reminder pipeline sent from made-up stage company 111 to his own inbox; screens-raw/2026-11-05/email-inbox-reminder-iphone-raw.png, status bar cropped, framed by scripts/phone-frame/frame_capture.py, exported with cwebp at the scripts/exportScreens.mjs settings. Wired into the email-invoice page at Ronak's direction. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "84519c6ddb52ccb8a638ba95b4b12f28ab530d19926e673659170cd568ee900b": {
-      "path": "public/assets/screens/live-tracking-start-day-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-06",
-      "knownSensitive": false,
-      "reason": "Android screenshot by a team member (Palak) of demo company 143 (made-up data) as a salesman, sent by Ronak in chat; screens-raw/2026-11-05/live-tracking-start-day-android-raw.png, status and gesture bars cropped, framed by scripts/phone-frame/frame_capture.py, exported with cwebp at the scripts/exportScreens.mjs settings. Wired into the live-tracking page at Ronak's direction. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
-      "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
-    },
-    "c130b067648e4900af2dc31787a734b4e06de8b92425ded0b673e7ca31d3a8a7": {
-      "path": "public/assets/screens/live-tracking-start-day-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-06",
-      "knownSensitive": false,
-      "reason": "Android screenshot by a team member (Palak) of demo company 143 (made-up data) as a salesman, sent by Ronak in chat; screens-raw/2026-11-05/live-tracking-start-day-android-raw.png, status and gesture bars cropped, framed by scripts/phone-frame/frame_capture.py, exported with cwebp at the scripts/exportScreens.mjs settings. Wired into the live-tracking page at Ronak's direction. Nobody has yet typed the review sentence for it, so it carries no evidence record.",
       "note": "AWAITING RONAK'S REVIEW, NOT CAPTURE EVIDENCE. Record it with scripts/capture-guide-evidence.mjs record (which also takes it off this backlog) once he has looked at it."
     },
     "b5ad7d5b269b1167296a59e99981abec3c0a8896905c532006f2566e14560661": {
@@ -1957,22 +1521,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "6b66e56f91f43e6c12f4c17a7d4c17c0b6260b3628b1264d1b3d5e3841bfa111": {
-      "path": "public/assets/screens/fmcg-config-item-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "18b3f24429e78527e6fa2dbcba1784bd969c7b6aff08ecb3893b2fe7ac069b8b": {
-      "path": "public/assets/screens/fmcg-config-item-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
     "1fa4dfc4c18258168b9af0c4dd3c6e4844f791ed1cafc12769afd6f5979a0210": {
       "path": "public/assets/screens/fmcg-margin-sheet-360.webp",
       "kind": "appScreenshot",
@@ -2227,22 +1775,6 @@
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "e3718778084cf91873495742c75f58502964ea25e0e644be51ac9dba996eba3e": {
-      "path": "public/assets/screens/item-stock-by-godown-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "f326e64f53c3e6d77a6499b85e54cb460d093b1a0ced3e59d844673c45271d4c": {
-      "path": "public/assets/screens/item-stock-by-godown-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
     "6716c6054a869f8f4e35ac5efdec535949a222c8e88cd2dc40a9dc5aa74d34e2": {
@@ -3023,22 +2555,6 @@
     },
     "093c1ab8b4776976bf52c8e0e81d5c79e824944ccbaca6c336178f78478be2f0": {
       "path": "public/assets/screens/scheme-list-kinds-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "7d8cf6f89330f6933c0256c88fac61b1e2700acdb92163204daa43ef1fd947e2": {
-      "path": "public/assets/screens/scheme-slab-applied-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-27",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "2c7cf5d16540ec1be8da29b18e6bc45bd0d106c01ed2d133113605592ebde3c4": {
-      "path": "public/assets/screens/scheme-slab-applied-720.webp",
       "kind": "appScreenshot",
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
@@ -5381,54 +4897,6 @@
       "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. in the browser only: shown as connected to Tally Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "ad2cac7de62ffca78985624732205003f97599b3e075cf0efae26b1e04bbf7c6": {
-      "path": "public/assets/screens/auto-markup-setup-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "197bd676f6bab734848eba336c8b52bf5bd359d9888a5e13b39b80e969eedf73": {
-      "path": "public/assets/screens/auto-markup-setup-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "cc53c4cad51438908c9bb83e205e04f1b93a147dee9352fa685bbd920b517f78": {
-      "path": "public/assets/screens/hrms-salary-run-total-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. in the browser only: the confirmed run shown as before Confirm salary Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "d49fd502c54ee48ec7140099936f2de57dad731f766ebc04be0ad6e84738adf4": {
-      "path": "public/assets/screens/hrms-salary-run-total-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. in the browser only: the confirmed run shown as before Confirm salary Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "4d812cdaf2de10da3ff7c3e7c1da7093d9160ff936e435dd15528902e147db60": {
-      "path": "public/assets/screens/hrms-salary-run-tally-entry-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "5c5a4043820aae18caf8a2ee67cb6111814069b892fced3caffb1abd2f360ccf": {
-      "path": "public/assets/screens/hrms-salary-run-tally-entry-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
     "88ec99b6dbedf986a52d3e1b1fdb56c8afaed14755c30b63b7d66c548cb0f0ac": {
       "path": "public/assets/screens/hrms-payslip-hindi-360.webp",
       "kind": "appScreenshot",
@@ -5541,22 +5009,6 @@
       "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. the shop photo is a made-up drawing Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "a70cfcd331cf6455cc853bc835c27115edc02d4e6e9560ef4117de94c3b177d8": {
-      "path": "public/assets/screens/salesman-day-visits-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. the shop photo is a made-up drawing Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "50923efd065296fe209c8bb40036dcd53a1126d30abf910a896382fe371a48d9": {
-      "path": "public/assets/screens/salesman-day-visits-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. the shop photo is a made-up drawing Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
     "99f22ec7548a36b2e6a6d8c22a03dc38db8d2ab85b455883cef225225e77d229": {
       "path": "public/assets/screens/live-tracking-day-360.webp",
       "kind": "appScreenshot",
@@ -5637,22 +5089,6 @@
       "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "22335625658cff4d2af1166f6c7fcbd54e5992095b4b4ad0855cb963141af62a": {
-      "path": "public/assets/screens/document-import-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. old test files and the bill just read were hidden from the list in the browser Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
-    "d7bb95749fea91ee151becf6b1458249b427a1a004f36c59b8f3ec0fcb389983": {
-      "path": "public/assets/screens/document-import-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-12-28",
-      "knownSensitive": false,
-      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. old test files and the bill just read were hidden from the list in the browser Not demo company 143, so no evidence record can exist for it.",
-      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
-    },
     "3bbfe543edbb65c9fa25e8c39fd30dff4218eaf5638adc62037574a7a6cf5966": {
       "path": "public/assets/screens/invoice-pdf-upi-qr-720.webp",
       "kind": "appScreenshot",
@@ -5715,6 +5151,102 @@
       "allowlistedOn": "2026-12-28",
       "knownSensitive": false,
       "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "be830830fb531054f9f92db0a8a5a8f81533c28ea9b9a0d3347f227d875719de": {
+      "path": "public/assets/screens/stock-control-season-plan-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "5f4b7ef69669aeea0e32237649dbeabe8415177d1dd8ed8d8cff4cbb3b15f976": {
+      "path": "public/assets/screens/stock-control-season-plan-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "11e2e86eabf44ee974ced1b90d4c900baa6e59751cbd6d2cdfefa39086cccd97": {
+      "path": "public/assets/screens/salesman-day-visits-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. the shop photo is a made-up drawing Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ce6b813cc65f6d1a6aaddaadba31b10980404882efee718dc6780d11e214b226": {
+      "path": "public/assets/screens/salesman-day-visits-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. the shop photo is a made-up drawing Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3afef28067d0844be6e0a43e8f6d54470ec3f6e7412972cabe3aae82c095c009": {
+      "path": "public/assets/screens/hrms-salary-run-total-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. in the browser only: the confirmed run shown as before Confirm salary Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "bf414c5807b2156d41b41faae09c88419428964d0c36a3e4fbfe761a6bd8e6c6": {
+      "path": "public/assets/screens/hrms-salary-run-total-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. in the browser only: the confirmed run shown as before Confirm salary Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ef4e4a87d0ce6e998f93c55106d998e437792cc5dd056a12e07cdf9e60eb5097": {
+      "path": "public/assets/screens/hrms-salary-run-tally-entry-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. in the browser only: the confirmed run shown as before Confirm salary Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "e3d046309065bf443ac0458f292846d45957d10c7e5e0e19cc994cfef281e41d": {
+      "path": "public/assets/screens/hrms-salary-run-tally-entry-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. in the browser only: the confirmed run shown as before Confirm salary Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "2278113da06ec5774b311364d36694d89fc6bf8f7f9744bcb945e41217829b97": {
+      "path": "public/assets/screens/auto-markup-setup-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3f9f33111f1c4b89441bd7bb34eb7929056375a48285c8f79cc446048449bd00": {
+      "path": "public/assets/screens/auto-markup-setup-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "22335625658cff4d2af1166f6c7fcbd54e5992095b4b4ad0855cb963141af62a": {
+      "path": "public/assets/screens/document-import-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. old test files and the bill just read were hidden from the list in the browser Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "d7bb95749fea91ee151becf6b1458249b427a1a004f36c59b8f3ec0fcb389983": {
+      "path": "public/assets/screens/document-import-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-28",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-28 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. old test files and the bill just read were hidden from the list in the browser Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     }
   },

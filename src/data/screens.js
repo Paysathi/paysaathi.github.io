@@ -44,23 +44,15 @@ export const SCREENS = {
   'recovery-team': phone('recovery-team', 'Team board with money recovered, outstanding and days for each person'),
   settlements: phone('settlements', 'Payments settled to the bank this week, each with its UTR and invoice'),
   'party-list': phone('party-list', 'Party list in Takkada with the amount to collect from each customer'),
-  'document-import': phone('document-import', 'Imports list with supplier bills, an order and a bank statement to finish'),
+  'document-import': phone('document-import', 'Imports list with a sales order, bank statements and purchase bills read from files'),
   'godown-stock': phone('godown-stock', 'Two items in a sales bill with quantity, rate, discount and GST, ready to continue'),
   'salesman-summary': phone('salesman-summary', 'Salesman leaderboard with sales, collections, target and commission for the month'),
   'sales-analytics': phone('sales-analytics', "Sales month by month for the year, with each top customer's share"),
-  'field-visits': phone(
-    'field-visits',
-    'Field visits feed listing each dealer call with who went, how long they stayed and the outcome'
-  ),
   'receivables-report': phone('receivables-report', "One customer's open bills in age groups, with days past due"),
   // The filename says "Customer Analytics"; the screen is "Went Quiet".
   'customer-analytics': phone('customer-analytics', 'Customers who stopped ordering, with days silent and money at risk'),
   'payment-behaviour': phone('payment-behaviour', 'How many days each customer takes to pay, with collected and overdue'),
   'maker-checker': phone('maker-checker', "A staff sales order waiting for approval, with the party's dues and items"),
-  'party-selection': phone(
-    'party-selection',
-    'Selecting a party while billing, each one showing its due amount and last invoice date'
-  ),
   'total-fy': phone('total-fy', "Reports page with this year's sales, purchase, receipts and payments totals"),
   'sales-by-item': phone('sales-by-item', 'Item sales for the month with average price, purchase price and margin'),
   'dispatch-beats': phone('dispatch-beats', 'Orders of one beat ticked and ready to add to a van'),
@@ -78,10 +70,6 @@ export const SCREENS = {
   'purchase-review': phone('purchase-review', 'Imported supplier bill with freight, GST and amount payable, ready to save'),
   'godown-items': phone('godown-items', 'Items in one godown with quantity and value'),
   'godown-list': phone('godown-list', 'Three godowns with item count and value, and the total stock value'),
-  'import-picker': phone(
-    'import-picker',
-    'The create sheet with Import a document: scan with camera, choose a photo or a PDF'
-  ),
   'import-detect': phone('import-detect', 'What Takkada read from a supplier bill, with Yes, continue'),
   'import-item-match': phone('import-item-match', 'Supplier bill lines matched to stock items, one marked Check'),
   'member-permissions': phone('member-permissions', 'Choose what a salesman can do and send on WhatsApp'),
@@ -95,45 +83,11 @@ export const SCREENS = {
   'scheme-free-noodles': phone('scheme-free-noodles', 'Bill with 5 cartons of biscuits and one case of instant noodles added free'),
   'scheme-list-kinds': phone('scheme-list-kinds', 'Choosing the kind of scheme in Takkada, from free item to supplier deal'),
   'scheme-free-rice': phone('scheme-free-rice', 'Bill with 10 bags of basmati rice and the 11th bag marked free'),
-  'scheme-slab-applied': phone('scheme-slab-applied', 'Items in a bill with a 1% scheme taken off 10 tins of oil'),
-  'scheme-buy-x-get-x': phone(
-    'scheme-buy-x-get-x',
-    'Scheme editor for buy X get X free: Tea Powder 12 plus 1, repeating, once a day per party'
-  ),
-  'scheme-buy-x-get-y': phone(
-    'scheme-buy-x-get-y',
-    'Scheme editor for buy X get Y free: 5 biscuit cartons earn 1 noodles case'
-  ),
-  'scheme-qty-slab': phone(
-    'scheme-qty-slab',
-    'Scheme editor for a quantity slab discount with three slabs'
-  ),
-  'scheme-invoice-value': phone(
-    'scheme-invoice-value',
-    'Scheme editor for an invoice value discount with bill value slabs'
-  ),
-  'scheme-parties': phone(
-    'scheme-parties',
-    'Scheme editor choosing items or a stock group and which parties the scheme is for'
-  ),
   'fmcg-margin-sheet': phone('fmcg-margin-sheet', 'Discount sheet for one item with retailer margin, two discounts and the most allowed for each'),
   'fmcg-config-group': phone('fmcg-config-group', 'A group of items, each with its MRP, retailer margin, two discounts and commission set'),
-  'fmcg-config-item': phone('fmcg-config-item', 'One item opened to show its MRP, retail margin, two discounts and salesman commission'),
   'auto-inventory': phone('auto-inventory', 'Spare parts with part number, last purchase cost and two selling prices'),
   'auto-markup-setup': phone('auto-markup-setup', 'AutoParts billing with a company default markup and markups for stock groups'),
   'auto-price-changes': phone('auto-price-changes', 'Old and new cost of each part after a purchase, with changes over 10% marked'),
-  'auto-group-items': phone(
-    'auto-group-items',
-    'Items in a stock group inheriting SP1 and SP2 markup from the group'
-  ),
-  'ladder-cart': phone(
-    'ladder-cart',
-    'Cart line showing 10% + 5% + 4% with the total 17.92%'
-  ),
-  'ladder-sheet-empty': phone(
-    'ladder-sheet-empty',
-    'Item Discount sheet with the discount and two named step fields empty'
-  ),
   'ladder-sheet-filled': phone('ladder-sheet-filled', 'Item Discount with 10, 5 and 4 typed, the price after each and the total 17.92%'),
   'ladder-step-names': phone('ladder-step-names', 'Discount step names with QD and CD typed'),
   'ladder-summary': phone('ladder-summary', 'Invoice summary with three discounts and the total discount on each line'),
@@ -157,16 +111,13 @@ export const SCREENS = {
   // (made-up data), 1080x2238 sources, so the 360w export is 360x746 like the
   // rest. Awaiting Ronak's review: each file sits on the unproven backlog in
   // content/image-provenance.json until he records it.
-  'stock-control-reorder': phone('stock-control-reorder', "Stock Control with five items past their order-by date and tiles for order this week, lead time, on order and lost sales"),
   'stock-control-reorder-list': phone('stock-control-reorder-list', 'Reorder list with stock, order-by date and quantity to order for each item'),
   'stock-control-basket': phone('stock-control-basket', 'Reorder basket split by supplier, with quantities to check and a Create PO button'),
   'stock-control-supplier-performance': phone('stock-control-supplier-performance', "One supplier's usual delivery days, worst case and share of quantity that arrived"),
-  'stock-control-season-plan': phone('stock-control-season-plan', "Season plan listing items by stock group with days out of stock, true demand, forecast and an order-by date for each"),
+  'stock-control-season-plan': phone('stock-control-season-plan', 'Season plan with days out of stock, demand, forecast and an order-by date per item'),
   'pod-driver-drops': phone('pod-driver-drops', "Driver's delivery list with three shops, their items, this bill and old dues"),
   'pod-photo-proof': phone('pod-photo-proof', 'Delivery proof on a bill: the photo, time, driver, returned quantity and place'),
   'pod-cash-on-van': phone('pod-cash-on-van', "Driver's screen with today's bill and two old bills ticked and paid in cash"),
-  'pod-office-approval': phone('pod-office-approval', "Cash with drivers: each collection with its invoice, cash or UPI, a payment screenshot for UPI, and Approve or Reject"),
-  'manufacturing-bom': phone('manufacturing-bom', 'Bill of materials with time to make and two components for a carton of masala mix'),
   'manufacturing-production-run': phone('manufacturing-production-run', 'One production run with two steps recorded, each with its estimated cost'),
   'manufacturing-job-work': phone('manufacturing-job-work', 'Job work order with 10 of 20 bags received and the material challans listed'),
   'voucher-names-list': phone('voucher-names-list', 'Custom voucher names list with three types ready, each with its next number'),
@@ -178,18 +129,14 @@ export const SCREENS = {
   // a wide sheet at 720x428, not a phone.
   'desktop-entry-invoice': sheet('desktop-entry-invoice', 'New sales invoice on a computer with three items, a free-item scheme and the total', 720, 434),
   'live-tracking-map': phone('live-tracking-map', 'Field team screen with salesmen pinned on a map of Ahmedabad and who is on duty today'),
-  'email-invoices': phone('email-invoices', "Email settings: sent as the company via Takkada, copies and replies to the business address, 5 of 34 customers with an email, and recent invoices marked sent"),
   // Third batch (2026-11-05). Desktop captures cut at the bottom (2880 wide,
   // so 720 x height/4 sheets); phone captures framed like the rest.
   'desktop-entry-pull-order': sheet('desktop-entry-pull-order', 'Open sales orders and a challan listed on a new invoice, ready to pull in', 720, 380),
   'desktop-entry-saved-strip': sheet('desktop-entry-saved-strip', 'Blue strip after saving a bill, with View, Print, Send and Credit Note, above a blank next bill', 720, 365),
-  'desktop-entry-restored-draft': sheet('desktop-entry-restored-draft', 'A half-typed sales invoice brought back after the page was closed', 720, 385),
-  'live-tracking-start-day': phone('live-tracking-start-day', "A salesman's home screen with the Start your day card: tap Start day when you go out for work, your location is shared only until you tap End day"),
   'live-tracking-day': phone('live-tracking-day', "A salesman's day: his route on the map, the gap with no location and his first visit"),
   'live-tracking-rules': phone('live-tracking-rules', 'Choosing how often phones on duty share their location: 2, 5, 10 or 15 minutes'),
   'email-party-card': phone('email-party-card', 'Adding an email address to a customer in Takkada'),
   'email-inbox-invoice': phone('email-inbox-invoice', "An invoice email in Gmail from Shreeji Traders via Takkada: amount, due date, a Pay now link and the invoice PDF attached"),
-  'email-inbox-reminder': phone('email-inbox-reminder', "A payment reminder email in Gmail: amount overdue, the original due date, days overdue and a Pay now link"),
   // The four Tally drafts screens are stage captures (co111, made-up drafts),
   // not demo company 143: see their operatorException rows in the manifest.
   'tally-drafts': phone('tally-drafts', 'Optional vouchers from Tally with ledger lines, Reject and Approve'),
@@ -298,7 +245,6 @@ export const SCREENS = {
   'match-receipts-to-bills': phone('match-receipts-to-bills', 'Match receipts to bills, Adjust now and Adjustment history in settings'),
   'ledger-on-change': phone('ledger-on-change', 'Reminder settings with Send ledger when it changes'),
   'item-stock-free-to-sell': phone('item-stock-free-to-sell', 'Item page with current stock, stock on sales orders, incoming stock and free to sell'),
-  'item-stock-by-godown': phone('item-stock-by-godown', 'Item page with its stock in each of three godowns'),
   'invoice-print-sheet': phone('invoice-print-sheet', 'Print choices for a sales bill: preview, print, 3 copies and thermal'),
   'invoice-print-options': phone('invoice-print-options', 'What the invoice prints: own design, text size and column switches'),
   'invoice-correct-menu': phone('invoice-correct-menu', 'Menu on a saved bill with Edit Invoice, Cancel and Delete'),
