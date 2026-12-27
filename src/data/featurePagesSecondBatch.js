@@ -729,21 +729,21 @@ export const SECOND_BATCH = [
         title: 'Remove lines already in Tally',
         body:
           'Takkada shows how many lines are already in Tally for this bank, with the same date and amount. Tap Remove them and they are not posted. You can put back any line you want to post.',
-        copyOnly: true,
+        screen: 'bank-statement-in-tally',
       },
       {
         icon: 'ListChecks',
         title: 'Check the party and bills',
         body:
           'Tap Confirm if the suggested ledger is right, or Change ledger to pick another. If Takkada is only guessing, the line says Looks like, with the reason. Then tap Allocate to bills and tick the bills this money clears, or tap Fill oldest first.',
-        screen: 'bank-statement-resolve',
+        screen: 'bank-statement-party-bills',
       },
       {
         icon: 'LayoutGrid',
         title: 'Post many lines together',
         body:
           'Tap Select and tick the lines. Confirm them, set one party for all, or post them together. On a computer you also get a table with search and filters, and Group similar puts all lines from one payer in one row. You need the web login in Pro, or the Desktop Entry add-on.',
-        copyOnly: true,
+        screen: 'bank-statement-select',
       },
     ],
     comparison: {
@@ -912,14 +912,14 @@ export const SECOND_BATCH = [
         title: 'Move stock between godowns',
         body:
           'Make a Stock Journal with the item going out of one godown and into the other. It goes to Tally. If the goods need an e-way bill, tap Generate E-Way Bill on the saved journal. Stock ledger on the item page lists every movement, for all godowns or one.',
-        screen: 'stock-ledger',
+        screen: 'stock-journal-godown-transfer',
       },
       {
         icon: 'FileCheck2',
         title: 'Bill from the right godown',
         body:
           'Turn on Godown on stock vouchers in Settings, Invoices. Pick one godown for the bill, and each item shows its stock there. You can change the godown on any line. To stop staff from booking more than you have, turn on Don’t allow booking beyond available stock.',
-        screen: 'item-stock-by-godown',
+        screen: 'bill-godown-stock',
       },
       {
         icon: 'Lock',
@@ -1774,7 +1774,7 @@ export const SECOND_BATCH = [
         'Choose what prints on Tally invoices in Takkada: MRP, GST rate, discount, tax amount, batch, part number, bank details, declaration, PAN and more, each with a switch, and 3 text sizes. Own logo, signature, terms and titles for 10 kinds of paper. A UPI QR with the bill amount prints when the bank account has a UPI ID. Send a photo or PDF of your present bill, and the Takkada team sets up the same design. Included in Growth and Pro.',
     },
     footerLabel: 'Invoice template',
-    hero: { screen: 'invoice-print-options' },
+    hero: { screen: 'invoice-pdf-preview' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
@@ -2171,7 +2171,7 @@ export const SECOND_BATCH = [
         "Customer order link for distributors on Tally. The customer opens a link in the browser with no app or password, sees items with photos and categories, and sends an order. Rates shown are the owner's choice: Tally rates, last billed rate, a price level, own prices, or none. Links for one customer carry that customer's rates, schemes and a link discount, and are a second add-on. Orders wait in Customer orders until someone makes a sales order or invoice, which goes to Tally.",
     },
     footerLabel: 'Customer order link',
-    hero: { screen: 'order-link-settings' },
+    hero: { screen: 'order-shop-page' },
     author: 'founder',
     datePublished: '2026-08-11',
     updated: '2026-12-27',
@@ -2196,10 +2196,7 @@ export const SECOND_BATCH = [
         title: "Get the customer's order",
         body:
           'The customer picks items, sees the total before GST and taps Place order. On the shared link, they type a name and mobile number. The GST number is optional. They can add a note, such as a delivery date.',
-        image: '/assets/screenshots/order-link-cart-mockup.webp',
-        alt: 'Order page listing each item with its rate, its amount and the total before GST',
-        width: 600,
-        height: 1243,
+        screen: 'order-shop-place-order',
       },
       {
         icon: 'Send',

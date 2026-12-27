@@ -1709,7 +1709,7 @@ export const DECEMBER_PAGES = [
         title: 'Raise a purchase request',
         body:
           'Tap +, then More, and choose Purchase Request. Add the items and quantities. Supplier is optional. For each item, the request shows how much is requested, ordered and pending. The request stays in Takkada.',
-        screen: 'purchase-request-make-po',
+        screen: 'purchase-request-detail',
       },
       {
         icon: 'FileCheck2',

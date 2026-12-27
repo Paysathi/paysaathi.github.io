@@ -44,10 +44,7 @@ export const SCREENS = {
   'recovery-team': phone('recovery-team', 'Team board with money recovered, outstanding and days for each person'),
   settlements: phone('settlements', 'Payments settled to the bank this week, each with its UTR and invoice'),
   'party-list': phone('party-list', 'Party list in Takkada with the amount to collect from each customer'),
-  'document-import': phone(
-    'document-import',
-    'Imports list with supplier bills and bank statements queued for review'
-  ),
+  'document-import': phone('document-import', 'Imports list with supplier bills, an order and bank statements to finish'),
   'godown-stock': phone('godown-stock', 'Two items in a sales bill with quantity, rate, discount and GST, ready to continue'),
   'salesman-summary': phone('salesman-summary', 'Salesman leaderboard with sales, collections, target and commission for the month'),
   'sales-analytics': phone('sales-analytics', "Sales month by month for the year, with each top customer's share"),
@@ -81,31 +78,19 @@ export const SCREENS = {
   'beats': phone('beats', "Beat list showing each route's salesman, dealers and days"),
   'credit-note': phone('credit-note', 'A saved credit note with two returned items, GST and the original invoice number and date'),
   'credit-note-register': phone('credit-note-register', 'Credit note register for this quarter with three customers, dates and amounts'),
-  'purchase-review': phone(
-    'purchase-review',
-    'Reviewing an imported purchase voucher before it is saved'
-  ),
+  'purchase-review': phone('purchase-review', 'Imported supplier bill with freight, GST and amount payable, ready to save'),
   'godown-items': phone('godown-items', 'Items in one godown with quantity and value'),
   'godown-list': phone('godown-list', 'Three godowns with item count and value, and the total stock value'),
   'import-picker': phone(
     'import-picker',
     'The create sheet with Import a document: scan with camera, choose a photo or a PDF'
   ),
-  'import-detect': phone(
-    'import-detect',
-    'The app says what kind of document it read and asks you to confirm'
-  ),
-  'import-item-match': phone(
-    'import-item-match',
-    'Mapping an imported line to your own stock item, remembered for next time'
-  ),
+  'import-detect': phone('import-detect', 'What Takkada read from a supplier bill, with Yes, continue'),
+  'import-item-match': phone('import-item-match', 'Supplier bill lines matched to stock items, one marked Check'),
   'member-permissions': phone('member-permissions', 'Choose what a salesman can do and send on WhatsApp'),
   'member-permissions-registers': phone('member-permissions-registers', 'Access level set for each register for one team member'),
   'member-permissions-scope': phone('member-permissions-scope', 'Limit a salesman to only some of your customers'),
-  'order-link-settings': phone(
-    'order-link-settings',
-    'Order link settings: business name, WhatsApp number and which prices customers see'
-  ),
+  'order-link-settings': phone('order-link-settings', 'Order link settings with business name and the prices customers see'),
   'report-export': phone('report-export', 'Export a collections report to Excel or PDF'),
   'purchase-analytics': phone('purchase-analytics', "Purchases month by month, with each supplier's share of spend"),
   'purchases-by-item': phone('purchases-by-item', 'Item purchases last month with average price, sales price and margin'),
@@ -173,14 +158,8 @@ export const SCREENS = {
     'ladder-summary',
     'Invoice summary with the ladder total on the line'
   ),
-  'bank-statement-review': phone(
-    'bank-statement-review',
-    'A bank statement read into the app, each line marked as a receipt'
-  ),
-  'bank-statement-resolve': phone(
-    'bank-statement-resolve',
-    'Resolving bank statement lines: pick the party, allocate to bills, then post'
-  ),
+  'bank-statement-review': phone('bank-statement-review', 'Bank statement read into lines, with the bank ledger picked and Resolve lines'),
+  'bank-statement-resolve': phone('bank-statement-resolve', 'Bank statement lines marked Payment, Contra and Receipt, with a suggested party to confirm'),
   'sheet-loading': sheet('sheet-loading', 'Loading sheet for one van: items with tick boxes, group subtotals and drops', 720, 381),
   'sheet-salesman': sheet('sheet-salesman', "Team Sales sheet: each member's sales, receipts, collected and commission, with totals", 720, 281),
   // Barcode labels page (2026-10-25). Captured on stage demo companies and
@@ -227,7 +206,7 @@ export const SCREENS = {
   'desktop-entry-saved-strip': sheet('desktop-entry-saved-strip', 'Blue strip after saving a bill, with View, Print, Send and Credit Note, above a blank next bill', 720, 365),
   'desktop-entry-restored-draft': sheet('desktop-entry-restored-draft', 'A half-typed sales invoice brought back after the page was closed', 720, 385),
   'live-tracking-start-day': phone('live-tracking-start-day', "A salesman's home screen with the Start your day card: tap Start day when you go out for work, your location is shared only until you tap End day"),
-  'live-tracking-day': phone('live-tracking-day', "A salesman's day: his route drawn on the map, kilometres and battery, the gap when his phone went quiet, and his first visit of the day"),
+  'live-tracking-day': phone('live-tracking-day', "A salesman's day: route on the map, a gap with no location and one shop visit"),
   'live-tracking-rules': phone('live-tracking-rules', 'Choosing how often phones on duty share their location: 2, 5, 10 or 15 minutes'),
   'email-party-card': phone('email-party-card', 'Adding an email address to a customer in Takkada'),
   'email-inbox-invoice': phone('email-inbox-invoice', "An invoice email in Gmail from Shreeji Traders via Takkada: amount, due date, a Pay now link and the invoice PDF attached"),
@@ -404,7 +383,7 @@ export const SCREENS = {
   'batch-box-open': phone('batch-box-open', 'Batch box open on a bill line, with stock, MRP and dates for each batch'),
   'challan-item-godown': phone('challan-item-godown', 'Challan items with a godown picked on each line'),
   'todays-brief': phone('todays-brief', "Today's brief with promises due, follow-ups due and top overdue customers"),
-  'po-assist-basket': phone('po-assist-basket', 'PO assist with 2 items ticked and a purchase order button for each supplier'),
+  'po-assist-basket': phone('po-assist-basket', 'PO assist with 2 items ticked and a purchase order for each supplier'),
   'invoice-margin-desktop': sheet('invoice-margin-desktop', 'Cost, margin and margin % on each line of a bill, on a computer', 720, 418),
   'receipt-against-bills': phone('receipt-against-bills', 'One receipt set against three bills, with the amount for each'),
   'receipt-bills-split': phone('receipt-bills-split', 'One receipt divided over 3 bills, with the amount on each'),
@@ -416,12 +395,31 @@ export const SCREENS = {
   'challan-detail': phone('challan-detail', 'A saved delivery challan with the Create Sales Invoice button'),
   'sales-order-partly-closed': phone('sales-order-partly-closed', 'Closing the balance of a part billed sales order with a reason'),
   'challan-pdf-preview': phone('challan-pdf-preview', 'Delivery challan PDF on the phone, ready to share with the customer'),
-  'invoice-pdf-upi-qr': phone('invoice-pdf-upi-qr', 'Bottom of an invoice PDF with bank details and a UPI QR beside them'),
+  'invoice-pdf-upi-qr': sheet('invoice-pdf-upi-qr', 'Bottom of an invoice PDF with bank details and a UPI QR beside them', 720, 432),
   'thermal-bill-slip': sheet('thermal-bill-slip', 'Thermal bill slip with items, discount, GST, round off and total', 720, 922),
-  'thermal-bill-upi-qr': sheet('thermal-bill-upi-qr', 'Bottom of a thermal bill slip with the total and a Scan to pay QR', 720, 666),
+  'thermal-bill-upi-qr': sheet('thermal-bill-upi-qr', 'Bottom of a thermal bill with the total and a UPI QR to pay it', 720, 645),
   'thermal-receipt-slip': sheet('thermal-receipt-slip', 'Thermal receipt slip with the amount, mode and the 3 bills it is against', 720, 921),
   'price-level-rates-sent': phone('price-level-rates-sent', 'New price level rates saved and being sent to Tally'),
   'voucher-names-vehicle-booking': phone('voucher-names-vehicle-booking', 'New sales order type Vehicle Booking with prefix VB- and first number VB-1'),
+  'job-work-challan-eway': phone('job-work-challan-eway', 'Job work challan with the Generate E-Way Bill button'),
+  'stock-journal-godown-transfer': phone('stock-journal-godown-transfer', 'Saved stock journal moving 30 bags from Main Store to Naroda Warehouse'),
+  'purchase-request-detail': phone('purchase-request-detail', 'Purchase request with requested, ordered and pending quantity for each item'),
+  'fmcg-margin-on-bill': phone('fmcg-margin-on-bill', 'Bill line at MRP with the retail margin taken off as a discount and the rate locked'),
+  'fmcg-discount-over-maximum': phone('fmcg-discount-over-maximum', 'Item Discount refusing 7% because the maximum is 5%'),
+  'agri-items-in-bill': phone('agri-items-in-bill', 'Order for a dealer with fertiliser, seed and crop protection items, with stock in view'),
+  'bill-godown-stock': phone('bill-godown-stock', 'Sales bill with one godown picked and a different godown on one item'),
+  'invoice-pdf-preview': phone('invoice-pdf-preview', 'Tax invoice PDF with buyer, items, HSN, rate, discount and amount'),
+  'import-purchase-items': phone('import-purchase-items', 'Review of an imported supplier bill with items, HSN, quantity, rate and godown'),
+  'bank-statement-in-tally': phone('bank-statement-in-tally', 'Three bank lines already in Tally, with Show and Remove them'),
+  'bank-statement-party-bills': phone('bank-statement-party-bills', 'Bank lines with a suggested customer to confirm and bills to allocate'),
+  'bank-statement-select': phone('bank-statement-select', 'Three bank statement lines ticked, with Confirm and Post at the bottom'),
+  'desktop-owner-dashboard': sheet('desktop-owner-dashboard', "Owner's dashboard with supplier bills for the next four pay days and bank balance", 720, 450),
+  'field-team-results': phone('field-team-results', 'Visits, orders and receipts for each salesman on the Field team page'),
+  'salesman-day-visits': phone('salesman-day-visits', "A salesman's day: shop visited, time spent, orders, receipts and missed shops"),
+  'field-visit-day-photo': phone('field-visit-day-photo', "A salesman's shop visit with its photo, time and verified location"),
+  'customer-pay-page': phone('customer-pay-page', "Customer's payment page with the amount, the bills and a Pay now button"),
+  'order-shop-page': phone('order-shop-page', 'Customer order page with item photos, rates and a Review order button'),
+  'order-shop-place-order': phone('order-shop-place-order', "Customer's details, a note and the Place order button on the order page"),
 };
 
 export function screen(slug) {

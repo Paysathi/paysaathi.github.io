@@ -908,7 +908,7 @@ export const ROUND_THREE = [
         title: "Open the owner's dashboard",
         body:
           'Business admins get 4 tabs. Goals has sales, gross margin and cash cycle. Overview has collections and top customers. Sales & dues opens by brand or customer. Bills to pay puts the next 4 pay days beside your bank balance.',
-        copyOnly: true,
+        screen: 'desktop-owner-dashboard',
       },
     ],
     comparison: {

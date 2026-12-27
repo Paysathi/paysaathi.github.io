@@ -254,15 +254,15 @@ export const SCHEMES_DISCOUNT = [
         icon: 'Activity',
         title: 'The margin comes off the MRP',
         body:
-          'Add the item to a bill and the margin comes off by itself. With an MRP of 10 and a 20% margin, the retailer pays 8.33. The bill shows the MRP as the rate and 16.67% as the discount. The rate is then locked for everyone, you included.',
-        screen: 'fmcg-config-item',
+          'Add the item to a bill and the margin comes off by itself. With an MRP of 10 and a 20% margin, the retailer pays 8.33. The bill shows the MRP as the rate and 16.7% as the discount. The rate is then locked for everyone, you included.',
+        screen: 'fmcg-margin-on-bill',
       },
       {
         icon: 'ShieldCheck',
         title: 'Extra discount stops at your maximum',
         body:
           'To give more, the salesman opens Item Discount and types Discount 1 or Discount 2. The maximum for each shows above the boxes. If yours is 5%, a higher figure shows Cannot exceed 5% and is not accepted.',
-        screen: 'fmcg-margin-sheet',
+        screen: 'fmcg-discount-over-maximum',
       },
     ],
     comparison: {

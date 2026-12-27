@@ -113,7 +113,7 @@ const FIRST_BATCH = [
         "Field sales module for distributors on Tally. Shops are grouped into beats, with a salesman for each weekday. The salesman's phone lists today's shops with outstanding, overdue, last visit and last order, and Call, Navigate and Take order buttons. Check-in needs a live camera photo with time and location. The owner opens one page per salesman per day. Team Sales ranks salesmen on orders or invoices, with sales and collection targets and commission before GST. Included in Pro.",
     },
     footerLabel: 'Salesman app',
-    hero: { screen: 'field-visits' },
+    hero: { screen: 'field-team-results' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
@@ -139,7 +139,7 @@ const FIRST_BATCH = [
           title: 'Check in at the shop',
           body:
             "Tap Check In and the camera opens. The photo is saved with the time and location. A gallery picture can't be used. If there is no signal, the visit stays on the phone and goes up later.",
-          screen: 'field-visits',
+          screen: 'field-visit-day-photo',
         },
         {
           title: 'Take the order or the payment',
@@ -151,7 +151,7 @@ const FIRST_BATCH = [
           title: "See the salesman's day",
           body:
             "Open a salesman's day to see each shop visited, how long the visit took, and the orders and receipts from those shops. Missed shops are listed with their overdue amount. A check-out more than 50 metres from the check-in shows in red.",
-          screen: 'live-tracking-day',
+          screen: 'salesman-day-visits',
         },
         {
           title: 'Check targets and commission',
@@ -341,10 +341,7 @@ const FIRST_BATCH = [
         title: 'The customer pays from WhatsApp',
         body:
           'The customer gets the invoice PDF and the link on WhatsApp, and pays with any UPI app. There is no app to install and no account to make.',
-        image: '/assets/screenshots/whatsapp-dispatch-mockup.webp',
-        alt: 'Invoice PDF and payment link delivered to a retailer on WhatsApp',
-        width: 600,
-        height: 1243,
+        screen: 'customer-pay-page',
       },
       {
         icon: 'Wallet',
@@ -863,7 +860,7 @@ const FIRST_BATCH = [
         title: 'Send job work and move godown stock',
         body:
           'Open a job work challan (Material Out or Material In) of 50,000 rupees or more and tap Generate E-Way Bill. The button is also on a stock journal that moves goods between 2 of your godowns. That one is filed as For Own Use, and Takkada saves both addresses.',
-        screen: 'manufacturing-job-work',
+        screen: 'job-work-challan-eway',
       },
     ],
     comparison: {
@@ -1054,7 +1051,7 @@ const FIRST_BATCH = [
         icon: 'LayoutGrid',
         title: 'Reports grouped by the question',
         body:
-          'Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. Type in the search box to jump to a report. Tap the star to keep one on top. With no star, your last 5 opened reports show there.',
+          'Business overview, Targets & tasks, Sales, Customers & orders, Purchase, Stock, Money and Accounts, each with one line on what it answers. Type in the search box to jump to a report. Tap the star to keep one on top. With no star, your last 5 opened reports show there.',
         screen: 'reports-hub-pinned',
       },
       {
@@ -1273,7 +1270,7 @@ const FIRST_BATCH = [
         "Purchase bill entry for Tally from a PDF, photo, Excel or CSV file up to 5 MB. Supplier, items, quantities, rates, GST, freight, batch and IMEI numbers are read, and each line is matched to your own stock items from this supplier's past bills. The app warns when the total does not match or the bill is already saved. A supplier's credit note opens as a filled debit note. Reverse charge bills are booked that way. Sales bills and purchase orders can be imported from a PDF or photo. Nothing is saved until a person checks it. One document at a time in the app.",
     },
     footerLabel: 'Import purchase from PDF',
-    hero: { screen: 'document-import' },
+    hero: { screen: 'import-purchase-items' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',
