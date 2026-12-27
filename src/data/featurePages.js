@@ -348,7 +348,7 @@ const FIRST_BATCH = [
         title: 'The money comes to your bank account',
         body:
           'Payments are settled to your own current account. Takkada does not hold the money. UPI collections are at 0% MDR.',
-        screen: 'settlements',
+        screen: 'settlement-detail',
       },
       {
         icon: 'BookOpen',

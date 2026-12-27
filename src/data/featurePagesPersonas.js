@@ -220,7 +220,7 @@ export const PERSONAS = [
         'Takkada for pharma distributors on Tally: batches picked on the bill with the nearest expiry first, stock and MRP for each batch, a question before an expired batch is sold, and every bill of a batch in one list. E-invoice and e-way bill made and cancelled from the phone. Automatic WhatsApp reminders before and after the due date, from your own number (paid add-on). UPI collection at zero MDR with receipts into Tally (paid add-on).',
     },
     footerLabel: 'Pharma distributors',
-    hero: { screen: 'maker-checker' },
+    hero: { screen: 'pharma-bill-batches' },
     author: 'founder',
     datePublished: '2026-08-08',
     updated: '2026-12-27',

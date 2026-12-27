@@ -909,8 +909,6 @@ const COPY_ONLY_STEPS = [
   'ask-takkada: Send a reminder from the answer',
   'autoparts-billing-tally: Choose the price level on the bill',
   'biz-analyst-alternative: Cancel an e-invoice from the bill',
-  'gst-workbench-tally: Send again if the books change',
-  'how-takkada-works-with-tally: Check Tally Sync',
   'ladder-discount-tally: Lock the first discount for staff',
   'manufacturing-in-tally-prime: See each step reach Tally',
   'multi-company-tally-reports: Make a company group',

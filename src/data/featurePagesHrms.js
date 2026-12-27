@@ -113,7 +113,7 @@ export const HRMS_PAGES = [
         'Staff and Payroll add-on for businesses on Tally: one-tap daily attendance with in and out times, leave asked and approved from the phone, monthly, daily, hourly and piece-rate pay, late fines and overtime, salary worked out with the working on every payslip line, payslips in English and Hindi as PDF, staff advances and loans with EMI, staff bills paid back or added to salary, PF ECR and ESI files prepared for upload, TDS worked out for your CA, and one balanced salary entry made for Tally each month.',
     },
     footerLabel: 'Staff and payroll',
-    hero: { screen: 'hrms-attendance-today' },
+    hero: { screen: 'hrms-salary-run-total' },
     useCases: {
       heading: 'Made for owners who pay staff every month',
       cases: [
@@ -359,14 +359,14 @@ export const HRMS_PAGES = [
         title: 'Your ledgers, or new ones',
         body:
           'Pick the Tally ledgers you already use for salary, PF, ESI, professional tax and advances, or let the app create them. The same ledger choice comes up when you approve a staff bill, where you pick the Tally expense ledger it goes to.',
-        screen: 'hrms-approve-bill-with-salary',
+        screen: 'hrms-tally-ledgers',
       },
       {
         icon: 'FileCheck2',
         title: 'One balanced entry for the month',
         body:
           "The confirmed month becomes one salary entry for Tally, debit and credit shown balanced before it is sent through Takkada's Tally connector. The app shows Waiting for Tally until it arrives.",
-        screen: 'hrms-salary-run-tally-entry',
+        screen: 'hrms-salary-confirmed-waiting',
       },
       {
         icon: 'Wallet',
@@ -514,7 +514,7 @@ export const HRMS_PAGES = [
         title: 'Pick Hindi once for each person',
         body:
           'Edit the staff member and pick हिन्दी under Salary slip language. Their confirmed slips then open with वेतन, ओवरटाइम, पीएफ, व्यवसाय कर and एडवांस वसूली lines. A few words, such as state names, stay in English.',
-        screen: 'hrms-payslip-hindi',
+        screen: 'hrms-slip-language-pick',
       },
       {
         icon: 'Wallet',
@@ -660,7 +660,7 @@ export const HRMS_PAGES = [
         title: 'Enter the pieces made each day',
         body:
           'Open Pieces, pick the work type, and type the pieces beside each name. Pay is worked out from your rate per piece. With the Manufacturing add-on, you can also pick the production order the pieces were for.',
-        screen: 'hrms-piece-rate-staff',
+        screen: 'hrms-pieces-entry',
       },
       {
         icon: 'CalendarClock',
@@ -813,7 +813,7 @@ export const HRMS_PAGES = [
         title: 'PF ECR and ESI, prepared',
         body:
           "The Government files screen prepares the month's PF ECR text file and ESI sheet from confirmed salary, with PT and LWF totals. The screen tells you to upload them on the EPFO and ESIC sites, because the app does not send them. If the ESIC site asks for .xls, save the sheet in that format.",
-        screen: 'hrms-government-files',
+        screen: 'hrms-government-files-pt-lwf',
       },
       {
         icon: 'ShieldCheck',

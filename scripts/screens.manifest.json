@@ -742,35 +742,31 @@
   },
   {
     "slug": "tally-drafts",
-    "source": "tally-drafts.png",
-    "shows": "Tally Drafts, Drafts tab (In progress, Posted, Rejected); chips All, Sales, Purchases, Receipts; Sales INV/26-27/D102 Ganesh Provision Stores Rs 27,615 with Dr/Cr ledger lines and narration Scheme discount pending, Reject and Approve; Sales INV/26-27/D101 Laxmi Super Market Rs 48,230; Purchase PUR/26-27/D17 Navrang FMCG Agencies Rs 86,420; no Tally-sync-off line",
-    "alt": "Tally Drafts: optional vouchers from Tally with party, amount, date, ledger lines and narration, and Reject and Approve on each",
-    "operatorException": "2026-11-05: NOT demo company 143. Captured on stage (stage.takkada.com) from co111 \"Shreeji Traders (Stage)\", an empty stage QA company given made-up Tally drafts (docs/demo-seed/2026-11-05-stage-co111-tally-drafts-seed.sql), because demo co143 is a no-Tally company whose every draft reads \"Tally sync is off\" and no other Tally-connected company holds made-up data. Published at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"), the same operator-exception route as the barcode page. The source is the raw capture screens-raw/2026-11-05/tally-drafts.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 64
+    "source": "december-2026/tally-drafts.png",
+    "shows": "Tally Drafts: a purchase, two sales and a receipt with party, amount, Dr and Cr lines, narration, Reject and Approve",
+    "alt": "Optional vouchers from Tally with ledger lines, Reject and Approve",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "tally-drafts-detail",
-    "source": "tally-drafts-detail.png",
-    "shows": "Tally Draft: Draft chip; Type Sales, Number INV/26-27/D102, Date 05/11/2026, Party Ganesh Provision Stores, Amount Rs 27,615.00, Narration Scheme discount pending; Entries Dr Ganesh Provision Stores 27,615.00, Cr Sales GST 18% 23,402.54, Cr CGST 9% 2,106.23, Cr SGST 9% 2,106.23; Post to books",
-    "alt": "One Tally draft: type, number, date, party, amount and narration, and its debit and credit ledger entries, with Post to books",
-    "operatorException": "2026-11-05: NOT demo company 143. Captured on stage (stage.takkada.com) from co111 \"Shreeji Traders (Stage)\", an empty stage QA company given made-up Tally drafts (docs/demo-seed/2026-11-05-stage-co111-tally-drafts-seed.sql), because demo co143 is a no-Tally company whose every draft reads \"Tally sync is off\" and no other Tally-connected company holds made-up data. Published at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"), the same operator-exception route as the barcode page. The source is the raw capture screens-raw/2026-11-05/tally-drafts-detail.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 76
+    "source": "december-2026/tally-drafts-detail.png",
+    "shows": "One sales draft of Ganesh Provision Stores, 42,000, narration, one debit and three credits, Post to books",
+    "alt": "One Tally draft with its party, amount, narration and ledger entries",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "tally-drafts-post",
-    "source": "tally-drafts-post.png",
-    "shows": "Post to your Tally books? sheet over the draft: Voucher Sales INV/26-27/D102, Party Ganesh Provision Stores, Amount Rs 27,615.00, Date 05/11/2026; This records it in Tally as a regular sales invoice. It can't be undone from the app. Cancel / Post",
-    "alt": "Posting a draft asks first: it records the voucher in Tally as a regular sales invoice and cannot be undone from the app",
-    "operatorException": "2026-11-05: NOT demo company 143. Captured on stage (stage.takkada.com) from co111 \"Shreeji Traders (Stage)\", an empty stage QA company given made-up Tally drafts (docs/demo-seed/2026-11-05-stage-co111-tally-drafts-seed.sql), because demo co143 is a no-Tally company whose every draft reads \"Tally sync is off\" and no other Tally-connected company holds made-up data. Published at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"), the same operator-exception route as the barcode page. The source is the raw capture screens-raw/2026-11-05/tally-drafts-post.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 76
+    "source": "december-2026/tally-drafts-post.png",
+    "shows": "Post to your Tally books? with voucher, party, amount, date, Cancel and Post",
+    "alt": "Question before a draft is posted to Tally as a regular sales invoice",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "tally-drafts-reject",
-    "source": "tally-drafts-reject.png",
-    "shows": "Tally Drafts list after Reject on INV/26-27/D101: snackbar Rejected. Nothing was changed in Tally. Undo; remaining drafts Ganesh Provision Stores, Navrang FMCG Agencies, Annapurna Kirana receipt",
-    "alt": "Rejecting a draft sets it aside in the app only: Rejected. Nothing was changed in Tally, with Undo",
-    "operatorException": "2026-11-05: NOT demo company 143. Captured on stage (stage.takkada.com) from co111 \"Shreeji Traders (Stage)\", an empty stage QA company given made-up Tally drafts (docs/demo-seed/2026-11-05-stage-co111-tally-drafts-seed.sql), because demo co143 is a no-Tally company whose every draft reads \"Tally sync is off\" and no other Tally-connected company holds made-up data. Published at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"), the same operator-exception route as the barcode page. The source is the raw capture screens-raw/2026-11-05/tally-drafts-reject.png put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json.",
-    "q": 64
+    "source": "december-2026/tally-drafts-reject.png",
+    "shows": "Drafts left after one was rejected, with the message Rejected. Nothing was changed in Tally, and Undo",
+    "alt": "A rejected draft set aside in the app only, with Undo",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-attendance-today",
@@ -781,31 +777,31 @@
   },
   {
     "slug": "hrms-attendance-in-out",
-    "source": "hrms/hrms-attendance-in-out.png",
-    "shows": "Staff, Sat 7 Nov: ATTENDANCE SAT 7 NOV, Anil More In 9:18 Out 18:41 OT 1 h, Deepak Patil In 9:18 Out 18:56 OT 1 h, Ganesh Shinde +OT, Imran Shaikh In 9:25 Out 20:05; footer 9 present, 0 not marked",
-    "alt": "Attendance for Saturday 7 November with in and out times such as In 9:18, Out 18:41 and overtime of 1 hour next to each name.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-attendance-day-in-out-overtime-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-attendance-in-out.png",
+    "shows": "Staff attendance for yesterday: in and out times and overtime of 2 h, 1 h and 1.5 h for three people, all present",
+    "alt": "Staff attendance for one day with in and out times and overtime hours",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-add-staff-pay-type",
-    "source": "hrms/hrms-add-staff-pay-type.png",
-    "shows": "Add staff, SALARY: Monthly, Daily, Hourly, Pieces; Salary per month 14000; Overtime rate 1 x pay; Hours per day 8; Weekly-off overtime rate Same as OT or 2x; switches PF, ESI, Professional tax (As per Maharashtra rules) with Male/Female/Other, Labour welfare fund, Cut income tax (TDS); Save",
-    "alt": "Add staff form with Monthly, Daily, Hourly and Pieces options, a monthly salary, an overtime rate, and switches for PF, ESI, professional tax, labour welfare fund and income tax.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-add-staff-deductions-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-add-staff-pay-type.png",
+    "shows": "Add staff: Daily picked, 600 a day, overtime rate 2, ESI and professional tax on",
+    "alt": "Add staff with Daily pay picked, overtime rate and PF, ESI and PT switches",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-piece-rate-staff",
-    "source": "hrms/hrms-piece-rate-staff.png",
-    "shows": "Mohan Jadhav: Machine operator, Joined 18/09/2023, No login; SALARY Piece rate only from 18/09/2023; November 2026 attendance calendar, Present 7, Off 5, Holiday 1; PIECES THIS MONTH 2 Nov Bracket polishing 6 dozen, 2 Nov Spring winding 194 pcs, 3 Nov Bracket polishing 9 dozen",
-    "alt": "Machine operator paid by piece, with his November attendance and pieces made this month, such as bracket polishing by the dozen.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-detail-piece-rate-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-piece-rate-staff.png",
+    "shows": "Mohan Jadhav, machine operator on piece rate only: December attendance and Pieces this month with work, pieces and pay",
+    "alt": "Machine operator's page with days worked and pieces made this month",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-leave-request",
-    "source": "hrms/hrms-leave-request.png",
-    "shows": "Leave requests, Pending tab: Sita Pawar 13/11/2026 to 14/11/2026, 2 days, Cousin's wedding in Nashik, Leave left: 11, Reject and Approve",
-    "alt": "Leave request from a staff member for 13 to 14 November for a cousin's wedding, with leave left 11 and Reject and Approve buttons.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-leave-request-pending-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-leave-request.png",
+    "shows": "Leave requests, Pending: Kavita Shinde 1 day and Ravi Sharma 2 days, with reason, leave left, Reject and Approve",
+    "alt": "Leave request waiting for the owner with days, reason, leave left and Approve",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-staff-notifications",
@@ -816,102 +812,102 @@
   },
   {
     "slug": "hrms-my-pay",
-    "source": "hrms/hrms-my-pay.png",
-    "shows": "My pay, My salary: November 2026 calendar for RAVI SHARMA; Present 5, Half day 1, Paid leave 2, Off 5, Holiday 1, Not marked 1; My leave, My bills, My ledger",
-    "alt": "Staff My pay screen with a November calendar and counts for present, half day, paid leave, off and holiday, plus My leave, My bills and My ledger.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-my-pay-attendance-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-my-pay.png",
+    "shows": "My pay of Ravi Sharma for November 2026: calendar with present, absent, half day, leave, off and holiday, and My leave, My bills, My ledger",
+    "alt": "A staff member's own My pay page with attendance, leave, bills and ledger",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-payslip-english",
-    "source": "hrms/hrms-payslip-english.png",
-    "shows": "Ravi Sharma payslip, October 2026 Salesman, Paid days 30 of 31, Paid on 8 Nov; EARNINGS Salary Rs 15,000 - 1 day x 15,000 / 31 = 14,516.13, Overtime 3.5 OT hours = 211.69, Total earnings 14,727.82; DEDUCTIONS PF 12% = 1,742, Professional tax Maharashtra 200, Advance recovered 3,000, Total deductions 4,942; English, Hindi, Download",
-    "alt": "October payslip for a salesman with each line's working: salary after one absent day, overtime, PF, professional tax and advance recovered, with English, Hindi and Download buttons.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-english-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-payslip-english.png",
+    "shows": "Ravi Sharma's November payslip in English: salary, overtime, PF, ESI, professional tax and advance recovered, each with its working",
+    "alt": "Payslip in English with the working shown under each earning and deduction",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-payslip-netpay-pf",
-    "source": "hrms/hrms-payslip-netpay-pf.png",
-    "shows": "Ravi Sharma payslip scrolled down: Overtime, Total earnings, DEDUCTIONS PF, Professional tax, Advance recovered, Total deductions 4,942; Net pay Rs 9,785.82; PAID BY EMPLOYER (NOT IN YOUR PAY) Employer PF 12% of 14,516.13 = 1,742 (pension 1,209, PF 533); English, Hindi, Download",
-    "alt": "Payslip foot with net pay and the employer's PF split into pension and PF.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-payslip-netpay-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-payslip-netpay-pf.png",
+    "shows": "Ravi Sharma's December slip so far: PF, ESI, professional tax and LWF with working, net pay, and employer PF split into pension 1,250 and PF 631",
+    "alt": "Payslip deductions with PF, ESI, professional tax, LWF and the employer's PF split",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-payslip-hindi",
-    "source": "hrms/hrms-payslip-hindi.png",
-    "shows": "Ravi Sharma payslip in Hindi, October 2026 Salesman: kamai with vetan, overtime, kul kamai 14,727.82; katauti with PF 1,742, vyavsay kar Maharashtra 200, advance vasooli 3,000, kul katauti 4,942; English, Hindi, Download",
-    "alt": "The same October payslip in Hindi with वेतन, ओवरटाइम, पीएफ, व्यवसाय कर and एडवांस वसूली lines.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-hindi-full-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-payslip-hindi.png",
+    "shows": "The same payslip in Hindi, with the English and Hindi switch and Download",
+    "alt": "The same payslip in Hindi with an English and Hindi switch and Download",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-payslip-hindi-daily-wage",
-    "source": "hrms/hrms-payslip-hindi-daily-wage.png",
-    "shows": "Sita Pawar payslip in Hindi, October 2026 Packer & delivery, paid days 29.5 / 31: vetan 29.5 days x Rs 600 = 17,700, bonus Diwali bonus 500, kul kamai 18,200; ESI 0.75% = 137, advance vasooli 500 (1,500 left), kul katauti 637; kul dey Rs 17,563",
-    "alt": "Hindi payslip for a daily-wage packer: paid days times the day rate, a Diwali bonus, ESI, advance recovered and net pay.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-payslip-hindi-daily-wage-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-payslip-hindi-daily-wage.png",
+    "shows": "Sita Pawar's payslip in Hindi: 23.5 paid days x 600, bonus, ESI, advance recovered and net pay",
+    "alt": "Hindi payslip for a daily-wage worker with days, day rate, bonus, ESI and advance",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-daily-wage-line",
-    "source": "hrms/hrms-daily-wage-line.png",
-    "shows": "Anil More payslip, EARNINGS card only: Salary 7 paid days x Rs 550 = 3,850 (Sundays and holidays not paid for daily wage) Rs 3,850.00; Overtime 7 OT hours x (550 / 8 hours) x 2 = 962.50; Total earnings 4,812.50",
-    "alt": "Payslip line for a daily-wage worker: 7 paid days times the day rate, with Sundays and holidays not paid for daily wage.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-daily-wage-phone.png, cropped to the card named in shows and not framed; nothing inside the crop is changed. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-daily-wage-line.png",
+    "shows": "Anil More's payslip: 23 paid days x 550, Sundays and holidays not paid for daily wage, overtime, ESI, professional tax",
+    "alt": "Daily-wage payslip with paid days times the day rate and overtime",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-salary-advance",
-    "source": "hrms/hrms-salary-advance.png",
-    "shows": "Give advance or loan to Ganesh Shinde sheet over his attendance: Amount 2000, Paid from Cash (balance blurred), Date 10/11/2026, Take back All from next salary or each month (ticked), EMI each month 1000, Charge interest switch off (Makes it a loan with an EMI), Note Room deposit, new joiner, Save advance",
-    "alt": "Give advance or loan sheet: an advance paid from Cash and taken back in equal parts each month, with a Charge interest switch.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-give-salary-advance-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; before framing the identifying numbers named in shows were blurred, nothing else changed. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-salary-advance.png",
+    "shows": "Give advance or loan to Sita Pawar: 2,000 from Cash, taken back 500 each month, Save advance",
+    "alt": "Give an advance to a daily-wage worker and take it back in monthly parts",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-loan-emi",
-    "source": "hrms/hrms-loan-emi.png",
-    "shows": "Staff ledger sheet: Loan Rs 25,000 at 12%, EMI 2,500, 11 left, Interest in all 1,474.63; November 2026 to September 2027, each month Interest, Loan and Left, last month 1,474.63 with Left 0",
-    "alt": "EMI table for a staff loan at 12% showing interest, principal and balance each month until September 2027.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-loan-emi-schedule-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-loan-emi.png",
+    "shows": "Loan of 25,000 at 12%, EMI 2,500, 11 left: interest, loan part and balance for each month down to 0",
+    "alt": "Staff loan EMI table with interest and balance left for each month",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-approve-bill-with-salary",
-    "source": "hrms/hrms-approve-bill-with-salary.png",
-    "shows": "Bills to pay back, Pending, with an approve sheet: Priya Kulkarni Rs 1,250, Courier 06/11/2026, Courier of GST papers to CA office; Expense ledger in Tally search Cour, Postage & Couriers under Indirect Expenses selected; Pay now or With salary (ticked), Added to the next salary that is not confirmed yet; Not approved, Approve",
-    "alt": "Approve sheet for a staff courier bill: Tally expense ledger Postage and Couriers under Indirect Expenses, With salary selected, and Approve.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-approve-bill-with-salary-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-approve-bill-with-salary.png",
+    "shows": "Priya Kulkarni's courier bill of 1,250: Courier & Postage ledger picked, With salary picked, Not approved and Approve",
+    "alt": "Approve a staff bill to a Tally expense ledger and pay it with salary",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-salary-run-tally-entry",
-    "source": "hrms/hrms-salary-run-tally-entry.png",
-    "shows": "Salary November 2026 so far, TALLY ENTRY card only: Salary A/C Dr 1,10,358.42, Employer PF Contribution Dr 3,406, Employer ESI Contribution Dr 748, Bonus Payable Dr 7,000, Staff Bills Payable Dr 1,525, Out Salary A/C Cr 1,06,753.42, PF Payable Cr 6,812, ESI Payable Cr 922, Professional Tax Payable Cr 550, Staff Advance Cr 7,630, Interest on Staff Loans Cr 370, Balanced",
-    "alt": "The month's salary entry for Tally on a phone, debit and credit lines balanced before it is sent.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-salary-run-tally-entry-phone.png, cropped to the card named in shows and not framed; nothing inside the crop is changed. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-salary-run-tally-entry.png",
+    "shows": "Foot of the November run: Tally entry with salary, PF, ESI, professional tax and advance lines, Dr and Cr, Balanced, Confirm salary",
+    "alt": "The month's salary entry for Tally with balanced debit and credit lines",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-salary-months-desktop",
-    "source": "hrms/hrms-salary-months-desktop.png",
-    "shows": "Desktop Staff > Salary: November 2026, 10 staff, Rs 1,06,753.42, Draft; October 2026, 4 staff, Rs 41,410.22, Confirmed; November so far button",
-    "alt": "Desktop Salary page: the November draft for 10 staff and October confirmed, with a November so far button.",
+    "source": "december-2026/hrms-salary-months-desktop.png",
+    "shows": "Salary page on a computer: December 2026 draft 1,42,401.92 and November 2026 confirmed 1,61,302.50, 8 staff each, December so far",
+    "alt": "Salary page on a computer with December as a draft and November confirmed",
     "sheet": true,
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-salary-runs-desktop.png (2880x1800 desktop capture), cropped to drop the app top bar (company name and the attention count) and the empty right side; nothing inside the crop is changed. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing was painted over. The company was shown as Acme Industries for this capture. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-government-files",
-    "source": "hrms/hrms-government-files.png",
-    "shows": "Government files, Oct 2026: Upload these files on the EPFO / ESIC site. We don't send them. PF (ECR FILE) PF limits not yet checked by a CA, RAVI SHARMA (UAN blurred) PF wage 14,516, 1 staff 3,484 Staff share 1,742 Pension 1,209 Business PF 533, Download ECR; ESI Sita Pawar (IP number blurred) 30 days, 1 staff 729, Download ESI sheet, If the ESIC site asks for .xls save as .xls; PROFESSIONAL TAX (PT) Maharashtra Top slab 200",
-    "alt": "Government files screen with the month's PF ECR and ESI files and the note to upload them on the EPFO and ESIC sites.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-government-files-pf-esi-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; before framing the identifying numbers named in shows were blurred, nothing else changed. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-government-files.png",
+    "shows": "Government files, Nov 2026: PF ECR file with 4 staff and Download ECR, ESI with 5 staff and Download ESI sheet",
+    "alt": "Government files for November with the PF ECR file and the ESI sheet",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-tax-declaration-review",
-    "source": "hrms/hrms-tax-declaration-review.png",
-    "shows": "Deepak Patil, tax year 2026-27, Sent by staff. Check and save to accept. Tax regime New (simpler) or Old (with savings) ticked; 80C 60000, 80D 12000, Home loan interest, Other; Earlier this year (before the app) Salary paid, Tax cut, Up to the month None; Save",
-    "alt": "Owner's review of a staff tax declaration for tax year 2026-27: regime, 80C and 80D amounts, and salary paid earlier this year.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-tax-declaration-review-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-tax-declaration-review.png",
+    "shows": "Deepak Patil's tax declaration sent by staff: old regime, 80C 60,000, 80D 12,000, home loan interest 90,000, Save",
+    "alt": "Owner checks a staff tax declaration with 80C, 80D and home loan interest",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "hrms-tds-challan",
-    "source": "hrms/hrms-tds-challan.png",
-    "shows": "Add challan sheet over TDS challans: Deposited on 07/11/2026, BSR code (7 digits), Challan number (5 digits), Tax 3750, Interest, Late fee, Penalty, Others, For salary of Apr 2026 to Mar 2027 with Oct 2026 ticked, Note, Save",
-    "alt": "Add TDS challan form with deposit date, BSR code, challan number, tax, interest, late fee and the salary month it covers.",
-    "operatorException": "2026-11-10: NOT demo company 143. Captured on stage (stage.takkada.com) from co7088, a stage test company with made-up staff (Ravi Sharma, Sita Pawar and others), during the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8), because the Staff and Payroll add-on is not on demo co143: trials and the demo do not get staff_payroll. Published for the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). The source is the raw capture tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-add-tds-challan-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged. AWAITING RONAK'S REVIEW: no co143 capture record can exist for it; each file is on the unproven backlog in content/image-provenance.json."
+    "source": "december-2026/hrms-tds-challan.png",
+    "shows": "Add challan: deposited 07/12/2026, BSR 0001234, challan 00101, tax 4,200, Nov 2026 ticked, note November TDS",
+    "alt": "Add a TDS challan with BSR code, challan number, tax and the salary month",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   },
   {
     "slug": "stock-count-assign",
@@ -2056,5 +2052,82 @@
     "shows": "Order page, Your details: name Shree Ganesh Traders, mobile and GST number empty, note Deliver on Monday, Place order",
     "alt": "Customer's details, a note and the Place order button on the order page",
     "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "tally-drafts-search",
+    "source": "december-2026/tally-drafts-search.png",
+    "shows": "Tally Drafts, Sales picked, Ganesh searched: one draft of 42,000 and Show older",
+    "alt": "Tally drafts filtered to sales and searched by party name",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "settlement-detail",
+    "source": "december-2026/settlement-detail.png",
+    "shows": "One settlement: 43,917 paid by UPI, PG fee 0, net 43,917 settled to Current Account ****6789, UTR number, Ashirwad Stores",
+    "alt": "One settlement with net amount, bank account and UTR number",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "gst-workbench-changed",
+    "source": "december-2026/gst-workbench-changed.png",
+    "shows": "GST Workbench, November 2026: Changed since sent to CA, sales up by 18,560 and tax up by 928, with sales, tax, credit and net payable",
+    "alt": "GST month that changed after it was sent to the CA, with the change in sales and tax",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The earlier send to the CA is a made-up reply given to the browser only; the demo company has never sent one. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "tally-sync-attention",
+    "source": "december-2026/tally-sync-attention.png",
+    "shows": "Tally Sync: 2 entries need attention because an item is not in Tally, one ticked, Remove (1) and Retry (1), 2 waiting, 3 sent to Tally",
+    "alt": "Tally Sync with two refused entries, the reason, and Retry and Remove",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. The list is a made-up reply given to the browser only; the demo company has no Tally connected. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "pharma-bill-batches",
+    "source": "december-2026/pharma-bill-batches.png",
+    "shows": "Invoice Summary for Shree Medical Stores: Cetirizine, ORS and Paracetamol, each with batch, Mfg and Exp date, total 1,295.92, Create Invoice",
+    "alt": "Sales bill for a chemist with the batch and expiry of each medicine",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "hrms-tally-ledgers",
+    "source": "december-2026/hrms-tally-ledgers.png",
+    "shows": "Tally ledgers: Salaries in Tally, Salary Payable waiting for Tally, and Pick or Create for staff advance, TDS, PF and employer PF",
+    "alt": "Tally ledgers for salary, advance, PF and ESI with Pick and Create for each",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "hrms-salary-run-total",
+    "source": "december-2026/hrms-salary-run-total.png",
+    "shows": "Salary for November 2026, draft: net pay, paid days, earned and cut for 8 staff, total to pay 1,60,802.50, Confirm salary",
+    "alt": "November salary worked out for each staff member with the total to pay",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "hrms-salary-confirmed-waiting",
+    "source": "december-2026/hrms-salary-confirmed-waiting.png",
+    "shows": "November 2026 salary: Confirmed 1,61,302.50 with a lock, Waiting for Tally, and net pay for each person",
+    "alt": "Confirmed November salary with the entry waiting for Tally",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "hrms-pieces-entry",
+    "source": "december-2026/hrms-pieces-entry.png",
+    "shows": "Pieces for today: Spring winding at 2.50 per pcs, pieces typed for 3 people, pay about 1,275",
+    "alt": "Pieces screen with a work type picked and pieces typed beside each name",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "hrms-slip-language-pick",
+    "source": "december-2026/hrms-slip-language-pick.png",
+    "shows": "Edit staff, foot of the page: Salary slip language with Hindi picked, Save",
+    "alt": "Edit staff screen with Hindi picked as the salary slip language",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing on the screen was changed. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
+  },
+  {
+    "slug": "hrms-government-files-pt-lwf",
+    "source": "december-2026/hrms-government-files-pt-lwf.png",
+    "shows": "Government files, December: ESI sheet with 5 staff, professional tax 975 for 5 staff, labour welfare fund 800 for 8 staff",
+    "alt": "ESI sheet, professional tax and labour welfare fund totals for the month",
+    "operatorException": "2026-12-27: NOT demo company 143. Captured on the stage test site from demo company 112, app branch stage. Nothing was painted over. December was marked confirmed in the demo database for this capture, because the app allows it only on the 31st. Reviewed by nobody at Takkada yet; each file is on the unproven backlog in content/image-provenance.json."
   }
 ]

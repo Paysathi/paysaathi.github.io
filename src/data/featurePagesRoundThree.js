@@ -1435,7 +1435,7 @@ export const ROUND_THREE = [
         title: 'Every draft, in one list',
         body:
           'Tally Drafts opens on four tabs: Drafts, In progress, Posted and Rejected. Pick a type, such as sales, quotations, purchases or receipts, or search by party name, voucher number, amount or ledger. You see this financial year first. Tap Show older for the rest.',
-        screen: 'tally-drafts',
+        screen: 'tally-drafts-search',
       },
       {
         icon: 'FileCheck2',

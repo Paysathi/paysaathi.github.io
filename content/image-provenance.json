@@ -1337,70 +1337,6 @@
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Before framing: a status line, a test label, a notice or a cut-off row was painted over or moved. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     },
-    "0b770c2f45ebfcbcdb0443e0857d98baba856a373721f126e68bb13779abef77": {
-      "path": "public/assets/screens/tally-drafts-detail-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts-detail.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
-    "45b5e429f85d74b0306eef5622a8683078c5126308348f9064e9630da97b57ff": {
-      "path": "public/assets/screens/tally-drafts-detail-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts-detail.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
-    "64a1b5c722445c291ebeb5fbadeb48ae4cbdb171fd5aa8da74366bed72b69194": {
-      "path": "public/assets/screens/tally-drafts-post-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts-post.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
-    "793bca7d8de17a4b46c2d6de5be48fc2622c1b808580b58caf0c526065dc64e2": {
-      "path": "public/assets/screens/tally-drafts-post-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts-post.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
-    "9d8af23ab80250a9022f319329cf05412c69f2573f64c3909259ad46c1a3a30a": {
-      "path": "public/assets/screens/tally-drafts-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
-    "fbf4af9fcbdaab5a86db086e94813785807646854e7f8c56c58fb07fe0a094f4": {
-      "path": "public/assets/screens/tally-drafts-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
-    "5b086d3468074a34910cb3ccd1fa5c0248e80377f754a3c12e6894972b427238": {
-      "path": "public/assets/screens/tally-drafts-reject-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts-reject.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
-    "6cd6d1c8da820f723e9106580dadefb2ce224aaf6126f0b10e94658746b36b14": {
-      "path": "public/assets/screens/tally-drafts-reject-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-05",
-      "knownSensitive": false,
-      "reason": "Phone capture from STAGE co111 \"Shreeji Traders (Stage)\" (made-up Tally drafts on an empty stage QA company; not demo company 143), screens-raw/2026-11-05/tally-drafts-reject.png, framed in the site phone frame by scripts/phone-frame/frame_capture.py (the capture itself unchanged), then exported by scripts/exportScreens.mjs. Demo co143 cannot show this screen without its \"Tally sync is off\" line. Wired into the round-three feature pages at Ronak's direction (\"please get the screenshot of whatever is not there by dogfooding\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from a Tally-connected demo company if one ever exists."
-    },
     "bd121ae4a2f7aa67fc6e67c72b23e8e2d57c9ebd268fd0dc043388551e346d61": {
       "path": "public/assets/screens/pod-cash-on-van-360.webp",
       "kind": "appScreenshot",
@@ -1481,70 +1417,6 @@
       "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-attendance-today-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
       "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
     },
-    "0ddd1fb4cd22f3984a152cde3c941416e59c8f6f13c766f32766fe8893f19a62": {
-      "path": "public/assets/screens/hrms-attendance-in-out-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-attendance-day-in-out-overtime-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "704202f42f5fe06cc74f6d966c810904cbebae2ccfe87fb2b205a0c665f88a18": {
-      "path": "public/assets/screens/hrms-attendance-in-out-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-attendance-day-in-out-overtime-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "08add776ff1b642c576d012593548442216390c6a4e7137ca99283ee025be89c": {
-      "path": "public/assets/screens/hrms-add-staff-pay-type-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-add-staff-deductions-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "1bc527059112467de8b7870172ccf0240bcf26a547129dec15be39a575a9aace": {
-      "path": "public/assets/screens/hrms-add-staff-pay-type-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-add-staff-deductions-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "e3067dbd380eb6da29234ea1fc18d7350fe18f99612e1b86c1a344608300374a": {
-      "path": "public/assets/screens/hrms-piece-rate-staff-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-detail-piece-rate-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "a584b809f5053dcee91dea00e6de214a48bdf29723609932dc791db842033458": {
-      "path": "public/assets/screens/hrms-piece-rate-staff-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-detail-piece-rate-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "20d8defd7abe497186b5238b29e4bfea8f8a99ca59a3599f267a066a6b80569a": {
-      "path": "public/assets/screens/hrms-leave-request-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-leave-request-pending-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "b568bb7dca194c6de32c1e6cb595980c09392431831625738ea1f94b579a33d8": {
-      "path": "public/assets/screens/hrms-leave-request-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-leave-request-pending-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
     "b5ad7d5b269b1167296a59e99981abec3c0a8896905c532006f2566e14560661": {
       "path": "public/assets/screens/hrms-staff-notifications-360.webp",
       "kind": "appScreenshot",
@@ -1559,230 +1431,6 @@
       "allowlistedOn": "2026-11-10",
       "knownSensitive": false,
       "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-leave-approved-notification-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "2af620fdc4ffa35b953222d804a0f17d3beafd75c68ca5fca0c8a061f3655f53": {
-      "path": "public/assets/screens/hrms-my-pay-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-my-pay-attendance-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "f4e0aa1d7f704e961843a26193c7ef11571c30748f20e34131c039bd8eae33c7": {
-      "path": "public/assets/screens/hrms-my-pay-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-my-pay-attendance-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "d305a6755ad52c0d37cbce2d9a1b19c085e8483eba5dbaca89bcefb6c2da20ec": {
-      "path": "public/assets/screens/hrms-payslip-english-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-english-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "121153ecb7d7f76963539d80b19d4bdd04633c7fd069a30a363cdf26989f75db": {
-      "path": "public/assets/screens/hrms-payslip-english-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-english-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "1ccb501b10a1f3d71061a40cfeadbbf386ba8436d22ee641f6dac5109943438b": {
-      "path": "public/assets/screens/hrms-payslip-netpay-pf-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-payslip-netpay-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "8abc610ad581de761b6f9119de9b9bce5a4a405ccdbb94f6f122a918785aa73b": {
-      "path": "public/assets/screens/hrms-payslip-netpay-pf-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-payslip-netpay-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "c1bbf4967c0efc40453a7c1f3ec18fd5b9a81fbc8a8f44301d74c8b67b81bac1": {
-      "path": "public/assets/screens/hrms-payslip-hindi-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-hindi-full-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "f74c463550d3510d43738b40beb1bd0fb1a6df2e4d8a734e89204188f4534543": {
-      "path": "public/assets/screens/hrms-payslip-hindi-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-hindi-full-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "3e9456a21ee122e37f7b6395a77dfb29dbc0c1b1ceec91dd17eeedbedeac0ad9": {
-      "path": "public/assets/screens/hrms-payslip-hindi-daily-wage-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-payslip-hindi-daily-wage-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "1acd20c383652d6849ea07b32e13827446d44c0b4626c8a93ee61d42f6988685": {
-      "path": "public/assets/screens/hrms-payslip-hindi-daily-wage-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-staff-payslip-hindi-daily-wage-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "7a943941817756b37dee2440c0558b1c462b92cd2bc36f2756c6a1b863037bac": {
-      "path": "public/assets/screens/hrms-daily-wage-line-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-daily-wage-phone.png, cropped to the card named in shows and not framed; nothing inside the crop is changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "d60332ef5f624351e0b792f78ef1782077a2dbc6dc8396fffa20262389b7aab1": {
-      "path": "public/assets/screens/hrms-daily-wage-line-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-payslip-daily-wage-phone.png, cropped to the card named in shows and not framed; nothing inside the crop is changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "77aab9cfb9a3c425ace1bb9a835b3d7dc4725069054f31fd33db204d3801e2ff": {
-      "path": "public/assets/screens/hrms-salary-advance-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-give-salary-advance-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; before framing the identifying numbers named in shows were blurred, nothing else changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "601b11ac7da82c7bd6e16e6b8f874181d61d50c8e63e39c8bcd0eaddcc9f3ebf": {
-      "path": "public/assets/screens/hrms-salary-advance-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-give-salary-advance-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; before framing the identifying numbers named in shows were blurred, nothing else changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "384024733b7c165deccb9b4b85be3a363a4ae740b4f10ac3256bc329ad10c766": {
-      "path": "public/assets/screens/hrms-loan-emi-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-loan-emi-schedule-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "7818b95232ce8af94196c170ed12b44fb762d1092a07a5f12965106cca2d4b2f": {
-      "path": "public/assets/screens/hrms-loan-emi-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-loan-emi-schedule-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "ae4b2d76201fafe0a6e4a7c0800a99e1114c7c410ffa372bd5f97343244851a4": {
-      "path": "public/assets/screens/hrms-approve-bill-with-salary-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-approve-bill-with-salary-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "deb79c7c708ae8e0844d087b57e80cc5da275054d22b7ea0a88d74402ea04e2a": {
-      "path": "public/assets/screens/hrms-approve-bill-with-salary-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-approve-bill-with-salary-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "03e4d7d9e70d1d655d874071779c07fd2c2463da0e3b49ae3d11b46e2d654604": {
-      "path": "public/assets/screens/hrms-salary-run-tally-entry-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-salary-run-tally-entry-phone.png, cropped to the card named in shows and not framed; nothing inside the crop is changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "826705da12fb68c6173aa3a1956daa5577f4d8165d98c994be13f2495ef23dc6": {
-      "path": "public/assets/screens/hrms-salary-run-tally-entry-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-salary-run-tally-entry-phone.png, cropped to the card named in shows and not framed; nothing inside the crop is changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "d5681c007a1c9b3357b731a825f594e947c33f9ca66527a3590c172159e8b991": {
-      "path": "public/assets/screens/hrms-salary-months-desktop-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-salary-runs-desktop.png (2880x1800 desktop capture), cropped to drop the app top bar (company name and the attention count) and the empty right side; nothing inside the crop is changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "9b5905f1c524caf6c5f4dfcc7bb0e12cbeffc09013ff1da21907515c3b713e04": {
-      "path": "public/assets/screens/hrms-salary-months-desktop-1440.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-salary-runs-desktop.png (2880x1800 desktop capture), cropped to drop the app top bar (company name and the attention count) and the empty right side; nothing inside the crop is changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "bf3f633bfb623daa328fe377b4e0ce9b569ca179862427acb674911f22500412": {
-      "path": "public/assets/screens/hrms-government-files-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-government-files-pf-esi-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; before framing the identifying numbers named in shows were blurred, nothing else changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "52b95dee55b4eaa4ac481d8852341ff973d84e2ed92a9ea8b562cb559d029347": {
-      "path": "public/assets/screens/hrms-government-files-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-government-files-pf-esi-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; before framing the identifying numbers named in shows were blurred, nothing else changed, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "1312f39ee24992fb6358eb29a1dfe055d05d683832fb6f7dd0460d18c7c8f84a": {
-      "path": "public/assets/screens/hrms-tax-declaration-review-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-tax-declaration-review-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "f49ab55d4080e5d4acd72b218aa2e97a570706b6512cbddc8c7d81aa1dc66ddb": {
-      "path": "public/assets/screens/hrms-tax-declaration-review-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-tax-declaration-review-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "99ea687d46dd6d78778a1c3713c7a1334aea91ef74517fda97cbae6e0f5176b3": {
-      "path": "public/assets/screens/hrms-tds-challan-360.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-add-tds-challan-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
-      "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
-    },
-    "6d0fbd2b1344f031f527d85b2eabf0218cb31b4898c27176eb4c011b55aeb52d": {
-      "path": "public/assets/screens/hrms-tds-challan-720.webp",
-      "kind": "appScreenshot",
-      "allowlistedOn": "2026-11-10",
-      "knownSensitive": false,
-      "reason": "Capture from STAGE co7088 (a stage test company with made-up staff such as Ravi Sharma and Sita Pawar; not demo company 143), taken in the HRMS and day-wise beats dogfood round 2 (takkada commit 2c5568df8): tk-wt-1110-dogfood-r2/docs/qa/2026-11-10-hrms-beats-dogfood-r2/website/hrms-add-tds-challan-phone.png, put into the site phone frame by scripts/phone-frame/frame_capture.py; the screen itself is unchanged, then exported with the same cwebp settings as scripts/exportScreens.mjs. Demo co143 cannot show this screen because trials and the demo do not get the Staff and Payroll add-on (staff_payroll). Wired into the Staff and Payroll feature pages at Ronak's direction (\"create webpages for the HRMS\"). It can never carry a co143 evidence record.",
       "note": "OPERATOR-DIRECTED STAGE CAPTURE, NOT CAPTURE EVIDENCE, AWAITING RONAK'S REVIEW. Recapture from demo company 143 if the add-on is ever switched on there."
     },
     "79b025ea8a6e38a8f5cfca8ec3f264987704e3a17790a51206bf09fe72a126aa": {
@@ -5335,6 +4983,534 @@
       "allowlistedOn": "2026-12-27",
       "knownSensitive": false,
       "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. The shop photo is a made-up drawing served in place of the demo's missing photo file. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "45fe5554f480c70da813129b4a5239454cbe41f0c0a720e7a4be7c00ed2d1e32": {
+      "path": "public/assets/screens/tally-drafts-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "5b56e1367c216fc8443d4137fb71763bdf0e182f1c35e10db396615c2309a02b": {
+      "path": "public/assets/screens/tally-drafts-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "7beb03fb1e7dc02fd9dd2bed0ce4302de3f20f33e6a79cd9453f03b977b1ef89": {
+      "path": "public/assets/screens/tally-drafts-search-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "d887565822d5c656a7b002b7ade9981a6f2a9ad682954a664ea14f4021dfbac4": {
+      "path": "public/assets/screens/tally-drafts-search-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "73bd8319c145dfe43b9ae33b7efdf4f1685b817e7669cf27936812bef3e5f4b7": {
+      "path": "public/assets/screens/tally-drafts-detail-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "1b451499fb06b28647f984dc30f44112babd04c20a53cd73a57d4df0efe6e361": {
+      "path": "public/assets/screens/tally-drafts-detail-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ba2c88fb08a21b6de2ca30b94e5f4c3d833504eb4cdcb8530677e6c067cc78bf": {
+      "path": "public/assets/screens/tally-drafts-post-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "91e43f574920f150bc0edd44c62ac7bc83c45369af27dc2febbe20a9d681b40d": {
+      "path": "public/assets/screens/tally-drafts-post-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "67b84cc1d83fdadc21e73f0a8e50c11693091af52bf00316eb56ed28358abdae": {
+      "path": "public/assets/screens/tally-drafts-reject-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "56b5e098ef1477f558e09e4ecf2d1b3f9523aff1e554ff475728d8387a728b79": {
+      "path": "public/assets/screens/tally-drafts-reject-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. In the browser only, the demo company was shown as connected to Tally; without that the buttons read Tally sync is off. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "38fd1935d05693d8867c79d5db144459f290779b3282a0fe96db47a882928e75": {
+      "path": "public/assets/screens/settlement-detail-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "2828e58cc835b83e65cfff8cea23c63c2d8674c646087abe615ed006f4cb5129": {
+      "path": "public/assets/screens/settlement-detail-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "a70af30967147115db638337d95fc6e47a4e058671b02394d91238839f6eae06": {
+      "path": "public/assets/screens/gst-workbench-changed-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. The earlier send to the CA is a made-up reply given to the browser only; the demo company has never sent one. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "cf2d8cee96033f8acc53d130d87fdbd9a03d11ad95179f417a72a11d823ef2e8": {
+      "path": "public/assets/screens/gst-workbench-changed-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. The earlier send to the CA is a made-up reply given to the browser only; the demo company has never sent one. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "1fe15c84465f48f6c9eecbc0118a6a95a960271e27edaf7f60891fc1dcf091af": {
+      "path": "public/assets/screens/tally-sync-attention-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. The list is a made-up reply given to the browser only; the demo company has no Tally connected. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "7485f95a614bf4fb642c8ae8a5ffc2dcebb6c40609e7b622859930fae6fdcf1f": {
+      "path": "public/assets/screens/tally-sync-attention-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. The list is a made-up reply given to the browser only; the demo company has no Tally connected. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "1193108d85358d2d2b89f18d09cbdc07f282f77ce2f97e02b81979590da8383a": {
+      "path": "public/assets/screens/pharma-bill-batches-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "cdf66234c25b254e9ea7064fd7aab7137b513b57427810564278c4c95968e9e3": {
+      "path": "public/assets/screens/pharma-bill-batches-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "fb4188a0f8c470428e8cb403b6ae3198d11dcb91b382d790c74ff423f8df06a6": {
+      "path": "public/assets/screens/hrms-tally-ledgers-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "1ab384020fd0b482afe69cc002e476bea526f4c22de6ab6e76c690dc10043c03": {
+      "path": "public/assets/screens/hrms-tally-ledgers-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3fae026b39f38d315653793c341b94002fd440e0192e33eec33370a995b713fd": {
+      "path": "public/assets/screens/hrms-salary-run-total-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "64803066903bebbfbe527001f093dd11382d98743ce361c561d1042e202f1736": {
+      "path": "public/assets/screens/hrms-salary-run-total-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "5e973c97a01b550df4d9531ff564dacdb8362148076871b23883ada321cde5a1": {
+      "path": "public/assets/screens/hrms-salary-run-tally-entry-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "7306917530212ffb7c7e770ff01da61b64f6163381d5377c83506d1266e1b26a": {
+      "path": "public/assets/screens/hrms-salary-run-tally-entry-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "664aa593e30182a09b85cd55c768e945563cb4942773d55d7f66f9ca3378e984": {
+      "path": "public/assets/screens/hrms-salary-confirmed-waiting-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "63c5e932aefe3b0d58f087cdd256196e0d6ed44572970d9eb7310d19e814ec74": {
+      "path": "public/assets/screens/hrms-salary-confirmed-waiting-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "92834804d64188014e4972adb2fa35d0aef3513e5aef1dbcb2d4f7e43948ee10": {
+      "path": "public/assets/screens/hrms-payslip-english-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "c18f7e2113a21f4c9c029ccfb4f62f4046f14ead75e51f1fee48e3b96010099a": {
+      "path": "public/assets/screens/hrms-payslip-english-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "7d26cd61295d11eb9bfc8e7ea5edd38fbd04307e665169a97876c9c9f1277f8e": {
+      "path": "public/assets/screens/hrms-payslip-hindi-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3ffc26ce1620e8d5026db8d2827965e9d3f0a4292c46e552bb75a6c06bd5c3fe": {
+      "path": "public/assets/screens/hrms-payslip-hindi-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "07f48ae3eb2a50464597d248d77737c7d8c617c490e0eabb1f82d607fdfaf70a": {
+      "path": "public/assets/screens/hrms-payslip-hindi-daily-wage-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "54650f929c3b95ccaa1638fec9dc7a44df05e4fc4d03c6d7b292f3e19819c346": {
+      "path": "public/assets/screens/hrms-payslip-hindi-daily-wage-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3a7020882b509bf476b59e776fc83d3615f0bae862d6c2645b343628cea149ee": {
+      "path": "public/assets/screens/hrms-daily-wage-line-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "14fbabb720b464e5bc8ff9d49bbdb9d0061e5aa4ff2bb90a1729ffc97645d127": {
+      "path": "public/assets/screens/hrms-daily-wage-line-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "d36f4d965db1e408fcc9c4b20d988e06d3442a096f21aa4e962095802f71edf7": {
+      "path": "public/assets/screens/hrms-leave-request-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "abc84710dd7f1bddedf1b2f5d64ee3c0fa4eb8dadaca2ac7528e479cc846be99": {
+      "path": "public/assets/screens/hrms-leave-request-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "e00712630dd78b4903d03957171c97c9c3f9087dba5e10930430e6bd34869cca": {
+      "path": "public/assets/screens/hrms-loan-emi-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ac4dcb567b363c62876d0e3181776f7e60abf806cd5197e9bf6eb9e711d0db8b": {
+      "path": "public/assets/screens/hrms-loan-emi-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "95530820e105732e1a66f4a98751603f7612d991a9a11885e04452f26641557d": {
+      "path": "public/assets/screens/hrms-approve-bill-with-salary-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "fa692eca4088b4b63e914d7ffa4af2610d60a3803ee1eb44ba27845ab3d79fde": {
+      "path": "public/assets/screens/hrms-approve-bill-with-salary-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "cd22b4c84984f3f163f678d867b07c279a2ef8c0c46c201f7871018e3fb16a30": {
+      "path": "public/assets/screens/hrms-my-pay-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "b9cf451d91e103997e09f0c46000c8453cbb3cb65ef3408bdee5cecd1f0c4e93": {
+      "path": "public/assets/screens/hrms-my-pay-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "8edeffafac75fd9cb4327593ac63f2e3f9d592b208671cbf1247f94dabeb0263": {
+      "path": "public/assets/screens/hrms-piece-rate-staff-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "b815875730f71a464a27ff19d91fe6429a7b3b85fdf685b9f3d586af55fae0be": {
+      "path": "public/assets/screens/hrms-piece-rate-staff-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3ffce4a0af21b48c15e5c1b3ebb37b58462a3920422ef8c8b7b83c4f77837d73": {
+      "path": "public/assets/screens/hrms-salary-advance-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "85e7d341733587c289fd6773c3d4f5b154202789a3dd9bd6f88e82254768ff99": {
+      "path": "public/assets/screens/hrms-salary-advance-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "6dd5f3f1e0f060d4d308cc5e7d4e079297e62dc876fa5d1a972eaad2eca6a1df": {
+      "path": "public/assets/screens/hrms-pieces-entry-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "0991328bdbde0629633f97073d6db36020e4e6ea81f2d7705aca1165e006c35b": {
+      "path": "public/assets/screens/hrms-pieces-entry-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "21fd6fe77a90a3124e8bdd1ff8efe3e36928801bc49d6929c0ccdbd8305523c0": {
+      "path": "public/assets/screens/hrms-slip-language-pick-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "ee9ae2eca94715f6fbae85035f47540fd863dffb7735efcb8efa5235e5fa9632": {
+      "path": "public/assets/screens/hrms-slip-language-pick-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "4ca803c6fc7cb66ab0434bfa8d36636c3671909300e10dd4fb732231d9f27922": {
+      "path": "public/assets/screens/hrms-add-staff-pay-type-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "102687692151c7e28b001c48e3ae08cb91c5d4ab16d753cd53af54248d5b81e1": {
+      "path": "public/assets/screens/hrms-add-staff-pay-type-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "2fc91d16085337fef898d0bd38cc92c552e6ea828c2a7d247f009476dbf5d840": {
+      "path": "public/assets/screens/hrms-payslip-netpay-pf-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "0fbcfc6f7674d2c27eab9054f304f23fdfcbaba482c5509005ef1b675e65d028": {
+      "path": "public/assets/screens/hrms-payslip-netpay-pf-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "7e729e37bc76d738dcd7ab233e05c50845091e0b4ea1f758683d168658864b95": {
+      "path": "public/assets/screens/hrms-tax-declaration-review-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "cb92a42780cb4f8afb2bab2164ce90071038b243afdd565b91e2d0fb75440668": {
+      "path": "public/assets/screens/hrms-tax-declaration-review-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "d3bb78152b03f6274ea2e9edfd0f8218e699a25d11c33505008b49e2400d8ce8": {
+      "path": "public/assets/screens/hrms-tds-challan-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "d82290a0e76cb5832e9268a08ca380170c342dd39d07bdade2b1ddef7d7a25b7": {
+      "path": "public/assets/screens/hrms-tds-challan-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "78ed550c38365601f025a69e23f61fd7b1deea97d99c0298f9e00c152f2d63e8": {
+      "path": "public/assets/screens/hrms-government-files-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "18d842afc34d5fd942f5c9c51d3f97db8272fb6e007c72361129f37250b12bbb": {
+      "path": "public/assets/screens/hrms-government-files-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "3deadb2cf930aa98cea29754d89cd196fd2a8f9bfc49733a024341db91e548c2": {
+      "path": "public/assets/screens/hrms-attendance-in-out-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "f77b69339035a388e1dedd38e73df5acbdae87ed0f4d30cfe5f69729a76c597c": {
+      "path": "public/assets/screens/hrms-attendance-in-out-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing on the screen was changed. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "19817055cecdce20d95a0e1c88a003bcb7f15cd4f4e721169c8a154b96a6e34b": {
+      "path": "public/assets/screens/hrms-salary-months-desktop-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 720w. Nothing was painted over. The company was shown as Acme Industries for this capture. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "61b78be515573500e2582064efe153d75a345656980e41d6bbe84a1c3160131c": {
+      "path": "public/assets/screens/hrms-salary-months-desktop-1440.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: resized to 1440w. Nothing was painted over. The company was shown as Acme Industries for this capture. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "9ab3d8b6df2f92b9e26993be7ece35540f47400bb3c04190a0d715b59e8b42cd": {
+      "path": "public/assets/screens/hrms-government-files-pt-lwf-360.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 360w. Nothing was painted over. December was marked confirmed in the demo database for this capture, because the app allows it only on the 31st. Not demo company 143, so no evidence record can exist for it.",
+      "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
+    },
+    "f5fea0f7680c46fe2092ea171de0cc807dc0a6fae8400476750f4221f1a554af": {
+      "path": "public/assets/screens/hrms-government-files-pt-lwf-720.webp",
+      "kind": "appScreenshot",
+      "allowlistedOn": "2026-12-27",
+      "knownSensitive": false,
+      "reason": "Capture of 2026-12-27 from the stage test site, demo company 112 (made-up names and figures), app branch stage. Derived from that capture: put into the site phone frame, a status bar added, then resized to 720w. Nothing was painted over. December was marked confirmed in the demo database for this capture, because the app allows it only on the 31st. Not demo company 143, so no evidence record can exist for it.",
       "note": "STAGE CAPTURE, NOT CAPTURE EVIDENCE. Checked by an AI helper only. Reviewed by nobody at Takkada yet."
     }
   },

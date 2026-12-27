@@ -788,7 +788,7 @@ export const DECEMBER_PAGES = [
         title: 'Send again if the books change',
         body:
           'If sales or tax change after you send, the page says Changed since sent to CA and shows by how much. Tap Send again so that your CA has the latest figures.',
-        copyOnly: true,
+        screen: 'gst-workbench-changed',
       },
     ],
     comparison: {
@@ -962,7 +962,7 @@ export const DECEMBER_PAGES = [
         title: 'Check Tally Sync',
         body:
           'Entries show under Needs attention, Waiting or Sent to Tally. A refused one shows the reason, such as an item that is not in Tally. Fix it, tick the entry and tap Retry. Or tap Remove and enter it in Tally yourself.',
-        copyOnly: true,
+        screen: 'tally-sync-attention',
       },
       {
         icon: 'CheckCheck',
