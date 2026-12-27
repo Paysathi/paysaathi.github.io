@@ -51,7 +51,7 @@ const HELD_PAGES = {
   'order-booking-app-tally':
     'Published 2026-08-11 on operator direction while Order Link v2 was stage-only: prod customer_order_links still had the v1 shape and zero rows, and the five customer_order_v2 migrations were absent from supabase-functions origin/main. Re-check every capability sentence once that promotion lands.',
   'ai-collection-calls':
-    'Built 2026-09-20 on Ronak\'s direction while AI calling was a plan (docs/plans/2026-09-20-004 at the monorepo root, nothing built, Angoor webhook unverified). Every capability sentence comes from the requirements doc, not the app. Before this page goes live: re-check each sentence against the shipped feature and replace walkthrough step 1 with a capture of the Call with AI confirm sheet. The demo recording on the page has not been listened to by the author of this list: confirm it carries no customer and that it says what the section copy says it says.',
+    'Rewritten 2026-12-27 from the shipped screens. Before the rewrite goes live: add the three captures it points at (remind-many-ai-call, ai-calls-settings, ai-calls-missed-promises), retake followup-log with an AI call in it, place a test call in each of the 12 languages, and listen to the demo recording to confirm it carries no customer and says what the section copy says it says.',
 };
 
 describe('feature page data contract', () => {

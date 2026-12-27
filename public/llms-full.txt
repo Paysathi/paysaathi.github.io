@@ -60,7 +60,7 @@ Add-ons (Bought separately on either plan · Prices per year + GST):
 - [Handwritten order to Tally](https://takkada.com/handwritten-order-to-tally/): A photograph of a handwritten order book page turned into draft voucher lines: items, quantities and rates read off the page, matched against the item masters, checked by a person, and only then written into Tally.
 - [Order booking app for Tally](https://takkada.com/order-booking-app-tally/): Customer ordering link for distributors on Tally: the retailer opens a WhatsApp link, browses the priced catalogue and places an order without installing an app or logging in. Prices are resolved from the merchant’s own books, per-buyer links carry that party’s rates, and the merchant approves each order into Tally as a sales order.
 - [Voucher approval before Tally](https://takkada.com/voucher-approval-before-tally/): Maker-checker approval for distributors on Tally: the owner ticks which voucher kinds need a checker, a team member's save becomes a request, the approver reviews the party's dues and every line on the phone, edits if needed, and approves, sends back with a note or declines; only the approver's save is written into Tally, and every request keeps its history.
-- [AI collection calls](https://takkada.com/ai-collection-calls/): Owner-triggered AI voice follow-up for overdue parties on Tally: pick parties from the outstanding list, the agent calls each in the party's language, asks for the payment and records the outcome (promise with date, dispute, callback, escalation) as a follow-up, shown on the recovery board and the party's timeline when the Recovery dashboard module is on; an add-on on any plan and one of the modules you can pick in Enterprise, with calls charged on connected minutes.
+- [AI collection calls](https://takkada.com/ai-collection-calls/): AI phone calls to customers with overdue bills in Tally. Tick customers and tap AI call, or turn on automatic calls with your own hours, days and monthly limit. One language per business, chosen from 12. Each call is saved with a result, a note, and any promised amount and date. Add-on on any plan. Connected minutes are charged.
 - [Schemes on Tally billing](https://takkada.com/schemes-tally/): Four kinds of billing-time scheme for distributors on Tally: buy X get X free, buy X get Y free, quantity slab discount and invoice value discount. Set up once with items, parties and dates; applied automatically in the cart; the free item reaches Tally as a zero-rate line; a Scheme cost report totals what each scheme gave away per party.
 - [FMCG module: MRP-based billing on Tally](https://takkada.com/fmcg-module-tally/): MRP-driven billing for FMCG distributors on Tally. Each stock item carries printed MRP, retailer margin (a divisor), two sequential trade discounts (D1, D2) and an item-wise salesman commission. The rate is computed per line; an extra customer discount above the maximum set for the item is refused; Tally receives list rate and one discount percentage.
 - [AutoParts billing: cost-plus pricing on Tally](https://takkada.com/autoparts-billing-tally/): Cost-plus pricing for parts distributors on Tally. The latest purchase cost is read from Tally per base unit, ex-GST; a markup set at company, stock group or item level gives the selling price; a second markup gives a second price level. A Price Changes screen lists parts whose cost moved. Cost and markup are shown only to full-access members and to staff who may see purchase bills or purchase orders.
@@ -703,29 +703,34 @@ Voucher approval before Tally means a team member's invoice, order or receipt wa
 - **Q: Does anything reach Tally before approval?**
   A: No. The request sits outside your books as a draft the approver can read. Only the approver's save is written into Tally, as the voucher it was always going to be, under your normal number series.
 
-### [Use AI-powered calls to follow up on overdue payments.](https://takkada.com/ai-collection-calls/)
+### [Let AI call customers about overdue payments.](https://takkada.com/ai-collection-calls/)
 
-*Save time on repeated payment follow-ups with AI-powered collection calls. Let AI contact customers about pending dues and help your team stay on top of collections.*
+*Tick overdue customers and AI calls them in the language you set. If they promise an amount and a date, Takkada saves both.*
 
 **Core capability & workflow:**
-AI collection calls are how Takkada follows up the parties who ignored the WhatsApp reminder. You tick overdue parties and tap Call with AI. An agent calls each in their language, asks for the payment, and logs what they said as a follow-up, shown on the recovery board when the Recovery dashboard is on. Calls are billed per connected minute.
+AI collection calls are phone calls that Takkada places to customers with overdue bills. You tick the customers and tap AI call, or turn on automatic calls. What the customer says is saved under their name, and beside your team's own follow-ups when the Recovery dashboard is on. It is an add-on to Growth or Pro.
 
 **How it works:**
-- **Pick the parties to call**: Outstanding by party and by age, with the collector on each. Tick the overdue ones, or a whole ledger group, and tap Call with AI. The confirm sheet says how many and what is due.
-- **What they said is saved against the party**: The call asks for the payment in the party's language. A promise with a date, a dispute, a callback request or an escalation is saved against the party with the recording, and joins your team's follow-up log when the Recovery dashboard is on.
-- **The board counts it**: With the Recovery dashboard on, AI calls and your team's own calls sit in the same log, so the recovery board shows who recovered what and who is still waiting on a promise.
+- **Tick the customers to call**: In Collect, open Remind many. Tick overdue customers or a Tally group, up to 50 customers at a time, and tap AI call. Check the total overdue and the charge per minute, then tap Call now.
+- **Turn on automatic calls**: In Collect settings, open AI calls and switch on Call overdue parties automatically. Then open Who gets chased and mark customers High for a call every 3 days, or Low for every 10. Each customer gets 4 calls a month at most. You can change all 3 numbers.
+- **Read what the customer said**: Each call is saved as Will pay, No answer, Wrong number, Disputes amount, Refused or Other, with a note. If the customer gives an amount and a date, both are saved as a promise. Recordings are deleted after 24 hours.
+- **Call again when a promise is missed**: When a promised date passes, Takkada checks your Tally receipts. If the promised amount has not come, the AI calls again from the next day. You can change the number of days or switch this off.
 
 **Frequently Asked Questions:**
-- **Q: Who does the AI call?**
-  A: Only the parties you tick from the outstanding list, and only if the ledger has a phone number. A party who asked not to be called on an earlier call is listed as skipped rather than dialled again, and you see that before anything happens.
-- **Q: What language does it speak?**
-  A: The language set for your company, Hindi by default, so a retailer in Ahmedabad and one in Indore hear the call the way your own collector would put it. The call names your business, the amount due and the bills behind it.
-- **Q: What if the party disputes the amount or promises to pay?**
-  A: With the Recovery dashboard on, a promise is logged with the amount and the date and shows up in promise tracking. A dispute, or a request to speak to you, is pushed to the recovery owner for that party, so a person takes over exactly where the call left off.
+- **Q: Will the AI call my customers without asking me?**
+  A: Automatic calls are off until you turn them on, and only customers you mark get them. Repeat calls are already on. If a customer misses a promise, gives no payment date or does not pick up, the AI calls again. You can switch off both in Collect settings.
+- **Q: Which languages can I choose?**
+  A: You can choose Hindi, English, Assamese, Bengali, Odia, Marathi, Gujarati, Punjabi, Tamil, Telugu, Kannada or Malayalam. It is set to Hindi at the start. You choose one language for the whole business, and every customer is called in it.
+- **Q: What time will my customers get calls?**
+  A: Automatic and repeat calls go out from 10 am to 6 pm, Monday to Saturday. You can change the hours and days. If you tap AI call yourself, the call goes out shortly, even at night or on a Sunday.
+- **Q: How many times will the AI call one customer?**
+  A: The limit is 4 calls a month for each customer, and you can change it. If nobody picks up, the AI tries again after 15 minutes, up to 3 calls that day. These count in the 4. Customers you mark Gone case are called until they pay, with no monthly limit. A customer who asks the AI not to call is not called again.
+- **Q: What happens if the customer disputes the amount?**
+  A: The call is saved as Disputes amount, with the reason if the customer gives one. The team member assigned to that customer gets a notification. If nobody is assigned, you get it. Nothing changes in Tally.
+- **Q: Can the customer pay during the call?**
+  A: No. The AI asks for the payment but does not take it. If the customer asks for details, Takkada can send their open bills on WhatsApp after the call. This needs the Own WhatsApp number add-on.
 - **Q: What does it cost?**
-  A: Calling is charged on connected minutes, on top of your plan, and the rate is shown on the confirm sheet before any call is placed. A call that does not connect costs nothing. The feature is an add-on switched on per company, and your partner quotes it.
-- **Q: Does it replace my collection team?**
-  A: It takes the first call, the one nobody in the office wants to make, and writes down what was said. Your team's own follow-ups sit in the same log, and with the Recovery dashboard on the board shows both, so the person chasing a party sees the whole conversation.
+  A: AI calling is an add-on to Growth or Pro, and we share the price on the demo call. You pay for connected minutes, counted in half minutes. If someone else picks up, those minutes count too. The app shows the charge per minute before you tap Call now.
 
 ### [Biz Analyst alternative for distributors who run the whole day from the phone.](https://takkada.com/biz-analyst-alternative/)
 

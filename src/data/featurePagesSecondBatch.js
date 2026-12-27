@@ -2513,75 +2513,83 @@ export const SECOND_BATCH = [
     ],
     priority: 0.8,
   },
-  // ── AI collection calls, 2026-09-20 ── HELD (feature-pages.test.js
-  // HELD_PAGES): written from the requirements doc while the feature is a
-  // plan. Says what the homepage's Recover stop already says and no more.
-  // No rate is printed (the rupee guard) and the charge is on connected minutes.
+  // ── AI collection calls, 2026-09-20, rewritten 2026-12-27 ── Listed in
+  // HELD_PAGES (feature-pages.test.js), which says what to settle before the
+  // rewrite is published. Written from the shipped screens. No rate is printed
+  // (the rupee guard) and the charge is on connected minutes.
   {
     slug: 'ai-collection-calls',
     searchPhrase: 'AI collection calls',
     overline: 'RECOVER',
-    headline: 'Use AI-powered calls to follow up on overdue payments.',
+    headline: 'Let AI call customers about overdue payments.',
     subheadline:
-      'Save time on repeated payment follow-ups with AI-powered collection calls. Let AI contact customers about pending dues and help your team stay on top of collections.',
+      'Tick overdue customers and AI calls them in the language you set. If they promise an amount and a date, Takkada saves both.',
     answerPoints: [
-      'Automate calls to customers with overdue payments',
-      'Share outstanding payment details during calls',
-      'Handle routine payment follow-ups through AI',
-      'Help your team focus on important collection tasks',
+      'Tick overdue customers and tap AI call',
+      'Turn on automatic calls for overdue customers',
+      'Set the hours and days for automatic calls',
+      'See the amount and date they promise',
+      'Let AI call again after a missed promise',
     ],
     answer:
-      "AI collection calls are how Takkada follows up the parties who ignored the WhatsApp reminder. You tick overdue parties and tap Call with AI. An agent calls each in their language, asks for the payment, and logs what they said as a follow-up, shown on the recovery board when the Recovery dashboard is on. Calls are billed per connected minute.",
+      "AI collection calls are phone calls that Takkada places to customers with overdue bills. You tick the customers and tap AI call, or turn on automatic calls. What the customer says is saved under their name, and beside your team's own follow-ups when the Recovery dashboard is on. It is an add-on to Growth or Pro.",
     waContext: 'feature-ai-collection-calls',
     waMessage:
-      'Hi, I want an AI call to follow up the parties who ignore my WhatsApp reminders, with what they said logged for my team. Can you show me how it works?',
+      'Hi, I use Tally and want to see AI calls for my overdue customers. Please show me how it works and tell me the price.',
     seo: {
-      title: 'AI Collection Calls for Tally Receivables | Takkada',
+      title: 'AI Collection Calls for Overdue Tally Bills | Takkada',
       description:
-        'AI collection calls for overdue parties: pick them from outstanding, the call asks in their language, and what they said is logged as a follow-up.',
+        'AI collection calls for customers with overdue bills in Tally. Tick customers or turn on automatic calls. The amount and date they promise is saved.',
     },
     llms: {
       section: 'Features',
       title: 'AI collection calls',
       summary:
-        "Owner-triggered AI voice follow-up for overdue parties on Tally: pick parties from the outstanding list, the agent calls each in the party's language, asks for the payment and records the outcome (promise with date, dispute, callback, escalation) as a follow-up, shown on the recovery board and the party's timeline when the Recovery dashboard module is on; an add-on on any plan and one of the modules you can pick in Enterprise, with calls charged on connected minutes.",
+        'AI phone calls to customers with overdue bills in Tally. Tick customers and tap AI call, or turn on automatic calls with your own hours, days and monthly limit. One language per business, chosen from 12. Each call is saved with a result, a note, and any promised amount and date. Add-on on any plan. Connected minutes are charged.',
     },
     footerLabel: 'AI collection calls',
     hero: { screen: 'followup-log' },
     author: 'founder',
     datePublished: '2026-09-20',
     updated: '2026-09-20',
-    walkthroughHeading: 'The call nobody in the office wants to make',
+    walkthroughHeading: 'How AI collection calls work',
     walkthrough: [
       {
         icon: 'Wallet',
-        title: 'Pick the parties to call',
+        title: 'Tick the customers to call',
         body:
-          'Outstanding by party and by age, with the collector on each. Tick the overdue ones, or a whole ledger group, and tap Call with AI. The confirm sheet says how many and what is due.',
-        screen: 'collections-outstanding',
+          'In Collect, open Remind many. Tick overdue customers or a Tally group, up to 50 customers at a time, and tap AI call. Check the total overdue and the charge per minute, then tap Call now.',
+        screen: 'remind-many-ai-call',
+      },
+      {
+        icon: 'CalendarClock',
+        title: 'Turn on automatic calls',
+        body:
+          'In Collect settings, open AI calls and switch on Call overdue parties automatically. Then open Who gets chased and mark customers High for a call every 3 days, or Low for every 10. Each customer gets 4 calls a month at most. You can change all 3 numbers.',
+        screen: 'ai-calls-settings',
       },
       {
         icon: 'MessageCircle',
-        title: 'What they said is saved against the party',
+        title: 'Read what the customer said',
         body:
-          "The call asks for the payment in the party's language. A promise with a date, a dispute, a callback request or an escalation is saved against the party with the recording, and joins your team's follow-up log when the Recovery dashboard is on.",
+          'Each call is saved as Will pay, No answer, Wrong number, Disputes amount, Refused or Other, with a note. If the customer gives an amount and a date, both are saved as a promise. Recordings are deleted after 24 hours.',
         screen: 'followup-log',
       },
       {
-        icon: 'Target',
-        title: 'The board counts it',
+        icon: 'CheckCheck',
+        title: 'Call again when a promise is missed',
         body:
-          "With the Recovery dashboard on, AI calls and your team's own calls sit in the same log, so the recovery board shows who recovered what and who is still waiting on a promise.",
-        screen: 'recovery-team',
+          'When a promised date passes, Takkada checks your Tally receipts. If the promised amount has not come, the AI calls again from the next day. You can change the number of days or switch this off.',
+        screen: 'ai-calls-missed-promises',
       },
     ],
     // The demo call itself (Ronak, 2026-09-20). `peaks` is the recording's own
     // RMS in 64 buckets, read off the file with ffmpeg, so the picture is this
     // call and not an ornament. Re-read it if the file is ever replaced.
     listen: {
-      overline: 'HEAR ONE',
-      heading: 'A demo call, end to end',
-      body: 'Eighty-two seconds from our own demo line. The agent names the business, says what is due, and asks when it will be paid.',
+      overline: 'DEMO CALL',
+      heading: 'Listen to the AI ask for a payment',
+      body: 'The AI gives the business name and the amount due, and asks when it will be paid. The call is 82 seconds long.',
       src: '/assets/audio/ai-collection-call-demo.mp3',
       duration: 82,
       peaks: [
@@ -2591,65 +2599,68 @@ export const SECOND_BATCH = [
         0.12, 0.12, 0.77, 0.77, 0.75, 0.45, 0.29, 0.12, 0.73, 0.71, 0.59, 0.31, 0.12, 0.35, 0.72,
         0.56, 0.12, 0.23,
       ],
-      caption: 'Recorded on our demo line, not a customer call.',
+      caption: 'Recorded on our own demo line.',
     },
     comparison: {
-      heading: 'What happens after the reminder is ignored',
-      othersLabel: 'Other Tally mobile apps',
+      heading: 'Calling overdue customers with Tally and with Takkada',
+      takkadaLabel: 'With Takkada',
+      othersLabel: 'Tally alone',
       rows: [
         {
-          feature: 'Following up a party who ignored WhatsApp',
-          takkada: 'An AI call, logged as a follow-up',
-          others: 'Someone in the office dials',
+          feature: 'Calling the customer',
+          takkada: 'Tap AI call, or turn on automatic calls',
+          others: 'Your staff calls',
         },
         {
-          feature: 'The language of the call',
-          takkada: "The party's own, set per company",
-          others: 'Whoever is free',
+          feature: 'Saving a promise',
+          takkada: 'Amount and date saved under the customer',
+          others: 'Your staff notes it down',
         },
         {
-          feature: 'What the call learns',
-          takkada: 'Promise date, dispute, callback or escalation',
-          others: 'A note, if anyone writes one',
+          feature: 'Following up a missed promise',
+          takkada: 'Takkada checks receipts, then the AI calls again',
+          others: 'Your staff checks and calls again',
         },
         {
-          feature: 'Where the outcome goes',
-          takkada: "The party's page; the recovery board too, with the Recovery dashboard on",
-          others: 'A diary, or nowhere',
-        },
-        {
-          feature: 'How it is charged',
-          takkada: 'Per connected minute, shown before you confirm',
-          others: 'A salary, on top of everything else',
+          feature: 'A list of calls made',
+          takkada: 'Excel or PDF with result, promise and minutes',
+          others: 'Your staff keeps it',
         },
       ],
-      disclaimer:
-        'Checked on 20 September 2026 against the two Tally mobile apps distributors most often weigh against Takkada. Their products change, so check their current pages too.',
+      disclaimer: 'Tally alone means TallyPrime without Takkada or any other add-on.',
     },
     planPointer: {
       plan: 'Growth',
-      note: 'AI calling is an add-on on any plan, starting here. Calls are charged on connected minutes. Ask your partner for the add-on price.',
+      note: 'AI calling is an add-on on any plan. We share its price on the demo call. The price below is for the Growth plan alone.',
     },
     faqs: [
       {
-        q: 'Who does the AI call?',
-        a: 'Only the parties you tick from the outstanding list, and only if the ledger has a phone number. A party who asked not to be called on an earlier call is listed as skipped rather than dialled again, and you see that before anything happens.',
+        q: 'Will the AI call my customers without asking me?',
+        a: 'Automatic calls are off until you turn them on, and only customers you mark get them. Repeat calls are already on. If a customer misses a promise, gives no payment date or does not pick up, the AI calls again. You can switch off both in Collect settings.',
       },
       {
-        q: 'What language does it speak?',
-        a: 'The language set for your company, Hindi by default, so a retailer in Ahmedabad and one in Indore hear the call the way your own collector would put it. The call names your business, the amount due and the bills behind it.',
+        q: 'Which languages can I choose?',
+        a: 'You can choose Hindi, English, Assamese, Bengali, Odia, Marathi, Gujarati, Punjabi, Tamil, Telugu, Kannada or Malayalam. It is set to Hindi at the start. You choose one language for the whole business, and every customer is called in it.',
       },
       {
-        q: 'What if the party disputes the amount or promises to pay?',
-        a: 'With the Recovery dashboard on, a promise is logged with the amount and the date and shows up in promise tracking. A dispute, or a request to speak to you, is pushed to the recovery owner for that party, so a person takes over exactly where the call left off.',
+        q: 'What time will my customers get calls?',
+        a: 'Automatic and repeat calls go out from 10 am to 6 pm, Monday to Saturday. You can change the hours and days. If you tap AI call yourself, the call goes out shortly, even at night or on a Sunday.',
+      },
+      {
+        q: 'How many times will the AI call one customer?',
+        a: 'The limit is 4 calls a month for each customer, and you can change it. If nobody picks up, the AI tries again after 15 minutes, up to 3 calls that day. These count in the 4. Customers you mark Gone case are called until they pay, with no monthly limit. A customer who asks the AI not to call is not called again.',
+      },
+      {
+        q: 'What happens if the customer disputes the amount?',
+        a: 'The call is saved as Disputes amount, with the reason if the customer gives one. The team member assigned to that customer gets a notification. If nobody is assigned, you get it. Nothing changes in Tally.',
+      },
+      {
+        q: 'Can the customer pay during the call?',
+        a: 'No. The AI asks for the payment but does not take it. If the customer asks for details, Takkada can send their open bills on WhatsApp after the call. This needs the Own WhatsApp number add-on.',
       },
       {
         q: 'What does it cost?',
-        a: 'Calling is charged on connected minutes, on top of your plan, and the rate is shown on the confirm sheet before any call is placed. A call that does not connect costs nothing. The feature is an add-on switched on per company, and your partner quotes it.',
-      },
-      {
-        q: 'Does it replace my collection team?',
-        a: "It takes the first call, the one nobody in the office wants to make, and writes down what was said. Your team's own follow-ups sit in the same log, and with the Recovery dashboard on the board shows both, so the person chasing a party sees the whole conversation.",
+        a: 'AI calling is an add-on to Growth or Pro, and we share the price on the demo call. You pay for connected minutes, counted in half minutes. If someone else picks up, those minutes count too. The app shows the charge per minute before you tap Call now.',
       },
     ],
     relatedPosts: [
@@ -2658,8 +2669,8 @@ export const SECOND_BATCH = [
         title: 'Keep a Follow-up Log Against Every Outstanding Customer',
       },
       {
-        slug: 'collection-team-board-recovered-outstanding-speed',
-        title: 'Recovered, Outstanding, Speed: Reading a Collection Team Board',
+        slug: 'promise-to-pay-tracking-distributors',
+        title: 'Promise to Pay: Record It, Date It, Know When It Was Broken',
       },
       {
         slug: 'daily-collection-brief-for-distributor-owners',

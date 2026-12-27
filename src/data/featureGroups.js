@@ -271,7 +271,7 @@ export const FEATURE_BLURBS = {
   'ladder-discount-tally':
     'Three discount steps on the line, one aggregate in Tally, every step printed on the PDF.',
   'ai-collection-calls':
-    "An AI call in the language you set, for the bills WhatsApp did not move, with what they said saved against the party.",
+    'AI calls customers about overdue bills and saves the amount and date they promise.',
   'voucher-approval-before-tally':
     "A team member's invoice or order waits for your approval, line by line, before it reaches Tally.",
   'payment-collection-tally':
