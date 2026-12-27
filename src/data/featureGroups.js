@@ -58,6 +58,7 @@ export const FEATURE_GROUPS = [
       'sales-order-on-mobile',
       'voucher-approval-before-tally',
       'order-booking-app-tally',
+      'whatsapp-sales-agent',
       'salesman-location-tracking-app',
       'team-permissions-tally',
     ],
@@ -97,6 +98,7 @@ export const FEATURE_GROUPS = [
       'delivery-challan-from-mobile',
       'barcode-in-tally-prime',
       'stock-control-tally',
+      'purchase-agent-for-tally',
       'physical-stock-verification-tally',
       'proof-of-delivery-app-tally',
       'manufacturing-in-tally-prime',
@@ -141,6 +143,7 @@ export const FEATURE_GROUPS = [
       'credit-control-tally',
       'payment-collection-tally',
       'ai-collection-calls',
+      'whatsapp-collections-agent',
     ],
   },
   {
@@ -162,6 +165,8 @@ export const FEATURE_GROUPS = [
       'gst-workbench-tally',
       'receipts-and-cheques-tally',
       'multi-company-tally-reports',
+      'takkada-agents',
+      'owners-assistant',
       'ask-takkada',
       'ai-agent-for-tally-prime',
       'optional-voucher-tally-prime',
@@ -258,6 +263,16 @@ export function retiredAnchorsFor(groupId) {
  * @type {Record<string, string>}
  */
 export const FEATURE_BLURBS = {
+  'takkada-agents':
+    "4 add-ons: payment replies, WhatsApp orders, what to buy, and one page each morning.",
+  'whatsapp-collections-agent':
+    "A customer asks for the balance on WhatsApp, and AI replies from your Tally.",
+  'whatsapp-sales-agent':
+    "A shop sends its order on WhatsApp. AI fills it, and you tap Create order.",
+  'purchase-agent-for-tally':
+    "A list in the morning of items that will run out soon, and the purchase orders from it.",
+  'owners-assistant':
+    "One page at 8 am with what needs your answer, yesterday's sales and late customers.",
   'whatsapp-broadcast-tally':
     'One message from your own number to many shops that agreed. See how many read it and ordered.',
   'thermal-printing-tally':

@@ -128,6 +128,8 @@ Thursday. Repeat for anything that moved unusually: a scheme, a retailer stockin
 
 The oil does not raise a hand when it crosses 240. Monday 9 AM and Thursday, the owner opens the two reports, writes cover next to lead time, and decides. Saturday's count still has to match Monday's Stock Summary. The seven days still live in the notebook. That look, in cases and rupees, is the reorder point formula distributor teams finish the week with, before the last case goes.
 
+If you would rather get the list made for you, the [purchase agent for Tally](/purchase-agent-for-tally) shows the items to order now, worked out from your own stock and sales. It is an add-on.
+
 ## Frequently Asked Questions
 
 **Q: How do I calculate a reorder point for a distribution business?**

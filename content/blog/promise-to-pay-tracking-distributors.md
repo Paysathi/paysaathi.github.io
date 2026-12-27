@@ -79,6 +79,8 @@ It also stops a soft rewrite. A salesman who likes the chemist will, given an ed
 
 When the outcome later becomes paid, that is another new line, not an edit of the promise. The receipt in Tally is the money. The paid line is how the chase stops. The superseded promise underneath is how you still see that this party had to be asked twice.
 
+If customers write to you on WhatsApp, the [WhatsApp collections agent](/whatsapp-collections-agent) can note the date for you. A customer writes "I will pay on Friday", and AI saves that promise against the party. It is an add-on.
+
 ## What Tuesday's brief does with a due promise
 
 The owner opens the daily brief card in the app. One of the lines it can name is promises due today. On that Tuesday it is Barpeta Chemist, ₹45,000, logged Monday after a call. That is the first call, before the 90-day scroll.

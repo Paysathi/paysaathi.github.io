@@ -104,6 +104,11 @@ Add-ons (Bought separately on either plan · Prices per year + GST):
 - [Staff permissions for Tally](https://takkada.com/team-permissions-tally/): What each team member can see and enter in Takkada. Roles: Admin, Full access, Sales, View only and Driver. Each register has None, View, Create, Create & edit or Full (incl. delete). Limits by party, Tally group, stock group and voucher type, and by godown for godown stock reports, stock journals and delivery challans. Switches hide profit and cost, and company totals. Rules for staff bills cover rate, date and due date. On every plan; extra users are charged.
 - [Thermal printing for Tally](https://takkada.com/thermal-printing-tally/): Sales bills, receipts and sales orders from Tally printed on an 80mm or 58mm thermal roll from Takkada. Bluetooth printing is in the Android app only. iPhones and computers use the print window. The bill prints items, GST, total, e-invoice QR, and a UPI QR for the bill amount when the bank account has a UPI ID. Logo and signature do not print on the roll. Quotations, challans and credit notes have no roll layout. Included in Growth and Pro.
 - [WhatsApp broadcasts for Tally customers](https://takkada.com/whatsapp-broadcast-tally/): One WhatsApp message to many customers from the business's own number, on Growth or Pro with the Own WhatsApp number add-on. Kinds: the owner's own message with a picture or PDF, a saved price list, a running scheme, or new stock. A price list needs MIS Insights. Scheme and new stock messages need the order link and Personal party links, and a scheme needs Schemes. Goes only to shops marked as agreed, and STOP is obeyed. Weekly limit per shop, quiet hours, monthly budget, set time, and results with orders. Only the owner or an admin sends. Meta bills the business for messages.
+- [Takkada agents](https://takkada.com/takkada-agents/): 4 add-ons for distributors who use Tally. Collections agent replies to payment messages and Sales agent takes orders, both with AI on your own WhatsApp number. Purchase agent lists what to buy and Owner's Assistant gives one page each morning, both without AI. The owner approves every order and bill. Switched on by Takkada.
+- [WhatsApp collections agent](https://takkada.com/whatsapp-collections-agent/): AI that replies to customers' payment messages on the company's own WhatsApp number. It sends the balance, ledger PDF or payment link from Tally and saves the promised date. Complaints, payment screenshots and other messages come to the owner. It never writes first and never makes a receipt. Add-on, switched on by Takkada.
+- [WhatsApp sales agent](https://takkada.com/whatsapp-sales-agent/): AI that reads orders shops send to the company's own WhatsApp number, finds the items in the Tally list, fills the last rate and asks the shop about an unclear item. Every order waits for the owner, who taps Create order or Create invoice. Add-on, switched on by Takkada.
+- [Purchase agent for Tally](https://takkada.com/purchase-agent-for-tally/): A list each morning, Monday to Saturday, of items that will run out soon, worked out from stock, sales and purchase bills in Tally. The usual quantity and last rate are filled in. The owner ticks items and makes one purchase order for each supplier. Nothing is sent to suppliers by itself. No AI is used. Add-on, switched on by Takkada.
+- [Owner's Assistant](https://takkada.com/owners-assistant/): One page in the Takkada app at 8 am, Monday to Saturday, for the owner and admins. It shows what is waiting for an answer, yesterday's sales, collections and payments, newly overdue customers, customers late to order and supplier bills due in 7 days. It sends nothing and uses no AI. Add-on, switched on by Takkada.
 
 ## Company
 
@@ -2151,6 +2156,141 @@ With a WhatsApp broadcast for Tally customers, you send one message to many shop
   A: No. Only the owner or an admin can write a message, pick the shops and send. If you give salesmen the Broadcasts right, they can mark which of their shops agreed. They cannot send a broadcast.
 - **Q: My number is already connected. Can I send broadcasts?**
   A: Yes, if you connected it with the Connect WhatsApp button. A number connected in the older way has to be moved first. WhatsApp settings tells you if yours is one of these. Contact support and we will move it.
+
+### [Get help with 4 jobs you do every day.](https://takkada.com/takkada-agents/)
+
+*Takkada can reply to payment messages, take WhatsApp orders, list what to buy and give you one page each morning. Take only the ones you need.*
+
+**Core capability & workflow:**
+Takkada agents are 4 helpers in Takkada, the app that works with your Tally. The first replies to payment messages on WhatsApp. The second takes orders on WhatsApp. The third lists the items you need to buy. The fourth gives you one page each morning. You approve every order and bill. Each is an add-on.
+
+**How it works:**
+- **Collections agent**: A customer asks "How much is due?" on WhatsApp. AI replies with the balance from your Tally, sends the ledger if asked, and saves the date the customer promises to pay.
+- **Sales agent**: A shop sends its order on WhatsApp. AI finds the items and fills the last rate. You check it and tap Create order, and it goes to Tally.
+- **Purchase agent**: In the morning you get a list of items that will run out soon. Tick what you want to buy, and Takkada makes one order for each supplier.
+- **Owner's Assistant**: At 8 am you get one page. It shows what needs your answer, yesterday's sales and collections, and customers who have just become late to pay or order.
+
+**Frequently Asked Questions:**
+- **Q: Which one should I take first?**
+  A: If customers keep asking for their balance, take the Collections agent. If shops send orders on WhatsApp, take the Sales agent. If items run out, take the Purchase agent. If you want one page each morning, take Owner's Assistant.
+- **Q: Will an agent do something without asking me?**
+  A: The Collections agent and the Sales agent reply to messages by themselves. If a customer writes Stop, payment reminders to them pause until you decide. All orders, bills and purchase orders wait for you. No agent makes a receipt or gives a discount.
+- **Q: Do I need my own WhatsApp number?**
+  A: Only for the Collections agent and the Sales agent. Your number must be connected to Takkada through Meta, which is a separate add-on. We help you with it. The Purchase agent and Owner's Assistant work without a WhatsApp number.
+- **Q: Which agents use AI?**
+  A: The Collections agent and the Sales agent use AI to read messages and reply. The buying list and the morning page do not use AI. They come from the entries in your Tally.
+- **Q: Can my staff see them?**
+  A: No. Only the owner and admins can open the chats, the orders that come on WhatsApp, the buying list and the morning page. Salesmen and other staff do not see them.
+- **Q: How do I start, and what does it cost?**
+  A: Message us on WhatsApp or book a demo. We turn on the agent you want for your company. Each agent is an add-on, and we share the price on the demo call. You can take one now and add another later.
+
+### [Let AI reply when customers ask for their balance.](https://takkada.com/whatsapp-collections-agent/)
+
+*Customers message you on WhatsApp for their balance or ledger. AI replies from your Tally books and saves the date they promise to pay.*
+
+**Core capability & workflow:**
+The WhatsApp collections agent is an AI helper in Takkada, the app that works with your Tally. A customer asks how much is due, and it replies with the balance. It can also send the ledger, or a payment link if you take online payments. If a message needs you, it comes to you. It is an add-on.
+
+**How it works:**
+- **A customer asks, AI replies**: A customer writes "How much is due from my side?" on your WhatsApp number. AI replies with the total and how much is overdue. If the customer says "I will pay on Friday", AI saves the date.
+- **Other messages come to you**: Some messages need you, such as "this bill is wrong" or "I have already paid". You see them in Takkada, on a page called Agent requests. Read the message, check your books and tap Done.
+- **Hold orders when payment is late**: If a customer is more than 30 days late, Takkada asks if you want to hold new orders. Tap Approve, and that customer's new orders in Takkada cannot be billed until the old bills are paid or you tap Release.
+- **Switch it on**: Message us, and we turn it on for your company. Then open Collect settings, tap WhatsApp replies and switch on Agent replies on WhatsApp. Choose the language and the hours for replies.
+
+**Frequently Asked Questions:**
+- **Q: Will it message my customers first?**
+  A: No. It only replies when a customer writes to you. Payment reminders and AI calls are separate from this. If a customer writes Stop, the reminders to that customer pause until you decide.
+- **Q: Can AI send a wrong balance?**
+  A: The amount comes from your Tally books, not from the AI. It is the balance from the last time Takkada read your Tally. If the number is not saved, or is saved for 2 customers, AI gives no amount and tells you.
+- **Q: Does a payment screenshot become a receipt?**
+  A: No. The screenshot comes to you. Check that the money has come and enter the receipt as you do now. The balance changes only after that.
+- **Q: Can it understand voice notes and photos?**
+  A: Yes, if you switch on Read voice notes, photos and PDFs. It understands voice notes in Hindi and Indian English, up to 2 minutes long. Google's AI reads the files. If you leave it off, these come to you.
+- **Q: When does it reply, and in which language?**
+  A: From 9 am to 9 pm every day, and you can change this. Night messages get a reply in the morning. It replies in Hindi, English or Hinglish. There is a monthly limit on use, and after that the messages come to you.
+- **Q: What do I need, and what does it cost?**
+  A: You need your own WhatsApp number connected to Takkada through Meta, and WhatsApp payment reminders switched on. We help you set this up. This agent and the Own WhatsApp number are 2 separate add-ons, and we share both prices on the demo call. Meta also bills you for messages sent from your number.
+
+### [Get WhatsApp orders ready for you to approve.](https://takkada.com/whatsapp-sales-agent/)
+
+*A shop sends its order on WhatsApp. AI reads it, fills the items and rates, and shows it to you. Tap Create order, and it goes to Tally.*
+
+**Core capability & workflow:**
+The WhatsApp sales agent is an AI helper in Takkada, the app that works with your Tally. It reads the orders shops send you on WhatsApp, and fills the items and rates. You check the order and tap Create order or Create invoice. No order or bill is made until you tap. It is an add-on.
+
+**How it works:**
+- **A shop sends its order**: A shop asks for soap, wheat flour, tea, noodles and "6 tin oil". You sell 2 kinds of oil, so AI asks which one. The shop taps Groundnut, and gets the full list back to check.
+- **The order comes to you**: You get a notification, and the order waits in Agent requests. You see the number of items and the value. It also warns you if stock is low, or if the rate is from an old bill.
+- **Check it and tap Create order**: Open the order to see what the shop wrote for each item, with the rate filled in. Change anything you want. Then tap Create order or Create invoice, and the shop gets the rates and total.
+- **Switch it on**: Message us, and we turn it on for your company. Then open Collect settings, tap WhatsApp orders and switch on Agent takes orders on WhatsApp. Choose which rates it should use.
+
+**Frequently Asked Questions:**
+- **Q: Will it make a bill without asking me?**
+  A: No. Every order waits for you. Only you or an admin can tap Create order or Create invoice. The shop gets the rates after that. Do it within 24 hours of the shop's message, because WhatsApp does not allow a reply later.
+- **Q: Which rate does it fill?**
+  A: The rate on the shop's last bill for that item. If there is none, it takes the selling price in your Tally. You can also use the price levels in your Tally. You see where each rate came from, and you can change it.
+- **Q: Can shops send a voice note or a photo of the order?**
+  A: Yes, if you switch on Read voice notes, photos and PDFs. After a voice note, the shop gets the list on WhatsApp and must say yes before the order comes to you. Google's AI reads the files.
+- **Q: What if AI cannot find an item?**
+  A: If more than one item fits, it asks the shop, up to 2 questions. If an item is still not clear, it comes to you with the words the shop wrote. You pick the item from your list or remove it, and then create the order.
+- **Q: What if the shop changes its order?**
+  A: The shop can write the change in the same chat until you create the order, and you see the new list. After that, a change comes as a second order. Check it first, or you may bill the same goods twice.
+- **Q: Does it answer questions about rate, stock or balance?**
+  A: No, it only takes orders. A question comes to you, and you reply. If a shop sends an order and a question together, only the order is taken, so read the chat for the question.
+- **Q: What do I need, and what does it cost?**
+  A: You need your own WhatsApp number connected to Takkada through Meta. We help you set this up. This agent and the Own WhatsApp number are 2 separate add-ons, and we share both prices on the demo call. Meta also bills you for messages sent from your number. There is a monthly limit on use.
+
+### [Know what to order every morning.](https://takkada.com/purchase-agent-for-tally/)
+
+*Takkada checks your stock and sales and lists the items that will run out soon. Tick what you want, and it makes the purchase orders.*
+
+**Core capability & workflow:**
+A purchase agent for Tally tells you what to order before it runs out. It is a list in Takkada, the app that works with your Tally. It comes in the morning, Monday to Saturday, from your own stock and sales. You tick the items and tap one button to make the purchase orders. It is an add-on.
+
+**How it works:**
+- **Open the morning list**: When items are running short, you get a notification in the morning. It opens Agent requests, where you see how many items will finish within 3 days. Tap Check items to open the list.
+- **Tick what you want to buy**: Each item shows the stock, the days left and your last bill. Tick it, and your usual quantity is filled in. You can change it. If Takkada is not sure of the supplier, compare the last rates of past suppliers and pick one.
+- **Make the purchase orders**: Tap Make purchase order. Takkada makes one order for each supplier, and the orders go to Tally. Tap Share to send the PDF to the supplier. If you ordered on a call, tap Ordered by phone.
+
+**Frequently Asked Questions:**
+- **Q: Does it order by itself?**
+  A: No. Nothing is ordered until you tick the items and tap the button. Takkada does not message your suppliers. You share the order yourself. Only the owner and admins can see the list.
+- **Q: How does it know what is running short?**
+  A: It looks at your stock, how fast each item sells and how long your supplier takes to deliver. The list shows the items you buy regularly that you should order now. The list does not use AI.
+- **Q: What if my Tally is not up to date?**
+  A: If a purchase bill is not entered, those goods are not counted, and the item can still show as short. The top of the list shows the date of your last purchase bill. If you have already ordered an item, tap Already ordered to take it off.
+- **Q: How is this different from Stock Control?**
+  A: Purchase agent gives you a short list in the morning with the quantity you usually buy. Stock Control is another add-on, for planning ahead. It suggests quantities from your best month, measures how long suppliers take, and plans stock for a season.
+- **Q: Do the purchase orders go to Tally?**
+  A: Yes. If you have not made any purchase order in the last 90 days, you get an order list instead. It stays in Takkada, and you can share it with your supplier in the same way.
+- **Q: What do I need, and what does it cost?**
+  A: Message us, and we turn it on for your company. There is nothing for you to set up. Your sales and purchase bills in Tally must show each item, not only the total. It is an add-on, and we share the price on the demo call.
+
+### [Start the day with one page about your business.](https://takkada.com/owners-assistant/)
+
+*At 8 am, Takkada shows you what needs your answer, yesterday's sales and collections, and which customers have just become late. It is ready Monday to Saturday.*
+
+**Core capability & workflow:**
+Owner's Assistant is a page you read each morning in Takkada, the app that works with your Tally. It shows what is waiting for you, yesterday's sales and collections, and customers who have just become late to pay or order. Tap a line to see the details. It is ready at 8 am, Monday to Saturday. It is an add-on.
+
+**How it works:**
+- **Open it from Home**: A card on the first screen of Takkada tells you how many things need your answer, such as a new order or an approval. Tap it to open the page. Only you and your admins can see it.
+- **See what has changed**: See who has just become overdue, with the amount. "16 days, usually 10" means the customer usually orders every 10 days, but has not ordered for 16. Supplier bills due in the next 7 days are here too.
+- **Switch it on**: Message us, and we turn it on for your company. Then open Settings, tap Owner's Assistant and switch it on. Your first page comes by the next 8 am, Monday to Saturday.
+
+**Frequently Asked Questions:**
+- **Q: Does it come on WhatsApp, or do anything by itself?**
+  A: No. You open the page in the Takkada app, on your phone or computer. It only shows you the information. It sends nothing to customers, suppliers or staff, and writes nothing in Tally. It does not use AI.
+- **Q: Will I get an alert on my phone?**
+  A: Yes, if you ask us to turn it on. You get one alert in the morning with the number of things waiting. You then stop getting 2 other alerts: Bills to pay, which also covers overdue supplier bills, and AI calls that nobody answered.
+- **Q: What is not on the page?**
+  A: Supplier bills that are already overdue, profit, cash and bank balance, stock and GST are not on this page. Keep checking those in your reports as you do now.
+- **Q: What if Tally has not synced?**
+  A: The top of the page shows the time of the last sync. If Tally has not synced for 48 hours, the page tells you, and does not show sales and dues, so that you do not read old figures.
+- **Q: I have more than one business. What will I see?**
+  A: Each business has its own page. From one page you can see how many things are waiting in the others and open them. Each business needs the add-on, and the amounts are not added together.
+- **Q: What do I need, and what does it cost?**
+  A: You need an active Takkada plan. You do not need a WhatsApp number. It is an add-on, and we share the price on the demo call. You see lines such as approvals and targets only if you use them in Takkada.
 
 ## Manual
 

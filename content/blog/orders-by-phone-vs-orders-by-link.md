@@ -39,6 +39,8 @@ In Customer orders you open it, confirm the party, check Quantity, Rate (excl. G
 
 The phone and the link can run together. The link can take the routine orders off it, so the calls left are the ones that need a conversation. For regular customers, a personal link from the party page opens with "Ordering for" and his name and arrives already matched to him.
 
+Some shops will keep typing their order on WhatsApp. The [WhatsApp sales agent](/whatsapp-sales-agent) reads that message, fills the items and rates, and shows you the order to approve. It is an add-on, and one of the [4 Takkada agents](/takkada-agents).
+
 The full setup is in the [WhatsApp order link for distributors](/blog/whatsapp-order-link-for-distributors) guide, and the screens are on the [order booking app for Tally](/order-booking-app-tally) page.
 
 ## Frequently Asked Questions
