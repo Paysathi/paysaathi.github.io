@@ -14,7 +14,7 @@ afterEach(cleanup);
 describe('PlayablePhone', () => {
   it('shows the real home screen', () => {
     mount();
-    expect(ui.getByAltText(/home screen/i)).toBeInTheDocument();
+    expect(ui.getByAltText(/^Takkada home\b/i)).toBeInTheDocument();
   });
   it('makes every hotspot a link to a real feature page, named for where it goes', () => {
     mount();

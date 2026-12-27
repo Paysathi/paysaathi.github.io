@@ -68,6 +68,14 @@ describe('screen registry', () => {
     }
   });
 
+  // A stand-in ("Picture to come") lets the site build while a picture is still
+  // being taken. This stays red until the last one is replaced, so a branch
+  // that carries one cannot be merged by mistake.
+  it('carries no "Picture to come" stand-in', () => {
+    const standIns = manifest.filter((row) => /^TEMP\b/.test(row.operatorException ?? ''));
+    expect(standIns.map((row) => row.slug)).toEqual([]);
+  });
+
   it('throws on an unknown slug instead of rendering a broken image', () => {
     expect(() => screen('nope')).toThrow(/Unknown screen/);
   });
