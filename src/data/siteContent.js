@@ -74,7 +74,8 @@ export const homeFeatures = {
   // Closes the section: the hub at /features lists every feature page, and
   // the add-ons are linked from there and from the pricing strip.
   more: {
-    text: 'Takkada provides more features and add-ons.',
+    text: 'Are you a Distributor or Manufacturer looking to efficiently manage your team?',
+    highlight: 'Contact us for customised ERP plans.',
     linkLabel: 'Explore all features',
     href: '/features',
   },
@@ -821,6 +822,8 @@ export const footerColumns = [
       // Sitewide link to the new reports' question page (2026-11-10); the hub is
       // already in the Features column.
       { label: 'Sales insights', page: 'sales-insights-tally' },
+      { label: 'Glossary', page: 'glossary' },
+      { label: 'FAQ', page: 'faq' },
     ],
   },
   {

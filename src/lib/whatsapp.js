@@ -27,6 +27,8 @@ export const WHATSAPP_MESSAGES = {
   // plan choice, and the founder needs to know which arrived.
   'bigger-setups':
     'Hi, I read the bigger setups part on takkada.com. I want to talk about running this across my companies, or on my own server.',
+  'home-team':
+    'Hi, I want to manage my team. Help me do it with Takkada.',
   'customised-erp':
     'Hi, I am looking at Customised ERP on takkada.com and want to discuss custom modules for my business.',
   pune:

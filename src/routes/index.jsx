@@ -15,6 +15,8 @@ import Partners from './Partners';
 import Features from './Features';
 import CustomisedErp from './CustomisedErp';
 import PuneLanding from './PuneLanding';
+import Glossary from './Glossary';
+import Faq from './Faq';
 import ExcelToTally from './ExcelToTally';
 import FreeInvoiceGenerator from './FreeInvoiceGenerator';
 import PurchaseOrderGenerator from './PurchaseOrderGenerator';
@@ -51,6 +53,8 @@ const ELEMENT_FOR_PATH = {
   '/become-a-partner': <Partners />,
   '/customised-erp': <CustomisedErp />,
   '/pune': <PuneLanding />,
+  '/glossary': <Glossary />,
+  '/faq': <Faq />,
   '/excel-to-tally': <ExcelToTally />,
   '/free-invoice-generator': <FreeInvoiceGenerator />,
   '/purchase-order-generator': <PurchaseOrderGenerator />,

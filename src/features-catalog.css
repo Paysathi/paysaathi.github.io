@@ -360,3 +360,23 @@
     transition: none;
   }
 }
+
+.tk-custom {
+  max-width: 820px;
+  margin: 56px auto 0;
+  text-align: center;
+  font-size: clamp(24px, 3.2vw, 36px);
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #122232;
+}
+
+.tk-custom a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.tk-custom a:hover {
+  text-decoration: underline;
+}
