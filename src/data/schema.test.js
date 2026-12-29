@@ -46,7 +46,7 @@ describe('organizationSchema', () => {
 
   it('says what the company does, so "takkada" is not read as a place name', () => {
     const org = organizationSchema();
-    expect(org.description).toMatch(/mobile app/);
+    expect(org.description).toMatch(/ERP/);
     expect(org.description).toMatch(/Tally/);
     expect(org.knowsAbout).toContain('TallyPrime');
     expect(org.brand).toEqual({ '@type': 'Brand', name: 'Takkada' });

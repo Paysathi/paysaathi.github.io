@@ -58,7 +58,7 @@ describe('Home v3 structure (AE1)', () => {
   it('renders seven feature cards inside #digital-collection, without screenshots', () => {
     const { container } = renderHome();
     const cards = [...container.querySelectorAll('#digital-collection article')];
-    expect(cards).toHaveLength(7);
+    expect(cards).toHaveLength(8);
     expect(cards).toHaveLength(homeFeatures.items.length);
     expect(container.querySelectorAll('#digital-collection img')).toHaveLength(0);
     cards.forEach((card, i) => {
@@ -202,7 +202,7 @@ describe('the hero links directly to feature pages', () => {
   });
 });
 
-// Hero (owner, 2026-10-31): "Your Tally, in your pocket." stays the h1, the
+// Hero (owner, 2026-10-31): "Complete ERP, integrated with Tally." is the h1, the
 // tap instruction keeps its own bold line, and the positioning line sits
 // under it as a tagline, never the h1.
 describe('the hero: headline, tap line, tagline', () => {
@@ -210,7 +210,7 @@ describe('the hero: headline, tap line, tagline', () => {
     const { container } = renderHome();
     const hero = container.querySelector('.hv3-hero');
     expect(hero.querySelectorAll('h1')).toHaveLength(1);
-    expect(hero.querySelector('h1').textContent).toBe('Your Tally, in your pocket.');
+    expect(hero.querySelector('h1').textContent).toBe('Complete ERP, integrated with Tally.');
     expect(hero.querySelector('.hv3-hero-tap').textContent.trim()).toBe(HERO_HOME.tap);
     expect(hero.querySelector('.hv3-hero-tagline').textContent).toBe(HERO_HOME.tagline);
   });

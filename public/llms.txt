@@ -1,6 +1,6 @@
 # Takkada
 
-> Takkada is Tally on mobile: a mobile app, with a web version, for Indian distributors, wholesalers and manufacturers who run their books on Tally. It covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, salesman visits, dispatch, WhatsApp invoices and reminders, and UPI payment collection, with every entry posting back into Tally. Tally stays the system of record; Takkada syncs with the distributor's own Tally installation through a Windows connector. Built by Pay Saathi Innovation LLP, Guwahati, India.
+> Takkada is a complete ERP solution integrated with Tally, with two-way sync, for Indian distributors, wholesalers and manufacturers. It automates daily workflows and manages salesmen, and covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, dispatch, WhatsApp invoices and reminders, and UPI payment collection, on the phone and in a browser. Entries made in Takkada post back into Tally. Tally stays the system of record; Takkada syncs with the distributor's own Tally installation through a Windows connector. Built by Pay Saathi Innovation LLP, Guwahati, India.
 
 Pricing (annual list price per business, GST extra): Growth ₹3,500 · Pro ₹6,480.
 
@@ -12,7 +12,7 @@ Add-ons (Bought separately on either plan · Prices per year + GST):
 
 ## Key pages
 
-- [Home](https://takkada.com/): Takkada is Tally on mobile for distributors: billing with e-invoice, 20+ reports, stock, orders, field sales, dispatch, WhatsApp reminders and UPI collection. Pricing and FAQs.
+- [Home](https://takkada.com/): Takkada is a complete ERP integrated with Tally for distributors: workflow automation, salesman management, billing, stock, orders and dispatch. Pricing and FAQs.
 - [Distributor management software for Tally](https://takkada.com/for-distributors/): The whole distributor day on Tally from a phone: orders, billing, stock, salesmen, dispatch, reminders and collection, for businesses serving 30-300 retailers.
 - [Tally mobile app comparison](https://takkada.com/tally-mobile-app-comparison/): Takkada compared with other Tally mobile apps, feature by feature.
 - [Live demo](https://takkada.com/demo/): Try Takkada on a demo company with real-shaped books, no installation.

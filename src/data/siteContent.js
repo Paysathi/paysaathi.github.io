@@ -58,7 +58,7 @@ export const heroContent = {
   stats: [{ value: 100, prefix: '', suffix: '+', label: 'Businesses' }],
 };
 
-// Seven features in plain words, on the homepage where "Follow one invoice"
+// Eight features in plain words, on the homepage where "Follow one invoice"
 // used to sit (trial, 2026-10-31). No screenshots and no scroll story: a
 // numbered tag, a title, one summary line, three to six short points, a
 // "+91 | Mobile number | Book Demo" form that books the demo in place, and the
@@ -81,19 +81,31 @@ export const homeFeatures = {
   },
   items: [
     {
-      icon: 'reports',
-      tag: 'Reports',
-      title: 'Tally Reports on Your Phone',
-      line: 'Your Tally books, open on your phone wherever you are.',
+      icon: 'salesman',
+      tag: 'Sales team',
+      title: 'Salesman Management',
+      line: 'Know what each salesman booked and which shops he visited today.',
       points: [
-        'Sales and purchases by item, and item-wise pending orders.',
-        'Item-wise customer churn: which party stopped buying what.',
-        'Inventory reports, sales analytics and purchase analytics.',
-        'Ageing report: who owes you and for how long, party by party.',
-        'Payment follow-up logs: every reminder and call, in one place.',
-        'And 20+ other reports, for every company you run in Tally.',
+        'Orders on the phone against live stock and the right price; each salesman sees only his own parties.',
+        'Live tracking: where he is, battery percentage and kilometres travelled.',
+        'Check-ins with a geo-tagged photo, saved without signal and uploaded when it returns.',
+        'Salesman-wise sales report and receipt report.',
+        'Targets and commission, with product-wise targets.',
       ],
-      href: '/tally-reports-on-mobile',
+      href: '/salesman-app-tally',
+    },
+    {
+      icon: 'automation',
+      tag: 'Automation',
+      title: 'Workflow Automation',
+      line: 'Daily office work moves on with less typing and follow-up.',
+      points: [
+        'New Tally bills go to the customer on WhatsApp by themselves, on Pro with the Own WhatsApp number add-on.',
+        'Bank statements and supplier bills are read into entries that you check and post.',
+        'Voucher approval: a team member saves, you approve, and only then it reaches Tally.',
+        'Reorder list and purchase orders by supplier, with the Stock Control add-on.',
+      ],
+      href: '/voucher-approval-before-tally',
     },
     {
       icon: 'invoice',
@@ -109,6 +121,21 @@ export const homeFeatures = {
       href: '/tally-on-mobile',
     },
     {
+      icon: 'reports',
+      tag: 'Reports',
+      title: 'Tally Reports on Your Phone',
+      line: 'Your Tally books, open on your phone wherever you are.',
+      points: [
+        'Sales and purchases by item, and item-wise pending orders.',
+        'Item-wise customer churn: which party stopped buying what.',
+        'Inventory reports, sales analytics and purchase analytics.',
+        'Ageing report: who owes you and for how long, party by party.',
+        'Payment follow-up logs: every reminder and call, in one place.',
+        'And 20+ other reports, for every company you run in Tally.',
+      ],
+      href: '/tally-reports-on-mobile',
+    },
+    {
       icon: 'reminders',
       tag: 'Reminders',
       title: 'Automatic Payment Reminders',
@@ -121,20 +148,6 @@ export const homeFeatures = {
         'A party gets at most one automatic reminder a day.',
       ],
       href: '/payment-reminder-tally',
-    },
-    {
-      icon: 'salesman',
-      tag: 'Sales team',
-      title: 'Salesman Module',
-      line: 'Know what each salesman booked and which shops he visited today.',
-      points: [
-        'Orders on the phone against live stock and the right price; each salesman sees only his own parties.',
-        'Live tracking: where he is, battery percentage and kilometres travelled.',
-        'Check-ins with a geo-tagged photo, saved without signal and uploaded when it returns.',
-        'Salesman-wise sales report and receipt report.',
-        'Targets and commission, with product-wise targets.',
-      ],
-      href: '/salesman-app-tally',
     },
     {
       icon: 'delivery',

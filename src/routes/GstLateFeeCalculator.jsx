@@ -126,7 +126,7 @@ export default function GstLateFeeCalculator() {
       cta={{
         eyebrow: 'Books ready before the 20th',
         heading: 'Enter bills on your phone the day they happen',
-        body: 'Takkada is Tally on mobile. Create sales and purchase entries from your phone, generate e-invoices and e-way bills, and check 20+ reports, with every entry posting back into Tally.',
+        body: 'Takkada is a complete ERP integrated with Tally. Create sales and purchase entries from your phone, generate e-invoices and e-way bills, and check 20+ reports, with every entry posting back into Tally.',
       }}
       faqs={FAQS}
       guide={guide}

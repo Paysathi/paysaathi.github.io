@@ -18,6 +18,7 @@ import {
   BadgePercent,
   ArrowLeftRight,
   LayoutGrid,
+  Workflow,
 } from 'lucide-react';
 import WhatsAppCTA from '../components/WhatsAppCTA';
 import CalendarCTA from '../components/CalendarCTA';
@@ -59,6 +60,7 @@ const featureIconMap = {
   invoice: ReceiptText,
   reminders: WhatsAppIcon,
   salesman: MapPinned,
+  automation: Workflow,
   delivery: PackageCheck,
   selling: BadgePercent,
   reconcile: ArrowLeftRight,
@@ -76,7 +78,7 @@ const trustIconMap = {
 // exact-match /tally-on-mobile landing) without forking the markup. One body,
 // many entry points, no drift.
 const HOME_SEO = {
-  title: 'Takkada | Mobile Tally App for Indian Distributors',
+  title: 'Takkada | Complete ERP Integrated with Tally',
   // The price range is derived from pricing.plans — this description ships in
   // the prerendered meta tag, so a typed figure here would be drift the page
   // itself can't see.
@@ -84,7 +86,7 @@ const HOME_SEO = {
   // AI summaries read one definition of what Takkada is. The snippet's range
   // stops at Copilot and leaves Enterprise out (operator call, 2026-10-21);
   // the pricing section still shows the full ladder.
-  description: `Takkada is Tally on mobile. Bill with e-invoice, see 20+ reports, manage stock, orders and salesmen from your phone. ${planPriceRange()}/year.`,
+  description: `Takkada is a complete ERP integrated with Tally, with two-way sync. Automate daily work and manage your salesmen. ${planPriceRange()}/year.`,
   path: '/',
 };
 
@@ -471,7 +473,7 @@ function Home({ seo = HOME_SEO }) {
       <section className="final-cta" id="final-cta">
         <div className="container">
           <div className="final-cta-content">
-            <h2>See your own Tally on the phone.</h2>
+            <h2>See Takkada working with your own Tally.</h2>
             {/* The onboarding-speed line ships behind the operator eyeball
                 (open question 2 in the 2026-08-06 plan): KYC ~24h and
                 same-day Tally connect mirror the long-standing FAQ claim,
