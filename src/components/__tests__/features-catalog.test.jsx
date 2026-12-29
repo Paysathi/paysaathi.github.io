@@ -26,7 +26,7 @@ describe('FeaturesCatalog component', () => {
   it('renders all 8 feature categories', () => {
     const { container } = renderCatalog();
     const cards = container.querySelectorAll('.tk-card');
-    expect(cards).toHaveLength(8);
+    expect(cards).toHaveLength(9);
 
     FEATURE_CATEGORIES.forEach((cat) => {
       expect(screen.getByRole('heading', { level: 3, name: cat.title })).toBeTruthy();

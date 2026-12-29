@@ -9,10 +9,24 @@ import {
   Users,
   Tag,
   Building2,
+  Sparkles,
   ArrowUpRight,
 } from 'lucide-react';
 
 export const FEATURE_CATEGORIES = [
+  {
+    id: 'ai',
+    title: 'AI Features in Takkada',
+    description: 'AI calling, AI import, ChatGPT and Claude, and WhatsApp agents.',
+    icon: Sparkles,
+    colorClass: 'teal',
+    links: [
+      { label: 'AI calling', href: '/ai-collection-calls/' },
+      { label: 'AI import', href: '/import-purchase-from-pdf/' },
+      { label: 'ChatGPT and Claude', href: '/ai-assistant/' },
+      { label: 'WhatsApp agents that read your bills', href: '/takkada-agents/' },
+    ],
+  },
   {
     id: 'orders',
     title: 'Take Orders',
@@ -63,7 +77,6 @@ export const FEATURE_CATEGORIES = [
       { label: 'Credit control', href: '/credit-control-tally/' },
       { label: 'Receipts and cheques', href: '/receipts-and-cheques-tally/' },
       { label: 'Payment collection', href: '/payment-collection-tally/' },
-      { label: 'AI collection calls', href: '/ai-collection-calls/' },
       { label: 'Payment reminders', href: '/payment-reminder-tally/' },
       { label: 'Own WhatsApp number', href: '/own-whatsapp-number-tally/' },
     ],
@@ -81,7 +94,6 @@ export const FEATURE_CATEGORIES = [
       { label: 'Thermal printing', href: '/thermal-printing-tally/' },
       { label: 'E-way bill from phone', href: '/e-way-bill-from-phone/' },
       { label: 'Credit and debit notes', href: '/credit-note-from-phone/' },
-      { label: 'Import purchase from PDF', href: '/import-purchase-from-pdf/' },
       { label: 'Order from a photo', href: '/handwritten-order-to-tally/' },
       { label: 'Bank statement import', href: '/bank-statement-import-tally/' },
       { label: 'Desktop billing', href: '/desktop-billing-tally/' },
