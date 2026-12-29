@@ -83,7 +83,7 @@ export default function PurchaseOrderGenerator() {
       cta={{
         eyebrow: 'Buying for a Tally business?',
         heading: 'Stop typing supplier bills into Tally',
-        body: 'Takkada is Tally on mobile. Import the supplier’s PDF bill straight into Tally, check stock and payables from your phone, and see 20+ reports without going to the office PC.',
+        body: 'Takkada is a complete ERP integrated with Tally. Import the supplier’s PDF bill straight into Tally, check stock and payables from your phone, and see 20+ reports without going to the office PC.',
       }}
       faqs={FAQS}
       guide={guide}

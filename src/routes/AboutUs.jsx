@@ -21,7 +21,7 @@ function AboutUs() {
       <article className="company-article">
         <h1>About Takkada</h1>
         <p className="company-lead">
-          Takkada is Tally on mobile: an app that connects to Tally, so distributors and wholesalers can bill, see their reports, manage stock and orders, run their sales team and collect payments from their phone. It is built by <strong>{contactInfo.company}</strong> in Guwahati.
+          Takkada is a complete ERP solution integrated with Tally, with two-way sync. Distributors and wholesalers use it to automate daily workflows, manage their salesmen, bill, see reports, and manage stock and orders. It is built by <strong>{contactInfo.company}</strong> in Guwahati.
         </p>
 
         <h2>Our Mission</h2>

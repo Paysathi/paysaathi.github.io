@@ -23,7 +23,7 @@ export const routeMetadata = [
       section: 'Key pages',
       title: 'Home',
       summary:
-        "Takkada is Tally on mobile for distributors: billing with e-invoice, 20+ reports, stock, orders, field sales, dispatch, WhatsApp reminders and UPI collection. Pricing and FAQs.",
+        "Takkada is a complete ERP integrated with Tally for distributors: workflow automation, salesman management, billing, stock, orders and dispatch. Pricing and FAQs.",
     },
     sourceFile: 'src/routes/Home.jsx',
     changefreq: 'weekly',

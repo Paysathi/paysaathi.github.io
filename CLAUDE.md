@@ -4,9 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 1. Product one-liner
 
-Takkada is Tally on mobile: the distributor's existing Tally on the phone and in a browser, covering the whole business-accounting day. Billing with e-invoice and e-way bill, 20+ reports, stock, orders and challans, salesman visits, dispatch loading, WhatsApp invoices and reminders, and UPI collection, with every entry posting back into Tally.
+Takkada is a complete ERP solution integrated with Tally. It has a two-way sync with Tally, and you can manage everything from it, on the phone and in a browser: billing with e-invoice and e-way bill, reports, stock, purchases, sales orders, salesman management, dispatch, WhatsApp invoices and reminders, UPI collection, and staff payroll, with the plan or add-on each one needs listed in section 3.
 
-Positioning rule (operator, 2026-11-03): lead with Tally on mobile and the whole day of work. Payments and collection are one feature, never the defining one. Do not describe Takkada as a "collection app", "receivables app" or "collection layer", and do not lead a page, title, meta description or schema description with getting paid, collections or reconciliation. A page *about* reminders or UPI may stay on that topic; it still defines Takkada as Tally on mobile. The canonical one-line definition lives in `ORGANIZATION_DESCRIPTION` in `src/data/schema.js` and the `llms.txt` header in `scripts/generate-llms-txt.mjs`.
+Positioning rule (operator, 2026-12-30; replaces the 2026-11-03 "Tally on mobile" rule):
+- Lead with the complete ERP integrated with Tally and its two-way sync. "Tally on mobile" is one part of it and is never the whole definition.
+- Two areas get the most focus: **automation of workflows** and **salesman management**. Automation means shipped behaviour such as Auto Invoice Dispatch, scheduled reminders, bank statement and purchase bill import, and voucher approval. Salesman management means beats, visit check-in, live tracking, order taking, targets and commission.
+- Payments and collection are one feature, never the defining one. Do not describe Takkada as a "collection app", "receivables app" or "collection layer", and do not lead a page, title, meta description or schema description with getting paid, collections or reconciliation.
+- Takkada also works without Tally. Never write that Tally is required (operator, 2026-12-27).
+
+The site has not caught up with this rule yet. `ORGANIZATION_DESCRIPTION` and the `slogan` in `src/data/schema.js`, the `llms.txt` header in `scripts/generate-llms-txt.mjs` and most page copy still say "Tally on mobile". Change site copy only when asked.
 
 ## 2. Primary ICP
 
@@ -16,41 +22,29 @@ Four sub-ICPs:
 - Owners who want reports, stock and outstanding on the phone (no voucher creation)
 - Accountants and operators who need voucher creation on mobile
 - Field-billing distributors (e-invoice, e-way bill and WhatsApp dispatch from the phone)
-- Team-based distributors needing role-based access for multiple salesmen
+- Team-based distributors managing multiple salesmen: beats, visits, orders, targets and role-based access (a focus area, see section 1)
 
-## 3. Pricing (GST extra on all prices, annual per-customer MRP)
+## 3. Pricing (GST extra on all prices, annual, per business)
 
-Rate card rebuilt 2026-07-25 to anchor against Livekeeping's ₹3,000 / ₹5,000 / ₹7,000 ladder. The live source of truth is `pricing` in `src/data/siteContent.js`; this section mirrors it and `src/data/schema.test.js` pins it. Every price string on the site is derived from `annualPrice` through `formatInr` / `planPricing` — never hand-write a rupee figure into a component.
+Customer Price List of 2026-11-24. The live source of truth is `pricing` in `src/data/siteContent.js`; this section mirrors it. `src/data/schema.test.js` and `src/data/rateCardSnapshot.json` pin it, and `scripts/checkRateCardDrift.mjs` fails the build when they disagree. Derive every price string from `annualPrice` through `formatInr` / `planPricing`. Never hand-write a rupee figure into a component.
 
-Plans (ladder rebuilt 2026-10-04, plan 2026-10-04-002):
-- **Momentum: ₹4,500.** The entry plan. Read the books on mobile (receivables, automated WhatsApp reminders, ledger/invoice share by hand, 20+ reports, MIS reports (Reports +), role-based access, unlimited companies, 1 user) plus voucher creation and editing from the phone, delivery challans, sales orders, custom invoice PDF template.
-- **Assurance: ₹6,480.** Adds Web view (Takkada in a computer browser), Auto Invoice Dispatch, and E-Invoice (IRN + QR) and E-Way Bill generation from the phone, written back into Tally against the same voucher. (Web view and Auto Invoice Dispatch moved here from Momentum/Copilot per the partner price list of 2026-10-25; site aligned 2026-11-01.)
-- **Copilot: ₹9,000** (raised from ₹8,500 on 2026-10-04, Ronak). Import from PDF, bank statement import, Dispatch Load, Team Sales field visit check-in/check-out. (Reports + and role-based access moved to Momentum 2026-11-01: open on every plan, partner plan 2026-11-01-002 R6.) This is the highlighted "Most Popular" card.
-- **Enterprise: ₹24,000.** Badge "Most complete", not highlighted. Everything in Copilot plus any 4 small modules the customer picks (partner price list of 2026-10-25; site aligned 2026-11-01). Its own matrix group ("Modules you pick") is what makes the column differ from Copilot. It is not a fixed set and does NOT carry every module: big modules and anything beyond the 4 stay add-ons, so never write "every module" or "all modules" about it (`src/routes/__tests__/pricing-table.test.jsx` guards the homepage). The card line is "Everything in Copilot, plus any 4 small modules you pick, in one price." and the add-on strip is titled "Add-ons".
+Plans (1-year term only; there is no multi-year discount). Each comes with 1 user:
+- **Growth: ₹3,500.** Live receivables and payables, ledger and invoice share by hand, 20+ reports (MIS reports are an add-on), vouchers, challans and sales orders from the phone, e-invoice and e-way bill (300 free a year), supplier bill import from PDF (50 free a year), unlimited bank statement import, role-based access, own invoice template, works when the Tally laptop is off.
+- **Pro: ₹6,480.** Everything in Growth, plus web login, Auto Invoice Dispatch (needs the Own WhatsApp number add-on), Dispatch Load, Team Sales and field visit check-in/check-out, live tracking (iPhone records only while Takkada is open) and Tally drafts. 600 free e-invoices and e-way bills and 300 free bill imports a year. This is the highlighted "Most Popular" card.
 
-  Claims discipline: every capability row in the matrix was checked against prod `company_feature_entitlements` on 2026-07-25 (bank statement import 90 companies active, e-invoice/e-way 87, auto dispatch 58, PDF import 35, Reports + 23, payment collection 12); the Enterprise module rows were checked 2026-10-04 (billing_module 18, autoparts_billing 6, ladder_discount 2, schemes 4, scheme_credit_notes 13, recovery_followups 25, public_customer_ordering 33, ai_calling 2, own_whatsapp_number 24 active prod companies). `personal_order_links` is a new entitlement in plan 2026-10-04-002; the per-party links themselves already exist under `public_customer_ordering`. Capability claims only, never adoption claims. **Pending Orders stays out of the pricing matrix.** It was pulled on 2026-07-25 (zero active companies); re-verified 2026-08-03 it is a paid add-on active on 3 prod companies, so a capability claim (no adoption claim) is allowed on the homepage feature grid — but it is not a rate-card row. Re-check before adding any new row.
+Add-ons with a published price, bought on either plan, per year + GST:
+- Own WhatsApp number: ₹2,500. Automatic WhatsApp reminders and invoices from the customer's own number. Meta charges at actuals.
+- Email dispatch: ₹2,500
+- UPI payment collection: ₹3,000
+- Extra user: ₹3,000 per login
 
-Retired plan names — do not reintroduce; `src/data/schema.test.js` asserts each stays absent: **Clarity** (₹2,900, retired from sale 2026-10-04; existing subscribers renew it through the partner config, the site never offers it), **View Only** (₹2,700), **Voucher Model**, **Collections Model**, **Full Access / Auto Dispatch** (₹8,499).
+Retired plan names, which `src/data/schema.test.js` keeps off the site: **Momentum**, **Assurance**, **Copilot**, **Enterprise**, **Clarity**, **View Only**, **Voucher Model**, **Collections Model**, **Full Access / Auto Dispatch**.
 
-**3-year term: 25% off, billed once.** Per-year effective rates ₹3,375 / ₹4,860 / ₹6,750 / ₹18,000 (Copilot ₹20,250 billed once). The site defaults to the 3-year column (`pricing.defaultTerm`).
+Do not re-add without asking: extra device pricing, extra business pricing, the self-hosting line, the WhatsApp 8,000-message pack.
 
-Add-ons: **add-ons never show a price on the site — partners quote them (ruled 2026-10-04).** `pricing.addons` items are `{ label, note }` with no `price` key, and the strip closes on one shared line, `pricing.addonsCta` ("Ask your partner for pricing"), plus a WhatsApp CTA. `src/data/rateCardSnapshot.json` carries `addons: {}` and lists every add-on key under `dashboardOnlyKeys`; `scripts/checkRateCardDrift.mjs` fails the build on any rupee figure on the homepage or refund policy that a plan cannot justify, so a typed add-on price anywhere there goes red. The list, in order: FMCG billing, Auto parts billing, Schemes, Ladder discount, Recovery dashboard, Customer order link, Personal party links, AI calling, Your own WhatsApp number, Payment Collection, Barcode labels (added 2026-10-25, operator-confirmed add-on on every plan), Proof of Delivery, Voucher names, Manufacturing (these three added 2026-11-01, partner plan 2026-11-01-002 U8), Stock Control (added 2026-11-05 with its feature page `/stock-control-tally`; feature key `stockout_control`), Desktop entry, Live tracking, Email invoices, Tally drafts (these four added 2026-11-05 with their feature pages, Ronak), Extra user. Grouped companies is not in this list: it is the `biggerSetups` card, "Per additional company". The WhatsApp 8,000-message pack was removed from the site on 2026-11-01 (operator direction); do not re-add it.
-- Your own WhatsApp number: the note reads "You can send reminders from your own number." The "early access" wording and the guards that required it (`home-v3.test.jsx`, `schema.test.js`, `generate-llms-txt.test.mjs`) were removed on 2026-11-03 (operator direction); do not reintroduce them. Automatic WhatsApp reminders and Auto Invoice Dispatch go out from Takkada's common number as well as from the customer's own number (operator, 2026-11-03); never write that either one needs the own-number add-on.
-- Extra device: removed 2026-08-12 — nothing in the product or the partner rate card sells a per-device price; it was drift, not an offer. Do not re-add without asking
-- Extra business: removed from the public rate card 2026-08-04 (operator direction) — do not re-add without asking
+Free trial: 7 days, no card, with 10 document imports.
 
-Import from PDF, Auto Invoice Dispatch, Reports +, and the Salesman module are **no longer sold as add-ons**. Import from PDF and Team Sales are in Copilot, Auto Invoice Dispatch in Assurance, Reports + and role-based access on every plan.
-
-**Bigger setups** (published on the public rate card 2026-08-11; the live source is `biggerSetups` in `src/data/siteContent.js`, pinned by `src/routes/__tests__/pricing-table.test.jsx`):
-- **Consolidated reports across companies: custom pricing.** One combined view of receivables, sales and reports across every company the customer runs.
-
-The self-hosting line (own server, one-time implementation plus yearly maintenance) was removed from the site in df3bef1; do not re-add it without asking.
-
-The consolidated-reports line is operator-supplied (2026-08-06) and prints on slide 13 of `pitch-deck/takkada-product-deck-2026-08.html`; the site copy is adapted from that slide on purpose, so the deck prospect and the site prospect read the same offer. The flow is deck → site, not the reverse.
-
-It is deliberately **not** a plan column and **not** a capability-matrix row: it is not priced per user. It closes the rate table as its own block. Do not "tidy" it into the matrix or the add-on list.
-
-Claims discipline: a capability claim with **zero delivered deployments as of 2026-08-11**. No adoption language anywhere near it, and the first buyer is also the first implementation.
+Claims discipline: capability claims only, never adoption claims. Check that a capability is live before adding a row to the rate card.
 
 ## 4. GTM motion
 
@@ -196,7 +190,7 @@ The craft bar is borrowed, with modification, from Stripe's website redesign pri
 
 Eleven craft commandments. Every component Claude Code writes must satisfy these, or the work is incomplete:
 
-1. **One coherent story, not a product snapshot list.** The site tells one story: "Tally On Mobile." Every page reinforces this. The chasing/collecting taglines ("Get paid without chasing", "Stop chasing. Start collecting.", "Get Paid On Time. Automatically.") were retired on 2026-10-26 (operator direction) and must not return. If a section feels like a feature dump, it's wrong. Rewrite to show the specific behavior that changes for the distributor. The reader should never feel like they're reading a product catalogue.
+1. **One coherent story, not a product snapshot list.** The site tells one story: a complete ERP integrated with Tally, with workflow automation and salesman management up front (section 1). Every page reinforces this. The chasing/collecting taglines ("Get paid without chasing", "Stop chasing. Start collecting.", "Get Paid On Time. Automatically.") were retired on 2026-10-26 (operator direction) and must not return. If a section feels like a feature dump, it's wrong. Rewrite to show the specific behavior that changes for the distributor. The reader should never feel like they're reading a product catalogue.
 
 2. **Progressive disclosure over long scrolls.** Modular sections (think "bento box") with depth available to those who want it. A section summarizes in two lines and offers "see how this works" for the curious. Users in "lean-back" discovery mode must not be punished with a 4000-word landing page. If a section exceeds 300 words of body copy, it splits into a summary and an expandable or linked detail view.
 

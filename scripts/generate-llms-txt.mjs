@@ -150,7 +150,7 @@ export function buildDoc({ priceData, routes, guides, manual = [] }) {
   const lines = [
     '# Takkada',
     '',
-    "> Takkada is Tally on mobile: a mobile app, with a web version, for Indian distributors, wholesalers and manufacturers who run their books on Tally. It covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, salesman visits, dispatch, WhatsApp invoices and reminders, and UPI payment collection, with every entry posting back into Tally. Tally stays the system of record; Takkada syncs with the distributor's own Tally installation through a Windows connector. Built by Pay Saathi Innovation LLP, Guwahati, India.",
+    "> Takkada is a complete ERP solution integrated with Tally, with two-way sync, for Indian distributors, wholesalers and manufacturers. It automates daily workflows and manages salesmen, and covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, dispatch, WhatsApp invoices and reminders, and UPI payment collection, on the phone and in a browser. Entries made in Takkada post back into Tally. Tally stays the system of record; Takkada syncs with the distributor's own Tally installation through a Windows connector. Built by Pay Saathi Innovation LLP, Guwahati, India.",
     '',
     buildPricingBlock(priceData),
     '',
@@ -209,7 +209,7 @@ export function buildFullDoc({ priceData, routes, guides, manual = [], featurePa
   const lines = [
     '# Takkada (Full Capability & Documentation Reference)',
     '',
-    "> Takkada is Tally on mobile: a mobile app, with a web version, for Indian distributors, wholesalers and manufacturers who run their books on Tally. It covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, salesman visits, dispatch, WhatsApp invoices and reminders, and UPI payment collection, with every entry posting back into Tally. Tally stays the system of record; Takkada syncs with the distributor's own Tally installation through a Windows connector. Built by Pay Saathi Innovation LLP, Guwahati, India.",
+    "> Takkada is a complete ERP solution integrated with Tally, with two-way sync, for Indian distributors, wholesalers and manufacturers. It automates daily workflows and manages salesmen, and covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, dispatch, WhatsApp invoices and reminders, and UPI payment collection, on the phone and in a browser. Entries made in Takkada post back into Tally. Tally stays the system of record; Takkada syncs with the distributor's own Tally installation through a Windows connector. Built by Pay Saathi Innovation LLP, Guwahati, India.",
     '',
     buildPricingBlock(priceData),
     '',

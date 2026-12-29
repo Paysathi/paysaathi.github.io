@@ -107,7 +107,7 @@ export default function FreeInvoiceGenerator() {
       cta={{
         eyebrow: 'Already billing in Tally?',
         heading: 'Make the same bill on your phone and it saves into Tally',
-        body: 'Takkada is Tally on mobile. Create the invoice from your phone, generate the e-invoice and e-way bill, send the PDF on WhatsApp, and check 20+ reports, stock and outstanding without going to the office PC.',
+        body: 'Takkada is a complete ERP integrated with Tally. Create the invoice from your phone, generate the e-invoice and e-way bill, send the PDF on WhatsApp, and check 20+ reports, stock and outstanding without going to the office PC.',
       }}
       faqs={FAQS}
       guide={guide}

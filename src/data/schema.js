@@ -31,7 +31,7 @@ const SAME_AS = [
 ];
 
 const ORGANIZATION_DESCRIPTION =
-  'Takkada is Tally on mobile: a mobile app, with a web version, for Indian distributors, wholesalers and manufacturers who run their books on Tally. It covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, salesman visits, dispatch, WhatsApp invoices and reminders, and UPI payment collection, with every entry posting back into Tally.';
+  'Takkada is a complete ERP solution integrated with Tally, with two-way sync, for Indian distributors, wholesalers and manufacturers. It automates daily workflows and manages salesmen, and covers billing with e-invoice and e-way bill, 20+ reports, stock, orders, dispatch, WhatsApp invoices and reminders, and UPI payment collection, on the phone and in a browser. Entries made in Takkada post back into Tally.';
 
 export function absoluteUrl(path = '/') {
   if (path.startsWith('http')) return path;
@@ -56,7 +56,7 @@ export function organizationSchema() {
     // brand tell it the name belongs to a software company. The url carries
     // the trailing slash so it matches the homepage canonical exactly.
     description: ORGANIZATION_DESCRIPTION,
-    slogan: 'Tally on your mobile',
+    slogan: 'Complete ERP integrated with Tally',
     knowsAbout: [
       'Tally ERP',
       'TallyPrime',
@@ -117,7 +117,7 @@ export function softwareApplicationSchema() {
     name: 'Takkada',
     alternateName: ALTERNATE_NAMES,
     description:
-      'Tally on mobile: billing, reports, stock, orders, field sales, dispatch and payments for businesses running on Tally.',
+      'Complete ERP integrated with Tally: workflow automation, salesman management, billing, reports, stock, orders, dispatch and payments.',
     url: SITE_URL,
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Android, iOS, Windows, Web',

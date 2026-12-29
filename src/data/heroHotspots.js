@@ -21,9 +21,9 @@
 // its own line as before (Ronak, 2026-09-20: at body weight "most people will
 // ignore" it), then the owner's positioning line.
 export const HERO_HOME = {
-  headline: 'Your Tally, in your pocket.',
+  headline: 'Complete ERP, integrated with Tally.',
   tap: 'Tap any tile with a yellow dot.',
-  tagline: 'All in one Business Accounting Software',
+  tagline: 'Two-way sync with Tally. Automate your workflows and manage your salesmen.',
 };
 
 const tile = (col, row) => ({

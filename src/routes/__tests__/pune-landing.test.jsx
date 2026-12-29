@@ -30,7 +30,7 @@ describe('PuneLanding route (/pune)', () => {
     expect(container.querySelector('.hv3-hero-grid')).toBeTruthy();
     expect(container.querySelector('.pphone')).toBeTruthy();
     expect(container.querySelectorAll('.hv3-hero-jobs .hv3-job')).toHaveLength(6);
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/your tally, in your pocket/i);
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/complete erp, integrated with tally/i);
     expect(container.textContent).toMatch(/On-ground support and implementation in Pune and nearby areas/i);
     expect(container.textContent).toMatch(/Value Data System and its partners/i);
     expect(container.textContent).toMatch(/full.*support/i);

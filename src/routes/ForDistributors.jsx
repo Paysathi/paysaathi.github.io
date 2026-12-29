@@ -59,7 +59,7 @@ const data = {
   faqs: [
     {
       q: 'What is the best software for distributors using Tally?',
-      a: 'The right software depends on your workflow. Takkada is built for Indian distributors who want their Tally on the phone: billing, reports, stock, field sales and dispatch, with WhatsApp reminders and UPI collection built in.',
+      a: 'The right software depends on your workflow. Takkada is a complete ERP integrated with Tally, built for Indian distributors: workflow automation, salesman management, billing, reports, stock and dispatch, on the phone and in a browser.',
     },
     {
       q: 'Can distributor software integrate with Tally?',

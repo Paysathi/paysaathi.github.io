@@ -91,7 +91,7 @@ export default function GstCalculator() {
       cta={{
         eyebrow: 'Billing from Tally?',
         heading: 'Raise the GST bill from your phone and it saves into Tally',
-        body: 'Takkada is Tally on mobile. Create invoices with GST worked out per item, generate e-invoices and e-way bills, and check 20+ reports, stock and outstanding from your phone.',
+        body: 'Takkada is a complete ERP integrated with Tally. Create invoices with GST worked out per item, generate e-invoices and e-way bills, and check 20+ reports, stock and outstanding from your phone.',
       }}
       faqs={FAQS}
       guide={guide}

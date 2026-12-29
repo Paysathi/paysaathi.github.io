@@ -78,7 +78,7 @@ export default function BusinessLoanEmiCalculator() {
       cta={{
         eyebrow: 'Know your money before the EMI date',
         heading: 'See outstanding, stock and 20+ Tally reports on your phone',
-        body: 'Takkada is Tally on mobile. Check who owes you and how old it is, send automatic WhatsApp reminders, create bills, and collect by UPI, with every entry posting back into Tally.',
+        body: 'Takkada is a complete ERP integrated with Tally. Check who owes you and how old it is, send automatic WhatsApp reminders, create bills, and collect by UPI, with every entry posting back into Tally.',
       }}
       faqs={FAQS}
       guide={guide}
