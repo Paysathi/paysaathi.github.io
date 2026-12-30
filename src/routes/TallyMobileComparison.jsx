@@ -1,3 +1,4 @@
+import { HubTrail } from '../components/HubLinks';
 import Link from '../components/SiteLink.jsx';
 import { ArrowRight } from 'lucide-react';
 import Seo from '../components/Seo';
@@ -131,6 +132,8 @@ function TallyMobileComparison() {
           </div>
         </div>
       </section>
+
+      <HubTrail path="/tally-mobile-app-comparison" />
 
       {/* ── The matrix (same data source as home) ── */}
       <ComparisonSection />

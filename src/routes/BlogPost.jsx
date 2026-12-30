@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import Link from '../components/SiteLink.jsx';
 import Seo from '../components/Seo';
+import { HubTrail } from '../components/HubLinks';
+import { relatedSlugs, topicOfPost } from '../data/hubPosts';
 import BlogCtaBand from '../components/BlogCtaBand';
 import { blogPostWhatsAppMessage } from '../lib/whatsapp';
 import { getAllPosts, getPostBySlug, getSlugs } from '../lib/blogPosts';
@@ -24,13 +26,10 @@ export function getStaticPaths() {
   return getSlugs().map((slug) => `/blog/${slug}`);
 }
 
-// Related posts walk a ring: every post, grouped by category and newest first
-// within it, links to the next three on the ring. Each post therefore links to
-// its nearest same-topic neighbours and is linked FROM three others. This used
-// to be "the three newest posts", which put ~676 links on three posts and none
-// on the other ~330; Search Console left 86 of them "Discovered, currently not
-// indexed" (2026-10-23). scripts/checkInternalLinks.mjs warns on any page with
-// fewer than three inbound pages.
+// Related posts come from the post's own hub topic (src/data/hubPosts.js). A
+// post in no hub walks a ring grouped by category, newest first, so it still
+// links on. scripts/checkInternalLinks.mjs warns on any page with fewer than
+// three inbound pages.
 const RELATED_COUNT = 3;
 function buildRing(posts) {
   return [...posts].sort(
@@ -42,6 +41,7 @@ function buildRing(posts) {
 }
 let siteRing;
 export function relatedPostsFor(currentSlug, posts) {
+  if (!posts && topicOfPost(currentSlug)) return relatedSlugs(currentSlug).map(getPostBySlug);
   const ring = posts ? buildRing(posts) : (siteRing ??= buildRing(getAllPosts()));
   const at = ring.findIndex((p) => p.slug === currentSlug);
   if (at === -1) return ring.slice(0, RELATED_COUNT);
@@ -143,7 +143,7 @@ function BlogPost() {
       <main className="blog-post-page">
         <article className="blog-post-article">
           <header className="blog-post-header">
-            <div className="blog-prose">
+          <div className="blog-prose">
               <nav className="blog-breadcrumb">
                 <Link to="/">Home</Link>
                 <span aria-hidden="true">/</span>
@@ -178,6 +178,8 @@ function BlogPost() {
               </div>
             </div>
           </header>
+
+          <HubTrail topicId={topicOfPost(slug)} path={`/blog/${slug}`} />
 
           <div className="blog-prose">
             <div
