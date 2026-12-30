@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { relatedPostsFor } from '../BlogPost';
 import { getAllPosts } from '../../lib/blogPosts';
+import { NO_HUB } from '../../data/hubPosts';
 
-describe('related posts ring', () => {
+describe('related posts', () => {
   const posts = getAllPosts();
 
   it('gives every post three related posts, never itself', () => {
@@ -18,7 +19,8 @@ describe('related posts ring', () => {
     for (const post of posts) {
       for (const r of relatedPostsFor(post.slug)) inbound.set(r.slug, inbound.get(r.slug) + 1);
     }
-    expect([...inbound].filter(([, n]) => n < 3)).toEqual([]);
+    // A post in no hub gets no related-post links; the blog index still lists it.
+    expect([...inbound].filter(([slug, n]) => n < 3 && !NO_HUB.includes(slug))).toEqual([]);
   });
 
   it('keeps neighbours in the same category where the category allows', () => {

@@ -27,6 +27,7 @@ import {
   Wallet,
 } from 'lucide-react';
 import Seo from './Seo';
+import { HubTrail, HubTopics } from './HubLinks.jsx';
 import FeatureTour from './FeatureTour';
 import CallPlayer from './CallPlayer';
 import WhatsAppCTA from './WhatsAppCTA';
@@ -243,6 +244,8 @@ function FeaturePage({ page }) {
           </div>
         </div>
       </section>
+
+      <HubTrail path={path} />
 
       {/* ── Who it's for (2026-11-06, Ronak: "make it clear for all"). Three
           situations the reader can find himself in, each as today against with
@@ -510,6 +513,8 @@ function FeaturePage({ page }) {
           <PlanPointer planPointer={page.planPointer} />
         </div>
       </section>
+
+      <HubTopics path={path} />
 
       {/* ── FAQ ── */}
       <section className="faq-section" id="faq">

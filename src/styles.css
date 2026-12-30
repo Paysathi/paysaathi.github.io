@@ -5287,3 +5287,47 @@ body:has(.features-hub-hero) .site-nav:not(.scrolled):not(.menu-open) .nav-logo-
   background: var(--color-primary);
 }
 
+
+/* ── Hub and spoke links (src/components/HubLinks.jsx) ── */
+.hub-trail {
+  padding: 14px 0;
+  background: var(--color-surface);
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.hub-trail .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hub-trail a,
+.hub-topics a {
+  color: var(--color-primary);
+}
+
+.hub-topics {
+  padding: 56px 0;
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.hub-topics ul {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.hub-topics li {
+  padding: 12px 20px;
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: var(--shadow-xs);
+  font-weight: 600;
+}
