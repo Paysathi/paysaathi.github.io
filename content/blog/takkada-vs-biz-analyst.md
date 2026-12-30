@@ -5,7 +5,7 @@ meta_title: "Takkada vs Biz Analyst: Tally Mobile App Comparison"
 meta_description: "Takkada vs Biz Analyst compared on 19 features for Tally users: order booking, salesman check-ins, dispatch, WhatsApp invoices, UPI collection and e-invoice."
 primary_keyword: "takkada vs biz analyst"
 date: "2026-11-03"
-updated: "2026-12-26"
+updated: "2026-12-31"
 author: "harsh"
 category: "Comparisons"
 excerpt: "Both apps put your Tally on a phone and post mobile entries back into it. Here is where they match, where Biz Analyst is ahead, and what Takkada adds between the order and the payment."
@@ -30,26 +30,26 @@ Biz Analyst is a Tally companion app for Android and iOS. It shows Tally reports
 | **See your books** | | |
 | Live Tally reports on mobile | ✓ 20+ reports | ✓ Daybook, ledgers, sales and order analysis |
 | Works with no internet on the phone | No. Needs a connection | ✓ Data is stored on the phone |
-| Web app (browser) access | ✓ From the Assurance plan | Not found |
+| Web app (browser) access | ✓ On the Pro plan | Not found |
 | Multiple companies in one app | ✓ Unlimited | ✓ Unlimited |
 | **Book orders and bill** | | |
 | Create vouchers on mobile that post into Tally | ✓ 13 types, including credit and debit notes | ✓ Invoices, orders, receipts, purchases, payments. Credit and debit notes not listed |
 | Delivery challans | ✓ Yes | ✓ As delivery notes |
-| E-invoice (IRN) and e-way bill from phone | ✓ From the Assurance plan | ✓ Recently added, not yet on their public pages |
+| E-invoice (IRN) and e-way bill from phone | ✓ On every plan | ✓ Recently added, not yet on their public pages |
 | Cancel an e-invoice or e-way bill from phone | ✓ With the portal reason codes | Not found |
 | Customer self-ordering link | ✓ Add-on module | Not found |
-| Purchase bill from a PDF into a Tally voucher | ✓ Copilot plan | Not found |
+| Purchase bill from a PDF into a Tally voucher | ✓ On every plan | Not found |
 | **Field team** | | |
 | Salesman order booking with restricted access | ✓ Each salesman sees only his parties | ✓ Limited access for the sales team |
-| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Copilot plan) | ✓ Geo-tagged check-in/out report |
-| Dispatch loading sheet | ✓ Dispatch Load (Copilot plan), proof of delivery as an add-on | Not found |
+| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Pro plan) | ✓ Geo-tagged check-in/out report |
+| Dispatch loading sheet | ✓ Dispatch Load (Pro plan), proof of delivery as an add-on | Not found |
 | **Reminders and payments** | | |
 | Share invoices and ledgers on WhatsApp | ✓ Share any invoice or ledger from the app | ✓ By hand free. Automatic sending uses purchased credits |
 | Send WhatsApp from your own business number | ✓ Add-on. Invoices and reminders go out from your own WhatsApp Business number | Not found |
 | Automated payment reminders | ✓ Automatic on WhatsApp from Takkada's number, or from your own number (add-on), plus email and AI calls (add-on) | ✓ Email free. WhatsApp and SMS use purchased credits |
 | AI voice calls to follow up on payments | ✓ Add-on module, billed per connected minute | Not found |
 | UPI pay link on the invoice | ✓ Payment Collection add-on, 0% MDR | Not found |
-| Payments matched to invoices, bank statement import | ✓ Bank import on Copilot. UPI receipts matched with Payment Collection | Not found |
+| Payments matched to invoices, bank statement import | ✓ Bank import on every plan. UPI receipts matched with Payment Collection | Not found |
 
 Neither app follows the salesman's phone all day. Both record where he was at the moment he checked in at a customer, which is the question an owner usually needs answered. If you are weighing the two on that point, [our piece on visit photos and all-day GPS](/blog/geo-tagged-visit-photo-vs-all-day-gps-tracking) covers the difference.
 
@@ -88,7 +88,7 @@ Biz Analyst keeps your data on the phone, so a salesman in a market with no sign
 
 ## How the two are priced
 
-Biz Analyst bills per mobile device per Tally licence, with plans on its pricing page starting at ₹3,300 a year per device, GST extra. Each extra phone is another subscription. Takkada bills per business: the Momentum plan is ₹4,500 a year with one user, GST extra, and each extra person is an add-on. For a single owner checking his books, per-device billing is usually cheaper. Once four or five people carry the app, a per-business plan normally works out lower. Our [Biz Analyst alternative page](/biz-analyst-alternative) walks through the collection side in more detail.
+Biz Analyst bills per mobile device per Tally licence, with plans on its pricing page starting at ₹3,300 a year per device, GST extra. Each extra phone is another subscription. Takkada bills per business: the Growth plan is ₹3,500 a year with one user, GST extra, and each extra person is an add-on. For a single owner checking his books, per-device billing is usually cheaper. Once four or five people carry the app, a per-business plan normally works out lower. Our [Biz Analyst alternative page](/biz-analyst-alternative) walks through the collection side in more detail.
 
 ## Frequently Asked Questions
 

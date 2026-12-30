@@ -5,7 +5,7 @@ meta_title: "Takkada vs TallyDekho: Tally Mobile App Comparison"
 meta_description: "Takkada vs TallyDekho compared on 16 features for Tally users: invoicing, salesman check-ins, dispatch, WhatsApp invoices, UPI collection and e-invoice."
 primary_keyword: "takkada vs tallydekho"
 date: "2026-11-03"
-updated: "2026-12-26"
+updated: "2026-12-31"
 author: "harsh"
 category: "Comparisons"
 excerpt: "TallyDekho covers reports, invoicing and reminders on the phone. Here is what changes when a field team and collections come into it."
@@ -29,24 +29,24 @@ TallyDekho is a Tally-on-mobile app for Android and iOS with a Windows desktop c
 |---|---|---|
 | **See your books** | | |
 | Live Tally reports on mobile | ✓ 20+ reports | ✓ Sales, purchase, stock, ledger |
-| Web app (browser) access | ✓ From the Assurance plan | Not found |
+| Web app (browser) access | ✓ On the Pro plan | Not found |
 | Multiple companies in one app | ✓ Unlimited | Not found |
 | **Book orders and bill** | | |
 | Create vouchers on mobile that post into Tally | ✓ 13 types, including credit and debit notes | ✓ Invoices, quotations, vouchers |
 | Delivery challans | ✓ Yes | Not found |
-| E-invoice (IRN) and e-way bill from phone | ✓ From the Assurance plan, and cancel either from the phone | Not found |
+| E-invoice (IRN) and e-way bill from phone | ✓ On every plan, and cancel either from the phone | Not found |
 | Customer self-ordering link or portal | ✓ Add-on module | Not found |
 | **Field team** | | |
 | Salesman order booking with restricted access | ✓ Each salesman sees only his parties | Not found |
-| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Copilot plan) | Not found |
-| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Copilot plan), proof of delivery as an add-on | Not found |
+| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Pro plan) | Not found |
+| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Pro plan), proof of delivery as an add-on | Not found |
 | **Reminders and payments** | | |
 | Share invoices and ledgers on WhatsApp | ✓ Share any invoice or ledger from the app | ◐ Invoice sharing; channel not specified |
 | Send WhatsApp from your own business number | ✓ Add-on. Invoices and reminders go out from your own WhatsApp Business number | Not found |
 | Automated payment reminders | ✓ Automatic on WhatsApp from Takkada's number, or from your own number (add-on), plus email and AI calls (add-on) | ✓ Set while creating the invoice |
 | AI voice calls to follow up on payments | ✓ Add-on module, billed per connected minute | Not found |
 | UPI pay link on the invoice | ✓ Payment Collection add-on, 0% MDR | Not found |
-| Payments matched to invoices, bank statement import | ✓ Bank import on Copilot. UPI receipts matched with Payment Collection | Not found |
+| Payments matched to invoices, bank statement import | ✓ Bank import on every plan. UPI receipts matched with Payment Collection | Not found |
 
 Across these 16 features, counting a partial one as half, Takkada offers 16 and TallyDekho offers 3.5.
 
@@ -91,7 +91,7 @@ A: Both apps show Tally reports, create invoices that sync into Tally and set pa
 
 **Q: Does TallyDekho have a salesman app?**
 
-A: A salesman or field-team module is not mentioned on TallyDekho's public website (checked November 2026). In Takkada each salesman books orders for his own parties, and the Team Sales module on the Copilot plan records a photo, location and time at each customer visit.
+A: A salesman or field-team module is not mentioned on TallyDekho's public website (checked November 2026). In Takkada each salesman books orders for his own parties, and the Team Sales module on the Pro plan records a photo, location and time at each customer visit.
 
 **Q: Does TallyDekho send invoices on WhatsApp automatically?**
 

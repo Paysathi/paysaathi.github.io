@@ -5,7 +5,7 @@ meta_title: "Takkada vs Nexvia Books: Tally Mobile App Comparison"
 meta_description: "Takkada vs Nexvia Books compared on 16 features for Tally users: vouchers, e-invoice, field check-ins, dispatch, reminders, UPI collection and AI calls."
 primary_keyword: "takkada vs nexvia books"
 date: "2026-11-03"
-updated: "2026-12-26"
+updated: "2026-12-31"
 author: "harsh"
 category: "Comparisons"
 excerpt: "Nexvia Books covers most of what Takkada covers. The differences are in dispatch, reminders, payment matching and AI calls."
@@ -29,24 +29,24 @@ Nexvia Books is a TallyPrime companion app by Nexvia. A Windows connector mirror
 |---|---|---|
 | **See your books** | | |
 | Live Tally reports on mobile | ✓ 20+ reports | ✓ Balance sheet, P&L, trial balance; live within about 2 minutes |
-| Web app (browser) access | ✓ From the Assurance plan | ✓ Browser or home-screen web app |
+| Web app (browser) access | ✓ On the Pro plan | ✓ Browser or home-screen web app |
 | Multiple companies in one app | ✓ Unlimited | ✓ As many Tally companies as you sync |
 | **Book orders and bill** | | |
 | Create vouchers on mobile that post into Tally | ✓ 13 types, including credit and debit notes | ✓ 13 voucher types, validated against masters |
 | Delivery challans | ✓ Yes | ✓ Delivery Note type |
-| E-invoice (IRN) and e-way bill from phone | ✓ From the Assurance plan, and cancel either from the phone | ✓ IRN with signed QR, e-way bill |
+| E-invoice (IRN) and e-way bill from phone | ✓ On every plan, and cancel either from the phone | ✓ IRN with signed QR, e-way bill |
 | Customer self-ordering link or portal | ✓ Add-on module | ✓ Self-order from statement share link |
 | **Field team** | | |
 | Salesman order booking with restricted access | ✓ Each salesman sees only his parties | ✓ Owner approves before posting |
-| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Copilot plan) | ✓ GPS check-ins, live map |
-| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Copilot plan), proof of delivery as an add-on | ◐ Packing and delivery queues; POD files attached to bill |
+| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Pro plan) | ✓ GPS check-ins, live map |
+| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Pro plan), proof of delivery as an add-on | ◐ Packing and delivery queues; POD files attached to bill |
 | **Reminders and payments** | | |
 | Share invoices and ledgers on WhatsApp | ✓ Share any invoice or ledger from the app | ✓ Share sheet or WhatsApp to customer |
 | Send WhatsApp from your own business number | ✓ Add-on. Invoices and reminders go out from your own WhatsApp Business number | Not found |
 | Automated payment reminders | ✓ Automatic on WhatsApp from Takkada's number, or from your own number (add-on), plus email and AI calls (add-on) | ◐ Automatic on WhatsApp; SMS sent by hand |
 | AI voice calls to follow up on payments | ✓ Add-on module, billed per connected minute | Not found |
 | UPI pay link on the invoice | ✓ Payment Collection add-on, 0% MDR | ✓ UPI ID and QR on invoices; link in reminders |
-| Payments matched to invoices, bank statement import | ✓ Bank import on Copilot. UPI receipts matched with Payment Collection | ◐ Bank Match; receipts allocated oldest first |
+| Payments matched to invoices, bank statement import | ✓ Bank import on every plan. UPI receipts matched with Payment Collection | ◐ Bank Match; receipts allocated oldest first |
 
 Across these 16 features, counting a partial one as half, Takkada offers 16 and Nexvia Books offers 12.5.
 
@@ -95,7 +95,7 @@ A: AI voice calls are not mentioned on Nexvia Books' public pages (checked Novem
 
 **Q: Does Nexvia Books have proof of delivery?**
 
-A: Nexvia Books describes packing and delivery queues, with delivery proof attached to the bill as files. Takkada's Proof of Delivery add-on, which needs Dispatch Load on the Copilot plan, gives drivers a login with a geo-tagged photo at each drop, with cash or UPI approved by the office.
+A: Nexvia Books describes packing and delivery queues, with delivery proof attached to the bill as files. Takkada's Proof of Delivery add-on, which needs Dispatch Load on the Pro plan, gives drivers a login with a geo-tagged photo at each drop, with cash or UPI approved by the office.
 
 **Q: Does Takkada work with TallyPrime and Tally ERP 9?**
 

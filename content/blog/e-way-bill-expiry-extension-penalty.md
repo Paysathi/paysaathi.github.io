@@ -5,7 +5,7 @@ meta_title: "E-Way Bill Expired Penalty: The Law and the 8-Hour Fix"
 meta_description: "E-way bill expired mid-transit? How validity is computed, the 8-hour extension window, the 360-day cap, and the Section 129 penalty with dates."
 primary_keyword: "e way bill expired penalty"
 date: "2026-08-04"
-updated: "2026-08-08"
+updated: "2026-12-31"
 author: "founder"
 category: "Compliance"
 excerpt: "The truck is somewhere past Jorhat, the driver has stopped for the night, and the e-way bill ran out four hours ago. There is a window to fix it, and there is a penalty clause if you miss it. Both are worth knowing before the phone rings."
@@ -99,7 +99,7 @@ Almost every expiry traces back to one of four habits, and all four are fixable 
 
 The upstream discipline matters too. Where the invoice already carries an e-invoice, Part A can be auto-populated rather than retyped, which removes the transcription errors that force a cancellation and a fresh bill. Generating the [e-invoice from the phone](/e-invoice-from-phone/) at dispatch keeps that chain intact. The portal itself has also moved: EWB Portal 2.0 went live on 1 July 2025, two-factor authentication became applicable to all taxpayers from 1 April 2025, taxpayers with an aggregate turnover of ₹10cr and above have had a 30-day reporting limit on the invoice registration portal since the same date, and Rule 138E blocks e-way bill generation altogether for taxpayers with unfiled returns. Keeping [GST compliance on mobile](/blog/gst-compliance-on-mobile-for-distributors/) is mostly about making sure none of these surface as a surprise at the gate.
 
-Takkada generates e-way bills and e-invoices from the phone against your Tally invoice, with Part A auto-populated where the invoice already carries an e-invoice, standalone bills with QR, and a cancellation flow, all written back into Tally against the same voucher. It sits in the Assurance plan and above.
+Takkada generates e-way bills and e-invoices from the phone against your Tally invoice, with Part A auto-populated where the invoice already carries an e-invoice, standalone bills with QR, and a cancellation flow, all written back into Tally against the same voucher. It is part of both the Growth and Pro plans.
 
 Takkada is Tally on mobile for Indian distributors: billing, stock, ledgers and collections in one app.
 

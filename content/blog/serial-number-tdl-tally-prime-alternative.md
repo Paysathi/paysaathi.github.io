@@ -5,7 +5,7 @@ meta_title: "Serial Number TDL for Tally Prime, or an App Beside It?"
 meta_description: "Serial number TDL for Tally Prime compared with the batch method and an app beside Tally: where details live, who can enter them, and the questions to ask."
 primary_keyword: "serial number tdl for tally prime"
 date: "2026-11-10"
-updated: "2026-11-10"
+updated: "2026-12-31"
 author: "founder"
 category: "Comparisons"
 excerpt: "Three ways to track numbered units on Tally: batches alone, a TDL that adds serial fields, or an app beside Tally. Where each keeps the details, who can enter them, and what to ask before you choose."
@@ -89,7 +89,7 @@ If the shop has one counter and one person at Tally, the first two columns are e
 
 ## Where Takkada fits
 
-Takkada is an app beside Tally, and its Custom Fields add-on is built for numbered units. There is no TDL to install: the details are kept in Takkada, and the Unit no travels to Tally as the batch through Takkada's Tally connector, so "Maintain in batches" must be on for those items in Tally. You set up the fields per stock group, then buy, sell and see the reports on the phone, or in a computer browser with Web view, which comes with the Assurance plan. No unit is sold twice in Takkada: a bill holding a unit already sold, built into another product or held on another order is refused, naming the bill that holds it. A sale typed straight into Tally is matched after Takkada syncs, not blocked. With the Manufacturing add-on, a production run gives each finished unit its own Unit no and links the parts that go into it, such as two batteries and a charger in one scooter; this covers in-house production, not job work.
+Takkada is an app beside Tally, and its Custom Fields add-on is built for numbered units. There is no TDL to install: the details are kept in Takkada, and the Unit no travels to Tally as the batch through Takkada's Tally connector, so "Maintain in batches" must be on for those items in Tally. You set up the fields per stock group, then buy, sell and see the reports on the phone, or in a computer browser with Web view, which comes with the Pro plan. No unit is sold twice in Takkada: a bill holding a unit already sold, built into another product or held on another order is refused, naming the bill that holds it. A sale typed straight into Tally is matched after Takkada syncs, not blocked. With the Manufacturing add-on, a production run gives each finished unit its own Unit no and links the parts that go into it, such as two batteries and a charger in one scooter; this covers in-house production, not job work.
 
 See the [serial number tracking for Tally](/serial-number-tracking-tally/) page for the full flow. If you are wondering how far Takkada bends to your business in general, read [whether Takkada is customisable](/blog/is-takkada-customisable/).
 

@@ -5,7 +5,7 @@ meta_title: "What Is Takkada? Tally on Mobile for Distributors"
 meta_description: "What is Takkada: Tally on mobile for Indian distributors. Billing with e-invoice, 20+ reports, stock, orders, salesmen, dispatch, reminders and UPI collection."
 primary_keyword: "what is takkada"
 date: "2026-06-06"
-updated: "2026-11-05"
+updated: "2026-12-31"
 author: "founder"
 category: "Tally Mobile"
 excerpt: "A Guwahati FMCG distributor with 180 retail parties runs his business from Tally on a desktop he leaves at 7 PM. Takkada puts that Tally on his phone: the bills, the reports, the stock, the salesmen and the money, with every entry going back into the same books."
@@ -62,7 +62,7 @@ Feature by feature, here is what the app does for a distributor.
 | Tally drafts | [Optional vouchers keyed in Tally](/optional-voucher-tally-prime), checked on the phone and posted into the books |
 | Desktop billing | [A keyboard-first billing form](/desktop-billing-tally) in the computer browser, for staff who type all day |
 
-Some of these are in the higher plans and some are add-ons. The [pricing and plans guide](/blog/takkada-pricing-plans-2026/) lays out which is which.
+Some of these are in the Pro plan and some are add-ons. The [pricing and plans guide](/blog/takkada-pricing-plans-2026/) lays out which is which.
 
 ## Who Takkada Is For
 
@@ -105,6 +105,6 @@ A: Takkada is built by Pay Saathi Innovation LLP, registered in Guwahati, Assam,
 
 **Q: What does Takkada cost?**
 
-A: Takkada is priced as a flat annual per-customer subscription across four plans, from Momentum at ₹4,500 through Enterprise at ₹24,000 (GST extra), with a 3-year term billed once at 25% off. Full pricing is broken down in the [Takkada pricing and plans guide](/blog/takkada-pricing-plans-2026/).
+A: Takkada is priced as a flat annual per-customer subscription with two plans, Growth at ₹3,500 and Pro at ₹6,480 a year (GST extra). Full pricing is broken down in the [Takkada pricing and plans guide](/blog/takkada-pricing-plans-2026/).
 
 Takkada is Tally on mobile for Indian distributors. [Book a free demo](https://calendar.notion.so/meet/ronakmalu/takkada).

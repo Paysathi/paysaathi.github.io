@@ -5,7 +5,7 @@ meta_title: "Takkada vs Talk2Tally: Tally on WhatsApp vs Mobile App"
 meta_description: "Takkada vs Talk2Tally compared on 16 features for Tally users: asking Tally questions on WhatsApp versus creating entries, dispatch and UPI collection."
 primary_keyword: "takkada vs talk2tally"
 date: "2026-11-03"
-updated: "2026-12-26"
+updated: "2026-12-31"
 author: "harsh"
 category: "Comparisons"
 excerpt: "Talk2Tally answers questions about your Tally on WhatsApp. Takkada creates the entries. Here is where each one fits."
@@ -29,24 +29,24 @@ Talk2Tally lets approved users ask questions about a Tally company on WhatsApp, 
 |---|---|---|
 | **See your books** | | |
 | Live Tally reports on mobile | ✓ 20+ reports | ◐ Answers on WhatsApp from live Tally |
-| Web app (browser) access | ✓ From the Assurance plan | Not found |
+| Web app (browser) access | ✓ On the Pro plan | Not found |
 | Multiple companies in one app | ✓ Unlimited | ◐ Extra companies configurable |
 | **Book orders and bill** | | |
 | Create vouchers on mobile that post into Tally | ✓ 13 types, including credit and debit notes | No. Read-only by design |
 | Delivery challans | ✓ Yes | Not found |
-| E-invoice (IRN) and e-way bill from phone | ✓ From the Assurance plan, and cancel either from the phone | Not found |
+| E-invoice (IRN) and e-way bill from phone | ✓ On every plan, and cancel either from the phone | Not found |
 | Customer self-ordering link or portal | ✓ Add-on module | Not found |
 | **Field team** | | |
 | Salesman order booking with restricted access | ✓ Each salesman sees only his parties | Not found |
-| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Copilot plan) | Not found |
-| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Copilot plan), proof of delivery as an add-on | Not found |
+| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Pro plan) | Not found |
+| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Pro plan), proof of delivery as an add-on | Not found |
 | **Reminders and payments** | | |
 | Share invoices and ledgers on WhatsApp | ✓ Share any invoice or ledger from the app | ◐ Ledger on request in WhatsApp |
 | Send WhatsApp from your own business number | ✓ Add-on. Invoices and reminders go out from your own WhatsApp Business number | Not found |
 | Automated payment reminders | ✓ Automatic on WhatsApp from Takkada's number, or from your own number (add-on), plus email and AI calls (add-on) | Not found |
 | AI voice calls to follow up on payments | ✓ Add-on module, billed per connected minute | Not found |
 | UPI pay link on the invoice | ✓ Payment Collection add-on, 0% MDR | Not found |
-| Payments matched to invoices, bank statement import | ✓ Bank import on Copilot. UPI receipts matched with Payment Collection | Not found |
+| Payments matched to invoices, bank statement import | ✓ Bank import on every plan. UPI receipts matched with Payment Collection | Not found |
 
 Across these 16 features, counting a partial one as half, Takkada offers 16 and Talk2Tally offers 1.5.
 
