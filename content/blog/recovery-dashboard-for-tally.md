@@ -5,6 +5,7 @@ slug: "recovery-dashboard-for-tally"
 meta_description: "A recovery dashboard for Tally: log follow-ups and promises to pay, check promises against Tally receipts, and see the missed ones each morning."
 primary_keyword: "recovery dashboard for Tally"
 date: "2026-10-11"
+updated: "2026-12-31"
 author: "harsh"
 category: "Collections"
 excerpt: "Tally knows what each party owes. It does not know who called them yesterday or what they promised. Here is how a recovery dashboard keeps that record."
@@ -58,7 +59,7 @@ A: A member limited to certain parties sees only those parties in his daily brie
 
 **Q: Is the recovery dashboard part of every plan?**
 
-A: It is part of the Enterprise plan, and it can be added to other plans as an add-on.
+A: It is an add-on. Ask your Tally partner for the price.
 
 ## See it on your own parties
 

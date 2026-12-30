@@ -5,13 +5,13 @@ meta_title: "Takkada vs Livekeeping: Tally Mobile App Comparison"
 meta_description: "Takkada vs Livekeeping compared on 16 features for Tally users: e-invoice, salesman check-ins, dispatch, WhatsApp invoices, UPI collection and AI payment calls."
 primary_keyword: "takkada vs livekeeping"
 date: "2026-11-03"
-updated: "2026-12-26"
+updated: "2026-12-31"
 author: "harsh"
 category: "Comparisons"
 excerpt: "Livekeeping and Takkada overlap more than most: reports, vouchers, e-invoice and field check-ins. Takkada goes further across the day."
 ---
 
-Takkada and Livekeeping overlap more than most Tally mobile apps. Both put TallyPrime or Tally ERP 9 on a phone and in a browser, handle unlimited companies, create vouchers that post into Tally, generate e-invoices and e-way bills, share invoices on WhatsApp and record field check-ins. Across the 16 distributor features in this comparison, Takkada offers 16 and Livekeeping offers 8, counting a partial feature as half and based on each app's public listings. Takkada goes further across the distributor's day. It adds delivery challans, a customer ordering link, a dispatch loading sheet, AI voice calls to overdue parties, a zero-MDR UPI link on the invoice and payments matched back into Tally, and it can cancel an e-invoice or e-way bill from the phone. Livekeeping sells e-invoice and e-way bill as a paid add-on tier, while on Takkada they come with the Assurance plan.
+Takkada and Livekeeping overlap more than most Tally mobile apps. Both put TallyPrime or Tally ERP 9 on a phone and in a browser, handle unlimited companies, create vouchers that post into Tally, generate e-invoices and e-way bills, share invoices on WhatsApp and record field check-ins. Across the 16 distributor features in this comparison, Takkada offers 16 and Livekeeping offers 8, counting a partial feature as half and based on each app's public listings. Takkada goes further across the distributor's day. It adds delivery challans, a customer ordering link, a dispatch loading sheet, AI voice calls to overdue parties, a zero-MDR UPI link on the invoice and payments matched back into Tally, and it can cancel an e-invoice or e-way bill from the phone. Livekeeping sells e-invoice and e-way bill as a paid add-on tier, while on Takkada they come with every plan.
 
 ## What is Takkada?
 
@@ -29,24 +29,24 @@ Livekeeping is a Tally-on-mobile app for Android, iOS and web. It offers 20+ bus
 |---|---|---|
 | **See your books** | | |
 | Live Tally reports on mobile | ✓ 20+ reports | ✓ 20+ reports |
-| Web app (browser) access | ✓ From the Assurance plan | ✓ Mobile and web |
+| Web app (browser) access | ✓ On the Pro plan | ✓ Mobile and web |
 | Multiple companies in one app | ✓ Unlimited | ✓ Unlimited |
 | **Book orders and bill** | | |
 | Create vouchers on mobile that post into Tally | ✓ 13 types, including credit and debit notes | ✓ With maker-checker approval. Credit and debit notes not found |
 | Delivery challans | ✓ Yes | Not found |
-| E-invoice (IRN) and e-way bill from phone | ✓ From the Assurance plan, and cancel either from the phone | ✓ Sold as a paid add-on tier. Cancellation from the phone not found |
+| E-invoice (IRN) and e-way bill from phone | ✓ On every plan, and cancel either from the phone | ✓ Sold as a paid add-on tier. Cancellation from the phone not found |
 | Customer self-ordering link or portal | ✓ Add-on module | Not found |
 | **Field team** | | |
 | Salesman order booking with restricted access | ✓ Each salesman sees only his parties | ◐ Sub-users can create vouchers |
-| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Copilot plan) | ✓ GPS sales tracking, punch in/out |
-| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Copilot plan), proof of delivery as an add-on | Not found |
+| Geo-tagged visit check-in and check-out | ✓ Photo, location and time at the visit (Pro plan) | ✓ GPS sales tracking, punch in/out |
+| Dispatch loading sheet and proof of delivery | ✓ Dispatch Load (Pro plan), proof of delivery as an add-on | Not found |
 | **Reminders and payments** | | |
 | Share invoices and ledgers on WhatsApp | ✓ Share any invoice or ledger from the app | ✓ Yes |
 | Send WhatsApp from your own business number | ✓ Add-on. Invoices and reminders go out from your own WhatsApp Business number | Not found |
 | Automated payment reminders | ✓ Automatic on WhatsApp from Takkada's number, or from your own number (add-on), plus email and AI calls (add-on) | ◐ WhatsApp reminders; scheduling not described |
 | AI voice calls to follow up on payments | ✓ Add-on module, billed per connected minute | Not found |
 | UPI pay link on the invoice | ✓ Payment Collection add-on, 0% MDR | Not found |
-| Payments matched to invoices, bank statement import | ✓ Bank import on Copilot. UPI receipts matched with Payment Collection | Not found |
+| Payments matched to invoices, bank statement import | ✓ Bank import on every plan. UPI receipts matched with Payment Collection | Not found |
 
 Across these 16 features, counting a partial one as half, Takkada offers 16 and Livekeeping offers 8.
 
@@ -85,7 +85,7 @@ Livekeeping's maker-checker step lets an owner approve each mobile entry before 
 
 ## How the two are priced
 
-When we checked in August 2026, Livekeeping's public pricing started around ₹3,000 a year, with e-invoice and e-way bill sold as a paid add-on tier on top. On Takkada, e-invoice and e-way bill generation come with the Assurance plan at ₹6,480 a year, GST extra, and cancelling either from the phone is included. Our [Livekeeping alternative page](/livekeeping-alternative) covers the collection side in more detail.
+When we checked in August 2026, Livekeeping's public pricing started around ₹3,000 a year, with e-invoice and e-way bill sold as a paid add-on tier on top. On Takkada, e-invoice and e-way bill generation come with every plan, from Growth at ₹3,500 a year, GST extra, and cancelling either from the phone is included. Our [Livekeeping alternative page](/livekeeping-alternative) covers the collection side in more detail.
 
 ## Frequently Asked Questions
 
@@ -95,7 +95,7 @@ A: Both apps put Tally on mobile and the browser, create vouchers, generate e-in
 
 **Q: Does Livekeeping have dispatch and proof of delivery?**
 
-A: We did not find dispatch, loading sheets or proof of delivery on Livekeeping's public listings (checked November 2026). Takkada's Dispatch Load on the Copilot plan builds the van load and prints the loading sheet, and the Proof of Delivery add-on gives drivers a login with a geo-tagged photo at each drop, with cash or UPI approved by the office.
+A: We did not find dispatch, loading sheets or proof of delivery on Livekeeping's public listings (checked November 2026). Takkada's Dispatch Load on the Pro plan builds the van load and prints the loading sheet, and the Proof of Delivery add-on gives drivers a login with a geo-tagged photo at each drop, with cash or UPI approved by the office.
 
 **Q: Does Livekeeping collect payments by UPI?**
 
