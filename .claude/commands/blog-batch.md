@@ -35,6 +35,10 @@ Offer 4 question options: (a) ship the proposed list as-is, (b) swap 1–2, (c) 
 
 Do not propose a list of 11 or 13. Always exactly 10.
 
+### Before writing: confirm the structure
+
+Follow "Blog structure" in `CLAUDE.md`. Show the person the main page and topic you propose for each of the 10 posts, wait for their yes, and add every slug to `src/data/hubPosts.js`. The build fails without it.
+
 ### Step 2 — Confirm the 0% MDR claim (one batched question, same call as Step 1 if possible)
 
 Re-confirm with the user that "0% MDR on UPI collections, no transaction cap, no monthly fee" is still the truthful brand claim. If they qualify it (e.g., "only under ₹1 lakh"), bake the precise version into all 10 articles. Do not assume; ask each run.

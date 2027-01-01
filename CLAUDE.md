@@ -14,6 +14,12 @@ Positioning rule (operator, 2026-12-30; replaces the 2026-11-03 "Tally on mobile
 
 The site has not caught up with this rule yet. `ORGANIZATION_DESCRIPTION` and the `slogan` in `src/data/schema.js`, the `llms.txt` header in `scripts/generate-llms-txt.mjs` and most page copy still say "Tally on mobile". Change site copy only when asked.
 
+## Blog structure (ask before adding any blog post)
+
+Every post in `content/blog/` sits under one main page (hub) and one topic. The list is in `src/data/hubs.js` and the posts are assigned in `src/data/hubPosts.js`.
+
+Before writing or adding a post, show the person the main pages and topics from `src/data/hubs.js`, suggest the one that fits, and **ask them to confirm it**. Do not pick silently and do not skip this for a batch: confirm the topic of every post. Then add the slug to that topic and run `node scripts/checkHubMap.mjs`. A new main page or topic needs their approval first.
+
 ## 2. Primary ICP
 
 Indian offline distributors and wholesalers using Tally. Typically 5–50 person businesses, family-run, ₹2cr to ₹200cr annual turnover, serving 30–300 retail parties, typically on 30–90 day credit terms.
