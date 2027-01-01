@@ -39,6 +39,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const problems = hubMapProblems();
   if (problems.length) {
     console.error(`Hub map check failed:\n  ${problems.join('\n  ')}`);
+    const topics = HUBS.map((h) => `  ${h.label}: ${h.topics.map((t) => t.id).join(', ')}`).join('\n');
+    console.error(
+      `\nEvery blog post must sit under one main page and one topic. Ask the author which one,\n` +
+        `then add the post slug to that topic in src/data/hubPosts.js.\n${topics}`
+    );
     process.exit(1);
   }
   console.log('Hub map check passed.');

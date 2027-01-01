@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blog structure check, run on the writer's own computer before a push.
+node scripts/checkHubMap.mjs && npm run --silent lint:content
