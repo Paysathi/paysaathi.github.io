@@ -79,6 +79,8 @@ const LINK_FLOORS = {
   'godown-wise-stock-on-mobile': 6,
   'e-invoice-from-phone': 5,
   'e-way-bill-from-phone': 5,
+  // New 2027-01-01, no blog links it yet. Raise after a post does.
+  'e-invoice-and-e-way-bill': 0,
   'tally-on-mobile-without-remote-access': 5,
   'tally-reports-on-mobile': 26, // raised 2026-11-10 by the new reports posts
   'outstanding-receivables-on-mobile': 4,
