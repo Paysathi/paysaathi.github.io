@@ -69,6 +69,8 @@ const DEFAULT_FLOOR = 1;
 
 const LINK_FLOORS = {
   'ai-collection-calls': 11,
+  // New 2027-01-01, an ad landing page. No blog links it yet.
+  'payment-reminders-and-ai-calls': 0,
   'barcode-in-tally-prime': 11,
   'autoparts-billing-tally': 11,
   'fmcg-module-tally': 11,
