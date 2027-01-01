@@ -102,6 +102,30 @@
         }, true);
       }
     </script>
+    <!-- OpenAI (ChatGPT ads) Pixel. Same local-host guard as Clarity and Meta
+         so dev sessions never reach the ad account. -->
+    <script>
+      if (
+        typeof window !== 'undefined' &&
+        !['localhost', '127.0.0.1'].includes(window.location.hostname) &&
+        !window.location.hostname.startsWith('192.168.') &&
+        !window.location.hostname.startsWith('10.') &&
+        !window.location.hostname.endsWith('.local')
+      ) {
+        !function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");
+        oaiq("init",{pixelId:"XP8xv1aqe4XWR8BDNtDmwD"});
+
+        // Counts clicks on action buttons only: WhatsApp links, CTA and
+        // button-styled links, and form submits. Menus and toggles are left out.
+        document.addEventListener('click', function (e) {
+          var hit = e.target.closest && e.target.closest(
+            'a[href*="wa.me/"], a[href*="api.whatsapp.com"], a[class*="btn"], a[class*="cta"], button[class*="cta"], button[class*="submit"], button[type="submit"]'
+          );
+          if (!hit) return;
+          oaiq("measure", "custom", { type: "custom" }, { custom_event_name: "clickedonwebsitebuttons" });
+        }, true);
+      }
+    </script>
   </head>
   <body>
     <noscript><img height="1" width="1" style="display:none" alt=""
