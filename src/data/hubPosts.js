@@ -103,6 +103,7 @@ export const HUB_POSTS = {
     'working-capital-problem-indian-wholesalers',
   ],
   billing: [
+    'rcm-self-invoice-e-invoice-new-rules-2027',
     'batch-wise-billing-for-tally',
     'batch-wise-mrp-expiry-invoice-mein',
     'commercial-vehicle-parts-billing',

@@ -2790,6 +2790,7 @@ Practical guides on Tally workflows, receivables and collections. Index: https:/
 - [Is There an Official Tally Mobile App? The Honest Answer](https://takkada.com/blog/is-there-an-official-tally-mobile-app/)
 - [Mark Orders Delivered Without Touching Tally](https://takkada.com/blog/mark-orders-delivered-without-touching-tally/)
 - [Multi-Business Tally Mobile App: One Phone, Multiple Companies, One Dashboard](https://takkada.com/blog/multi-business-tally-mobile-app/)
+- [New RCM E-Invoice Rules: Effective from 1 January 2027](https://takkada.com/blog/rcm-self-invoice-e-invoice-new-rules-2027/)
 - [Payroll for Tally Users: What to Look For in a Staff App (2027)](https://takkada.com/blog/payroll-for-tally-users-what-to-look-for/)
 - [Pending Orders: Every Order Not Yet Invoiced, in One List](https://takkada.com/blog/pending-orders-not-yet-invoiced-distributor/)
 - [Restrict Staff to Their Own Warehouse in Tally](https://takkada.com/blog/restrict-staff-warehouse-access-tally/)
