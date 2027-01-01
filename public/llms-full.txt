@@ -47,6 +47,7 @@ Add-ons (Bought separately on either plan · Prices per year + GST):
 - [Tally reports on mobile](https://takkada.com/tally-reports-on-mobile/): 18 reports on every plan, and 33 counting add-ons, from a business's Tally books on the phone and web app, grouped by the question asked: Sales, Customers & orders, Purchase, Stock, Money and Accounts, with a Find box on the phone. Added September to November 2026 and on for every company: Sales by Item and Purchases by Item with one-tap grouping, the Insights cards (slipping items, vanished customers, selling below cost, what's carrying me, cost creep, over-buying, supplier rate gap, dead stock), Sales Comparison by stock group, cost and margin on each sales invoice, Customers waiting, the stock ledger (PDF laid out like Tally's stock item register, or Excel), godown stock by item, group or category, Excel and PDF export of the registers, and Monthly P&L & Balance Sheet with each month's closing stock. Also receivables and payables by age, trial balance, P&L, balance sheet and daybook. Each report can be shared as PDF or Excel. Sales by Item takes customer returns (credit notes) off and shows them in a Returns column; cost on the invoice is the item's cost for that financial year as the company's Tally values it.
 - [Import purchase bills from PDF](https://takkada.com/import-purchase-from-pdf/): Purchase bill entry for Tally from a PDF, photo, Excel or CSV file up to 5 MB. Supplier, items, quantities, rates, GST, freight, batch and IMEI numbers are read, and each line is matched to your own stock items from this supplier's past bills. The app warns when the total does not match or the bill is already saved. A supplier's credit note opens as a filled debit note. Reverse charge bills are booked that way. Sales bills and purchase orders can be imported from a PDF or photo. Nothing is saved until a person checks it. One document at a time in the app.
 - [Tally on mobile](https://takkada.com/tally-on-mobile/): What a business can do with its Tally from a phone: make 16 kinds of Tally entry in the existing number series, from sales invoices to expenses, contra and journals; search parties, items, ledgers and 11 kinds of entry; check a party's dues and send the statement; read 18 reports on every plan, 33 counting add-ons; and choose phone alerts. Tally stays on the computer and Takkada keeps a synced copy, so the phone works when the computer is off.
+- [E-invoice and e-way bill from your phone](https://takkada.com/e-invoice-and-e-way-bill/): GST e-invoices and e-way bills made in the Takkada app, with the IRN and signed QR saved on the same Tally voucher. Growth has 300 free a year, Pro 600.
 - [Outstanding receivables on mobile](https://takkada.com/outstanding-receivables-on-mobile/): Party-wise outstanding read live from Tally on a phone: balance per party, overdue invoices with the age of each, statement and payment link from the same screen, and receipts that reconcile against the invoice they settle.
 - [Share ledger statement on WhatsApp](https://takkada.com/share-ledger-statement-whatsapp/): Send any party a ledger statement for any date range as a PDF on WhatsApp, generated from Tally. With the Own WhatsApp number add-on it can go by itself whenever the ledger changes. A UPI link to pay goes when the customer's bills are sent, with the UPI payment collection add-on.
 - [Debtor ageing report on phone](https://takkada.com/debtor-ageing-report-on-phone/): Bill-by-bill receivables ageing built from Tally and read on a phone: parties grouped into age slabs, the overdue invoices behind each one, and the ledger or a payment link sent from the same screen.
@@ -354,6 +355,35 @@ Tally on mobile with Takkada means you make entries and read reports on your pho
   A: At about 6:37 pm you get the day's sales, money collected and money paid. At about 8:07 am you get the supplier bills that are due. There are also alerts for team orders, customer orders and approvals. Switch each one on or off in Settings, under Notifications.
 - **Q: Which Tally versions does it work with?**
   A: Takkada works with TallyPrime and Tally.ERP 9 Release 6 onwards, on a Windows computer. You install a small program on that computer once. The app runs on Android phones and iPhones. Each staff member gets their own login, charged as an extra user.
+
+### [Generate GST e-invoices and e-way bills from your phone.](https://takkada.com/e-invoice-and-e-way-bill/)
+
+*Create GST-compliant e-invoices and e-way bills directly from your phone. If you switch on Generate E-Invoice, the e-way bill is made along with it.*
+
+**Core capability & workflow:**
+You can make a GST e-invoice and e-way bill from your phone. The IRN and signed QR are saved on the same Tally voucher, and each e-way bill starts with the items and value already filled. Growth includes 300 free e-invoices and e-way bills a year, and Pro 600.
+
+**How it works:**
+- **Make the sales bill**: Pick the customer and add the items with quantity, rate and GST. The bill takes the next number in your own series. If the bill is already made, open it and tap E-Invoice.
+- **Log in to the e-invoice portal once**: On Invoice Summary, switch on Generate E-Invoice under Send bill and tap Create Invoice. The first time, enter your e-invoice portal username and password and tick Remember. The IRN and signed QR are saved on the bill and print on its PDF.
+- **Start from the sales bill**: Open a sales bill above 50,000 rupees and tap E-Way Bill. The pincodes come from your business and the customer. If the customer has no address, type the delivery address on the form. It goes on this e-way bill only.
+- **Give the vehicle or the transporter's ID**: Choose Vehicle number known, or Via transporter. With Via transporter, the bill is made without a vehicle (Part A). The transporter adds the vehicle on the portal before the goods move. Takkada remembers each transporter's ID for the next bill.
+
+**Frequently Asked Questions:**
+- **Q: Do I need the government portal login on my phone?**
+  A: You enter the e-invoice portal username and password once and tick Remember. Takkada uses them for the next bills, so your staff do not open the portal. If you don't have these details, tap View e-Invoicing Guide on the form to see how to get them.
+- **Q: Does the IRN come back into Tally, and does my bill number change?**
+  A: The IRN is saved on the same voucher in Tally, so you do not enter it again. The e-invoice uses the number already on the bill. Your series and prefix stay the same, and no second voucher is made.
+- **Q: Can I cancel an e-invoice from the app?**
+  A: Yes, within 24 hours. Open the bill, tap Cancel GST doc and choose Duplicate or Data entry mistake. These are the only 2 reasons for an e-invoice. The bill is then marked cancelled too, in Takkada and in Tally, so make a new bill if the sale is still on.
+- **Q: Can I make an e-way bill without a vehicle number?**
+  A: Yes. Choose Via transporter and enter the transporter's GST number or e-way bill enrolment number. The bill is made as Part A. Before the goods move, the transporter must add the vehicle on the e-way bill portal. This choice is on sales bills. A stock journal or job work challan needs the vehicle number for road.
+- **Q: What happens if the vehicle changes after the bill is made?**
+  A: Change it on the e-way bill portal. Takkada cannot change the vehicle on a bill already made. If you are not sure of the vehicle, make the bill with Via transporter, and the transporter adds the vehicle number on the portal.
+- **Q: Do I have to log in to the portal every time?**
+  A: No. Enter your e-way bill portal username and password once and tick Remember. Takkada uses them for the next bills. If you don't have these details, tap View e-WayBill Guide on the form to see how to get them.
+- **Q: Do I have to know the distance?**
+  A: No. Leave the box blank, and the portal works out the distance from the 2 pincodes. If the portal does not have it, Takkada uses your earlier bills on that route or the road distance. The form asks you only when both are missing.
 
 ### [Track outstanding customer payments from your phone.](https://takkada.com/outstanding-receivables-on-mobile/)
 

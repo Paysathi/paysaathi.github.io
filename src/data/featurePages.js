@@ -1613,6 +1613,60 @@ const FIRST_BATCH = [
  * which batch a page came from.
  * @type {FeaturePage[]}
  */
+// One page for both GST documents. Steps, table rows and FAQs are picked from
+// the two single pages, so a correction there reaches this page too.
+const single = (slug) => FIRST_BATCH.find((page) => page.slug === slug);
+const EINV = single('e-invoice-from-phone');
+const EWAY = single('e-way-bill-from-phone');
+
+const COMBINED = {
+  slug: 'e-invoice-and-e-way-bill',
+  searchPhrase: 'E-Invoice and E-Way Bill',
+  overline: 'E-INVOICE AND E-WAY BILL',
+  headline: 'Generate GST e-invoices and e-way bills from your phone.',
+  subheadline:
+    'Create GST-compliant e-invoices and e-way bills directly from your phone. If you switch on Generate E-Invoice, the e-way bill is made along with it.',
+  answerPoints: [...EINV.answerPoints.slice(0, 3), ...EWAY.answerPoints.slice(0, 2), 'Cancel either one from the app within 24 hours'],
+  answer:
+    "You can make a GST e-invoice and e-way bill from your phone. The IRN and signed QR are saved on the same Tally voucher, and each e-way bill starts with the items and value already filled. Growth includes 300 free e-invoices and e-way bills a year, and Pro 600.",
+  waContext: 'feature-e-invoice-and-e-way-bill',
+  waMessage: 'Hi, I use Tally and want to make e-invoices and e-way bills from my phone. Please show me how it works.',
+  seo: {
+    title: 'E-Invoice and E-Way Bill From Your Phone | Takkada',
+    description:
+      'Generate GST e-invoices and e-way bills from your phone for Tally bills. IRN and signed QR on the same voucher, and cancel from the app within 24 hours.',
+  },
+  llms: {
+    section: 'Features',
+    title: 'E-invoice and e-way bill from your phone',
+    summary:
+      'GST e-invoices and e-way bills made in the Takkada app, with the IRN and signed QR saved on the same Tally voucher. Growth has 300 free a year, Pro 600.',
+  },
+  footerLabel: 'E-invoice and e-way bill',
+  hero: EINV.hero,
+  author: 'founder',
+  datePublished: '2027-01-01',
+  updated: '2027-01-01',
+  walkthroughHeading: 'How to make an e-invoice and e-way bill on your phone',
+  walkthrough: [...EINV.walkthrough.slice(0, 2), ...EWAY.walkthrough.slice(0, 2)],
+  comparison: {
+    ...EINV.comparison,
+    heading: 'E-invoices and e-way bills with Tally and with Takkada',
+    rows: [...EINV.comparison.rows.slice(0, 3), ...EWAY.comparison.rows.slice(2)],
+  },
+  planPointer: EINV.planPointer,
+  faqs: [...EINV.faqs.slice(0, 3), ...EWAY.faqs.slice(0, 4)],
+  relatedPosts: [...EINV.relatedPosts.slice(0, 2), ...EWAY.relatedPosts.slice(0, 2)],
+  relatedPages: [
+    { slug: 'e-invoice-from-phone', label: 'E-invoice from phone' },
+    { slug: 'e-way-bill-from-phone', label: 'E-way bill from phone' },
+    { slug: 'sales-bill-from-phone', label: 'Sales bill from phone' },
+    { slug: 'gst-workbench-tally', label: 'GST workbench' },
+  ],
+  priority: 0.9,
+};
+FIRST_BATCH.push(COMBINED);
+
 export const FEATURE_PAGES = [...FIRST_BATCH, ...SECOND_BATCH, ...ALTERNATIVES, ...PERSONAS, ...SCHEMES_DISCOUNT, ...BARCODE, ...AI_AGENT, ...ROUND_THREE, ...HRMS_PAGES, ...STOCK_COUNT_PAGES, ...CUSTOM_FIELDS_PAGES, ...REPORTS_PAGES, ...DECEMBER_PAGES, ...AGENT_PAGES];
 
 // Which module a page's copy lives in, so the sitemap's <lastmod> tracks the

@@ -72,6 +72,7 @@ export const FEATURE_GROUPS = [
       'sales-bill-from-phone',
       'e-invoice-from-phone',
       'e-way-bill-from-phone',
+      'e-invoice-and-e-way-bill',
       'credit-note-from-phone',
       'import-purchase-from-pdf',
       // The Bill stop's own pill points here, and a page may not sit under a
@@ -375,6 +376,8 @@ export const FEATURE_BLURBS = {
     'IRN and signed QR raised without a portal login, written back onto the same Tally voucher.',
   'e-way-bill-from-phone':
     'From a sales bill, job work challan or godown transfer, with a vehicle number or the transporter ID.',
+  'e-invoice-and-e-way-bill':
+    'Both GST documents from your phone, saved on the same Tally voucher.',
   'custom-invoice-template-tally':
     'Switch columns on or off, print a UPI QR for the bill amount, or send your present bill for the same design.',
   'credit-note-from-phone':
