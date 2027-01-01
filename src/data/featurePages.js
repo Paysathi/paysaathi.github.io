@@ -1667,6 +1667,63 @@ const COMBINED = {
 };
 FIRST_BATCH.push(COMBINED);
 
+// One page for reminders and AI calls, the landing page for the ad on both.
+// Steps, table rows and FAQs are picked from the two single pages.
+const anyPage = (slug) =>
+  [...FIRST_BATCH, ...SECOND_BATCH, ...ROUND_THREE, ...DECEMBER_PAGES].find((page) => page.slug === slug);
+const REMIND = anyPage('payment-reminder-tally');
+const CALLS = anyPage('ai-collection-calls');
+
+FIRST_BATCH.push({
+  slug: 'payment-reminders-and-ai-calls',
+  searchPhrase: 'Payment reminders and AI calls',
+  overline: 'REMINDERS AND AI CALLS',
+  headline: 'Send payment reminders on WhatsApp and let AI call overdue customers.',
+  subheadline:
+    'Tick overdue customers, then send a WhatsApp reminder or tap AI call. If they promise an amount and a date on the call, Takkada saves both.',
+  answerPoints: [...REMIND.answerPoints.slice(0, 3), ...CALLS.answerPoints.slice(0, 2), CALLS.answerPoints[3]],
+  answer:
+    'Payment reminders and AI calls follow up with customers who have overdue bills in Tally. Send reminders on WhatsApp yourself or on a schedule, and have AI call the customers you tick. Automatic WhatsApp reminders need the Own WhatsApp number add-on. AI calling is an add-on to Growth or Pro.',
+  waContext: 'feature-payment-reminders-and-ai-calls',
+  waMessage: 'Hi, I use Tally and want to send payment reminders and AI calls to my overdue customers. Please show me how it works.',
+  seo: {
+    title: 'Payment Reminders and AI Calls for Tally | Takkada',
+    description:
+      'Send payment reminders on WhatsApp by hand or on a schedule, and let AI call customers with overdue Tally bills. Promised amounts and dates are saved.',
+  },
+  llms: {
+    section: 'Features',
+    title: 'Payment reminders and AI calls',
+    summary:
+      'WhatsApp payment reminders by hand or on a schedule, and AI phone calls to customers with overdue Tally bills. Automatic WhatsApp reminders and AI calling are add-ons.',
+  },
+  footerLabel: 'Reminders and AI calls',
+  hero: REMIND.hero,
+  author: 'founder',
+  datePublished: '2027-01-01',
+  updated: '2027-01-01',
+  walkthroughHeading: 'How payment reminders and AI calls work',
+  walkthrough: [...REMIND.walkthrough.slice(0, 2), CALLS.walkthrough[0], CALLS.walkthrough[2]],
+  comparison: {
+    ...REMIND.comparison,
+    heading: 'Following up with Tally and with Takkada',
+    rows: [...REMIND.comparison.rows.slice(0, 2), ...CALLS.comparison.rows.slice(0, 2)],
+  },
+  planPointer: {
+    plan: 'Growth',
+    note: `${REMIND.planPointer.note} ${CALLS.planPointer.note}`,
+  },
+  faqs: [REMIND.faqs[0], REMIND.faqs[1], REMIND.faqs[4], CALLS.faqs[0], CALLS.faqs[1], CALLS.faqs[2], CALLS.faqs[6]],
+  relatedPosts: [...REMIND.relatedPosts.slice(0, 2), ...CALLS.relatedPosts.slice(0, 2)],
+  relatedPages: [
+    { slug: 'payment-reminder-tally', label: 'Payment reminders' },
+    { slug: 'ai-collection-calls', label: 'AI collection calls' },
+    { slug: 'own-whatsapp-number-tally', label: 'Own WhatsApp number' },
+    { slug: 'payment-collection-tally', label: 'Payment collection' },
+  ],
+  priority: 0.9,
+});
+
 export const FEATURE_PAGES = [...FIRST_BATCH, ...SECOND_BATCH, ...ALTERNATIVES, ...PERSONAS, ...SCHEMES_DISCOUNT, ...BARCODE, ...AI_AGENT, ...ROUND_THREE, ...HRMS_PAGES, ...STOCK_COUNT_PAGES, ...CUSTOM_FIELDS_PAGES, ...REPORTS_PAGES, ...DECEMBER_PAGES, ...AGENT_PAGES];
 
 // Which module a page's copy lives in, so the sitemap's <lastmod> tracks the

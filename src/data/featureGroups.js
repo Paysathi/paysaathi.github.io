@@ -128,7 +128,7 @@ export const FEATURE_GROUPS = [
     title: 'Reminding and collecting',
     intro: 'Reminders on your schedule, with a pay link in every one.',
     // Automatic reminders were a page of their own until 2026-12-27.
-    slugs: ['payment-reminder-tally'],
+    slugs: ['payment-reminder-tally', 'payment-reminders-and-ai-calls'],
   },
   {
     id: 'recover',
@@ -340,6 +340,8 @@ export const FEATURE_BLURBS = {
     "A team member's invoice or order waits for your approval, line by line, before it reaches Tally.",
   'payment-collection-tally':
     'A UPI link on every invoice and inside every reminder, at 0% MDR on what lands.',
+  'payment-reminders-and-ai-calls':
+    'WhatsApp reminders and AI phone calls for overdue Tally bills.',
   'payment-reminder-tally':
     'Remind many customers at once, or set the days and time and approve the list before it goes.',
   'share-ledger-statement-whatsapp':
